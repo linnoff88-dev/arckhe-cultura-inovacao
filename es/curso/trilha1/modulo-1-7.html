@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Métricas de innovación | Cultura de innovación</title>
+<!-- ANTI-FOUC: bloqueante, antes de tudo -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides - OBRIGATORIO */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha emerald) */
+    html:not(.dark) .text-emerald-400 { color: #059669; }
+    html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
+    html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
+    html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
+    html:not(.dark) .hover\:bg-emerald-500\/30:hover { background-color: rgba(5, 150, 105, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas e linhas divisorias mais suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG pulse animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha1/modulo-1-7.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha1/modulo-1-7.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha1/modulo-1-7.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-7.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-7.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-7.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentos</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Técnicas</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Avanzado</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-emerald-400" href="../../index.html">Inicio</a>
+<span>/</span>
+<a class="hover:text-emerald-400" href="index.html">Ruta 1</a>
+<span>/</span>
+<span class="text-emerald-400">Módulo 1.7</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">
+        MÓDULO 1.7
+      </span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">📊 Métricas de innovación</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Medir la innovación es necesario, pero medir mal convierte el proceso en un teatro de cifras. Aprende a distinguir las métricas que revelan de las métricas que engañan.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">6</div>
+<div class="text-xs text-neutral-400">Temas</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">45</div>
+<div class="text-xs text-neutral-400">Minutos</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Medio</div>
+<div class="text-xs text-neutral-400">Nivel</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Práctica</div>
+<div class="text-xs text-neutral-400">Tipo</div>
+</div>
+</div>
+</div>
+</header>
+<!-- CONTEUDO -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-7" data-inema-track="1">
+<h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
+<!-- TOPICO 1: Por que medir inovacao e os perigos de medir errado -->
+<section class="mb-16" data-inema-topic="modulo-1-7#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🎯 Por qué medir la innovación — y los peligros de medir mal</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-7-t1-p1">
+        "Lo que no se mide no se gestiona" es una de las frases peor aplicadas en innovación. Cuando se aplica sin criterio, lleva a las organizaciones a medir lo que es fácil de medir — y a optimizar el indicador en lugar del resultado real. La innovación se convierte en teatro: muchos Post-Its, pocos productos. Muchos proyectos aprobados, pocos ingresos nuevos.
+      </p>
+<!-- Conceito Principal -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">💎</span> La paradoja de la medición
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-7-t1-p2">
+          La innovación debe medirse para poder gestionarse, pero una medición equivocada la destruye antes de que genere valor. La <strong class="text-emerald-400">Ley de Goodhart</strong> dice: «Cuando una medida se convierte en un objetivo, deja de ser una buena medida». En el contexto de la innovación, esto significa que los equipos empezarán a maximizar el indicador, no el resultado.
+        </p>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Meta: 10 ideas por mes</strong> → el equipo genera 10 ideas malas solo para cumplir la meta</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Meta: 5 experimentos ejecutados</strong> → los equipos ejecutan experimentos triviales sin una hipótesis real</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Meta: ROI del 300% en innovación</strong> → solo se aprueban proyectos de bajo riesgo (y baja innovación)</span>
+</li>
+</ul>
+</div>
+<!-- Dados de Pesquisa -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> El problema en la práctica
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>94%</strong> de los ejecutivos están insatisfechos con el desempeño de innovación de la empresa (McKinsey, 2023) — pero la mayoría sigue midiendo la cantidad de proyectos y el presupuesto invertido</li>
+<li><strong>72%</strong> de las empresas no logran conectar las iniciativas de innovación con resultados de negocio medibles (Deloitte Insights, 2022)</li>
+<li>Organizaciones que miden <strong>resultados de innovación</strong> (no solo actividades) tienen 2,4x más probabilidades de lograr un crecimiento superior al promedio del sector (BCG, 2024)</li>
+</ul>
+</div>
+<!-- Grid medir certo vs medir errado -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Medir para aprender</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Métricas vinculadas a hipótesis de valor, no a actividades</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Métricas que cambian comportamientos cuando cambian</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Portafolio de métricas (input + output + outcome)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Tolerancia a las métricas negativas (aprendizaje)</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Medir para mostrar</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Contar el número de ideas generadas como indicador indirecto de innovación</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Medir el presupuesto invertido en vez del valor generado</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Un dashboard atractivo para el board, sin uso operativo</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Métricas que nunca muestran un resultado negativo</span></li>
+</ul>
+</div>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Prueba de las métricas
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-7-t1-p3">Para cada métrica que uses, pregunta: «Si este número cae a la mitad, ¿qué haremos distinto?». Si la respuesta es «nada», la métrica es decorativa. Si alguien en la empresa ya optimizó el número sin mejorar el resultado, la métrica se convirtió en puro teatro.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 2: Metricas de Input vs Output vs Outcome -->
+<section class="mb-16" data-inema-topic="modulo-1-7#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">⚖️ Métricas de input vs. output vs. outcome</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-7-t2-p1">
+        El error más común al medir la innovación es confundir los tres niveles: lo que incorporamos al proceso (input), lo que produce el proceso (output) y el valor real que genera ese output (outcome). Las organizaciones que solo miden inputs creen que están innovando porque invirtieron. Las que solo miden outputs creen que están innovando porque produjeron algo. Solo quienes miden outcomes saben si realmente innovaron.
+      </p>
+<!-- SVG: Diagrama Input > Output > Outcome -->
+<div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
+<svg aria-label="Diagrama de 3 niveles de métricas de innovación: input (recursos y esfuerzo), output (entregas del proceso) y outcome (valor real generado para el negocio y el cliente)" class="w-full h-auto" role="img" viewbox="0 0 800 320">
+<defs>
+<lineargradient id="m1-7-grad-em" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
+</lineargradient>
+<lineargradient id="m1-7-grad-cy" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#38bdf8"></stop><stop offset="1" stop-color="#0ea5e9"></stop>
+</lineargradient>
+<lineargradient id="m1-7-grad-wh" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#e5e7eb"></stop><stop offset="1" stop-color="#9ca3af"></stop>
+</lineargradient>
+<filter height="180%" id="m1-7-glow" width="180%" x="-40%" y="-40%">
+<fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="32" id="m1-7-grid" patternunits="userSpaceOnUse" width="32">
+<circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.10" r="1.3"></circle>
+</pattern>
+<marker id="m1-7-arrow" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="3">
+<path d="M0,0 L0,6 L8,3 z" fill="#34d399" opacity="0.7"></path>
+</marker>
+</defs>
+<!-- Background -->
+<rect fill="url(#m1-7-grid)" height="320" width="800" x="0" y="0"></rect>
+<!-- INPUT box -->
+<rect fill="#0e2018" height="160" opacity="0.9" rx="14" stroke="#34d399" stroke-width="2" width="200" x="30" y="80"></rect>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="130" y="115">INPUT</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="130" y="137">Presupuesto de I+D</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="130" y="154">Horas dedicadas</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="130" y="171">Número de proyectos</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="130" y="188">Headcount en innovación</text>
+<text fill="#6ee7b7" font-family="Inter,sans-serif" font-size="10" font-style="italic" text-anchor="middle" x="130" y="210">Necesario, no suficiente</text>
+<!-- Seta INPUT → OUTPUT -->
+<line marker-end="url(#m1-7-arrow)" opacity="0.5" stroke="#34d399" stroke-width="1.8" x1="232" x2="288" y1="160" y2="160"></line>
+<!-- OUTPUT box (ciano - destaque) -->
+<g filter="url(#m1-7-glow)">
+<rect fill="#0e1b26" height="200" rx="14" stroke="#38bdf8" stroke-width="2" width="210" x="296" y="60"></rect>
+</g>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="401" y="98">OUTPUT</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="401" y="120">Prototipos generados</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="401" y="137">Experimentos realizados</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="401" y="154">Patentes presentadas</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="401" y="171">Funciones lanzadas</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="401" y="188">Tasa de aprobación de ideas</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" font-style="italic" text-anchor="middle" x="401" y="215">Confundido con un resultado real</text>
+<!-- Seta OUTPUT → OUTCOME -->
+<line marker-end="url(#m1-7-arrow)" opacity="0.5" stroke="#34d399" stroke-width="1.8" x1="508" x2="562" y1="160" y2="160"></line>
+<!-- OUTCOME box -->
+<rect fill="#1a1a0e" height="160" opacity="0.9" rx="14" stroke="#a7f3d0" stroke-width="2" width="200" x="570" y="80"></rect>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="670" y="115">OUTCOME</text>
+<text fill="#d1fae5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="670" y="137">Ingresos de nuevos productos</text>
+<text fill="#d1fae5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="670" y="154">Reducción de costos operativos</text>
+<text fill="#d1fae5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="670" y="171">NPS / satisfacción del cliente</text>
+<text fill="#d1fae5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="670" y="188">Cuota de mercado ganada</text>
+<text fill="#6ee7b7" font-family="Inter,sans-serif" font-size="10" font-style="italic" text-anchor="middle" x="670" y="210">Lo que realmente importa</text>
+<!-- Label inferior -->
+<text fill="#6b7280" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="300">Error común: medir solo input y output, ignorar si generó valor real (outcome)</text>
+</svg>
+</div>
+<!-- Detalhamento dos 3 niveis -->
+<div class="space-y-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-emerald-400 mb-2">🔧 Métricas de input — el combustible</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-7-t2-p2">Miden los recursos asignados: presupuesto de I+D como % de los ingresos, personal dedicado a la innovación, número de alianzas con startups y universidades, horas de capacitación en metodologías de innovación. Son necesarias para garantizar que haya inversión, pero no garantizan ningún resultado. Una empresa puede gastar millones en I+D sin innovar; otra puede innovar con recursos mínimos.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-emerald-400 mb-2">📦 Métricas de output — lo que entregó el proceso</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-7-t2-p3">Miden lo que produjo el proceso de innovación: número de experimentos realizados, MVP lanzados, patentes solicitadas, funciones entregadas, tasa de conversión de ideas en proyectos. Están más cerca del resultado, pero aún pueden engañar. Un producto lanzado que nadie usa es un output sin outcome. Cien experimentos sin una hipótesis clara son actividad sin aprendizaje.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-emerald-400 mb-2">🎯 Métricas de outcome — el valor generado</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-7-t2-p4">Miden el impacto real en el negocio y en el cliente: ingresos originados por productos lanzados en los últimos 3 años (revenue from new products), reducción de costos por proceso innovado, variación del NPS atribuible a mejoras, cuota de mercado ganada en nuevos segmentos. Son las más difíciles de medir (requieren atribución causal), pero las únicas que validan si la innovación realmente ocurrió.</p>
+</div>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 3: Funil de Inovacao e Taxas de Conversao -->
+<section class="mb-16" data-inema-topic="modulo-1-7#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🔽 Embudo de innovación y tasas de conversión</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-7-t3-p1">
+        El embudo de innovación muestra cómo las ideas se convierten en productos y cuántas mueren en cada etapa. No es pesimismo: es realismo. Una tasa de conversión del 1 % en la última etapa puede ser saludable si las etapas anteriores filtraron bien. El problema aparece cuando se desconocen las tasas o cuando ninguna idea llega al final.
+      </p>
+<!-- Dados de Pesquisa -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Referencias del embudo
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li>La regla empírica de Clayton Christensen: por cada <strong>3.000 ideas en bruto</strong>, llegan ~<strong>125</strong> la evaluación formal, ~<strong>9</strong> al desarrollo, ~<strong>4</strong> a pruebas con clientes y solo <strong>1.7</strong> se lanza con éxito comercial</li>
+<li>Las empresas que miden sistemáticamente el embudo lanzan productos con <strong>30% más frecuencia</strong> y abandonan las iniciativas débiles <strong>40% antes</strong> (Stage-Gate International, 2023)</li>
+<li>El cuello de botella más común es la transición de <strong>idea → prototipo</strong>: la burocracia de aprobación mata más innovaciones que la falta de ideas</li>
+</ul>
+</div>
+<!-- Etapas do Funil -->
+<div class="space-y-3 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4">Etapas del embudo y qué medir en cada una</h3>
+<div class="grid grid-cols-1 gap-3">
+<div class="flex items-center space-x-4 bg-dark-800 rounded-xl border border-dark-600 p-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">01</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-semibold text-white text-sm">Generación de Ideas</h4>
+<span class="text-xs text-neutral-500">Tasa: 100% → ~4%</span>
+</div>
+<p class="text-neutral-400 text-xs">Medir: volumen de ideas presentadas, diversidad de origen (departamentos, jerarquía), ideas por colaborador/mes</p>
+</div>
+</div>
+<div class="flex items-center space-x-4 bg-dark-800 rounded-xl border border-dark-600 p-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">02</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-semibold text-white text-sm">Selección inicial y selección</h4>
+<span class="text-xs text-neutral-500">Tasa: ~4% → ~0.3%</span>
+</div>
+<p class="text-neutral-400 text-xs">Medir: tiempo promedio de evaluación, criterios de selección documentados, % de ideas rechazadas con comentarios, % de ideas ajenas al negocio principal</p>
+</div>
+</div>
+<div class="flex items-center space-x-4 bg-dark-800 rounded-xl border border-dark-600 p-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">03</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-semibold text-white text-sm">Prototipado y experimento</h4>
+<span class="text-xs text-neutral-500">Tasa: ~0.3% → ~0.13%</span>
+</div>
+<p class="text-neutral-400 text-xs">Medir: tiempo del ciclo idea→prototipo, costo promedio de los experimentos, % de hipótesis validadas frente a refutadas, velocidad de iteración</p>
+</div>
+</div>
+<div class="flex items-center space-x-4 bg-dark-800 rounded-xl border border-dark-600 p-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">04</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-semibold text-white text-sm">Desarrollo y lanzamiento</h4>
+<span class="text-xs text-neutral-500">Tasa: ~0.13% → ~0.06%</span>
+</div>
+<p class="text-neutral-400 text-xs">Medir: tiempo de salida al mercado, tasa de éxito después del lanzamiento, NPS del nuevo producto, ingresos de nuevos productos en 12/24 meses</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Dica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">🛠️</span> Diagnóstico del cuello de botella
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-7-t3-p2">Mapea dónde mueren las ideas. Si la mayoría cae en la selección inicial, el problema es el criterio de selección o la falta de patrocinio. Si cae en el prototipado, el problema son los recursos o la cultura de experimentación. Si llega al lanzamiento, pero no genera ingresos, el problema es una validación de mercado insuficiente. El embudo es un diagnóstico, no solo un embudo.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 4: Metricas de Cultura -->
+<section class="mb-16" data-inema-topic="modulo-1-7#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">🧭 Métricas de cultura: seguridad psicológica, % de ideas implementadas y ESAT</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-7-t4-p1">
+        Las métricas más críticas de innovación no están en el dashboard financiero: están en la cultura. Sin una cultura propicia, ningún método funciona. Pero la cultura no es abstracta: se puede y se debe medir. Tres dimensiones son especialmente reveladoras: la seguridad psicológica del equipo, la tasa real de implementación de ideas y la satisfacción del empleado con el entorno de innovación (ESAT).
+      </p>
+<!-- Conceito Principal - Seguranca Psicologica -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🛡️</span> Cómo Medir la Seguridad Psicológica
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-7-t4-p2">
+          Amy Edmondson (Harvard) desarrolló la escala estándar de seguridad psicológica: 7 preguntas respondidas en una escala Likert por cada miembro del equipo. El puntaje promedio del equipo es el indicador. Algunos ejemplos de preguntas:
+        </p>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>"Si cometo un error en este equipo, no lo usarán en mi contra"</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>"Los miembros de este equipo pueden plantear problemas y asuntos difíciles"</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>"En este equipo, es seguro arriesgarse"</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>"Mis habilidades son valoradas y aprovechadas en este equipo"</span></li>
+</ul>
+<p class="text-neutral-400 text-sm mt-4">Una puntuación &lt; 3.5 en una escala de 5: zona de peligro — el equipo no experimentará. Una puntuación &gt; 4.2: zona saludable para la innovación.</p>
+</div>
+<!-- Grid metricas de cultura -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🧠</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Seguridad psicológica</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-7-t4-p3">Se mide mediante la encuesta de Edmondson. Aplícala por equipo (no de forma agregada: el promedio de la empresa oculta a los equipos tóxicos). Haz un seguimiento trimestral. Correlaciónala con la tasa de experimentos del equipo: la correlación suele ser fuerte y revela dónde la cultura bloquea la innovación.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">💡</div>
+<h4 class="font-semibold text-emerald-400 mb-2">% de ideas implementadas</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-7-t4-p4">De las ideas presentadas al programa de innovación, ¿qué porcentaje llega a implementarse (no solo a aprobarse)? Una tasa de 0.5%–2% es saludable en empresas grandes. Una tasa de cero significa que el programa de ideas es puro teatro. Una tasa superior al 30% puede indicar que la selección es demasiado laxa: se están implementando proyectos malos.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">📣</div>
+<h4 class="font-semibold text-emerald-400 mb-2">ESAT (Employee Satisfaction)</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-7-t4-p5">Versión del NPS para empleados, enfocada en la innovación: «En una escala de 0 a 10, ¿cuánto sientes que tu empresa apoya y hace posible la innovación?» Desglosarlo por nivel jerárquico: el personal de primera línea suele ver una realidad distinta a la del C-level. Una brecha grande = un problema de implementación cultural, no de discurso.</p>
+</div>
+</div>
+<!-- Alerta -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> Trampa: Métricas de cultura agregadas
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-7-t4-p6">Medir la seguridad psicológica o el ESAT como promedio de toda la empresa oculta el problema. Una empresa donde el 20% de los equipos son muy innovadores y el 80% son disfuncionales puede tener una puntuación promedio «aceptable». Desglosa siempre los datos por equipo, departamento y nivel jerárquico. La varianza cuenta tanto como el promedio.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 5: Innovation Accounting e Metricas Acionaveis -->
+<section class="mb-16" data-inema-topic="modulo-1-7#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">📈 Innovation Accounting (Lean) y métricas accionables</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-7-t5-p1">
+        Eric Ries, en «The Lean Startup», introdujo el concepto de <strong class="text-emerald-400">contabilidad de la innovación</strong>: un sistema de medición específico para el contexto de alta incertidumbre de las startups y los proyectos innovadores, donde las métricas financieras tradicionales no aplican porque no hay antecedentes, no hay ingresos consolidados y el modelo de negocio aún está por descubrirse.
+      </p>
+<!-- Conceito Principal -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">⚙️</span> Los tres pasos del Innovation Accounting
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-7-t5-p2">La contabilidad de la innovación funciona en tres fases progresivas, cada una con sus propias métricas, que reflejan el momento del aprendizaje:</p>
+<div class="space-y-3">
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">1</span>
+<div>
+<strong class="text-white">Línea de base:</strong>
+<span class="text-neutral-300 text-sm"> establecer el estado actual del producto/servicio con métricas reales del comportamiento del cliente (no proyecciones). Ej.: tasa de retención en la semana 1 = 15%, tasa de conversión actual = 0.8%</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">2</span>
+<div>
+<strong class="text-white">Ajuste:</strong>
+<span class="text-neutral-300 text-sm"> realizar experimentos para mover las métricas baseline hacia el ideal. Cada experimento tiene una hipótesis + una métrica de éxito definida de antemano. Ej.: "El nuevo onboarding aumentará la retención de la semana 1 del 15% al 25%"</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">3</span>
+<div>
+<strong class="text-white">¿Pivotar o perseverar?:</strong>
+<span class="text-neutral-300 text-sm"> si después de ciclos de tuning las métricas no se mueven, los datos indican que es hora de pivotar (cambiar la hipótesis central) en vez de seguir optimizando lo que no funciona</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Metricas Acionaveis vs Reportativas -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Métricas accionables</h4>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Vinculadas a una acción específica que se puede realizar</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Cambiar significa que se hará algo diferente</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Ej.: tasa de activación en D1 (sugiere cambiar el onboarding)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Ej.: % de usuarios que completan un paso crítico (revela fricción)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Ej.: NPS segmentado por cohorte de usuarios</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Métricas solo para informar</h4>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Buenas para informes, no para tomar decisiones</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Cambiar no indica qué debe cambiar en el producto</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Ej.: número total de usuarios registrados</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Ej.: páginas vistas agregadas del mes</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Ej.: "participación general" sin una definición precisa</span></li>
+</ul>
+</div>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">🛠️</span> Prueba de accionabilidad
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-7-t5-p3">Para cada métrica, completa: «Si [métrica] baja de X a Y, vamos a [acción específica]». Si no puedes completar la frase con una acción real y concreta, la métrica es informativa, no accionable. Una buena métrica accionable es aquella que, cuando cambia, todo el equipo sabe qué hacer a continuación.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 6: Vanity Metrics e Teatro de Numeros -->
+<section class="mb-16" data-inema-topic="modulo-1-7#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🎭 Métricas vanidosas y teatro de números — qué evitar</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-7-t6-p1">
+        Las métricas de vanidad —el término fue popularizado por Eric Ries— son métricas que te hacen quedar bien ante el board sin revelar nada sobre la salud real del negocio ni el progreso real de la innovación. Son números que siempre suben, nunca indican problemas y nunca llevan a tomar decisiones. El teatro de números ocurre cuando toda la organización sabe que las métricas están vacías, pero sigue reportándolas porque es lo que quiere ver el C-level.
+      </p>
+<!-- Conceito Principal -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔍</span> Anatomía de una métrica vanidosa
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-7-t6-p2">
+          Una métrica vanidosa tiene tres características identificables: (1) <strong class="text-emerald-400">siempre crece</strong> o rara vez cae, independientemente de lo que la empresa haga bien o mal; (2) ella <strong class="text-emerald-400">no tiene denominador</strong> — y un número absoluto sin contexto (1.000 descargas frente a 1.000 descargas / 10.000 visitantes = 10% de conversión; este segundo dato ya permite actuar); (3) ella <strong class="text-emerald-400">no distingue cohortes</strong> — agrupa a todos los usuarios como si fueran iguales.
+        </p>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>«Tenemos 100.000 usuarios registrados»</strong> — sin saber cuántos usan activamente la plataforma</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>"Generamos 500 ideas en el hackathon"</strong> — sin saber cuántas se probaron o implementaron</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>"Invertimos R$ 5M en innovación"</strong> — sin correlacionarlo con los ingresos o el aprendizaje generado</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>«Capacitamos a 2.000 empleados en design thinking»</strong> — sin medir el cambio de comportamiento</span></li>
+</ul>
+</div>
+<!-- Timeline: Como o Teatro se Instala -->
+<div class="space-y-4 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">Cómo se instala el Teatro de Números</h3>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-sm">1</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600">
+<h4 class="font-semibold text-white text-sm mb-1">Presión por resultados visibles</h4>
+<p class="text-neutral-400 text-sm">El liderazgo quiere ver «la innovación en acción». El área de innovación selecciona métricas que crecen fácilmente para mostrar avances.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-sm">2</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600">
+<h4 class="font-semibold text-white text-sm mb-1">Las métricas se convierten en metas</h4>
+<p class="text-neutral-400 text-sm">Lo que era un indicador se convierte en un objetivo. Los equipos empiezan a optimizar el número en lugar del resultado. La ley de Goodhart en acción.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-sm">3</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600">
+<h4 class="font-semibold text-white text-sm mb-1">Escepticismo silencioso</h4>
+<p class="text-neutral-400 text-sm">Todos saben que las cifras están vacías, pero nadie lo dice. La cultura de seguridad psicológica se deteriora. Los verdaderos innovadores se van — o dejan de exponerse.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-sm">4</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600">
+<h4 class="font-semibold text-white text-sm mb-1">Ruptura (o estancamiento)</h4>
+<p class="text-neutral-400 text-sm">Las crisis del mercado exponen el vacío de las métricas. O la empresa se estanca mientras sus competidores que midieron correctamente avanzan.</p>
+</div>
+</div>
+</div>
+<!-- Grid: O que medir em vez disso -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Métricas de vanidad comunes</h4>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Número de usuarios registrados (sin DAU/MAU)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Total de ideas presentadas (sin tasa de implementación)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Presupuesto de innovación en $ absolutos</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Número de capacitaciones realizadas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Descargas / páginas vistas sin conversión</span></li>
+</ul>
+</div>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Alternativas accionables</h4>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Relación DAU/MAU (participación real)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>% de ideas que llegan al prototipo y al lanzamiento</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>ROI de innovación (nuevos ingresos / presupuesto invertido)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Cambio de comportamiento tras la capacitación (encuesta a los 90 días)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Tasa de retención y LTV de productos nuevos</span></li>
+</ul>
+</div>
+</div>
+<!-- Dica Final -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Regla de Oro
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-7-t6-p3">Antes de adoptar cualquier métrica de innovación, pregúntate: «¿Esta métrica podría mostrar que nos está yendo mal?». Si la respuesta es no, es una métrica vanidosa. Las métricas honestas muestran tanto lo positivo como lo negativo. Y solo las métricas honestas construyen una cultura de innovación real.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- RESUMO DO MODULO -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Resumen del módulo
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Medir mal es peor que no medir</strong>
+<span class="text-neutral-400"> - La ley de Goodhart garantiza que cualquier métrica que se convierte en objetivo pierde su poder como indicador. Ten cuidado con lo que optimizas</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Entrada → Salida → Resultado</strong>
+<span class="text-neutral-400"> - Construye un portafolio equilibrado de los tres niveles. Las métricas solo de input o output no demuestran que haya ocurrido innovación</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">El embudo revela el cuello de botella</strong>
+<span class="text-neutral-400"> - Medir las tasas de conversión entre etapas muestra dónde mueren las ideas y qué hay que cambiar en la cultura o el proceso</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">La cultura también se puede medir</strong>
+<span class="text-neutral-400"> - La seguridad psicológica (escala de Edmondson), el % de ideas implementadas y el ESAT por equipo son métricas críticas que la mayoría ignora</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Contabilidad de la innovación (Lean)</strong>
+<span class="text-neutral-400"> - Baseline → Tuning → Pivot o Persevere. En contextos de alta incertidumbre, las métricas del comportamiento del cliente sustituyen las proyecciones financieras</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Las métricas de vanidad destruyen la cultura</strong>
+<span class="text-neutral-400"> - Los números que solo crecen y nunca revelan problemas son indicadores de teatro. Una buena métrica puede mostrar que las cosas van mal</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-emerald-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">2.1 - Design Thinking — la próxima ruta comienza con la metodología que pone al usuario en el centro del proceso de innovación</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Volver a la Ruta
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="../trilha2/modulo-2-1.html">
+            2.1 - Design Thinking →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Cultura de innovación - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

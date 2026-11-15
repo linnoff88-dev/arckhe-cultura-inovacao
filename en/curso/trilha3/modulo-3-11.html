@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>The Future of Innovation | Innovation Culture</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha purple) */
+    html:not(.dark) .text-purple-400 { color: #7c3aed; }
+    html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
+    html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
+    html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
+    html:not(.dark) .hover\:bg-purple-500\/30:hover { background-color: rgba(124, 58, 237, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-11.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-11.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-11.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-11.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-11.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-11.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentals</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Technical</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Advanced</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-purple-400" href="../../index.html">Start</a>
+<span>/</span>
+<a class="hover:text-purple-400" href="index.html">Track 3</a>
+<span>/</span>
+<span class="text-purple-400">Module 3.11</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULE 3.11</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔮 The Future of Innovation</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Megatrends reshaping the game, the new profile of the innovative professional, ethics as a competitive advantage, Taleb's antifragility, and the practical roadmap for you to take action tomorrow. A conclusion that connects everything you have learned.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">6</div>
+<div class="text-xs text-neutral-400">Topics</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">55</div>
+<div class="text-xs text-neutral-400">Minutes</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Advanced</div>
+<div class="text-xs text-neutral-400">Level</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Strategy</div>
+<div class="text-xs text-neutral-400">Type</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-11" data-inema-track="3">
+<!-- TOPICO 1: Megatendencias -->
+<section class="mb-16" data-inema-topic="modulo-3-11#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🌐 Megatrends Reshaping Innovation</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t1-p1">
+        Innovating without seeing the macro forces is like rowing without knowing the current. Four megatrends are redefining the playing field over the next 10-20 years: <strong class="text-purple-400">General-purpose artificial intelligence</strong>, <strong class="text-purple-400">sustainability and ESG as a market imperative</strong>, <strong class="text-purple-400">decentralization of power and infrastructure</strong> e <strong class="text-purple-400">human longevity as a new market</strong>. Ignoring any one of them means building a strategy on sand.
+      </p>
+<!-- SVG Futurista: 4 megatendencias fan-out -->
+<div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-4 mb-8 overflow-hidden">
+<svg aria-label="Diagram of the 4 megatrends: AI, ESG, Decentralization, and Longevity converging on the future of innovation" class="w-full h-auto" font-family="Inter,sans-serif" id="m3-11-svg-mega" role="img" viewbox="0 0 720 320">
+<defs>
+<lineargradient id="m3-11-grad-purple" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#a855f7" stop-opacity="0.9"></stop>
+<stop offset="100%" stop-color="#7c3aed" stop-opacity="0.7"></stop>
+</lineargradient>
+<lineargradient id="m3-11-grad-cyan" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"></stop>
+<stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.7"></stop>
+</lineargradient>
+<filter id="m3-11-glow">
+<fegaussianblur result="blur" stddeviation="1.8"></fegaussianblur>
+<fecomposite in="SourceGraphic" in2="blur" operator="over"></fecomposite>
+</filter>
+<pattern height="30" id="m3-11-grid" patternunits="userSpaceOnUse" width="30" x="0" y="0">
+<path d="M 30 0 L 0 0 0 30" fill="none" opacity="0.3" stroke="#a855f7" stroke-width="0.2"></path>
+</pattern>
+</defs>
+<!-- fundo grid -->
+<rect fill="#0d0a1a" height="320" width="720"></rect>
+<rect fill="url(#m3-11-grid)" height="320" width="720"></rect>
+<!-- no central -->
+<rect fill="#1a1230" filter="url(#m3-11-glow)" height="80" rx="12" stroke="#a855f7" stroke-width="2" width="150" x="285" y="120"></rect>
+<text fill="#c084fc" font-size="11" font-weight="600" text-anchor="middle" x="360" y="155">FUTURE OF</text>
+<text fill="#c084fc" font-size="11" font-weight="600" text-anchor="middle" x="360" y="172">INNOVATION</text>
+<text fill="#9d8ccc" font-size="9" text-anchor="middle" x="360" y="188">convergence</text>
+<!-- no IA -->
+<rect class="wf-a" fill="#1a1230" height="60" rx="10" stroke="#c084fc" stroke-width="1.5" width="140" x="30" y="30"></rect>
+<text fill="#c084fc" font-size="12" font-weight="600" text-anchor="middle" x="100" y="55">🧠 Generalist AI</text>
+<text fill="#9d8ccc" font-size="9" text-anchor="middle" x="100" y="72">AGI + multimodal models</text>
+<line opacity="0.7" stroke="#a855f7" stroke-dasharray="5,3" stroke-width="1.5" x1="170" x2="285" y1="60" y2="145"></line>
+<!-- no ESG -->
+<rect class="wf-a" fill="#0e1b26" height="60" rx="10" stroke="#38bdf8" stroke-width="1.5" width="140" x="30" y="230"></rect>
+<text fill="#38bdf8" font-size="12" font-weight="600" text-anchor="middle" x="100" y="255">🌿 ESG</text>
+<text fill="#7cb9d8" font-size="9" text-anchor="middle" x="100" y="272">net zero + biodiversity</text>
+<line opacity="0.7" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="1.5" x1="170" x2="285" y1="260" y2="185"></line>
+<!-- no Descentralizacao -->
+<rect class="wf-a" fill="#1a1230" height="60" rx="10" stroke="#c084fc" stroke-width="1.5" width="140" x="550" y="30"></rect>
+<text fill="#c084fc" font-size="11" font-weight="600" text-anchor="middle" x="620" y="52">🌎 Decentralization</text>
+<text fill="#9d8ccc" font-size="9" text-anchor="middle" x="620" y="69">web3 + distributed AI</text>
+<line opacity="0.7" stroke="#a855f7" stroke-dasharray="5,3" stroke-width="1.5" x1="550" x2="435" y1="60" y2="145"></line>
+<!-- no Longevidade -->
+<rect class="wf-a" fill="#0e1b26" height="60" rx="10" stroke="#38bdf8" stroke-width="1.5" width="140" x="550" y="230"></rect>
+<text fill="#38bdf8" font-size="12" font-weight="600" text-anchor="middle" x="620" y="255">🧑 Longevity</text>
+<text fill="#7cb9d8" font-size="9" text-anchor="middle" x="620" y="272">healthspan + silver economy</text>
+<line opacity="0.7" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="1.5" x1="550" x2="435" y1="260" y2="185"></line>
+<!-- rotulo -->
+<text fill="#6b7280" font-size="9" text-anchor="middle" x="360" y="310">Megatrends 2025-2040 — INEMA.CLUB illustrative</text>
+</svg>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🤖</span> Generalist AI</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">The McKinsey Global Institute estimates that AI could add US$ 4.4 trillion per year to the global economy. Multimodal models (text, code, image, audio) are compressing the time from idea to prototype from months to hours. Innovating without fluency in AI in 2027 will be like innovating without the internet in 2005.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🌱</span> Sustainability and ESG</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Regulations such as CSRD (Europe) and ISSB (global) already make ESG reporting mandatory for large companies. According to BCG, companies with strong ESG performance deliver 5-7% higher shareholder returns over the past decade. Sustainability has stopped being PR and become a market constraint—and a source of business model innovation.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🌐</span> Decentralization</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">AI at the edge (edge AI), distributed computing, and open infrastructure are breaking the monopoly of large data centers. DAOs (Decentralized Autonomous Organizations) are experiments in governance without hierarchy. The power to innovate is shifting from corporate labs to global communities of individuals.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🧬</span> Longevity</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">The population over age 60 will reach 2.1 billion by 2050 (UN). The silver economy is worth US$ 15 trillion globally today. Companies like Longevity Corp and the Altos Labs project (Jeff Bezos) are betting on reversing biological aging. Entire markets — preventive healthcare, mobility, lifelong learning — will be reinvented.</p>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 2: Futuro do trabalho e da inovacao -->
+<section class="mb-16" data-inema-topic="modulo-3-11#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">💼 The Future of Work and Innovation</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t2-p1">
+        The World Economic Forum projects that <strong class="text-purple-400">85 million jobs will be displaced</strong> and 97 million new roles will be created by 2025. What’s changing isn’t just what we do—it’s how we innovate. Smaller, more autonomous teams, global asynchronous collaboration, and human-AI co-creation are redefining what it means to “work in innovation.”
+      </p>
+<!-- Timeline: evolucao do trabalho de inovacao -->
+<h2 class="text-2xl font-bold mb-6">Detailed content</h2>
+<div class="space-y-4 mb-6">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold text-sm">2000</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">The Era of Innovation Labs</h4>
+<p class="text-neutral-300 text-sm">Large companies create isolated innovation centers. Few people are "authorized to innovate." The result: innovation theater disconnected from the core business.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold text-sm">2012</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">The Era of Agile and Autonomous Teams</h4>
+<p class="text-neutral-300 text-sm">Squads, tribes, guilds (Spotify model). Innovation distributed across small, autonomous teams. Early OKR experiments linking innovation to strategy.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold text-sm">2020</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">The Remote and Asynchronous Era</h4>
+<p class="text-neutral-300 text-sm">The pandemic accelerates distributed collaboration. Tools like Miro, Notion, and Loom become innovation infrastructure. Global teams without a fixed office.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold text-sm">2025+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">The Era of Human-AI Co-Creation</h4>
+<p class="text-neutral-300 text-sm">AI agents handle routine discovery and prototyping tasks. Humans focus on judgment, empathy, and strategic direction. The “innovator” is no longer the person who knows the most—it’s the person who asks the best questions.</p>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-base font-semibold text-white mb-4">The New Profile of the Innovation Professional</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div class="bg-purple-500/10 rounded-lg p-3 border border-purple-500/20">
+<div class="text-purple-400 font-semibold text-sm mb-1">T-shaped + AI fluent</div>
+<p class="text-xs text-neutral-300">Depth in one area + cross-functional breadth + the ability to work with and direct AI tools.</p>
+</div>
+<div class="bg-purple-500/10 rounded-lg p-3 border border-purple-500/20">
+<div class="text-purple-400 font-semibold text-sm mb-1">Systems facilitator</div>
+<p class="text-xs text-neutral-300">Less executor, more orchestrator. Connects ecosystems, translates between areas, and keeps the team learning at a steady pace.</p>
+</div>
+<div class="bg-purple-500/10 rounded-lg p-3 border border-purple-500/20">
+<div class="text-purple-400 font-semibold text-sm mb-1">Lifelong learner</div>
+<p class="text-xs text-neutral-300">The half-life of technical knowledge has fallen from 5 years to 18–24 months. If you stop learning, you’re already falling behind before you realize it.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 3: Inovacao responsavel e etica -->
+<section class="mb-16" data-inema-topic="modulo-3-11#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">⚖️ Responsible and Ethical Innovation</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t3-p1">
+        "Move fast and break things" helped win markets—and led to Cambridge Analytica, algorithmic bias, dark patterns, and disinformation at scale. The next wave of innovation will require <strong class="text-purple-400">responsibility as a core competency</strong>, not as compliance. Companies that internalize ethics as a competitive advantage earn trust—the scarcest resource in the digital economy.
+      </p>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+<div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">✅</span> Responsible Innovation</h3>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Ethics by design: privacy, inclusion, and environmental impact built in from day one</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Product ethics committees with real veto power (not just an advisory role)</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Algorithmic transparency: users know when they’re interacting with AI and how decisions are made</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Impact tests with vulnerable groups before launch</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
+<h3 class="text-base font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">❌</span> Common Traps</h3>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Ethics as a legal checklist at the end of a project — when the cost of change is already high</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Greenwashing and social washing: attractive ESG metrics without real changes in practice</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Bias in AI training datasets perpetuating discrimination at scale</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Performative transparency: lengthy privacy policies no one reads</span></li>
+</ul>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-base font-semibold text-white mb-3">Reference Frameworks</h3>
+<div class="space-y-3 text-sm text-neutral-300">
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 font-bold w-24 flex-shrink-0">EU AI Act</span>
+<span>AI risk classification in 4 levels (prohibited / high / limited / minimal). Companies selling in Europe need to map their systems now.</span>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 font-bold w-24 flex-shrink-0">Responsible AI</span>
+<span>Microsoft, Google, and IBM have published responsible AI principles (fairness, reliability, privacy, inclusiveness, transparency, accountability). Use them as an internal benchmark.</span>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 font-bold w-24 flex-shrink-0">B Corp</span>
+<span>B Corp certification evaluates social and environmental impact in an auditable way. 6,000+ companies in 80 countries. It has become a quality signal for talent and investors.</span>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
+<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Ethics as a Moat</h3>
+<p class="text-neutral-300 text-sm">Trust is the new monopoly. The Edelman Trust Barometer 2024: only 46% of the global population trusts companies. Those that build trust systematically — through transparency, accountability, and positive impact — create a moat competitors cannot quickly copy because it is cultural, not technological.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 4: Velocidade, resiliencia e antifragilidade -->
+<section class="mb-16" data-inema-topic="modulo-3-11#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">⚡ Speed, Resilience, and Antifragility</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t4-p1">
+        In his book, Nassim Nicholas Taleb distinguishes three types of systems <em>Antifragile</em> (2012): fragile (breaks under stress), resilient (withstands it and returns to its original state), and <strong class="text-purple-400">antifragile (improves with shock)</strong>. Innovative organizations in the 21st century need to be antifragile—not merely survive turbulence, but use crises as fuel for growth.
+      </p>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-base font-semibold text-purple-400 mb-4">Taleb's Trilogy Applied to Innovation</h3>
+<div class="space-y-3">
+<div class="flex items-start space-x-4">
+<span class="flex-shrink-0 w-20 text-center px-2 py-1 bg-red-500/20 text-red-400 rounded text-xs font-bold">FRAGILE</span>
+<div>
+<p class="text-sm text-neutral-300"><strong class="text-white">Company with a single plan, rigid hierarchy, and siloed innovation budget.</strong> A crisis cuts the program. A CEO change kills the initiative. No learning survives.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<span class="flex-shrink-0 w-20 text-center px-2 py-1 bg-blue-500/20 text-blue-400 rounded text-xs font-bold">RESILIENT</span>
+<div>
+<p class="text-sm text-neutral-300"><strong class="text-white">Company that survives the crisis and returns to normal.</strong> Good risk management, financial buffer, stable teams. But it doesn’t learn from the shock — it returns to the starting point.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<span class="flex-shrink-0 w-20 text-center px-2 py-1 bg-purple-500/20 text-purple-400 rounded text-xs font-bold">ANTIFRAGILE</span>
+<div>
+<p class="text-sm text-neutral-300"><strong class="text-white">Company that emerges stronger from the crisis.</strong> Uses the shock to eliminate inefficiencies, test hypotheses under real conditions, recruit talent that fled fragile competitors, and gain market share from paralyzed competitors.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+<div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
+<h3 class="text-base font-semibold text-purple-400 mb-3">How to Build Antifragility</h3>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Optionality: maintain several small bets instead of one large bet (innovation portfolio)</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Systemic postmortem: every failure becomes documented and shared learning</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Deliberate stress testing: simulate crises before they happen (e.g., war gaming)</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Intentional Slack: Reserve 20% of capacity for unplanned exploration</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
+<h3 class="text-base font-semibold text-red-400 mb-3">Signs of Fragility</h3>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Innovation depends on one person (key-person risk in the program)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Innovation budget is the first thing cut in a crisis (a sign that it isn’t strategic)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>A culture that punishes mistakes prevents experimentation during periods of high turbulence</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Rigid 5-year plan in a VUCA environment — false security</span></li>
+</ul>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-xl border border-dark-600 p-5 mb-6">
+<h3 class="text-sm font-semibold text-neutral-400 mb-2">Example: Amazon during the 2008 crisis</h3>
+<p class="text-neutral-300 text-sm">While competitors were cutting investment, Amazon accelerated AWS — launched in 2006 and still unprofitable. The crisis forced customers to seek IT cost reductions. AWS went from an experiment to a core business. In 2024, it generates more than 60% of the company’s operating profit. <strong class="text-purple-400">Classic antifragility: used the shock as a springboard.</strong></p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 5: Como se preparar -->
+<section class="mb-16" data-inema-topic="modulo-3-11#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🧭 How to Prepare: Skills, Mindset, and Continuous Learning</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t5-p1">
+        Knowledge is perishable. Mindset is lasting. Preparing for the future of innovation isn’t about collecting certificates—it’s about building <strong class="text-purple-400">personal learning systems</strong> that are continually updated. MIT Sloan Management Review reports that the most critical skills for innovation leaders in 2025 are systems thinking, data and AI fluency, and ambiguity management—none of which comes from a single course.
+      </p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-base font-semibold text-white mb-4">The Future Innovator’s Skill Stack</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Hard Skills</h4>
+<ul class="space-y-1 text-xs text-neutral-300">
+<li>• AI fluency (prompt engineering, agents)</li>
+<li>• Basic data analysis (SQL, Python, or no-code tools)</li>
+<li>• Innovation finance (unit economics, ROI, valuation)</li>
+<li>• Design and rapid prototyping</li>
+<li>• Product management (from discovery to delivery)</li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Soft Skills</h4>
+<ul class="space-y-1 text-xs text-neutral-300">
+<li>• Tolerance for ambiguity and comfort with uncertainty</li>
+<li>• Facilitation and co-creation</li>
+<li>• Vision communication (strategic storytelling)</li>
+<li>• Systems thinking (users + stakeholders + systems)</li>
+<li>• Cognitive resilience and self-regulation</li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Meta-Skills</h4>
+<ul class="space-y-1 text-xs text-neutral-300">
+<li>• Learning to learn (learning agility)</li>
+<li>• Think in systems (not silos)</li>
+<li>• Question assumptions (first principles)</li>
+<li>• Connect dots across different domains</li>
+<li>• Manage your own attention and energy</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
+<h3 class="text-base font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Continuous Learning System (SLA)</h3>
+<p class="text-neutral-300 text-sm mb-3">A personal SLA is a structured routine that ensures continuous updates without relying on a momentary burst of motivation. Suggested components:</p>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<div class="bg-dark-800/60 rounded-lg p-3 text-center">
+<div class="text-primary font-bold text-lg">15min</div>
+<div class="text-xs text-neutral-400">Daily reading (newsletter, article, paper)</div>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-3 text-center">
+<div class="text-primary font-bold text-lg">1h/week</div>
+<div class="text-xs text-neutral-400">Practical experiment (build, test, deploy)</div>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-3 text-center">
+<div class="text-primary font-bold text-lg">1x/month</div>
+<div class="text-xs text-neutral-400">A conversation with someone outside your bubble</div>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-3 text-center">
+<div class="text-primary font-bold text-lg">1x/quarter</div>
+<div class="text-xs text-neutral-400">Review of your skills map</div>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-base font-semibold text-white mb-3">High-Signal-to-Noise Learning Sources</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-neutral-300">
+<div>
+<h4 class="text-xs font-semibold text-purple-400 mb-2">Publications</h4>
+<ul class="space-y-1 text-xs">
+<li>• MIT Sloan Management Review</li>
+<li>• HBR (Harvard Business Review)</li>
+<li>• McKinsey Quarterly</li>
+<li>• Nature + Science (for underlying trends)</li>
+</ul>
+</div>
+<div>
+<h4 class="text-xs font-semibold text-purple-400 mb-2">Essential Books (next phase)</h4>
+<ul class="space-y-1 text-xs">
+<li>• <em>Antifragile</em> — Nassim Taleb</li>
+<li>• <em>The Innovator's Dilemma</em> — Clayton Christensen</li>
+<li>• <em>Thinking in Systems</em> — Donella Meadows</li>
+<li>• <em>The Coming Wave</em> — Mustafa Suleyman</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 6: Sintese — do conhecimento a acao -->
+<section class="mb-16" data-inema-topic="modulo-3-11#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🚀 Synthesis: From Knowledge to Action</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t6-p1">
+        You've completed three tracks, 18 modules, and more than 100 topics. You don't lack concepts — what sets apart those who transform from those who merely know is <strong class="text-purple-400">the decision to act</strong>. Knowledge without execution is just intellectual entertainment. This section is the map to your first concrete step after closing this page.
+      </p>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-base font-semibold text-purple-400 mb-4">The Big Synthesis: 5 Principles That Unite the 3 Tracks</h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/30 text-purple-400 font-bold text-sm">1</span>
+<div>
+<h4 class="text-sm font-semibold text-white mb-1">Culture precedes process</h4>
+<p class="text-xs text-neutral-300">No framework (Design Thinking, Lean, OKR) works in a poor cultural environment. Track 1 comes before the others for a reason: without psychological safety and leadership that protects experimentation, the tools are just decoration.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/30 text-purple-400 font-bold text-sm">2</span>
+<div>
+<h4 class="text-sm font-semibold text-white mb-1">Hypothesis &gt; Plan</h4>
+<p class="text-xs text-neutral-300">Throughout the course, we repeat: replace certainty with testability. A detailed 40-page business case for a nonexistent product is fiction. A clear hypothesis with a falsification criterion is science.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/30 text-purple-400 font-bold text-sm">3</span>
+<div>
+<h4 class="text-sm font-semibold text-white mb-1">Learning speed is the only invariant metric</h4>
+<p class="text-xs text-neutral-300">In VUCA environments, what matters isn’t execution speed — it’s learning speed. Teams that learn faster than their competitors win in the long run, regardless of size.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/30 text-purple-400 font-bold text-sm">4</span>
+<div>
+<h4 class="text-sm font-semibold text-white mb-1">Innovation is a team sport</h4>
+<p class="text-xs text-neutral-300">Intrapreneurs need a program. Programs need governance. Governance needs leadership. Communities of practice multiply the impact. No individual genius can replace the system.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/30 text-purple-400 font-bold text-sm">5</span>
+<div>
+<h4 class="text-sm font-semibold text-white mb-1">The future belongs to those who act with curiosity and responsibility</h4>
+<p class="text-xs text-neutral-300">Megatrends are forces too powerful to ignore and too fast-moving to wait for the perfect moment. The right response is active curiosity—explore, test, fail fast—combined with responsibility for the impact you create.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-base font-semibold text-white mb-4">Your First Step: 30-Day Plan</h3>
+<p class="text-sm text-neutral-300 mb-4">Choose ONE from each row. Don’t try to do everything. One concrete step is worth more than ten plans:</p>
+<div class="space-y-3">
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 text-xs font-bold text-purple-400 w-20">Week 1</span>
+<div class="text-sm text-neutral-300">Map the real problem you want to solve with innovation in your context. Write a hypothesis in the format "We believe [user] needs [solution] to achieve [outcome]. We’ll know we’re right when [metric]."</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 text-xs font-bold text-purple-400 w-20">Week 2</span>
+<div class="text-sm text-neutral-300">Talk to 5 people who live with the problem. Don't sell—listen. Use the Jobs to Be Done interview protocol (Module 2.5). Document the surprises.</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 text-xs font-bold text-purple-400 w-20">Week 3</span>
+<div class="text-sm text-neutral-300">Build the smallest possible prototype that tests the core hypothesis. It can be a slide, a landing page, a Figma mockup, or a structured conversation.</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 text-xs font-bold text-purple-400 w-20">Week 4</span>
+<div class="text-sm text-neutral-300">Test with 3-5 real users. Document what worked, what surprised you, and what needs to change. Share what you learned with someone who can support the next cycle.</div>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
+<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> The One Thing That Separates Those Who Know from Those Who Transform</h3>
+<p class="text-neutral-300 text-sm">It's not talent. It's not resources. It's not the right time. It's the decision to start before you're ready. Every great innovation began with someone who had less information than you have now and decided to act anyway. The knowledge you've built here is the foundation. The next step is yours.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- RESUMO FINAL -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">🏆</span> You Completed the Track
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">4 megatrends reshaping the game</strong>
+<span class="text-neutral-400"> - AI, ESG, decentralization, and longevity aren’t hype—they’re structural forces</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">The innovator of the future is a systems facilitator and lifelong learner</strong>
+<span class="text-neutral-400"> - Not who knows the most, but who learns fastest</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Ethics Is the New Competitive Moat</strong>
+<span class="text-neutral-400"> - Trust takes decades to build and hours to destroy</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Antifragility (Taleb) is the organizational gold standard</strong>
+<span class="text-neutral-400"> - Optionality, systemic postmortems, and intentional slack build systems that improve through crises</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">The next step is yours: 30 days, one hypothesis, action</strong>
+<span class="text-neutral-400"> - Everything in this course culminates in a decision to get started</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-purple-400 mb-2">Completing the Course:</h3>
+<p class="text-neutral-300">You completed Track 3 — Advanced. Congratulations on completing 3 tracks and 18 modules on Innovation Culture. Now it's time to act.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Back to Track
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../../index.html">
+            Complete the Course ✓
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Innovation Culture - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>
