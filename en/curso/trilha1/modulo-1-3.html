@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Theoretical Models | Innovation Culture</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style; var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    html:not(.dark) .text-emerald-400 { color: #059669; }
+    html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
+    html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
+    html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
+    html:not(.dark) .hover\:bg-emerald-500\/30:hover { background-color: rgba(5, 150, 105, 0.18); }
+
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span><span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Technical</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Advanced</span></a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-emerald-400" href="../../index.html">Start</a><span>/</span>
+<a class="hover:text-emerald-400" href="index.html">Track 1</a><span>/</span>
+<span class="text-emerald-400">Module 1.3</span>
+</div>
+</nav>
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MODULE 1.3</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🏢 Theoretical Models: Google X, Amazon, Pixar</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">How the world's most innovative organizations have put an innovation culture into practice. Five real models, examining each one in detail.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">50</div><div class="text-xs text-neutral-400">Minutes</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Basic</div><div class="text-xs text-neutral-400">Level</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Case studies</div><div class="text-xs text-neutral-400">Type</div></div>
+</div>
+</div>
+</header>
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-3" data-inema-track="1">
+<!-- SVG: Comparativo dos Modelos -->
+<div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-12 overflow-hidden">
+<svg aria-label="Visual comparison of the 5 innovation culture models: Google X with 10x thinking, Amazon with Day One, Pixar with Braintrust, 3M with 15% time, and Toyota with Kaizen" class="w-full h-auto" role="img" viewbox="0 0 900 300">
+<defs>
+<lineargradient id="m13-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient>
+<filter height="180%" id="m13-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
+<pattern height="32" id="m13-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern>
+</defs>
+<rect fill="url(#m13-grid)" height="300" width="900" x="0" y="0"></rect>
+<!-- Label topo -->
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="450" y="28">INNOVATION CULTURE MODELS</text>
+<!-- Google X -->
+<g filter="url(#m13-glow)">
+<rect fill="#0e2018" height="220" rx="12" stroke="url(#m13-grad)" stroke-width="2" width="155" x="30" y="50"></rect>
+</g>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="107" y="80">Google X</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="107" y="100">Moonshot Factory</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="107" y="130">10x thinking</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="107" y="150">Fail fast + kill signals</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="107" y="170">Pre-mortems</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="107" y="190">Diverse teams</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" font-style="italic" text-anchor="middle" x="107" y="230">Radical / disruptive</text>
+<!-- Amazon -->
+<rect fill="#0e1b26" height="220" rx="12" stroke="#38bdf8" stroke-width="2" width="155" x="205" y="50"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="282" y="80">Amazon</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="282" y="100">Day One Culture</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="282" y="130">Customer obsession</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="282" y="150">Working backwards</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="282" y="170">Two-pizza teams</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="282" y="190">6-page memos</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" font-style="italic" text-anchor="middle" x="282" y="230">Systematic / Scalable</text>
+<!-- Pixar -->
+<rect fill="#0e1b26" height="220" rx="12" stroke="#38bdf8" stroke-width="2" width="155" x="380" y="50"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="457" y="80">Pixar</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="457" y="100">Braintrust</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="457" y="130">Candor without politics</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="457" y="150">“Suck to not suck”</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="457" y="170">Random meetings</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="457" y="190">Ed Catmull</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" font-style="italic" text-anchor="middle" x="457" y="230">Creative / iterative</text>
+<!-- 3M -->
+<rect fill="#0e1b26" height="220" rx="12" stroke="#38bdf8" stroke-width="2" width="155" x="555" y="50"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="632" y="80">3M</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="632" y="100">15% Time</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="632" y="130">Intrapreneurship</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="632" y="150">Dual ladder career</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="632" y="170">Post-It = accident</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="632" y="190">30% rule (revenue)</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" font-style="italic" text-anchor="middle" x="632" y="230">Incremental / bottom-up</text>
+<!-- Toyota -->
+<rect fill="#0e1b26" height="220" rx="12" stroke="#38bdf8" stroke-width="2" width="155" x="730" y="50"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="807" y="80">Toyota</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="807" y="100">Kaizen + A3</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="807" y="130">Continuous improvement</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="807" y="150">Gemba walks</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="807" y="170">5 Whys</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="807" y="190">A3 Reports</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" font-style="italic" text-anchor="middle" x="807" y="230">Ongoing / operational</text>
+</svg>
+</div>
+<!-- TOPICO 1: Google X -->
+<section class="mb-16" data-inema-topic="modulo-1-3#topico-1" id="topico-1">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🚀 Google X: The Moonshot Factory</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t1-p1">
+        Google X (today simply "X") is Alphabet's radical innovation lab. It doesn't work on incremental improvements. It works on <strong class="text-emerald-400">problems that affect billions of people</strong>, pursuing solutions 10 times better than existing ones. Self-driving cars (Waymo), internet balloons (Loon), and smart contact lenses (Verily) were born here.
+      </p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔑</span> X's Cultural Principles
+        </h3>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>10x Thinking:</strong> Don't aim for 10% better — aim for 10 times better. Paradoxically, that ambition is easier: it forces you to rethink the problem from scratch instead of optimizing the old solution. Astro Teller (head of X): "It's easier to do something 10x better than 10% better."</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Fail Fast + Kill Signals:</strong> Every project at X has predefined “kill signals.” If a signal trips, the project is canceled BEFORE it consumes resources. The team is celebrated for killing the project early, not punished.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Pre-mortems:</strong> Before starting a project, the team does an exercise: “Imagine it’s 18 months from now and the project has failed. What went wrong?” This surfaces risks that initial optimism hides.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Radically Diverse Teams:</strong> An autonomous car team included engineers, philosophers, anthropologists, and designers. Cognitive diversity isn’t a bonus—it’s a structural requirement.</span>
+</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Lesson for Smaller Organizations
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-3-t1-p2">You don't need a billion-dollar budget to apply X's principles. Pre-mortems, kill signals, and the question "how would we solve this if we had to make it 10x better?" are free tools any team can adopt tomorrow.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span><span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 2: Amazon -->
+<section class="mb-16" data-inema-topic="modulo-1-3#topico-2" id="topico-2">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">📦 Amazon: Day One Culture</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t2-p1">
+        Jeff Bezos wrote in his 1997 letter to shareholders: <strong class="text-emerald-400">"It's always Day 1."</strong> This became Amazon's central philosophy for more than 25 years. "Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death." Amazon operates as if it were a Day 1 startup, even though it's a trillion-dollar company.
+      </p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔑</span> Amazon’s Mechanisms
+        </h3>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Customer Obsession:</strong> LP #1 of 16. Every project starts with the question: "Does this improve the customer’s life?" If the answer isn’t clear, the project doesn’t move forward.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Working Backwards:</strong> Before writing a single line of code, the team writes a fictional press release + FAQ for the product as if it already existed. If the PR isn’t exciting, go back to the drawing board. It forces clarity of thought.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Two-Pizza Teams:</strong> Small teams (6-10 people), cross-functional, with full ownership of their domain. No external dependencies to deliver. Each team is a “startup” within Amazon.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>6-Page Memos:</strong> It doesn't use PowerPoint. Meetings start with 20 minutes of silent reading of a 6-page narrative document. It forces the author to think deeply, not in shallow bullet points. "Full sentences are harder to write than bullet points."</span>
+</li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Practical Results
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>AWS</strong> was born out of an internal need (infrastructure for the store) that was turned into an external product through Working Backwards</li>
+<li><strong>Kindle</strong> was proposed in a 6-page memo that convinced the company to compete with its own physical book business</li>
+<li><strong>Amazon Go</strong> (checkout-free stores) took 4 years of iteration before launch, protected by a long-term investment culture</li>
+</ul>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span><span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 3: Pixar -->
+<section class="mb-16" data-inema-topic="modulo-1-3#topico-3" id="topico-3">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🎬 Pixar: The Braintrust</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t3-p1">
+        Ed Catmull, Pixar co-founder and author of "Creativity, Inc.," built one of the most productive creative environments in history. Every Pixar film, he says, <strong class="text-emerald-400">“starts out awful”</strong>. The secret is not to start well, but to have a process that turns “terrible” into “extraordinary.” That process is Braintrust.
+      </p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🧠</span> How Braintrust Works
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-3-t3-p2">The Braintrust is a regular meeting where Pixar’s most experienced directors watch the current state of a film and give brutally honest feedback. But there are very clear rules:</p>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Candor without political consequences:</strong> Feedback is about the work, never the person. And there’s no punishment for disagreeing with a senior director.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Without authority over the director:</strong> The Braintrust CANNOT tell the director to change anything. It only offers perspective. The final decision belongs to the director. This is essential: it removes the power dynamic.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>"From suck to not suck":</strong> Catmull says that every Pixar film is terrible in its first drafts. The process of iteration with honest feedback is what transforms it. Genius lies not in individual talent, but in the system.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Everyone is equal in the room:</strong> The intern can (and should) tell the veteran director that the scene isn’t working. The company hierarchy stops at the door.</span>
+</li>
+</ul>
+</div>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">Real Braintrust</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"The second-act scene doesn't connect emotionally"</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"I didn't understand the villain's motivation"</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"The audience might lose interest here"</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">Fake "Braintrust"</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>“You should replace the villain with X” (prescriptive)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"This won't work" (without specifics)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>The boss decides what changes (hierarchy)</span></li>
+</ul>
+</div>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span><span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 4: 3M -->
+<section class="mb-16" data-inema-topic="modulo-1-3#topico-4" id="topico-4">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">📌 3M: The 15% Time and the Post-It</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t4-p1">
+        3M is perhaps the longest-running example of a systematic innovation culture. Since the 1940s, the company has allowed engineers and scientists to dedicate <strong class="text-emerald-400">15% of work time on personal projects</strong> of innovation. The Post-it, one of the most iconic products of the 20th century, was born from exactly this mechanism.
+      </p>
+<!-- Timeline -->
+<div class="space-y-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">The Story of the Post-it</h3>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">1968: The "Mistake"</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-3-t4-p2">Spencer Silver, a 3M chemist, tries to create a super-strong adhesive. He accidentally creates an adhesive that sticks lightly and can be removed without leaving residue. Most people consider it a “failure.”</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">1974: The Connection</h4>
+<p class="text-neutral-300 text-sm">Art Fry, Silver’s colleague, uses his 15% time to solve a personal problem: bookmarks that fell out of the hymn book at church. He combines the "failed" adhesive with small pieces of paper.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">1980: Post-It Notes</h4>
+<p class="text-neutral-300 text-sm">After 6 years of iteration and internal resistance, the Post-It launches nationwide. It becomes one of 3M’s best-selling products and an icon of accidental innovation.</p>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🏗️</span> Other 3M Mechanisms
+        </h3>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>30% Rule:</strong> 30% of each division's revenue must come from products launched in the last 4 years. Drives continuous innovation, not just in the lab.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Dual Ladder Career:</strong> A technical career path parallel to the management track. Scientists can advance without becoming managers. This keeps technical talent in innovation instead of losing it to management.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Genesis Grants:</strong> Internal funds to finance early-stage employee projects without approval from the direct hierarchy.</span>
+</li>
+</ul>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span><span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 5: Toyota -->
+<section class="mb-16" data-inema-topic="modulo-1-3#topico-5" id="topico-5">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🏭 Toyota: Kaizen and the A3 Report</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t5-p1">
+        Toyota is the world's longest-running example of operational innovation. While Google X pursues moonshots and Pixar pursues stories, Toyota pursues <strong class="text-emerald-400">thousands of small improvements every day</strong>. Kaizen (continuous improvement) is not a program—it is how Toyota operates.
+      </p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔑</span> The Toyota System
+        </h3>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Kaizen:</strong> Every employee, from the factory floor to the C-suite, is expected to propose improvements. Toyota receives ~700,000 improvement suggestions from employees each year. Most are implemented.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>A3 Reports:</strong> Any problem or proposal fits on a single A3 sheet (42x30cm). It forces clarity: current situation, root cause analysis, proposed countermeasures, action plan, success metrics. If it doesn’t fit on A3, you haven’t understood the problem.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Gemba Walks:</strong> Leaders regularly go to the “gemba” (the factory floor, where the work happens) to observe, ask questions, and learn. Not to inspect or audit—to understand reality and identify opportunities for improvement.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>5 Whys:</strong> When faced with a problem, ask “why?” 5 times to get to the root cause. Example: “Why did the machine stop?” → “The fuse blew” → “Why?” → “Insufficient lubrication” → ... until you reach the real cause.</span>
+</li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> The Power of Incremental Improvement
+        </h3>
+<p class="text-neutral-300 mb-3" data-inema-block="m1-3-t5-p2">Innovation mystique favors the moonshot. But Toyota's numbers show the power of continuous improvement:</p>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>1 improvement/day</strong> per employee = devastating compounding effect over decades</li>
+<li>Toyota produces <strong>the same quality with 40% fewer resources</strong> than competitors (MIT IMVP study)</li>
+<li>The Toyota Production System was copied by virtually the entire industry (Lean Manufacturing)</li>
+<li>In 2023, Toyota had <strong>37 consecutive years</strong> as the largest automaker by global production</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Universal Application
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-3-t5-p3">Kaizen works in any context: software, services, healthcare, education. The daily question is simple: “What can we do 1% better today?” Most companies look for the big revolution and ignore the thousand small improvements that, accumulated, transform things.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span><span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 6: Como Escolher e Combinar Modelos -->
+<section class="mb-16" data-inema-topic="modulo-1-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🧭 How to Choose and Combine Models</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t6-p1">
+        Studying Google X, Amazon, Pixar, 3M, and Toyota is fascinating. But there’s a quiet trap: the <strong class="text-emerald-400">model dogmatism</strong>. A company that decides "let’s implement Amazon’s Day One" and copies the 6-page memos without understanding the cultural context that supports them will end up frustrated. Each framework emerged from a specific need, in a specific industry, with specific leadership. The real work is understanding the principles behind the mechanisms and adapting them to your context.
+      </p>
+<!-- Grid comparativo de quando usar cada modelo -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔑</span> When to Use Each Framework
+        </h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
+<div class="flex-shrink-0 text-2xl">🚀</div>
+<div>
+<h4 class="font-semibold text-emerald-400 mb-1">Google X (Moonshot)</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-3-t6-p2">Use when the market demands disruption and incremental improvements aren’t enough. Ideal for industries undergoing radical transformation (mobility, healthcare, energy). Requires high risk tolerance and long investment cycles. <strong>Don't use</strong> in environments with short planning horizons or intense quarterly pressure.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
+<div class="flex-shrink-0 text-2xl">📦</div>
+<div>
+<h4 class="font-semibold text-emerald-400 mb-1">Amazon (Day One)</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-3-t6-p3">Use when the organization needs scale and discipline at the same time. Working backwards and 6-page memos work in any industry that needs clear thinking and customer focus. Two-pizza teams are universal for product projects. <strong>Don't use</strong> writing rituals in cultures with low communication maturity, without prior training.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
+<div class="flex-shrink-0 text-2xl">🎬</div>
+<div>
+<h4 class="font-semibold text-emerald-400 mb-1">Pixar (Braintrust)</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-3-t6-p4">Use with creative teams, product development, and any context where honest feedback is scarce. The principle of candor without hierarchical power can be applied to code reviews, campaign reviews, and design sprints. <strong>Don't use</strong> without establishing psychological safety first—candor without trust becomes aggression.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
+<div class="flex-shrink-0 text-2xl">📌</div>
+<div>
+<h4 class="font-semibold text-emerald-400 mb-1">3M (15% Time)</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-3-t6-p5">Use in companies with technical professionals who have creative autonomy (engineers, scientists, designers, developers). The logic of setting aside time for open-ended exploration works well in tech and R&amp;D. <strong>Don't use</strong> in highly standardized operations where free time can’t translate into real experimentation.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
+<div class="flex-shrink-0 text-2xl">🏭</div>
+<div>
+<h4 class="font-semibold text-emerald-400 mb-1">Toyota (Kaizen)</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-3-t6-p6">Use in any repetitive process that can be improved incrementally. Universal: industry, logistics, healthcare, services, software (agile/DevOps has kaizen DNA). It’s the easiest model to start with and carries low risk. <strong>Don't use</strong> as a substitute for radical innovation when the entire business model needs to change.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Como combinar -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Combining Models: The Innovation Portfolio
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-3-t6-p7">The most resilient companies don’t choose one model—they use a portfolio. The 70-20-10 model of organizational innovation suggests:</p>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>70% of resources:</strong> Kaizen and Amazon — systematically improve what already exists with a focus on the customer. Low risk, predictable returns.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>20% of resources:</strong> 3M and Pixar — explore adjacencies, allow time for free experimentation, and create channels for honest feedback. Medium risk, high potential return.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>10% of resources:</strong> Google X — long-term bets on big problems, accepting that most will fail. High risk, transformative return if it works.</span>
+</li>
+</ul>
+</div>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">Smart Adaptation</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Extract the <strong>principle</strong> behind the mechanism</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Test on a small scale before scaling up</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Adapt it to the existing vocabulary and culture</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Combine elements from different models as needed</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">Model Dogmatism</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Copying the ritual without understanding its purpose</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>“Let’s do exactly what Amazon does”</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Ignore the industry context and the company's stage</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Abandon the model after the first quarter without results</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Practical Exercise
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-3-t6-p8">For each model studied in this module, write one sentence: "The central principle of this model is ___. In my organization, this would translate into ___." This translation exercise is what separates people who learn about innovation from those who practice it. The question isn't "how do they do it?" but "what does this teach us about how we should act?"</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span><span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- RESUMO -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Module Summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Google X</strong><span class="text-neutral-400"> - 10x thinking, fail fast, kill signals, pre-mortems. Radical innovation with discipline</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Amazon</strong><span class="text-neutral-400"> - Day One, customer obsession, working backwards, two-pizza teams, 6-page memos. Mechanisms &gt; intentions</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Pixar</strong><span class="text-neutral-400"> - Braintrust, candor without politics, "from suck to not suck." Honest iteration turns the mediocre into the extraordinary</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">3M</strong><span class="text-neutral-400"> - 15% time, 30% rule, dual ladder, Genesis Grants. Intrapreneurship institutionalized for decades</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Toyota</strong><span class="text-neutral-400"> - Kaizen, A3, gemba walks, 5 whys. The devastating power of continuous, incremental improvement</span></div></div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-emerald-400 mb-2">Next Module:</h3>
+<p class="text-neutral-300">1.4 - Growth Mindset</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-1-2.html">← Previous Module</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-4.html">Next Module →</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Innovation Culture - 2026</p></div>
+</footer>
+<script>
+    function toggleTopic(button) { const topicItem = button.closest('.topic-item'); const explanation = topicItem.querySelector('.topic-explanation'); const moduleCard = button.closest('.bg-dark-800'); if (moduleCard) { moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => { if (exp !== explanation) exp.classList.remove('active'); }); } explanation.classList.toggle('active'); }
+    const themeToggle = document.getElementById('theme-toggle'); const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon'); const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon'); const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) { themeToggleDarkIcon.classList.remove('hidden'); html.classList.remove('dark'); } else { themeToggleLightIcon.classList.remove('hidden'); }
+    themeToggle.addEventListener('click', () => { themeToggleDarkIcon.classList.toggle('hidden'); themeToggleLightIcon.classList.toggle('hidden'); html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light'); });
+    function openModal(modalId) { const modal = document.getElementById(modalId); if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; } }
+    function closeModal() { document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden')); document.body.style.overflow = 'auto'; }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }</script>
+</body>
+</html>

@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>IA como acelerador | Cultura de innovación</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha purple) */
+    html:not(.dark) .text-purple-400 { color: #7c3aed; }
+    html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
+    html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
+    html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
+    html:not(.dark) .hover\:bg-purple-500\/30:hover { background-color: rgba(124, 58, 237, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-5.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentos</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Técnicas</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Avanzado</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-purple-400" href="../../index.html">Inicio</a>
+<span>/</span>
+<a class="hover:text-purple-400" href="index.html">Ruta 3</a>
+<span>/</span>
+<span class="text-purple-400">Módulo 3.5</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.5</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🤖 IA como acelerador</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Dónde la inteligencia artificial potencia el sistema de innovación sin convertirse en hype. Mapa de oportunidades, aplicaciones por fase, riesgos reales y cómo adoptarla con madurez.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">6</div>
+<div class="text-xs text-neutral-400">Temas</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">55</div>
+<div class="text-xs text-neutral-400">Minutos</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Avanzado</div>
+<div class="text-xs text-neutral-400">Nivel</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Práctico</div>
+<div class="text-xs text-neutral-400">Tipo</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-5" data-inema-track="3">
+<!-- TOPICO 1: Mapa de oportunidades -->
+<section class="mb-16" data-inema-topic="modulo-3-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🔐 Dónde la IA multiplica la innovación</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t1-p1">
+        La Inteligencia Artificial no sustituye el sistema de innovación — ella <strong class="text-purple-400">multiplica la capacidad de cada componente</strong>. Un equipo con una cultura débil y IA sigue innovando mal, solo que más rápido. Un equipo con una cultura sólida e IA puede explorar más hipótesis, aprender más rápido y escalar descubrimientos con menos fricción. El punto de partida es entender EN QUÉ nodos del sistema la IA genera más apalancamiento.
+      </p>
+<!-- SVG: Mapa de alavancagem IA x fases da inovacao -->
+<div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
+<svg aria-label="Mapa del potencial de la IA en las fases del ciclo de innovación: Descubrimiento, Ideación, Prototipado, Experimentación y Escala, con indicadores de impacto por fase" class="w-full h-auto" role="img" viewbox="0 0 900 360">
+<defs>
+<lineargradient id="m3-5-grad" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop>
+</lineargradient>
+<lineargradient id="m3-5-grad2" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#a855f7" stop-opacity="0.6"></stop><stop offset="1" stop-color="#38bdf8" stop-opacity="0.6"></stop>
+</lineargradient>
+<filter height="180%" id="m3-5-glow" width="180%" x="-40%" y="-40%">
+<fegaussianblur result="b" stddeviation="2.2"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="30" id="m3-5-grid" patternunits="userSpaceOnUse" width="30">
+<circle cx="1.2" cy="1.2" fill="#a855f7" opacity="0.10" r="1.2"></circle>
+</pattern>
+</defs>
+<rect fill="url(#m3-5-grid)" height="360" width="900" x="0" y="0"></rect>
+<!-- Linha base de fluxo -->
+<line opacity="0.4" stroke="url(#m3-5-grad2)" stroke-width="2" x1="60" x2="840" y1="200" y2="200"></line>
+<!-- Nos de fase: Descoberta -->
+<g class="wf-a" filter="url(#m3-5-glow)">
+<circle cx="130" cy="200" fill="#1a1230" r="38" stroke="#c084fc" stroke-width="2"></circle>
+</g>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="130" y="196">Descubrimiento</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="130" y="211">Alto impacto</text>
+<!-- Nos de fase: Ideacao -->
+<g class="wf-a" filter="url(#m3-5-glow)">
+<circle cx="280" cy="200" fill="#1a1230" r="38" stroke="#c084fc" stroke-width="2"></circle>
+</g>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="280" y="196">Ideación</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="280" y="211">Alto impacto</text>
+<!-- Nos de fase: Prototipagem -->
+<g class="wf-a" filter="url(#m3-5-glow)">
+<circle cx="450" cy="200" fill="#1a1230" r="38" stroke="#c084fc" stroke-width="2"></circle>
+</g>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="450" y="196">Prototipado</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="450" y="211">Impacto medio</text>
+<!-- Nos de fase: Experimentacao -->
+<g class="wf-a" filter="url(#m3-5-glow)">
+<circle cx="620" cy="200" fill="#1a1230" r="38" stroke="url(#m3-5-grad)" stroke-width="2.5"></circle>
+</g>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="620" y="196">Experim.</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="620" y="211">Alto impacto</text>
+<!-- Nos de fase: Escala -->
+<g class="wf-a" filter="url(#m3-5-glow)">
+<circle cx="780" cy="200" fill="#1a1230" r="38" stroke="#c084fc" stroke-width="2"></circle>
+</g>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="780" y="196">Escala</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="780" y="211">Impacto medio</text>
+<!-- Barras de impacto acima dos nos -->
+<rect fill="#a855f7" height="60" opacity="0.28" rx="6" width="60" x="100" y="100"></rect>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="130" y="136">3x</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="130" y="152">más rápido</text>
+<rect fill="#a855f7" height="60" opacity="0.28" rx="6" width="60" x="250" y="100"></rect>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="280" y="136">5x</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="280" y="152">más ideas</text>
+<rect fill="#38bdf8" height="50" opacity="0.18" rx="6" width="60" x="420" y="110"></rect>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="450" y="142">2x</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="450" y="156">iteraciones</text>
+<rect fill="#a855f7" height="60" opacity="0.28" rx="6" width="60" x="590" y="100"></rect>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="620" y="136">10x</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="620" y="152">datos anal.</text>
+<!-- Label IA como multiplicador -->
+<rect fill="#1a1230" height="36" rx="10" stroke="url(#m3-5-grad)" stroke-width="1.5" width="280" x="310" y="270"></rect>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="450" y="293">IA = multiplicador del sistema, no sustituto</text>
+</svg>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-purple-400 mb-2">🔎 Alta palanca</h4>
+<p class="text-sm text-neutral-300">Descubrimiento de tendencias, síntesis de señales, generación e iteración de ideas, análisis de datos de experimentos. La IA reduce semanas a horas.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-purple-400 mb-2">⚙️ Apalancamiento medio</h4>
+<p class="text-sm text-neutral-300">Prototipado visual y de código, automatización de tareas operativas, documentación de aprendizajes. Ganancias reales, pero menos dramáticas.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-purple-400 mb-2">🚫 Bajo apalancamiento (o apalancamiento en contra)</h4>
+<p class="text-sm text-neutral-300">Definir la visión estratégica, generar confianza con los clientes, tomar decisiones éticas y liderar el cambio cultural. Estas tareas son profundamente humanas.</p>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-4">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Principio del Multiplicador
+        </h3>
+<p class="text-neutral-300">La IA multiplica lo que ya existe. Los equipos con una buena cultura de experimentación se vuelven mucho más productivos. Los equipos sin cultura de experimentación pueden usar la IA para generar más hipótesis malas con mayor rapidez. Invertir en cultura (Ruta 1) es un requisito previo para obtener valor real de la IA.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 2: IA na descoberta -->
+<section class="mb-16" data-inema-topic="modulo-3-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🔍 IA en el descubrimiento: investigación, síntesis y tendencias</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t2-p1">
+        La fase de descubrimiento —entender al usuario, mapear el mercado e identificar señales débiles de cambio— históricamente consumía semanas de investigación. Los asistentes de lenguaje como Claude, GPT-4 y Gemini transformaron este proceso: <strong class="text-purple-400">un analista bien capacitado con acceso a IA procesa hoy el volumen de información que antes requería un equipo de 5 durante un trimestre</strong>. El riesgo es el mismo: la velocidad amplifica tanto los hallazgos reales como los prejuicios del investigador.
+      </p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-5 flex items-center">
+<span class="mr-2">📋</span> Aplicaciones de IA en la fase de descubrimiento
+        </h3>
+<div class="space-y-5">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+<span class="text-purple-400 font-bold text-sm">A</span>
+</div>
+<div>
+<h4 class="font-semibold text-purple-400 mb-1">Síntesis de entrevistas y comentarios</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-5-t2-a">Transcribir y analizar 50 entrevistas con usuarios llevaba días. Hoy, un asistente de lenguaje extrae temas recurrentes, contradicciones y citas clave en minutos. Empresas como Dovetail y Notion AI incorporaron esto directamente al flujo de investigación de producto. El investigador gana tiempo para lo que realmente importa: formular las preguntas adecuadas e interpretar los matices.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+<span class="text-purple-400 font-bold text-sm">B</span>
+</div>
+<div>
+<h4 class="font-semibold text-purple-400 mb-1">Mapeo de tendencias y señales débiles</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-5-t2-b">Las herramientas de IA rastrean publicaciones académicas, patentes, debates en comunidades e informes sectoriales para identificar temas emergentes antes de que se vuelvan mainstream. El MIT Media Lab y el Stanford d.school usan IA para monitorear señales de disrupción en sus sectores de investigación. Para los equipos de innovación corporativa, esto significa anticipar amenazas y oportunidades con 12-18 meses de anticipación.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+<span class="text-purple-400 font-bold text-sm">C</span>
+</div>
+<div>
+<h4 class="font-semibold text-purple-400 mb-1">Análisis competitivo acelerado</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-5-t2-c">Mapear el posicionamiento, la estrategia de producto y los movimientos recientes de 20 competidores solía ser un proyecto de consultoría. Hoy, un analista con acceso a IA hace una versión inicial en 2 horas. BCG reportó una reducción del 40-60% en el tiempo de análisis competitivo en equipos que adoptaron la IA como copiloto de investigación (BCG, "AI-Powered Innovation", 2024).</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> Trampa: Investigación de echo chamber
+        </h3>
+<p class="text-neutral-300">Si le pides a un asistente de IA que «confirme que tu hipótesis tiene sentido», encontrará pruebas que la respalden — aunque sea incorrecta. La IA es extremadamente buena para confirmar lo que ya crees. La disciplina de investigación exige formular preguntas abiertas: «¿Qué pruebas contradicen nuestra hipótesis?» y «¿Qué podríamos estar pasando por alto?». El escepticismo metódico es una habilidad humana insustituible.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 3: IA na ideacao e prototipagem -->
+<section class="mb-16" data-inema-topic="modulo-3-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">💡 IA en la ideación y el prototipado: generar e iterar rápido</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t3-p1">
+        La ideación clásica tiene dos problemas: <strong class="text-purple-400">sesgos de disponibilidad</strong> (pensamos en soluciones que ya hemos visto) y <strong class="text-purple-400">inhibición social</strong> (no expresamos las ideas más locas en grupo). La IA resuelve ambos problemas. Los asistentes de lenguaje generan decenas de variaciones de una idea sin juzgar, conectan dominios distantes y proponen analogías inusuales: exactamente lo que los mejores facilitadores de lluvia de ideas intentan provocar manualmente.
+      </p>
+<!-- Timeline de maturidade da prototipagem com IA -->
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-5 flex items-center">
+<span class="mr-2">▶️</span> De la idea al prototipo comprobable en horas
+        </h3>
+<div class="space-y-5">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold text-sm">1</div>
+<div class="flex-1 pb-5 border-b border-dark-600">
+<h4 class="font-semibold text-purple-400 mb-1">Generación de variantes (30 min)</h4>
+<p class="text-sm text-neutral-300">Describir el problema a un asistente de lenguaje y pedirle 20 enfoques de solución distintos, incluidas analogías de otros sectores. El equipo evalúa y selecciona las 3-5 más prometedoras. Reduce dos días de lluvia de ideas a media hora.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold text-sm">2</div>
+<div class="flex-1 pb-5 border-b border-dark-600">
+<h4 class="font-semibold text-purple-400 mb-1">Prototipo de texto (1-2h)</h4>
+<p class="text-sm text-neutral-300">Guion de onboarding, copy de landing page, flujo de conversación de chatbot: todo puede convertirse en un borrador comprobable en horas. El "prototipo de papel" del Design Thinking gana una capa de realismo sin costo de desarrollo.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold text-sm">3</div>
+<div class="flex-1 pb-5 border-b border-dark-600">
+<h4 class="font-semibold text-purple-400 mb-1">Prototipo funcional (1-3 días)</h4>
+<p class="text-sm text-neutral-300">Los asistentes de código (GitHub Copilot, Cursor) permiten que un diseñador o analista de negocio construya un MVP funcional sin ser desarrollador sénior. Empresas como Klarna reportaron una reducción del 50% en el tiempo hasta el primer prototipo (Klarna, informe anual 2024).</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold text-sm">4</div>
+<div class="flex-1">
+<h4 class="font-semibold text-purple-400 mb-1">Iteración acelerada</h4>
+<p class="text-sm text-neutral-300">El feedback de los usuarios se convierte en insumo para una nueva ronda de IA en cuestión de horas. El ciclo Build-Measure-Learn (Lean Startup) reduce el plazo de semanas a días. Las startups que usan IA en el ciclo de prototipado alcanzan el product-market fit, en promedio, un 40% más rápido (a16z, 2024).</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Usar IA para idear cuando</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>El problema está bien definido (JTBD, HMW)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>Necesita un volumen de opciones para filtrar</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>Quieres combinar soluciones de otros sectores</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>Prototipar texto, UI y flujos rápidamente</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ No delegues en la IA</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>Definir el problema (esto es descubrimiento humano)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>Elegir qué idea perseguir (criterio estratégico)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>Validar con usuarios reales (la empatía no se delega)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>Tomar una decisión de inversión</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 4: IA na experimentacao e analise de dados -->
+<section class="mb-16" data-inema-topic="modulo-3-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">📈 IA en la experimentación y el análisis de datos</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t4-p1">
+        Experimentar rápido no basta si no puedes aprender rápido de los resultados. La fase de experimentación tiene dos cuellos de botella clásicos: <strong class="text-purple-400">planificar experimentos rigurosos</strong> (requiere conocimientos de estadística que la mayoría de los equipos no tiene) y <strong class="text-purple-400">analizar e interpretar datos</strong> (requiere tiempo y experiencia analítica). La IA resuelve ambos problemas. Con un buen prompt, cualquier gerente de producto puede planificar una prueba A/B estadísticamente válida e interpretar los resultados sin ser científico de datos.
+      </p>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Datos: IA en el ciclo de experimentación
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Diseño del experimento</h4>
+<p class="text-xs text-neutral-300">La IA ayuda a formular hipótesis comprobables, calcular el tamaño de la muestra, identificar variables de confusión y elegir la métrica adecuada. Google y Booking.com usan IA para automatizar el diseño de cientos de experimentos simultáneos.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Análisis e interpretación</h4>
+<p class="text-xs text-neutral-300">Después del experimento, la IA sintetiza los resultados, identifica segmentos con comportamientos diferentes (p. ej.: "la prueba funcionó para usuarios móviles, pero no para los de escritorio") y sugiere los siguientes pasos. Lo que llevaba 2 semanas de análisis ahora lleva 2 horas.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Detección de anomalías</h4>
+<p class="text-xs text-neutral-300">Los modelos de ML identifican patrones inusuales en los datos de experimentos: usuarios que se comportan de manera diferente, efectos secundarios inesperados y métricas que empeoran mientras otras mejoran. Amazon y Netflix usan esto a escala industrial.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Democratización del análisis</h4>
+<p class="text-xs text-neutral-300">Con herramientas como Julius AI y ChatGPT con Code Interpreter, cualquier colaborador carga un CSV y hace un análisis exploratorio en lenguaje natural. El cuello de botella de los datos deja de ser el "acceso al equipo de datos" y pasa a ser la "calidad de la pregunta".</p>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-4">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Regla de los 10x Experimentos
+        </h3>
+<p class="text-neutral-300">Una de las métricas más poderosas para evaluar el impacto de la IA en el sistema de innovación es el número de experimentos realizados por trimestre. Las empresas que adoptan la IA en el ciclo de experimentación suelen llegar a <strong class="text-white">10x más experimentos con el mismo equipo</strong> (McKinsey, "The State of AI", 2024). No porque se vuelvan más lentas, sino porque el costo de cada experimento cae drásticamente. Si estás realizando 10 experimentos por trimestre, la meta con IA es 100. El aprendizaje acumulado es exponencial.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 5: Riscos -->
+<section class="mb-16" data-inema-topic="modulo-3-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">⚠️ Riesgos reales: sesgo, alucinación, ética y gobernanza</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t5-p1">
+        El optimismo respecto a la IA es real, pero el hype suele ocultar riesgos sistémicos que pueden erosionar la credibilidad del programa de innovación. <strong class="text-purple-400">Adoptar IA sin gobernanza es como contratar a 100 consultores junior al mismo tiempo sin un proceso de revisión</strong> — alta velocidad, calidad inconsistente y errores magnificados. Conocer los riesgos no es razón para no adoptarlo; es razón para adoptarlo con madurez.
+      </p>
+<div class="space-y-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
+<div class="flex items-start space-x-4">
+<span class="text-red-400 text-2xl mt-0.5">⚠️</span>
+<div>
+<h4 class="font-semibold text-red-400 mb-2">Sesgo y discriminación</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-vies">Los modelos de lenguaje se entrenan con datos históricos que reflejan prejuicios humanos. En innovación, esto significa que, si pides "ejemplos de emprendedores exitosos", el modelo dará una representación excesiva de hombres blancos de Silicon Valley. Los insights sobre usuarios pueden estar sesgados hacia determinados grupos demográficos. La auditoría regular de los resultados y la diversidad de las personas que usan y revisan la IA son medidas esenciales para contrarrestarlo.</p>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
+<div class="flex items-start space-x-4">
+<span class="text-red-400 text-2xl mt-0.5">🔴</span>
+<div>
+<h4 class="font-semibold text-red-400 mb-2">Alucinaciones y contenido incorrecto</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-aluc">Los modelos de lenguaje inventan hechos con seguridad. Un informe de tendencias generado por IA puede citar estadísticas inexistentes, atribuir citas a personas equivocadas o describir estudios ficticios. En 2023, un abogado estadounidense presentó un escrito con casos jurídicos inventados por ChatGPT y recibió una multa. En innovación, las decisiones estratégicas basadas en datos alucinados pueden costar millones. Regla obligatoria: toda afirmación factual generada por IA debe verificarse en una fuente primaria.</p>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
+<div class="flex items-start space-x-4">
+<span class="text-red-400 text-2xl mt-0.5">🔒</span>
+<div>
+<h4 class="font-semibold text-red-400 mb-2">Privacidad y gobernanza de datos</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-priv">Al usar herramientas de IA en la nube con datos de clientes, entrevistas a usuarios o información estratégica confidencial, podrías estar infringiendo la LGPD, el GDPR o acuerdos de confidencialidad. Samsung prohibió el uso de ChatGPT después de que empleados enviaran código fuente propietario al servicio. Toda empresa necesita una política clara: qué datos pueden introducirse en cada herramienta de IA. Esto no es opcional: es un requisito legal.</p>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
+<div class="flex items-start space-x-4">
+<span class="text-red-400 text-2xl mt-0.5">🤖</span>
+<div>
+<h4 class="font-semibold text-red-400 mb-2">Dependencia y atrofia de capacidades</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-dep">Los equipos que delegan todo el pensamiento crítico a la IA pierden la capacidad de pensar sin ella. En innovación, esto es especialmente peligroso: la intuición sobre el usuario, el criterio para evaluar datos y la capacidad de hacer preguntas disruptivas son músculos que se atrofian si no se usan. Usa la IA para ampliar tu pensamiento, no para reemplazarlo. El mejor indicador: ¿puedes defender cada decisión con tu propio razonamiento?</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-5">
+<h3 class="text-base font-semibold text-primary mb-2">💡 La regla del copiloto</h3>
+<p class="text-neutral-300 text-sm">Un piloto de avión usa el piloto automático, pero nunca delega la decisión de aterrizar en condiciones adversas. Trata a la IA como copiloto: mantiene la altitud y tú decides los giros críticos. En innovación, los giros críticos son: definir el problema, evaluar los insights sobre el usuario, tomar decisiones de portafolio y defender la ética de las soluciones.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 6: Como adotar bem -->
+<section class="mb-16" data-inema-topic="modulo-3-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🚀 Cómo adoptar bien: casos de uso, pilotos y upskilling</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t6-p1">
+        La mayoría de las empresas falla en la adopción de IA por dos motivos opuestos: o abarca demasiado ("todos usarán IA para todo") sin profundizar, o profundiza demasiado en un caso aislado sin ampliar el aprendizaje. El camino correcto es <strong class="text-purple-400">pilotos enfocados en casos de uso específicos, con métricas claras, conectados con la mejora progresiva de las habilidades del equipo</strong>. No se trata de la herramienta, sino del nuevo flujo de trabajo.
+      </p>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-5 flex items-center">
+<span class="mr-2">📄</span> Framework de Adopción en 3 Fases
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 1: Piloto (0-3 meses)</h4>
+<ul class="text-xs text-neutral-300 space-y-1">
+<li>• Elegir 1-2 casos de uso de alto impacto</li>
+<li>• Equipo pequeño (5-8 personas)</li>
+<li>• Medir antes y después (tiempo, calidad)</li>
+<li>• Documentar el nuevo flujo de trabajo</li>
+<li>• Identificar riesgos y crear guardrails</li>
+</ul>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 2: Expansión (3-9 meses)</h4>
+<ul class="text-xs text-neutral-300 space-y-1">
+<li>• Publicar el playbook del piloto</li>
+<li>• Capacitar a 3-4 equipos adicionales</li>
+<li>• Agregar 2-3 nuevos casos de uso</li>
+<li>• Crear una comunidad interna de práctica</li>
+<li>• Refinar la política de datos y uso</li>
+</ul>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 3: Institucional (9-18 meses)</h4>
+<ul class="text-xs text-neutral-300 space-y-1">
+<li>• IA integrada en los procesos centrales</li>
+<li>• Desarrollo continuo de habilidades e incorporación</li>
+<li>• Gobernanza formal de IA (AI council)</li>
+<li>• KPIs de adopción e impacto</li>
+<li>• Revisión de herramientas anualmente</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-5 flex items-center">
+<span class="mr-2">🎯</span> Casos de uso de alto apalancamiento para empezar
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-dark-700/50 rounded-lg p-4">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">🔍 Investigación y síntesis</h4>
+<p class="text-xs text-neutral-300">Sintetizar entrevistas con usuarios, mapear el mercado, analizar comentarios sobre el producto. Impacto inmediato, riesgo bajo, fácil de medir (tiempo antes vs. después).</p>
+</div>
+<div class="bg-dark-700/50 rounded-lg p-4">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">✍️ Generación de contenido interno</h4>
+<p class="text-xs text-neutral-300">Borradores de documentos de estrategia, presentaciones y correos de comunicación de proyectos. El equipo dedica tiempo a decidir, no a escribir.</p>
+</div>
+<div class="bg-dark-700/50 rounded-lg p-4">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">📊 Análisis de datos</h4>
+<p class="text-xs text-neutral-300">Interpretar resultados de experimentos, identificar patrones en los comentarios de clientes, monitorear KPIs. Democratiza el acceso a insights sin cuellos de botella de datos.</p>
+</div>
+<div class="bg-dark-700/50 rounded-lg p-4">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">🔨 Prototipado técnico</h4>
+<p class="text-xs text-neutral-300">Código para MVP, automatizaciones de flujo, scripts de análisis. Los equipos de producto sin un desarrollador dedicado ganan autonomía para probar hipótesis técnicas.</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Desarrollo de habilidades que funciona</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>Aprender haciendo: misiones prácticas con casos reales del equipo</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>Comunidad interna: Slack de «prompts que funcionaron»</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>Horas protegidas para experimentar (ej.: 2 h/semana)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-0.5">✓</span>
+<span>Reconocer a quienes comparten descubrimientos públicamente</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Errores comunes de adopción</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>Capacitación teórica sin aplicación inmediata</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>Comprar licencias sin definir casos de uso</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>No medir el impacto (imposible justificar la inversión)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span>Tratar la IA como un proyecto de TI, no de negocio</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- RESUMO FINAL -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Resumen del módulo
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">IA como multiplicador, no sustituto</strong>
+<span class="text-neutral-400"> - Amplifica lo que ya existe; cultura sólida + IA = resultado exponencial</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Gran potencial en las fases de descubrimiento, ideación y experimentación</strong>
+<span class="text-neutral-400"> - Investigación 3x más rápida, 5x más ideas, 10x más experimentos</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Los riesgos reales exigen una gobernanza real</strong>
+<span class="text-neutral-400"> - El sesgo, las alucinaciones, la privacidad y la dependencia son riesgos sistémicos, no teóricos</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Adoptar por fases con casos de uso claros</strong>
+<span class="text-neutral-400"> - Piloto, expansión, institucionalización; medir el impacto en cada etapa</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Mejora de habilidades y cultura de intercambio</strong>
+<span class="text-neutral-400"> - Los equipos aprenden haciendo, no en clases; la comunidad interna acelera la curva</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-purple-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">3.6 - Casos Reales de Innovación</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Volver a la Ruta
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-6.html">
+            3.6 - Casos Reales →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Cultura de innovación - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

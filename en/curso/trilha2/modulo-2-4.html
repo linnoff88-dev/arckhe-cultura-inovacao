@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>SCAMPER and Brainstorming | Innovation Culture</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha blue) */
+    html:not(.dark) .text-blue-400 { color: #2563eb; }
+    html:not(.dark) .bg-blue-500\/20 { background-color: rgba(37, 99, 235, 0.12); }
+    html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
+    html:not(.dark) .border-blue-500\/30 { border-color: rgba(37, 99, 235, 0.25); }
+    html:not(.dark) .hover\:bg-blue-500\/30:hover { background-color: rgba(37, 99, 235, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentals</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Technical</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Advanced</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-blue-400" href="../../index.html">Start</a>
+<span>/</span>
+<a class="hover:text-blue-400" href="index.html">Track 2</a>
+<span>/</span>
+<span class="text-blue-400">Module 2.4</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.4</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔀 SCAMPER and Brainstorming</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Divergent idea-generation techniques and how to facilitate sessions that really work. From Alex Osborn to Bob Eberle: the systematic toolkit for moving beyond incremental thinking and reaching truly creative solutions.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">6</div>
+<div class="text-xs text-neutral-400">Topics</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">50</div>
+<div class="text-xs text-neutral-400">Minutes</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">Medium</div>
+<div class="text-xs text-neutral-400">Level</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">Practice</div>
+<div class="text-xs text-neutral-400">Type</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-4" data-inema-track="2">
+<!-- TOPICO 1: Divergir vs Convergir -->
+<section class="mb-16" data-inema-topic="modulo-2-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🔳 Diverge vs. Converge — The Double Diamond</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t1-p1">
+        Every high-performance creative session works in two distinct and incompatible modes: <strong class="text-blue-400">divergence</strong> (expand the range of possibilities, generate volume, suspend judgment) and <strong class="text-blue-400">convergence</strong> (filter, evaluate, select). Mixing the two at the same time is the number one cause of mediocre sessions. The British Design Council formalized this in the <strong class="text-blue-400">Double Diamond</strong> in 2005, a model that became a global benchmark.
+      </p>
+<!-- SVG: Duplo Diamante da Geracao de Ideias -->
+<div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
+<svg aria-label="Double Diamond diagram: divergence and convergence across two phases, Problem and Solution" class="w-full h-auto" role="img" viewbox="0 0 960 280">
+<defs>
+<lineargradient id="m2-4-grad" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#3b82f6"></stop><stop offset="1" stop-color="#38bdf8"></stop>
+</lineargradient>
+<lineargradient id="m2-4-grad2" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#38bdf8"></stop><stop offset="1" stop-color="#3b82f6"></stop>
+</lineargradient>
+<filter height="160%" id="m2-4-glow" width="160%" x="-30%" y="-30%">
+<fegaussianblur result="b" stddeviation="2.5"></fegaussianblur>
+<femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="28" id="m2-4-grid" patternunits="userSpaceOnUse" width="28">
+<circle cx="1.2" cy="1.2" fill="#3b82f6" opacity="0.10" r="1.2"></circle>
+</pattern>
+</defs>
+<rect fill="url(#m2-4-grid)" height="280" width="960" x="0" y="0"></rect>
+<!-- Diamante 1: espaco do problema -->
+<polygon fill="#0d1826" opacity="0.5" points="80,140 280,40 480,140 280,240" stroke="#3b82f6" stroke-width="1.8"></polygon>
+<!-- Diamante 2: espaco da solucao -->
+<polygon fill="#0b1a24" opacity="0.5" points="480,140 680,40 880,140 680,240" stroke="#38bdf8" stroke-width="1.8"></polygon>
+<!-- Fase 1: Descoberta -->
+<g class="wf-a" filter="url(#m2-4-glow)">
+<rect fill="#0e1e33" height="64" rx="10" stroke="url(#m2-4-grad)" stroke-width="1.8" width="130" x="100" y="108"></rect>
+</g>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="13" font-weight="700" text-anchor="middle" x="165" y="137">Discovery</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="165" y="155">Open research</text>
+<!-- Fase 2: Definicao -->
+<g class="wf-a">
+<rect fill="#0e1e33" height="64" rx="10" stroke="#3b82f6" stroke-width="1.8" width="130" x="330" y="108"></rect>
+</g>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="13" font-weight="700" text-anchor="middle" x="395" y="137">Definition</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="395" y="155">Synthesis + HMW</text>
+<!-- Fase 3: Desenvolvimento -->
+<g class="wf-a" filter="url(#m2-4-glow)">
+<rect fill="#0b1a24" height="64" rx="10" stroke="url(#m2-4-grad2)" stroke-width="1.8" width="130" x="530" y="108"></rect>
+</g>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="13" font-weight="700" text-anchor="middle" x="595" y="137">Development</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="595" y="155">Ideation + prototype</text>
+<!-- Fase 4: Entrega -->
+<g class="wf-a">
+<rect fill="#0b1a24" height="64" rx="10" stroke="#38bdf8" stroke-width="1.8" width="130" x="730" y="108"></rect>
+</g>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="13" font-weight="700" text-anchor="middle" x="795" y="137">Delivery</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="795" y="155">Test + launch</text>
+<!-- Labels divergir/convergir -->
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" opacity="0.75" text-anchor="middle" x="200" y="268">← DIVERGE →</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" opacity="0.75" text-anchor="middle" x="360" y="268">← CONVERGE →</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" opacity="0.75" text-anchor="middle" x="600" y="268">← DIVERGE →</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" opacity="0.75" text-anchor="middle" x="780" y="268">← CONVERGE →</text>
+<!-- Ponto de virada -->
+<circle cx="480" cy="140" fill="#1e3a5f" r="8" stroke="#38bdf8" stroke-width="2"></circle>
+<circle cx="480" cy="140" fill="#38bdf8" r="3"></circle>
+<!-- Labels dos espacos -->
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="12" font-weight="600" opacity="0.85" text-anchor="middle" x="280" y="22">Problem Space</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="600" opacity="0.85" text-anchor="middle" x="680" y="22">Solution Space</text>
+</svg>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t1-p2">
+        The most common mistake in corporate workshops is walking into the room with the solution already decided and using the creative session only to validate it. That's the opposite of divergence. <strong class="text-blue-400">Truly disagree</strong> means accepting that the best idea doesn't exist yet, that it will emerge from volume and unlikely combinations, and that the facilitator needs to protect this space from premature judgment. Stanford d.school research with 2,200 participants showed that teams that respected the diverge/converge separation generated <strong class="text-blue-400">3.4x more useful ideas</strong> than groups that mixed the modes.
+      </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center">
+<span class="mr-2">🔳</span> Divergent Mode
+          </h3>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Quantity over quality</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Suspended judgment — NO criticism</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Wild ideas are welcome</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Build on other people’s ideas (yes, and)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span>Without hierarchy — job title doesn’t count here</span></li>
+</ul>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
+<h3 class="text-lg font-semibold text-neutral-300 mb-3 flex items-center">
+<span class="mr-2">🎯</span> Convergent Mode
+          </h3>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-neutral-400 mt-0.5">•</span><span>Clear evaluation criteria defined in advance</span></li>
+<li class="flex items-start space-x-2"><span class="text-neutral-400 mt-0.5">•</span><span>Impact, feasibility, and alignment analysis</span></li>
+<li class="flex items-start space-x-2"><span class="text-neutral-400 mt-0.5">•</span><span>Systematic Reduction of the Option Space</span></li>
+<li class="flex items-start space-x-2"><span class="text-neutral-400 mt-0.5">•</span><span>Voting, matrix, ranking</span></li>
+<li class="flex items-start space-x-2"><span class="text-neutral-400 mt-0.5">•</span><span>Documented collective decision</span></li>
+</ul>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 2: Regras de um bom Brainstorming -->
+<section class="mb-16" data-inema-topic="modulo-2-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🧠 Rules for a Good Brainstorming Session (Alex Osborn)</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t2-p1">
+        Alex Osborn, co-founder of the BBDO advertising agency, coined the term <strong class="text-blue-400">brainstorming</strong> in 1939 and published the definitive rules in “Applied Imagination” (1953). His central insight was that group creativity is systematically sabotaged by premature judgment. Osborn’s 4 rules aren’t suggestions: they’re deliberate constraints that recreate the cognitive conditions for divergence to happen. MIT Sloan studies confirm that groups that follow Osborn’s rules rigorously generate <strong class="text-blue-400">62% more ideas per hour</strong> than groups without structure.
+      </p>
+<!-- Timeline das 4 regras -->
+<div class="space-y-5 mb-8">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
+<span class="text-blue-400 font-bold">1</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">Defer judgment</h4>
+<p class="text-sm text-neutral-400 mb-2">No criticism during generation</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-4-t2-r1">This is the hardest rule and the one most often violated. The human brain automatically evaluates every idea in milliseconds. Saying that evaluation out loud—even with a simple “yes, but...” — interrupts the other participants’ creative flow. Neuroscience explains: the amygdala activates social defense mode when there is criticism, suppressing the prefrontal cortex that generates free associations. The facilitator must be rigorous: no “that won’t work,” no negative body language, no awkward silence after an idea.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
+<span class="text-blue-400 font-bold">2</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">Seek quantity</h4>
+<p class="text-sm text-neutral-400 mb-2">Volume and strategy, not the shortcut</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-4-t2-r2">Osborn said, “quantity produces quality.” The data confirms it. Linus Pauling, the only person to win two unshared Nobel Prizes, said, “The best way to have a good idea is to have lots of ideas.” A classic study by Robert Weisberg (1999) showed that the best ideas tend to emerge in the second and third thirds of a session, not at the beginning. The minimum target for a 60-minute brainstorm with 6 people: 80 to 100 ideas. If you get fewer than that, the group stopped too soon.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
+<span class="text-blue-400 font-bold">3</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">Encourage wild ideas</h4>
+<p class="text-sm text-neutral-400 mb-2">What’s impossible today becomes normal tomorrow</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-4-t2-r3">Ideas that seem absurd serve two critical functions: (a) they break the dominant frame, forcing the group to see the problem from another angle; (b) they inspire more viable modified versions. The idea of "paying for music with attention, not money" was wild in 1999—today, it's Spotify's model. IDEO uses the exercise "How would Disney solve this?" or "How would an astronaut do it?" to force radically different frames.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
+<span class="text-blue-400 font-bold">4</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">Combine and refine ideas</h4>
+<p class="text-sm text-neutral-400 mb-2">1 + 1 = 3 when ideas collide</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-4-t2-r4">Combining ideas is the richest source of innovation. Arthur Koestler called this "bisociation"—the collision of two incompatible frames that generates something new. WhatsApp combined SMS (asynchronous communication) with the internet (free of charge) and destroyed an industry. The facilitator should actively encourage: "Does anyone want to build on this idea?" and "How could we combine this with that?"</p>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Facilitator's Role
+        </h3>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-4-t2-fac">A brainstorming facilitator isn’t a participant—they’re the keeper of the rules. Their responsibilities: clearly define the ideation challenge before the session (a good “How might we...?” question is worth its weight in gold); time 5–8-minute sprints; capture all ideas visually (sticky notes, whiteboard); step in when someone criticizes; re-energize the group when momentum drops with provocations (“What if this were 10x bigger?”, “How would a competitor do it?”). Amazon uses “silent brainstorming” in all its innovation meetings: 15 minutes of individual writing before any group discussion.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 3: SCAMPER - as 7 lentes -->
+<section class="mb-16" data-inema-topic="modulo-2-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🔎 SCAMPER — The 7 Lenses of Creativity</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t3-p1">
+        SCAMPER is a creative question checklist created by Bob Eberle in 1971, based on Alex Osborn's work. The acronym represents 7 action verbs that serve as <strong class="text-blue-400">cognitive lenses</strong> to force the brain to see a product, service, or process from angles it hasn’t explored spontaneously. Unlike free-form brainstorming, SCAMPER is <strong class="text-blue-400">structured and systematic</strong>: ensures you explore dimensions you would normally ignore. Companies such as Google, 3M, and Procter &amp; Gamble have incorporated SCAMPER into their product innovation processes with documented results.
+      </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mb-8">
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">🔄</div>
+<h4 class="font-bold text-blue-400 mb-1">S — Substitute</h4>
+<p class="text-xs text-neutral-300 mb-3">What can be swapped? Component, material, process, person, place, rule.</p>
+<p class="text-xs text-neutral-400 italic">Ex.: Netflix replaced physical DVDs with digital streaming</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">🤝</div>
+<h4 class="font-bold text-blue-400 mb-1">C — Combine</h4>
+<p class="text-xs text-neutral-300 mb-3">What can be combined? Functions, purposes, steps, product categories.</p>
+<p class="text-xs text-neutral-400 italic">Ex.: A smartphone combined a phone + camera + GPS + computer</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">🔄</div>
+<h4 class="font-bold text-blue-400 mb-1">A — Adapt</h4>
+<p class="text-xs text-neutral-300 mb-3">What can be copied or adapted from another context? What analogies work?</p>
+<p class="text-xs text-neutral-400 italic">Ex.: Velcro was adapted from the way seeds stuck to dog fur</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">📈</div>
+<h4 class="font-bold text-blue-400 mb-1">M — Modify</h4>
+<p class="text-xs text-neutral-300 mb-3">What can be amplified, reduced, distorted, exaggerated? Shape, color, sound, frequency.</p>
+<p class="text-xs text-neutral-400 italic">Ex.: Red Bull adapted a Thai energy drink for the Western market</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">🔄</div>
+<h4 class="font-bold text-blue-400 mb-1">P — Put to another use</h4>
+<p class="text-xs text-neutral-300 mb-3">What other uses does it have? Who else would find this useful? In another market, context, or segment?</p>
+<p class="text-xs text-neutral-400 italic">Ex.: WD-40 was created for rockets — it became a billion-dollar household product</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">⛔</div>
+<h4 class="font-bold text-blue-400 mb-1">E — Eliminate</h4>
+<p class="text-xs text-neutral-300 mb-3">What can be removed? Which step is unnecessary? What happens if you simplify radically?</p>
+<p class="text-xs text-neutral-400 italic">Ex.: Apple eliminated the physical keyboard and created the touchscreen iPhone</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">🔁</div>
+<h4 class="font-bold text-blue-400 mb-1">R — Revert</h4>
+<p class="text-xs text-neutral-300 mb-3">What happens when you reverse the order? Rearrange it? Do the opposite? Turn it upside down?</p>
+<p class="text-xs text-neutral-400 italic">Ex.: Amazon reversed "the customer goes to the store" to "the store goes to the customer" (Prime)</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5 flex flex-col justify-center">
+<p class="text-sm text-neutral-400 text-center">Each letter = a warm-up question. Use all 7 before judging any answer.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-4 flex items-center">
+<span class="mr-2">📄</span> How to Use SCAMPER in Practice — Session Guide
+        </h3>
+<div class="space-y-3 text-sm text-neutral-300">
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 text-xs font-bold">1</span>
+<span><strong class="text-white">Define the object</strong> — the specific product, service, or process to be analyzed (e.g., "the onboarding process for new customers")</span>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 text-xs font-bold">2</span>
+<span><strong class="text-white">5-minute sprints</strong> — one verb per sprint. Visible timer. Team writes individually (see Topic 4: Brainwriting)</span>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 text-xs font-bold">3</span>
+<span><strong class="text-white">Share out loud</strong> — each person reads their answers. No discussion yet. The facilitator records everything on the board.</span>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 text-xs font-bold">4</span>
+<span><strong class="text-white">Convergence later</strong> — only after all 7 lenses, switch to convergent mode (see Topic 5)</span>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 4: Brainwriting e 6-3-5 -->
+<section class="mb-16" data-inema-topic="modulo-2-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">📝 Brainwriting and 6-3-5 — Anti-Groupthink Techniques</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t4-p1">
+        Classic verbal brainstorming has a documented problem: social dominance. Whoever speaks loudest, gets there first, or holds the highest position dominates the session. <strong class="text-blue-400">Brainwriting</strong> solves this: each participant writes down their ideas individually, in silence, before any discussion. The most famous and powerful variation is <strong class="text-blue-400">6-3-5</strong> (also called 635 Brainwriting), developed by Bernd Rohrbach in 1969. A study at Indiana University compared groups using brainwriting versus verbal brainstorming: the brainwriting group generated <strong class="text-blue-400">71% more unique ideas</strong> in the same time frame.
+      </p>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-5 flex items-center">
+<span class="mr-2">⚙</span> How 6-3-5 Works
+        </h3>
+<div class="grid grid-cols-3 gap-4 mb-6">
+<div class="bg-dark-800/60 rounded-lg p-4 text-center border border-dark-600">
+<div class="text-3xl font-bold text-blue-400 mb-1">6</div>
+<div class="text-sm text-neutral-300 font-medium">participants</div>
+<div class="text-xs text-neutral-400 mt-1">ideally 4 to 8</div>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 text-center border border-dark-600">
+<div class="text-3xl font-bold text-blue-400 mb-1">3</div>
+<div class="text-sm text-neutral-300 font-medium">ideas per round</div>
+<div class="text-xs text-neutral-400 mt-1">per person</div>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 text-center border border-dark-600">
+<div class="text-3xl font-bold text-blue-400 mb-1">5</div>
+<div class="text-sm text-neutral-300 font-medium">rounds (minutes)</div>
+<div class="text-xs text-neutral-400 mt-1">each one</div>
+</div>
+</div>
+<div class="space-y-3 text-sm text-neutral-300">
+<p data-inema-block="m2-4-t4-mec"><strong class="text-white">Mechanics:</strong> Each participant gets a sheet with 3 columns and 5 rows. For the first 5 minutes, they write 3 ideas in the first row. At the facilitator’s signal, they pass the sheet to the right. For the next 5 minutes, they read their neighbor’s ideas and write 3 new ones—which can be original or variations/combinations of the ones they received. Repeat for 5 rounds. Result: <strong class="text-blue-400">108 ideas in 30 minutes</strong> (6 x 3 x 6—some repeated, but the density is impressive).</p>
+<p data-inema-block="m2-4-t4-dig"><strong class="text-white">Digital version:</strong> With remote teams, use Miro or FigJam with columns of virtual sticky notes. Each person has their own column. Use a shared timer. The "rotation" becomes "read the column on your left and add to your own." The anti-groupthink effect remains.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Advantages of Brainwriting</h4>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Introverts contribute equally — without pressure to speak</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Job title doesn’t matter—ideas appear anonymously</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>There is no "anchor" — the group doesn't converge around the first idea</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Other people's ideas inspire unexpected connections</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ When NOT to Use It</h4>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Teams with low levels of written literacy or who speak a different language</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Problems that require rich discussion before ideation</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Groups smaller than 4 (they lose the rotation effect)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>How to use it as a standalone method — use it in combination with discussion</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 5: Priorizar ideias -->
+<section class="mb-16" data-inema-topic="modulo-2-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🎯 Prioritizing Ideas — Impact x Effort Matrix and Dot Voting</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t5-p1">
+        After generating 100+ ideas, the group needs to converge. Choosing the prioritization method is just as critical as generating ideas: a poor method discards gold and selects mediocre ideas. The two most proven frameworks are the <strong class="text-blue-400">Impact x Effort Matrix</strong> (also called the Eisenhower innovation 2x2) and the <strong class="text-blue-400">Dot Voting</strong> (democratic voting method using sticky dots). Google Ventures popularized a variant of dot voting called "Heatmap" in its 5-day Design Sprints.
+      </p>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
+<h3 class="text-lg font-semibold text-white mb-4 flex items-center">
+<span class="mr-2">📈</span> Impact x Effort Matrix
+          </h3>
+<p class="text-sm text-neutral-300 mb-4" data-inema-block="m2-4-t5-mat">Draw a 2x2 grid: horizontal = Effort (low to high), vertical = Impact (low to high). Place the ideas in the corresponding quadrant. The 4 quadrants translate into strategies:</p>
+<div class="grid grid-cols-2 gap-2 text-xs">
+<div class="bg-emerald-900/30 rounded-lg p-3 border border-emerald-500/30">
+<div class="font-bold text-emerald-400 mb-1">High impact + Low effort</div>
+<div class="text-neutral-300">★ Quick wins — do it now</div>
+</div>
+<div class="bg-blue-900/20 rounded-lg p-3 border border-blue-500/30">
+<div class="font-bold text-blue-400 mb-1">High impact + High effort</div>
+<div class="text-neutral-300">📆 Strategic Projects — Plan</div>
+</div>
+<div class="bg-dark-700/50 rounded-lg p-3 border border-dark-600">
+<div class="font-bold text-neutral-400 mb-1">Low impact + Low effort</div>
+<div class="text-neutral-300">– Fill-ins — if there's time</div>
+</div>
+<div class="bg-red-900/20 rounded-lg p-3 border border-red-500/30">
+<div class="font-bold text-red-400 mb-1">Low impact + High effort</div>
+<div class="text-neutral-300">✗ Money Pit — Avoid It</div>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
+<h3 class="text-lg font-semibold text-white mb-4 flex items-center">
+<span class="mr-2">🔶</span> Dot Voting
+          </h3>
+<p class="text-sm text-neutral-300 mb-4" data-inema-block="m2-4-t5-dot">Each participant gets N points (typically 3 to 5, depending on the number of ideas). In silence, everyone distributes their points among the ideas they find most promising. You can put all your points on one idea or spread them out. Critical rule: voting is <strong>in silence and simultaneously</strong> — not sequential. This prevents people from voting for whoever voted before them (the bandwagon effect).</p>
+<div class="space-y-2 text-sm text-neutral-300">
+<div class="flex items-center space-x-3 bg-dark-700/50 rounded-lg p-3">
+<span class="text-blue-400 font-bold text-xs w-20 flex-shrink-0">3-5 points</span>
+<span>per participant — more does not improve quality</span>
+</div>
+<div class="flex items-center space-x-3 bg-dark-700/50 rounded-lg p-3">
+<span class="text-blue-400 font-bold text-xs w-20 flex-shrink-0">Silence</span>
+<span>during voting—no lobbying, no discussion</span>
+</div>
+<div class="flex items-center space-x-3 bg-dark-700/50 rounded-lg p-3">
+<span class="text-blue-400 font-bold text-xs w-20 flex-shrink-0">Top 3-5</span>
+<span>ideas move to the next development phase</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Tip: Separate criteria before voting
+        </h3>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-4-t5-crit">Before any vote, collectively define the selection criteria (e.g., “Alignment with the strategy,” “Feasibility in 3 months,” “Potential customer impact”). This keeps the decision from being based on personal preferences or familiarity. McKinsey recommends no more than 4 criteria—more than that creates paralysis and conflicts over weighting.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 6: Armadilhas -->
+<section class="mb-16" data-inema-topic="modulo-2-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🚨 Pitfalls — Judging Too Early, HiPPO, and Anchoring</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t6-p1">
+        Knowing the techniques isn’t enough. Ideation sessions fail mainly because of cognitive biases and group dynamics that creep in silently. The three most dangerous and well-documented are: <strong class="text-blue-400">premature judgment</strong> (killing ideas before developing them), the <strong class="text-blue-400">HiPPO effect</strong> (Highest Paid Person's Opinion — the boss's idea wins because of power, not merit) and <strong class="text-blue-400">anchoring</strong> (all ideas gravitate toward the first one suggested). Identifying and neutralizing these three patterns is what separates an average facilitator from an excellent one.
+      </p>
+<div class="space-y-6 mb-8">
+<!-- Armadilha 1: Julgamento Prematuro -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> Trap 1: Premature Judgment
+          </h3>
+<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-4-t6-a1">Premature judgment doesn’t show up only as explicit criticism (“that will never work”). It disguises itself in subtler forms: silence after an idea (the group interprets it as disapproval), technical questions (“How much would that cost?”), negative comparisons (“Company X already tried that”), and language that signals doubt (“I’m not sure...”). The facilitator needs to train the group to use the formula <strong class="text-white">"Yes, And..."</strong> instead of “Yes, but...” — one word completely changes the dynamic. Theater improv studies (which use the same technique) show that groups trained in “Yes, And” generate 40% more ideas per session.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-red-900/30 rounded-lg p-4 border border-red-500/20">
+<p class="text-xs font-bold text-red-400 mb-2">Language that kills</p>
+<ul class="text-xs text-neutral-300 space-y-1">
+<li>✗ “Yes, but that would never scale...”</li>
+<li>✗ “We tried that in 2018...”</li>
+<li>✗ “The legal department would never approve...”</li>
+<li>✗ <em>(silence + puzzled look)</em></li>
+</ul>
+</div>
+<div class="bg-emerald-900/20 rounded-lg p-4 border border-emerald-500/20">
+<p class="text-xs font-bold text-emerald-400 mb-2">Language that builds</p>
+<ul class="text-xs text-neutral-300 space-y-1">
+<li>✓ “Yes, and we could also...”</li>
+<li>✓ “Interesting! What if it were for another segment?”</li>
+<li>✓ “Which part of this seems most promising to us?”</li>
+<li>✓ “How could we make this viable?”</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Armadilha 2: Efeito HiPPO -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> Trap 2: HiPPO Effect
+          </h3>
+<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-4-t6-hippo">HiPPO = Highest Paid Person's Opinion. When the CEO, VP, or most senior leader suggests an idea, the group unconsciously converges around it—even without data, evidence, or testing. A 2017 Harvard Business Review study of 500 corporate teams found that 74% of ideas selected in unstructured innovation sessions were ideas originally proposed by the most senior member present. The antidote: the facilitator must ensure that the senior leader <strong class="text-white">speak last</strong> (technically called “closing the loop”), and that votes be anonymous and simultaneous.</p>
+<div class="bg-primary/10 rounded-lg border border-primary/30 p-4">
+<p class="text-sm text-primary font-semibold mb-1">💡 Anti-HiPPO Protocol</p>
+<p class="text-sm text-neutral-300">Before the session, the facilitator asks the senior leader to save their ideas for last and vote silently along with everyone else. The leader should be briefed on the reason: “Your influence is valuable in the decision phase, not the generation phase. Ideas generated in a free environment produce 3x more innovation.” Pixar uses a variation of this in its “Braintrust sessions”—the film director listens; they don’t decide.</p>
+</div>
+</div>
+<!-- Armadilha 3: Ancoragem -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> Trap 3: Anchoring
+          </h3>
+<p class="text-neutral-300 text-sm mb-4" data-inema-block="m2-4-t6-anc">Anchoring is the cognitive bias described by Kahneman and Tversky (Nobel Prize in Economics, 2002): the first information presented acts as an anchor and distorts all subsequent evaluations. In ideation sessions, the first idea spoken aloud becomes the group’s unconscious point of reference. Subsequent ideas become variations on it, not radically different alternatives. The result: premature convergence disguised as diversity. <strong class="text-white">Operational antidote:</strong> use brainwriting for the first round (everyone writes simultaneously, without hearing one another), reveal all the ideas at the same time, and shuffle them before presenting.</p>
+</div>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📋</span> Facilitator Checklist — Before Getting Started
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-neutral-300">
+<label class="flex items-start space-x-2 cursor-pointer"><span class="text-blue-400 mt-0.5">☐</span><span>Ideation challenge defined in the format “How might we...?”</span></label>
+<label class="flex items-start space-x-2 cursor-pointer"><span class="text-blue-400 mt-0.5">☐</span><span>Evaluation criteria defined collectively BEFORE voting</span></label>
+<label class="flex items-start space-x-2 cursor-pointer"><span class="text-blue-400 mt-0.5">☐</span><span>Senior leader briefed to speak last</span></label>
+<label class="flex items-start space-x-2 cursor-pointer"><span class="text-blue-400 mt-0.5">☐</span><span>First round in brainwriting (no speaking)</span></label>
+<label class="flex items-start space-x-2 cursor-pointer"><span class="text-blue-400 mt-0.5">☐</span><span>Timer visible to everyone — time transparency</span></label>
+<label class="flex items-start space-x-2 cursor-pointer"><span class="text-blue-400 mt-0.5">☐</span><span>Anonymous, simultaneous voting (not sequential)</span></label>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- RESUMO FINAL -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Module Summary
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Diverging and converging are incompatible modes</strong>
+<span class="text-neutral-400"> — mixing them up is the number one cause of creatively weak sessions (Double Diamond, Design Council)</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Osborn’s 4 rules are deliberate constraints</strong>
+<span class="text-neutral-400"> — defer judgment, seek quantity, encourage wild ideas, build on ideas — generate 62% more ideas per hour</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">SCAMPER is systematic, while free-form brainstorming is random</strong>
+<span class="text-neutral-400"> — 7 lenses (Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse) ensure coverage of overlooked angles</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Brainwriting 6-3-5 neutralizes social dominance</strong>
+<span class="text-neutral-400"> — 108 ideas in 30 minutes; introverts and extroverts contribute equally</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">HiPPO, anchoring, and premature judgment ruin sessions</strong>
+<span class="text-neutral-400"> — the facilitator is the active guardian of the rules, not a passive participant</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-blue-400 mb-2">Next Module:</h3>
+<p class="text-neutral-300">2.5 - Jobs To Be Done: understanding what customers are really hiring a product to do when they buy it</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Back to Track
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-5.html">
+            2.5 - Jobs To Be Done →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Innovation Culture - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Design Sprint | Innovation Culture</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha blue) */
+    html:not(.dark) .text-blue-400 { color: #2563eb; }
+    html:not(.dark) .bg-blue-500\/20 { background-color: rgba(37, 99, 235, 0.12); }
+    html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
+    html:not(.dark) .border-blue-500\/30 { border-color: rgba(37, 99, 235, 0.25); }
+    html:not(.dark) .hover\:bg-blue-500\/30:hover { background-color: rgba(37, 99, 235, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentals</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Technical</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Advanced</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-blue-400" href="../../index.html">Start</a>
+<span>/</span>
+<a class="hover:text-blue-400" href="index.html">Track 2</a>
+<span>/</span>
+<span class="text-blue-400">Module 2.3</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.3</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">⚡ Design Sprint</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">The method created by Jake Knapp at Google Ventures: how to take an idea to a validated test with real users in just 5 days. Fewer meetings, less debate, more prototyping in front of the customer.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">6</div>
+<div class="text-xs text-neutral-400">Topics</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">50</div>
+<div class="text-xs text-neutral-400">Minutes</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">Medium</div>
+<div class="text-xs text-neutral-400">Level</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">Practice</div>
+<div class="text-xs text-neutral-400">Type</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-3" data-inema-track="2">
+<!-- TOPICO 1: O que e o Design Sprint e quando usar -->
+<section class="mb-16" data-inema-topic="modulo-2-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">💡 What Is a Design Sprint and When to Use One</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t1-p1">
+        The Design Sprint is a structured process for <strong class="text-blue-400">5 days</strong> created by Jake Knapp while he was working as a Design Partner at <strong class="text-blue-400">Google Ventures (GV)</strong>. Described in the book <em>Sprint</em> (2016, with John Zeratsky and Braden Kowitz), the method was tested at more than 150 startups in GV’s portfolio before becoming public. The premise is radical: instead of months of development, you answer a critical business question with a prototype tested by real users in one week.
+      </p>
+<!-- Diagrama SVG: fluxo dos 5 dias -->
+<div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-4 mb-6">
+<svg aria-label="Diagram of the 5 days of the Design Sprint: Map, Sketch, Decide, Prototype, Test" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 720 200">
+<defs>
+<lineargradient id="m2-3-grad-bg" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.6"></stop>
+<stop offset="100%" stop-color="#0e7490" stop-opacity="0.4"></stop>
+</lineargradient>
+<filter id="m2-3-glow">
+<fegaussianblur result="blur" stddeviation="1.8"></fegaussianblur>
+<fecomposite in="SourceGraphic" in2="blur" operator="over"></fecomposite>
+</filter>
+<pattern height="20" id="m2-3-grid" patternunits="userSpaceOnUse" width="20" x="0" y="0">
+<path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e3a8a" stroke-width="0.4"></path>
+</pattern>
+</defs>
+<!-- fundo grid -->
+<rect fill="url(#m2-3-grid)" height="200" rx="12" width="720"></rect>
+<!-- titulo -->
+<text fill="#60a5fa" font-size="12" font-weight="600" text-anchor="middle" x="360" y="22">THE 5 DAYS OF THE DESIGN SPRINT</text>
+<!-- caixas dos dias -->
+<!-- Dia 1 -->
+<rect class="wf-a" fill="#1e3a8a" fill-opacity="0.7" filter="url(#m2-3-glow)" height="130" rx="10" stroke="#3b82f6" stroke-width="2" width="120" x="20" y="38"></rect>
+<text fill="#93c5fd" font-size="10" font-weight="600" text-anchor="middle" x="80" y="62">DAY 1</text>
+<text fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" x="80" y="80">Map</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="80" y="98">Challenge</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="80" y="112">and target</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="80" y="150">🗺</text>
+<!-- Dia 2 -->
+<rect class="wf-a" fill="#1e3a8a" fill-opacity="0.65" height="130" rx="10" stroke="#3b82f6" stroke-width="2" width="120" x="155" y="38"></rect>
+<text fill="#93c5fd" font-size="10" font-weight="600" text-anchor="middle" x="215" y="62">DAY 2</text>
+<text fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" x="215" y="80">Sketch</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="215" y="98">Solutions</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="215" y="112">divergent</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="215" y="150">✏</text>
+<!-- Dia 3 -->
+<rect fill="#1e3a8a" fill-opacity="0.60" filter="url(#m2-3-glow)" height="130" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="290" y="38"></rect>
+<text fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle" x="350" y="62">DAY 3</text>
+<text fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle" x="350" y="80">Decide</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="350" y="98">Storyboard</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="350" y="112">of the solution</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="350" y="150">✅</text>
+<!-- Dia 4 -->
+<rect class="wf-a" fill="#1e3a8a" fill-opacity="0.55" height="130" rx="10" stroke="#3b82f6" stroke-width="2" width="120" x="425" y="38"></rect>
+<text fill="#93c5fd" font-size="10" font-weight="600" text-anchor="middle" x="485" y="62">DAY 4</text>
+<text fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" x="485" y="80">Prototype</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="485" y="98">Facade</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="485" y="112">realistic</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="485" y="150">🔧</text>
+<!-- Dia 5 -->
+<rect class="wf-a" fill="#0e7490" fill-opacity="0.55" filter="url(#m2-3-glow)" height="130" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="560" y="38"></rect>
+<text fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle" x="620" y="62">DAY 5</text>
+<text fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle" x="620" y="80">Test</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="620" y="98">5 users</text>
+<text fill="#94a3b8" font-size="9" text-anchor="middle" x="620" y="112">real</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="620" y="150">👥</text>
+<!-- setas -->
+<path d="M140 103 L155 103" marker-end="url(#m2-3-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
+<path d="M275 103 L290 103" marker-end="url(#m2-3-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
+<path d="M410 103 L425 103" marker-end="url(#m2-3-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
+<path d="M545 103 L560 103" marker-end="url(#m2-3-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
+<defs>
+<marker id="m2-3-arr" markerheight="6" markerwidth="6" orient="auto" refx="3" refy="3">
+<path d="M0,0 L6,3 L0,6 Z" fill="#38bdf8"></path>
+</marker>
+</defs>
+</svg>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t1-p2">
+        Knapp designed the Sprint for companies that need <strong class="text-blue-400">shorten the feedback loop</strong> between idea and validation. Instead of scheduling meetings for weeks, assembling a dedicated squad for 5 full-time days is enough to go from an open question to real user data. The book describes cases at Slack, Flatiron Health, and Nest — all with critical decisions answered before a single line of code was written.
+      </p>
+<!-- Quando usar vs nao usar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
+<h3 class="text-sm font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">✓</span> When to USE the Sprint</h3>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Large, complex, or high-risk problem</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Team stuck in debate without reaching consensus</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Launch of a new product or critical feature</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Need to validate the hypothesis before investing</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Stakeholders with conflicting views</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
+<h3 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">×</span> When NOT to use it</h3>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Problem already well defined, solution known</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>The team can’t get 5 full dedicated days</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Decision already made (the Sprint would become theater)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Routine bug or operational issue</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>No access to real users for day 5</span></li>
+</ul>
+</div>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 2: Dia 1 - Mapear -->
+<section class="mb-16" data-inema-topic="modulo-2-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🗺 Day 1 — Map the Challenge and Choose the Target</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t2-p1">
+        Monday of the Sprint is dedicated to <strong class="text-blue-400">align the team</strong> about the problem to be solved and to choose a specific target. Jake Knapp calls this process "start at the end": before thinking about solutions, the team defines what success would look like in 2-5 years and what risks could prevent it. Without this alignment, the Sprint generates sketches based on different assumptions.
+      </p>
+<!-- Timeline das atividades do Dia 1 -->
+<div class="mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4">Day 1 Agenda</h3>
+<div class="space-y-4">
+<!-- item 1 -->
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">9h</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">Long-term goal + Sprint questions</h4>
+<p class="text-neutral-400 text-sm">The Facilitator asks the Decider (the mandatory “Decider” role in the Sprint) to articulate the 2-5 year goal. The team generates questions: “What could prevent us from reaching this goal?” These questions become hypotheses to falsify.</p>
+</div>
+</div>
+<!-- item 2 -->
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">11h</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">Journey map (user flow)</h4>
+<p class="text-neutral-400 text-sm">The team creates a simple map (actor + steps + end goal) of the user journey. It is not a detailed diagram—just the main steps. Typically 5-15 steps. Built together on a whiteboard.</p>
+</div>
+</div>
+<!-- item 3 -->
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">13h</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">Interviews with experts (“Ask the Experts”)</h4>
+<p class="text-neutral-400 text-sm">Each team member with specialized knowledge (strategy, technology, user research, sales) shares what they know in 15-20-minute sessions. The team writes insights on sticky notes using the format "How might we..." (HMW).</p>
+</div>
+</div>
+<!-- item 4 -->
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">16h</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
+<h4 class="font-semibold text-white mb-1">Choose the target</h4>
+<p class="text-neutral-400 text-sm">The Decider chooses a specific moment on the map and a target user. This defines the scope of the Sprint. Without a defined target, the team tries to solve everything at once and solves nothing.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
+<h3 class="text-sm font-semibold text-primary mb-2">💡 Knapp Tip</h3>
+<p class="text-neutral-300 text-sm">The Decider's role is critical. In sprints without a clear decision-maker, the team returns to democratic debate and loses momentum. The Decider doesn't have to be the CEO — it can be anyone with real authority over the decision at hand. Knapp recommends that the Decider participate at least when choosing the target at the end of Day 1.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 3: Dia 2 - Esbocar solucoes -->
+<section class="mb-16" data-inema-topic="modulo-2-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">✏ Day 2 — Sketch solutions (diverge)</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t3-p1">
+        Tuesday is the day for <strong class="text-blue-400">individual divergence</strong>. Instead of group brainstorming (which tends to be dominated by louder voices), the Sprint uses a process called <strong class="text-blue-400">4-Step Sketch</strong>: each participant works alone to generate and refine ideas. The result is a rich set of independent solutions, without one idea stifling another.
+      </p>
+<!-- 4 passos do sketch -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">1️⃣</div>
+<h3 class="font-semibold text-blue-400 mb-2">Notes (20 min)</h3>
+<p class="text-neutral-400 text-sm">Each person walks around the space, reviews the Day 1 map, interview notes, and any reference materials. They write free-form notes—with no required structure.</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">2️⃣</div>
+<h3 class="font-semibold text-blue-400 mb-2">Ideas (20 min)</h3>
+<p class="text-neutral-400 text-sm">Turns the notes into diagrams, lists, or rough sketches. Nothing needs to look good—the goal is to externalize the thinking, not create art.</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">3️⃣</div>
+<h3 class="font-semibold text-blue-400 mb-2">Crazy 8s (8 min)</h3>
+<p class="text-neutral-400 text-sm">Fold an A4 sheet into 8 sections and draw 8 variations of your most promising idea in 8 minutes. It drives rapid generation of alternatives and breaks perfectionism.</p>
+</div>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
+<div class="text-2xl mb-2">4️⃣</div>
+<h3 class="font-semibold text-blue-400 mb-2">Solution sketch (30–90 min)</h3>
+<p class="text-neutral-400 text-sm">Each person creates a detailed sketch in 3 panels (like a basic storyboard). It should be self-explanatory, with no verbal presentation. Include a title and notes for the Day 3 jury.</p>
+</div>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t3-p2">
+        The fundamental principle of Day 2 is <strong class="text-blue-400">quiet, individual work</strong>. Knapp is explicit: group brainstorming favors those who speak the loudest, not those with the best ideas. The individual process ensures that even the team's most introverted member contributes their own solutions. The sketches are anonymous during the Day 3 vote.
+      </p>
+<div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
+<h3 class="text-sm font-semibold text-primary mb-2">💡 Lightning Demos</h3>
+<p class="text-neutral-300 text-sm">Before the 4-Step Sketch, the team does “Lightning Demos”: each person presents, in 3 minutes, a product, app, or service (it can be from a completely different field) with an inspiring solution to the problem. It’s not plagiarism—it’s gathering creative raw material. Knapp calls it “remixing existing ideas into something new.”</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 4: Dia 3 - Decidir e montar o storyboard -->
+<section class="mb-16" data-inema-topic="modulo-2-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">✅ Day 3 — Decide and build the storyboard</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t4-p1">
+        Wednesday is the Sprint's most critical day: the team needs to <strong class="text-blue-400">converge</strong> from multiple sketches to a single solution to prototype. Knapp developed a structured voting process that avoids the classic problem of committee decision-making — where the average solution (pleases everyone, delights no one) wins.
+      </p>
+<!-- Processo de decisao -->
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4">Structured Decision Process</h3>
+<div class="space-y-3">
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">A</span>
+<div>
+<strong class="text-white text-sm">Art museum (quiet)</strong>
+<p class="text-neutral-400 text-sm mt-0.5">The sketches are posted on the wall. Everyone walks around silently, reads them, and places dot stickers on the parts they find most interesting. No discussion—just marking.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">B</span>
+<div>
+<strong class="text-white text-sm">Heat map + quick discussion</strong>
+<p class="text-neutral-400 text-sm mt-0.5">The Facilitator identifies areas with lots of stickers (the “heat map”). For each interesting area, there’s a 3-minute discussion — the sketch’s creator remains anonymous at this point.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">C</span>
+<div>
+<strong class="text-white text-sm">Superpower vote</strong>
+<p class="text-neutral-400 text-sm mt-0.5">Each person gets 1 large vote (the "super vote") for the most compelling complete sketch. The Decider gets 3 super votes. The result is a clear hierarchy of preferences.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">D</span>
+<div>
+<strong class="text-white text-sm">Storyboard (15 panels)</strong>
+<p class="text-neutral-400 text-sm mt-0.5">Once the decision is made, the team creates a storyboard of ~15 panels on the whiteboard. It’s the prototype script—each panel represents a screen or interaction. Day 4 follows this script.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
+<h3 class="text-sm font-semibold text-blue-400 mb-3">Rumble: when two ideas tie</h3>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-3-t4-p2">When two sketches are equally strong and the team can’t rule either out, Knapp recommends the <strong class="text-blue-400">"Rumble"</strong>: prototype both and test them on Day 5 with different users. It takes more work, but eliminates weeks of debate. The condition is that both prototypes fit within the time available on Day 4.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 5: Dia 4 - Prototipo de fachada -->
+<section class="mb-16" data-inema-topic="modulo-2-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🔧 Day 4 — Facade Prototype</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t5-p1">
+        Thursday is dedicated to building a <strong class="text-blue-400">facade prototype</strong> (facade prototype): something realistic enough to prompt genuine reactions from users, but disposable enough to make in a day. Knapp uses the movie-set metaphor — it looks real from the front, but it's just wood in the back. The goal isn't a functional MVP, but a <strong class="text-blue-400">convincing simulation</strong>.
+      </p>
+<!-- Ferramentas por tipo de prototipo -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4">
+<div class="text-2xl mb-2">📱</div>
+<h3 class="font-semibold text-white mb-2 text-sm">App / Software</h3>
+<p class="text-neutral-400 text-xs mb-3">Figma, Keynote, Marvel. Clickable screens without code. Navigation works; data is simulated (screenshots or fixed text).</p>
+<div class="text-xs text-blue-400 font-medium">Average time: 6-7h</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4">
+<div class="text-2xl mb-2">🌐</div>
+<h3 class="font-semibold text-white mb-2 text-sm">Site / Landing Page</h3>
+<p class="text-neutral-400 text-xs mb-3">Squarespace, Webflow, Carrd. A real page with simulated content. It can include a working form to capture interest.</p>
+<div class="text-xs text-blue-400 font-medium">Average time: 5-6h</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4">
+<div class="text-2xl mb-2">📷</div>
+<h3 class="font-semibold text-white mb-2 text-sm">Physical Product / Service</h3>
+<p class="text-neutral-400 text-xs mb-3">Basic 3D printing, paper, role-playing ("Wizard of Oz"—a human simulating an automatic system behind the screen).</p>
+<div class="text-xs text-blue-400 font-medium">Average time: 6-8h</div>
+</div>
+</div>
+<!-- Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
+<h3 class="text-sm font-semibold text-blue-400 mb-3">✓ Do on Day 4</h3>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Split the team: 2 makers, 1 writer, 1 stitcher (puts everything together) + 1 person responsible for internal testing</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Use ready-made templates and libraries (Figma UI kits)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Simulate real data: plausible names, values, and dates</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Test the prototype internally at the end of the day</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
+<h3 class="text-sm font-semibold text-red-400 mb-3">× Avoid on Day 4</h3>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Writing code—any code is a waste at this point</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Visual perfectionism: users test the concept, not the final design</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Add features beyond the approved storyboard</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Working in isolation—the stitcher needs constant updates</span></li>
+</ul>
+</div>
+</div>
+<div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
+<h3 class="text-sm font-semibold text-primary mb-2">💡 The “Goldilocks” Mindset</h3>
+<p class="text-neutral-300 text-sm">Knapp describes the right level of prototype as “Goldilocks quality”: not so rough that users don’t take it seriously, and not so polished that they aren’t honest with their criticism. The perfect Sprint prototype makes users say “this feels real” while still freely pointing out problems.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 6: Dia 5 - Testar com 5 usuarios + erros comuns -->
+<section class="mb-16" data-inema-topic="modulo-2-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">👥 Day 5 — Test with 5 Users + Common Mistakes</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p1">
+        Friday is the day of truth. The team tests the prototype with <strong class="text-blue-400">5 real users</strong> in individual 60-minute interviews. Why 5? Knapp and Zeratsky cite research by Jakob Nielsen (Nielsen Norman Group): with 5 users, you identify approximately <strong class="text-blue-400">85% of usability problems</strong>. Starting with the 6th user, patterns repeat and the marginal return drops sharply. Five interviews fit into one day and provide enough data to make a decision.
+      </p>
+<!-- Estrutura da entrevista -->
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4">Interview Structure (60 min)</h3>
+<div class="space-y-3 text-sm text-neutral-300">
+<div class="flex justify-between items-center border-b border-dark-600 pb-2">
+<span><strong class="text-white">Friendly introduction</strong> — context, permission to record</span>
+<span class="text-blue-400 font-mono text-xs">5 min</span>
+</div>
+<div class="flex justify-between items-center border-b border-dark-600 pb-2">
+<span><strong class="text-white">Context questions</strong> — habits, routine, relationship with the problem</span>
+<span class="text-blue-400 font-mono text-xs">10 min</span>
+</div>
+<div class="flex justify-between items-center border-b border-dark-600 pb-2">
+<span><strong class="text-white">Prototype presentation</strong> (task 1)</span>
+<span class="text-blue-400 font-mono text-xs">15 min</span>
+</div>
+<div class="flex justify-between items-center border-b border-dark-600 pb-2">
+<span><strong class="text-white">Task 2 (if applicable)</strong> — free exploration</span>
+<span class="text-blue-400 font-mono text-xs">15 min</span>
+</div>
+<div class="flex justify-between items-center">
+<span><strong class="text-white">Debrief</strong> — open-ended questions, general impressions</span>
+<span class="text-blue-400 font-mono text-xs">15 min</span>
+</div>
+</div>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p2">
+        The team (except for the interviewer) watches the interviews live from a separate room. Each member records observations on sticky notes using 4 categories: <strong class="text-blue-400">positive quote, negative quote, question, idea</strong>. At the end of the day, the team maps the patterns on the whiteboard and reaches a verdict: continue, pivot, or discard.
+      </p>
+<!-- Erros comuns no Sprint (alerta) -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">⚠</span> Common Mistakes That Destroy the Sprint</h3>
+<div class="space-y-3 text-sm">
+<div class="flex items-start space-x-3">
+<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<div><strong class="text-white">Team without decision-making authority.</strong> <span class="text-neutral-400">If the Decider can’t be there, the Sprint becomes a consultation — no one implements the outcome.</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<div><strong class="text-white">Users recruited on the spot.</strong> <span class="text-neutral-400">Recruiting suitable participants is the biggest logistical risk. Knapp recommends starting recruitment before the Sprint, the week before.</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<div><strong class="text-white">Sprint as innovation theater.</strong> <span class="text-neutral-400">Run the Sprint to "show that we're innovating" without any real intention of acting on the results. Day 5 needs an owner for post-Sprint decisions.</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<div><strong class="text-white">Cell phones and laptops in the room.</strong> <span class="text-neutral-400">Knapp is dogmatic: no devices during Sprint sessions (except for quick research). Partial presence kills the group’s momentum.</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<div><strong class="text-white">Functional prototype on Day 4.</strong> <span class="text-neutral-400">Engineering teams tend to want to “get it right.” A prototype with backend logic takes all day and adds no test information.</span></div>
+</div>
+</div>
+</div>
+<!-- Mini-cards de conceitos-chave -->
+<h2 class="text-2xl font-bold mb-6">Detailed content</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
+<div class="text-2xl mb-2">5🗓</div>
+<div class="text-sm font-semibold text-blue-400">5 days</div>
+<div class="text-xs text-neutral-500 mt-1">Full-time, dedicated team, no interruptions</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
+<div class="text-2xl mb-2">👥</div>
+<div class="text-sm font-semibold text-blue-400">5 users</div>
+<div class="text-xs text-neutral-500 mt-1">Nielsen: 85% of problems revealed</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
+<div class="text-2xl mb-2">🍇</div>
+<div class="text-sm font-semibold text-blue-400">7 people</div>
+<div class="text-xs text-neutral-500 mt-1">Ideal team: multidisciplinary, maximum 7</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
+<div class="text-2xl mb-2">💡</div>
+<div class="text-sm font-semibold text-blue-400">1 Decider</div>
+<div class="text-xs text-neutral-500 mt-1">Without a Decider, there’s no Sprint — just a workshop</div>
+</div>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- RESUMO DO MODULO -->
+<section class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-2xl border border-blue-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 text-blue-400">Module 2.3 Summary</h2>
+<div class="space-y-3 mb-8 text-neutral-300 text-sm">
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div><strong class="text-white">Design Sprint</strong><span class="text-neutral-400"> — 5 days to go from a critical question to a tested prototype. Created by Jake Knapp at Google Ventures</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div><strong class="text-white">Day 1: Map</strong><span class="text-neutral-400"> — long-term goal, journey map, expert interviews, target selection</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div><strong class="text-white">Day 2: Sketch</strong><span class="text-neutral-400"> — 4-Step Sketch individually, Lightning Demos, Crazy 8s. No group brainstorming</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div><strong class="text-white">Day 3: Decide</strong><span class="text-neutral-400"> — Art Museum, dot voting, Decider's super vote, 15-panel storyboard</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div><strong class="text-white">Day 4: Prototype</strong><span class="text-neutral-400"> — a realistic facade with no code. Goldilocks quality: real enough, disposable enough</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div><strong class="text-white">Day 5: Test</strong><span class="text-neutral-400"> — 5 users, 60 min each, 85% of problems uncovered. Verdict: continue, pivot, or discard</span></div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-blue-400 mb-2">Next Module:</h3>
+<p class="text-neutral-300">2.4 - SCAMPER and Brainstorming: structured techniques for generating and expanding ideas</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+          ← Back to Track
+        </a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-4.html">
+          2.4 - SCAMPER and Brainstorming →
+        </a>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Innovation Culture - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

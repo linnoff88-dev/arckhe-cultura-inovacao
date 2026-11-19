@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>The Pillars of Innovation Culture | Innovation Culture</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style; var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - emerald accent */
+    html:not(.dark) .text-emerald-400 { color: #059669; }
+    html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
+    html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
+    html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
+    html:not(.dark) .hover\:bg-emerald-500\/30:hover { background-color: rgba(5, 150, 105, 0.18); }
+
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
+<span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">Technical</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span><span class="hidden sm:inline">Advanced</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-emerald-400" href="../../index.html">Start</a>
+<span>/</span>
+<a class="hover:text-emerald-400" href="index.html">Track 1</a>
+<span>/</span>
+<span class="text-emerald-400">Module 1.2</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MODULE 1.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🏛️ The Pillars of an Innovation Culture</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">The six foundations that support truly innovative organizations. Without these pillars, any innovation program is built on sand.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">6</div>
+<div class="text-xs text-neutral-400">Topics</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">45</div>
+<div class="text-xs text-neutral-400">Minutes</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Basic</div>
+<div class="text-xs text-neutral-400">Level</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Theory</div>
+<div class="text-xs text-neutral-400">Type</div>
+</div>
+</div>
+</div>
+</header>
+<!-- CONTEUDO -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-2" data-inema-track="1">
+<!-- SVG: 6 Pilares -->
+<div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-12 overflow-hidden">
+<svg aria-label="Diagram of the 6 pillars of an innovation culture: Psychological Safety, Tolerance for Failure, Cognitive Diversity, Experimentation, Cross-Functional Collaboration, and Customer Focus, supporting the roof of Sustainable Innovation" class="w-full h-auto" role="img" viewbox="0 0 900 320">
+<defs>
+<lineargradient id="m12-grad" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
+</lineargradient>
+<filter height="180%" id="m12-glow" width="180%" x="-40%" y="-40%">
+<fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="32" id="m12-grid" patternunits="userSpaceOnUse" width="32">
+<circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle>
+</pattern>
+</defs>
+<rect fill="url(#m12-grid)" height="320" width="900" x="0" y="0"></rect>
+<!-- Teto: Inovacao Sustentavel -->
+<g filter="url(#m12-glow)">
+<rect fill="#0e2018" height="50" rx="12" stroke="url(#m12-grad)" stroke-width="2" width="800" x="50" y="20"></rect>
+</g>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="18" font-weight="600" text-anchor="middle" x="450" y="52">SUSTAINABLE INNOVATION</text>
+<!-- 6 Pilares (colunas) -->
+<rect fill="#0e1b26" height="180" rx="8" stroke="#38bdf8" stroke-width="2" width="110" x="70" y="85"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="125" y="140">Safety</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="125" y="155">Psychological</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="24" text-anchor="middle" x="125" y="200">🛡️</text>
+<rect fill="#0e1b26" height="180" rx="8" stroke="#38bdf8" stroke-width="2" width="110" x="200" y="85"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="255" y="140">Tolerance</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="255" y="155">to Error</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="24" text-anchor="middle" x="255" y="200">🎯</text>
+<rect fill="#0e1b26" height="180" rx="8" stroke="#38bdf8" stroke-width="2" width="110" x="330" y="85"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="385" y="140">Diversity</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="385" y="155">Cognitive</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="24" text-anchor="middle" x="385" y="200">🧩</text>
+<rect fill="#0e1b26" height="180" rx="8" stroke="#38bdf8" stroke-width="2" width="110" x="460" y="85"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="515" y="140">Experimentation</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="515" y="155">Continue</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="24" text-anchor="middle" x="515" y="200">🧪</text>
+<rect fill="#0e1b26" height="180" rx="8" stroke="#38bdf8" stroke-width="2" width="110" x="590" y="85"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="645" y="140">Collaboration</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="645" y="155">Cross-Functional</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="24" text-anchor="middle" x="645" y="200">🤝</text>
+<rect fill="#0e1b26" height="180" rx="8" stroke="#38bdf8" stroke-width="2" width="110" x="720" y="85"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="775" y="140">Focus on the</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="775" y="155">Customer</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="24" text-anchor="middle" x="775" y="200">👤</text>
+<!-- Base -->
+<rect fill="#0e2018" height="30" opacity="0.6" rx="8" stroke="#34d399" stroke-width="1.8" width="800" x="50" y="278"></rect>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="450" y="298">ORGANIZATION’S CULTURAL FOUNDATION</text>
+</svg>
+</div>
+<!-- TOPICO 1: Seguranca Psicologica -->
+<section class="mb-16" data-inema-topic="modulo-1-2#topico-1" id="topico-1">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🛡️ Psychological Safety</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t1-p1">
+<strong class="text-emerald-400">Psychological safety</strong> is the shared belief that the environment is safe for interpersonal risk-taking: asking questions, admitting mistakes, proposing unconventional ideas, and disagreeing with superiors without fear of punishment or humiliation. The concept was formalized by <strong class="text-emerald-400">Amy Edmondson</strong> (Harvard Business School) and gained global reach with Google's Project Aristotle.
+      </p>
+<!-- Dados de Pesquisa -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Project Aristotle (Google, 2015)
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-2-t1-p2">Google studied 180 internal teams to find out what distinguished high-performing teams. They tested everything: composition, seniority, proximity, size. The #1 variable wasn’t talent, average IQ, or experience.</p>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>Factor #1:</strong> Psychological Safety (by a significant margin over #2)</li>
+<li><strong>Teams with high SP:</strong> 2.7x more innovative, 40% less turnover, errors reported 47% faster</li>
+<li><strong>The signal:</strong> It's not about being "nice" or "pleasant" — it's being able to say "I don't know," "I was wrong," or "I disagree" without social risk</li>
+</ul>
+</div>
+<!-- Conceito Principal -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔑</span> Edmondson: What Psychological Safety Is NOT
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>It's not about being "nice"</strong> - It's precisely the opposite: being direct and honest is possible because the environment allows it</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>It's not a lack of accountability</strong> - Teams with high SP combine high standards with high safety (the "learning zone" quadrant)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>It's not permission for poor performance</strong> - It's separating feedback about the work from personal attacks</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>It's not comfort</strong> - It's courage. SP creates the conditions for difficult conversations, not for avoiding them</span>
+</li>
+</ul>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">🛠️</span> How to Build SP in Practice
+        </h3>
+<p class="text-neutral-300 mb-3" data-inema-block="m1-2-t1-p3">Edmondson suggests 3 steps for leaders:</p>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li><strong>1. Frame the work as learning</strong>, not as execution. Say: “We’re entering new territory. We need everyone’s perspective.”</li>
+<li><strong>2. Recognize your own fallibility</strong>. Say: "I could be wrong. What am I missing?" This gives others permission to do the same.</li>
+<li><strong>3. Model curiosity</strong>. Ask more questions than you make statements. Ideal ratio: 3 questions for every 1 statement in meetings.</li>
+</ul>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 2: Tolerancia ao Erro Inteligente -->
+<section class="mb-16" data-inema-topic="modulo-1-2#topico-2" id="topico-2">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🎯 Tolerance for Intelligent Failure</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t2-p1">
+        "Fail fast, fail cheap, fail forward" isn't an empty slogan. It's a <strong class="text-emerald-400">operational discipline</strong>. Innovative organizations do not celebrate every failure—they systematically distinguish between mistakes that generate learning and mistakes caused by negligence, and create processes to extract the most from each one.
+      </p>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">Intelligent Failure</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>There was a <strong>clear hypothesis</strong> before testing</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>The test was <strong>cheap and fast</strong> (MVP, prototype)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Generated <strong>documented learning</strong> and shared</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Informed the <strong>next iteration</strong></span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">Negligence Error</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>There was no hypothesis — it was just "a hunch"</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Bet <strong>high</strong> without validating first</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span><strong>Ignored signals</strong> that already pointed to the problem</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Repeated the <strong>same mistake</strong> without learning</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🚪</span> Amazon: One-Way vs. Two-Way Doors
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-2-t2-p2">Jeff Bezos classifies decisions into two types:</p>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>One-way doors (Type 1):</strong> Irreversible. Require caution, in-depth analysis, and escalation. E.g.: selling a business unit, entering a new billion-dollar market.</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Two-way doors (Type 2):</strong> Reversible. These decisions should be made quickly by small teams, without red tape. If it doesn’t work, reverse it. Most day-to-day decisions are Type 2.</span>
+</li>
+</ul>
+<p class="text-neutral-300 mt-3" data-inema-block="m1-2-t2-p3">The most common mistake large companies make is treating Type 2 decisions as Type 1 decisions—creating paralyzing delays.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 3: Diversidade Cognitiva -->
+<section class="mb-16" data-inema-topic="modulo-1-2#topico-3" id="topico-3">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🧩 Cognitive Diversity</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t3-p1">
+        Cognitive diversity is the presence of <strong class="text-emerald-400">different ways of thinking, processing information, and solving problems</strong> within the same team. It’s not just demographic diversity (gender, ethnicity, age), although that often contributes. It’s about having people who look at the same problem from genuinely different angles.
+      </p>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> What research shows
+        </h3>
+<ul class="space-y-3 text-neutral-300">
+<li><strong>35% more effective:</strong> Cognitively diverse teams are 35% more effective at solving complex problems (Harvard Business Review, Reynolds &amp; Lewis, 2017)</li>
+<li><strong>20% more innovative:</strong> Companies in the top quartile for diversity have 20% more innovation revenue (BCG, 2018)</li>
+<li><strong>Groupthink:</strong> Homogeneous teams make decisions faster, but make more mistakes. Homogeneity creates overconfidence, not accuracy (Surowiecki, “The Wisdom of Crowds”)</li>
+<li><strong>Productive discomfort:</strong> Diverse teams report more (positive) conflict and arrive at better solutions. “Cognitive friction” is a feature, not a bug</li>
+</ul>
+</div>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🧠</span> Types of Cognitive Diversity
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-neutral-300 text-sm">
+<div class="bg-dark-800/50 rounded-lg p-4">
+<strong class="text-emerald-400">Diversity of perspective</strong>
+<p>Different ways to represent problems and situations</p>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4">
+<strong class="text-emerald-400">Heuristic diversity</strong>
+<p>Different approaches to solving problems</p>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4">
+<strong class="text-emerald-400">Interpretive diversity</strong>
+<p>Different ways to categorize and classify information</p>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4">
+<strong class="text-emerald-400">Predictive diversity</strong>
+<p>Different mental models for predicting consequences</p>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> In Practice
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-2-t3-p2">Before assembling a project team, map out cognitive styles (using tools like MBTI or Herrmann Brain Dominance, or simply asking “How would you approach this?”). Make sure you don’t have 5 people who think alike. And remember: diversity without psychological safety is useless—the people who think differently need to feel safe expressing their divergent perspectives.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 4: Experimentacao Continua -->
+<section class="mb-16" data-inema-topic="modulo-1-2#topico-4" id="topico-4">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">🧪 Continuous Experimentation</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t4-p1">
+        The difference between a <strong class="text-emerald-400">hypothesis culture</strong> and a <strong class="text-emerald-400">opinion culture</strong> is the difference between science and politics. In a culture of opinion, whoever argues best wins (or whoever has the most power). In a culture of hypotheses, whoever tests wins. “Let’s find out” replaces “I think.”
+      </p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔬</span> Hypothesis Culture vs. Opinion Culture
+        </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-dark-800/50 rounded-lg p-4">
+<h4 class="font-semibold text-emerald-400 mb-2">Hypothesis Culture</h4>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li>"We believe X because of Y. Let's test it."</li>
+<li>Decision based on experiment data</li>
+<li>Failure = new data, adjust and try again</li>
+<li>Anyone can propose a test</li>
+</ul>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4">
+<h4 class="font-semibold text-red-400 mb-2">Opinion Culture</h4>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li>"I think we should do X because I'm the manager."</li>
+<li>Decision based on hierarchy or eloquence</li>
+<li>Failure = someone's to blame, cover it up and move on</li>
+<li>Only senior leadership can propose changes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Scaling Examples
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>Booking.com:</strong> Runs ~25,000 simultaneous experiments. Any engineer can launch an A/B test without management approval</li>
+<li><strong>Netflix:</strong> Tests everything—from movie thumbnails to recommendation algorithms. The culture is “prove it, don’t opine.”</li>
+<li><strong>Amazon:</strong> "Good intentions don't work. Mechanisms do." Formal processes for hypothesis-testing-iteration in every area</li>
+<li><strong>Spotify:</strong> “Think it, build it, ship it, tweak it.” Autonomous squads with permission to experiment within their mission</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">🛠️</span> Rapid Experimentation Framework
+        </h3>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-2-t4-p2">1. <strong>Hypothesis:</strong> "If we do X, we expect Y because Z." | 2. <strong>Metric:</strong> How will we know it worked? | 3. <strong>Minimum test:</strong> What is the smallest experiment that validates this? | 4. <strong>Deadline:</strong> When will we have the answer? (max 2 weeks) | 5. <strong>Decision:</strong> Scale, iterate, or discard? | 6. <strong>Learning:</strong> What did this teach us?</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 5: Colaboracao Cross-Funcional -->
+<section class="mb-16" data-inema-topic="modulo-1-2#topico-5" id="topico-5">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🤝 Cross-Functional Collaboration</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t5-p1">
+        Innovation rarely originates within a single department. The best ideas emerge from the <strong class="text-emerald-400">intersection of disciplines</strong> - when an engineer talks with a designer, when Sales brings customer insights to Product, when Finance challenges Technology to think about feasibility from day 1.
+      </p>
+<!-- Timeline: Exemplos -->
+<div class="space-y-6 mb-6">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-lg">T</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">Toyota: Obeya Rooms</h4>
+<p class="text-sm text-neutral-400 mb-2">"Big room" in Japanese</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-2-t5-p2">A physical (or virtual) room where all the functions involved in a project meet regularly, with visual information on the walls. Engineering, production, quality, procurement, marketing—everyone in the same space, seeing the same data and solving problems together. Eliminates handoffs and queues between departments.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-lg">P</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">Pixar: Unplanned Encounters</h4>
+<p class="text-sm text-neutral-400 mb-2">Architecture in service of collaboration</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-2-t5-p3">Steve Jobs designed Pixar’s headquarters around a single central atrium, with all the bathrooms, cafeteria, and mailroom in the middle. He forced engineers, animators, writers, and executives to cross paths dozens of times a day. Jobs said: “Creativity comes from spontaneous encounters.” The building is a machine for productive collisions.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-lg">A</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
+<h4 class="font-semibold text-white mb-2">Amazon: Two-Pizza Teams</h4>
+<p class="text-sm text-neutral-400 mb-2">Autonomy at scale</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-2-t5-p4">Small enough to be fed by two pizzas (6-10 people), but cross-functional: they have all the skills needed to deliver end to end without depending on other teams. Reduces coordination, increases speed, preserves ownership.</p>
+</div>
+</div>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> Enemy #1: Organizational Silos
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-2-t5-p5">When departments don’t talk, each one optimizes for itself. Marketing promises what engineering can’t deliver. Product develops features that Sales doesn’t know how to sell. Finance cuts the experimentation budget because it doesn’t understand the innovation pipeline. Silos are the cancer of innovation.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 6: Foco no Cliente/Usuario -->
+<section class="mb-16" data-inema-topic="modulo-1-2#topico-6" id="topico-6">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">👤 Focus on the Customer / User</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t6-p1">
+        Innovation without a customer is invention. Invention may be fascinating to the inventor, but it creates no value. The pillar of <strong class="text-emerald-400">customer focus</strong> ensures every innovation starts and ends with a real person whose problem needs to be solved. Technology is the means, not the end.
+      </p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔑</span> Customer Obsession (Amazon)
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-2-t6-p2">Amazon elevates customer focus to "obsession." It is Leadership Principle #1 of the 16. In practice:</p>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Working Backwards:</strong> Every new product starts with a fictional press release written from the customer’s point of view. If the PR isn’t exciting, the product isn’t worth building</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Empty chair:</strong> In meetings, an empty chair represents the customer. Before every decision: “What would the customer say?”</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span><strong>Andon cord:</strong> Any employee can “pull the cord” and stop a process if they realize the customer will be harmed</span>
+</li>
+</ul>
+</div>
+<!-- Grid de abordagens -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-emerald-400 mb-2">Design Thinking</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-2-t6-p3">Empathy as step zero. Observe, interview, and immerse yourself in the user’s context before generating any solution. IDEO and Stanford’s d.school popularized the method.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-emerald-400 mb-2">Jobs to Be Done (JTBD)</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-2-t6-p4">Clayton Christensen: customers don’t buy products—they "hire" solutions to do a job. Understanding the job is more powerful than traditional market research. "People don’t want a 1/4-inch drill. They want a 1/4-inch hole."</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-emerald-400 mb-2">Continuous Discovery</h4>
+<p class="text-neutral-300 text-sm">Teresa Torres: talk with customers every week, not just at the start of the project. “Continuous discovery” ensures the product never drifts from what the user needs.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<h4 class="font-semibold text-emerald-400 mb-2">Gemba Walks</h4>
+<p class="text-neutral-300 text-sm">Adapted Toyota concept: go to the “gemba” (the actual place where value is created or consumed) and observe. In digital settings: session recordings, user shadowing, and support tickets as sources of insight.</p>
+</div>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- RESUMO -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Module Summary
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div><strong class="text-white">Psychological Safety</strong><span class="text-neutral-400"> - The foundation of everything. Without it, the other pillars don’t work. Project Aristotle proved it’s the #1 factor</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div><strong class="text-white">Tolerance for Intelligent Failure</strong><span class="text-neutral-400"> - Fail fast, fail cheap. Distinguish intelligent mistakes from negligence. One-way vs. two-way doors</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div><strong class="text-white">Cognitive Diversity</strong><span class="text-neutral-400"> - Teams are 35% more effective. It’s not just demographics—it’s different ways of thinking and solving problems</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div><strong class="text-white">Continuous Experimentation</strong><span class="text-neutral-400"> - Hypothesis culture &gt; opinion culture. Booking.com: 25,000 simultaneous experiments</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div><strong class="text-white">Cross-Functional Collaboration</strong><span class="text-neutral-400"> - Toyota Obeya, Pixar atrium, Amazon two-pizza teams. Silos are the cancer of innovation</span></div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div><strong class="text-white">Customer Focus</strong><span class="text-neutral-400"> - Innovation without a customer is invention. Working backwards, JTBD, continuous discovery</span></div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-emerald-400 mb-2">Next Module:</h3>
+<p class="text-neutral-300">1.3 - Theoretical Models: Google X, Amazon, Pixar</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-1-1.html">← Previous Module</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-3.html">Next Module →</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Innovation Culture - 2026</p>
+</div>
+</footer>
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) { moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => { if (exp !== explanation) exp.classList.remove('active'); }); }
+      explanation.classList.toggle('active');
+    }
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) { themeToggleDarkIcon.classList.remove('hidden'); html.classList.remove('dark'); } else { themeToggleLightIcon.classList.remove('hidden'); }
+    themeToggle.addEventListener('click', () => { themeToggleDarkIcon.classList.toggle('hidden'); themeToggleLightIcon.classList.toggle('hidden'); html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light'); });
+    function openModal(modalId) { const modal = document.getElementById(modalId); if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; } }
+    function closeModal() { document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden')); document.body.style.overflow = 'auto'; }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }</script>
+</body>
+</html>

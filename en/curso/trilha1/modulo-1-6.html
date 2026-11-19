@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Common Barriers | Innovation Culture</title>
+<!-- ANTI-FOUC: bloqueante, antes de tudo -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides - OBRIGATORIO */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha emerald) */
+    html:not(.dark) .text-emerald-400 { color: #059669; }
+    html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
+    html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
+    html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
+    html:not(.dark) .hover\:bg-emerald-500\/30:hover { background-color: rgba(5, 150, 105, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas e linhas divisorias mais suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG pulse animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha1/modulo-1-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha1/modulo-1-6.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha1/modulo-1-6.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentals</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Technical</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Advanced</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-emerald-400" href="../../index.html">Start</a>
+<span>/</span>
+<a class="hover:text-emerald-400" href="index.html">Track 1</a>
+<span>/</span>
+<span class="text-emerald-400">Module 1.6</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">
+        MODULE 1.6
+      </span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🧱 Common Barriers</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Cultural antibodies don’t announce their arrival. They operate quietly—as fear disguised as prudence, bureaucracy disguised as process, and short-termism disguised as focus. Learn to identify and remove them.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">6</div>
+<div class="text-xs text-neutral-400">Topics</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">50</div>
+<div class="text-xs text-neutral-400">Minutes</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Basic</div>
+<div class="text-xs text-neutral-400">Level</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Theory</div>
+<div class="text-xs text-neutral-400">Type</div>
+</div>
+</div>
+</div>
+</header>
+<!-- CONTEUDO -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-6" data-inema-track="1">
+<!-- TOPICO 1: Anticorpos Culturais -->
+<section class="mb-16" data-inema-topic="modulo-1-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🦠 Cultural Antibodies: Fear of Failure and “We’ve Always Done It This Way”</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-6-t1-p1">
+        Every healthy organism has an immune system. The problem is when that system attacks its own healthy cells. In organizations, the <strong class="text-emerald-400">cultural antibodies</strong> are defense mechanisms that emerged to protect business stability—but over time, they began to destroy any attempt at change and innovation. The two most powerful: fear of failure and uncritical repetition of the past.
+      </p>
+<!-- SVG: Anticorpos culturais atacando inovacao -->
+<div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
+<svg aria-label="Diagram showing cultural antibodies—fear of failure and “we’ve always done it this way”—surrounding and blocking a new idea in the center" class="w-full h-auto" role="img" viewbox="0 0 800 420">
+<defs>
+<lineargradient id="m1-6-grad" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
+</lineargradient>
+<filter height="180%" id="m1-6-glow" width="180%" x="-40%" y="-40%">
+<fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<filter height="180%" id="m1-6-glow-red" width="180%" x="-40%" y="-40%">
+<fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="32" id="m1-6-grid" patternunits="userSpaceOnUse" width="32">
+<circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.10" r="1.3"></circle>
+</pattern>
+<marker id="m1-6-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5">
+<path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#f87171"></path>
+</marker>
+</defs>
+<!-- Background -->
+<rect fill="url(#m1-6-grid)" height="420" width="800" x="0" y="0"></rect>
+<!-- Ideia central -->
+<g filter="url(#m1-6-glow)">
+<rect fill="#0e2018" height="110" rx="16" stroke="url(#m1-6-grad)" stroke-width="2.5" width="180" x="310" y="155"></rect>
+</g>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="400" y="200">NEW IDEA</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="222">attempt to</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="238">innovation</text>
+<!-- Anticorpo 1: Medo do erro (esquerda) -->
+<rect class="wf-a" fill="#2d0a0a" height="90" opacity="0.92" rx="12" stroke="#f87171" stroke-width="2" width="185" x="60" y="90"></rect>
+<text fill="#f87171" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="152" y="126">Fear of Failure</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="152" y="147">"What if it goes wrong?"</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="152" y="163">"It's not the right time"</text>
+<line marker-end="url(#m1-6-ah)" opacity="0.7" stroke="#f87171" stroke-width="1.8" x1="245" x2="308" y1="135" y2="190"></line>
+<!-- Anticorpo 2: Sempre fizemos assim (direita) -->
+<rect class="wf-a" fill="#2d0a0a" height="90" opacity="0.92" rx="12" stroke="#f87171" stroke-width="2" width="185" x="555" y="90"></rect>
+<text fill="#f87171" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="648" y="122">We’ve Always Done It This Way</text>
+<text fill="#f87171" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="648" y="140">So</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="648" y="163">"This will never work"</text>
+<line marker-end="url(#m1-6-ah)" opacity="0.7" stroke="#f87171" stroke-width="1.8" x1="555" x2="494" y1="135" y2="190"></line>
+<!-- Anticorpo 3: Hirarquia (baixo-esquerda) -->
+<rect class="wf-a" fill="#2d0a0a" height="90" opacity="0.92" rx="12" stroke="#f87171" stroke-width="2" width="185" x="60" y="270"></rect>
+<text fill="#f87171" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="152" y="306">Rigid Hierarchy</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="152" y="327">"Who told you to do that?"</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="152" y="343">"That's not your role"</text>
+<line marker-end="url(#m1-6-ah)" opacity="0.7" stroke="#f87171" stroke-width="1.8" x1="245" x2="308" y1="315" y2="245"></line>
+<!-- Anticorpo 4: Curto prazo (baixo-direita) -->
+<rect class="wf-a" fill="#2d0a0a" height="90" opacity="0.92" rx="12" stroke="#f87171" stroke-width="2" width="185" x="555" y="270"></rect>
+<text fill="#f87171" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="648" y="306">Short-termism</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="648" y="327">"We need results</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="648" y="343">now, not experiments”</text>
+<line marker-end="url(#m1-6-ah)" opacity="0.7" stroke="#f87171" stroke-width="1.8" x1="555" x2="494" y1="315" y2="245"></line>
+<!-- Label central -->
+<text fill="#6b7280" font-family="Inter,sans-serif" font-size="11" font-style="italic" text-anchor="middle" x="400" y="390">cultural antibodies block innovation before it can be tested</text>
+</svg>
+</div>
+<!-- Conceito Principal -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔬</span> The Antibody Mechanism
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-6-t1-p2">
+          Fear of failure is the oldest and most powerful antibody. It doesn’t show up as “I’m afraid.” It disguises itself as prudence: “it’s not the right time yet,” “we need more data,” “it’s too risky.” In organizations with a culture of punishing mistakes, this fear is rational—people have learned that mistakes come at a cost. The problem is that this individual rationality creates collective irrationality: no one tests anything, no one learns, no one innovates.
+        </p>
+<p class="text-neutral-300" data-inema-block="m1-6-t1-p3">
+          “We’ve always done it this way” is the antibody of cognitive inertia. It’s not laziness — it’s a mental shortcut. Processes that worked in the past create routines that the brain automates to save energy. The problem arises when the environment changes but the routines remain frozen. Clayton Christensen called this the “innovator’s dilemma”: the same practices that led to success yesterday are the ones that prevent transformation tomorrow.
+        </p>
+</div>
+<!-- Dados -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> The Cost of Antibodies
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>85%</strong> of employees say they would have more ideas if they knew they wouldn’t be judged for proposing something that doesn’t work (Gallup, 2022)</li>
+<li><strong>67%</strong> of innovation initiatives die before reaching the customer — and the main cause is internal resistance, not a lack of ideas (BCG, 2024)</li>
+<li>In companies with a culture of blame for failures, the experiment cycle time is <strong>4.2x larger</strong> than in companies with a learning culture (Harvard Business Review, 2023)</li>
+</ul>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 2: Burocracia e excesso de aprovacoes -->
+<section class="mb-16" data-inema-topic="modulo-1-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">📋 Bureaucracy and Excessive Approvals</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-6-t2-p1">
+        Bureaucracy is the most underestimated antibody. Unlike fear of making mistakes—which is emotional—bureaucracy is structural. It hides in legitimate processes: governance, compliance, risk management. The problem isn’t having processes. The problem is when the process becomes an end in itself, and an idea that could be tested in a week takes six months to get approval—and by the time it does, the market has already changed.
+      </p>
+<!-- Timeline: A morte burocratica de uma ideia -->
+<div class="space-y-4 mb-8">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4">The Bureaucratic Death of an Idea: A Typical Timeline</h3>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold">S1</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-white mb-1">Week 1 — The Idea Emerges</h4>
+<p class="text-neutral-300 text-sm">An employee identifies a clear opportunity. Energy is high. The timing is perfect. They write a 2-page proposal and take it to their direct manager.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold">S4</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-white mb-1">Week 4 — First Committee</h4>
+<p class="text-neutral-300 text-sm">The manager approves it and sends it to the innovation committee. The committee meets monthly. The next meeting is in 3 weeks. The proposal needs to be reformatted using the official template.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold">S10</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-white mb-1">Week 10 — Second Committee and Reviews</h4>
+<p class="text-neutral-300 text-sm">The committee approves "in principle" but asks for a formal ROI analysis, legal validation, and alignment with IT. Another 4 weeks. The original contributor has started working on something else.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-red-500/20 flex items-center justify-center">
+<span class="text-red-400 font-bold">S20</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-red-500/20">
+<h4 class="font-semibold text-red-400 mb-1">Week 20 — The Opportunity Has Passed</h4>
+<p class="text-neutral-300 text-sm">The idea finally gets approved. But a competitor launched something similar in week 12. The project is canceled due to a "change in context." The organization missed its window.</p>
+</div>
+</div>
+</div>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Enabling Governance</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Approval by limits</strong> — experiments up to R$5k are autonomous; above that, 1 approval level</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Short cycles</strong> — weekly or biweekly reviews, not monthly</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>"Approved unless proven otherwise"</strong> — the default is yes, not no</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Minimal templates</strong> — one page, not a 40-slide deck</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Paralyzing Bureaucracy</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Every experiment needs a complete Business Case with projected ROI</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>5 or more signatures for any process change</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Monthly committees as the only approval channel</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Mandatory proposal format that takes longer than the experiment itself</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> “Cost of trying” test
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-6-t2-p2">Ask: how much time, money, and political capital does it cost to try a new idea here? If the answer is more than the idea itself is worth, your bureaucracy is killing innovation before it can get started. Amazon calls this the "one-way door test": if you can undo it, approve it quickly. If it's irreversible, that's when bureaucracy is worth it.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 3: Silos e falta de colaboracao cross-area -->
+<section class="mb-16" data-inema-topic="modulo-1-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🏚️ Silos and Lack of Cross-Functional Collaboration</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-6-t3-p1">
+        Innovation rarely originates within a single area. It emerges from the <strong class="text-emerald-400">productive friction between different perspectives</strong> — engineering that understands what is technically possible, marketing that knows what the customer wants, operations that knows what is viable at scale. When these perspectives live in silos separated by conflicting KPIs, parallel meetings, and sub-tribe cultures, innovation loses its raw material: cognitive diversity.
+      </p>
+<!-- Conceito Principal -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔗</span> Why Silos Exist — and Why They Persist
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-6-t3-p2">
+          Silos aren’t an accident — they’re an efficiency solution. Specializing teams by function reduces the need for daily coordination and increases technical proficiency. The problem is when the logic of specialization becomes territorial: “that’s IT’s responsibility, not my team’s,” “marketing doesn’t understand the product,” “operations will block the idea.”
+        </p>
+<p class="text-neutral-300" data-inema-block="m1-6-t3-p3">
+          Researcher Morten Hansen (UC Berkeley) found that the strongest predictor of innovation performance isn't individual talent or investment in R&amp;D — it's the ability to <strong class="text-emerald-400">disciplined collaboration</strong>: knowing when to seek help outside your own area and how to integrate contributions without losing speed. He calls this "T-shaped collaboration": depth in your own area + the ability to connect with others.
+        </p>
+</div>
+<!-- Grid de Mini-Cards: sintomas de silos -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">📊</div>
+<h4 class="font-semibold text-red-400 mb-2">Conflicting KPIs</h4>
+<p class="text-neutral-300 text-sm">Sales wants speed to launch; quality wants zero defects; finance wants minimum cost. Without a shared innovation goal, each department optimizes against the others.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🗂️</div>
+<h4 class="font-semibold text-red-400 mb-2">Parallel Meetings</h4>
+<p class="text-neutral-300 text-sm">Each area has its own planning schedule. Cross-functional projects depend on informal alignment that never happens systematically.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🏳️</div>
+<h4 class="font-semibold text-red-400 mb-2">Tribal Identities</h4>
+<p class="text-neutral-300 text-sm">"Us in sales vs. them in product." Strong subcultures create implicit boundaries. Anyone who crosses them is seen as an outsider, not a collaborator.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">💾</div>
+<h4 class="font-semibold text-red-400 mb-2">Proprietary Data</h4>
+<p class="text-neutral-300 text-sm">Customer information is kept in private spreadsheets owned by each department. Without an integrated view, no one sees the whole problem—and the solutions are partial.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🔄</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Solution: Cross-Functional Squads</h4>
+<p class="text-neutral-300 text-sm">Temporary teams with representatives from different areas, focused on a specific problem. Spotify, Amazon, and ING adopted them as the standard model for innovation.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🏗️</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Solution: Physical/Digital Space</h4>
+<p class="text-neutral-300 text-sm">Pixar designs spaces that encourage unplanned encounters among animators, technical staff, and screenwriters. For remote work, open channels organized around problems replace closed channels organized by department.</p>
+</div>
+</div>
+<!-- Alerta -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> The Most Dangerous Silo: Senior Leadership
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-6-t3-p4">When leadership itself operates in silos—directors who don’t talk to each other, a VP of Product who doesn’t talk to a VP of Technology—the silo becomes the cultural norm. Teams learn that collaboration isn’t valued at the top, so why would it be valued at the bottom? Breaking down silos always starts with changing the visible collaboration among leaders.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 4: Curto-prazismo e tirania do core business -->
+<section class="mb-16" data-inema-topic="modulo-1-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">⏱️ Short-Termism and the Tyranny of the Core Business</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-6-t4-p1">
+        Short-termism is the most rational antibody of all—and for that reason, the hardest to fight. The argument is irrefutable in the short term: "we need to close the quarter," "investors want results now," "the team is overloaded with day-to-day work." Innovation requires time, resources, and tolerance for uncertainty—all things the core business consumes voraciously. The result is <strong class="text-emerald-400">the tyranny of the urgent over the important</strong>: the future is always sacrificed for the present.
+      </p>
+<!-- Dados -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> The Price of Short-Termism
+        </h3>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span>The average CEO in the U.S. lasts <strong>5 years</strong> in the role — not enough time for any deep cultural transformation. The incentive is to maximize the next quarter, not build innovation capacity</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>79%</strong> of managers admit to having canceled long-term innovation projects to meet short-term targets (McKinsey Global Survey, 2023)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span>Companies that maintained investment in innovation during recessions grew <strong>3x more</strong> in the following 3 years than those that cut them (Innosight / BCG, 2021)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span>Amazon invests in initiatives with a horizon of <strong>5-7 years</strong>. AWS, Kindle, and Alexa operated at a loss for several years before becoming profitable businesses</span>
+</li>
+</ul>
+</div>
+<!-- Conceito: O modelo 70/20/10 -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🧮</span> The Structural Solution: The 70/20/10 Model
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-6-t4-p2">
+          The 70/20/10 model, popularized by Google and adopted by dozens of innovative companies, explicitly divides innovation efforts: 70% of resources go to the current core business, 20% to adjacent expansions, and 10% to transformational bets. The critical point is that the <strong class="text-emerald-400">10% need to be protected</strong> — are not what remains after putting out all the core’s fires.
+        </p>
+<div class="grid grid-cols-3 gap-4">
+<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600 text-center">
+<div class="text-3xl font-bold text-emerald-400 mb-1">70%</div>
+<div class="text-sm font-semibold text-white mb-1">Core</div>
+<div class="text-xs text-neutral-400">Improving what already exists is profitable. Incremental innovation.</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600 text-center">
+<div class="text-3xl font-bold text-blue-400 mb-1">20%</div>
+<div class="text-sm font-semibold text-white mb-1">Adjacent</div>
+<div class="text-xs text-neutral-400">Expansion to nearby new customers, markets, or channels.</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600 text-center">
+<div class="text-3xl font-bold text-primary mb-1">10%</div>
+<div class="text-sm font-semibold text-white mb-1">Transformational</div>
+<div class="text-xs text-neutral-400">Future bets. It may fail. It’s the future of the business.</div>
+</div>
+</div>
+</div>
+<!-- Alerta -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> The "After the Quarter Closes" Trap
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-6-t4-p3">“Later” never comes. There’s always another quarter to close, another crisis to put out, another customer to serve. Organizations that don’t protect time and budget for innovation as a nonnegotiable — even during periods of pressure — inevitably discover, 3 to 5 years later, that a competitor or startup has quietly built the capability they put off.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 5: Falta de tempo, recursos e incentivos -->
+<section class="mb-16" data-inema-topic="modulo-1-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">⚡ Lack of Time, Resources, and Incentives</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-6-t5-p1">
+        "We want to innovate, but the team doesn't have time." This phrase comes up in practically every conversation about innovation culture—and it's both true and an excuse. True because teams really are overloaded. An excuse because time for innovation doesn't appear naturally: it has to be <strong class="text-emerald-400">protected, ritualized, and compensated</strong>. If innovation does not appear in anyone's OKRs, if there is no reward for experimenting, if the only recognition is for the core business—it is no surprise that no one innovates.
+      </p>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ How to Create Real Space for Innovation</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Protected time</strong>: Google 20%, 3M 15%, Atlassian ShipIt Days — time blocked on the calendar, not optional</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Experiment budget</strong>: a dedicated allocation, with no need for case-by-case justification</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Innovation OKRs</strong>: goals that include attempts and learnings, not just core deliverables</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Public recognition</strong>: celebrate the quarter’s best experiment, even if it didn’t work</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Ongoing training</strong>: access to innovation tools, courses, and communities as a benefit, not an exception</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Signs That Innovation Isn’t a Real Priority</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>"Innovation" appears in leadership's speeches but not in OKRs or performance reviews</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>People who spend time experimenting are criticized for “low productivity” in reviews</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>The innovation budget is the first to be cut during times of pressure</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Promotions and bonuses are tied exclusively to the core business</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>There is no formal mechanism for proposing, testing, and scaling ideas</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">🛠️</span> The Principle of Real Priority
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-6-t5-p2">Find out what the organization really prioritizes by looking at three things: where the money goes, who gets promoted, and what the CEO mentions in all-hands meetings. If innovation doesn’t show up consistently across these three dimensions, no program or workshop will change behavior. Incentives are more powerful than speeches.</p>
+</div>
+<!-- Dados adicionais -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> What Works in Practice
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li>Companies that include “innovation capability” as a formal promotion criterion have <strong>2.3x more</strong> innovative projects reaching the market (Deloitte Insights, 2023)</li>
+<li>Teams with an autonomous budget for experiments (even a small one) launch <strong>4x more</strong> initiatives than teams that depend on centralized approval (MIT Sloan, 2022)</li>
+<li>Google's 20% program generated products responsible for <strong>50% of current revenue</strong> of the company — Gmail, Google Maps, Google News, and AdSense were born during this “wasted” time</li>
+</ul>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- TOPICO 6: Diagnosticar e remover barreiras -->
+<section class="mb-16" data-inema-topic="modulo-1-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🗺️ Diagnose and Remove Barriers: The Friction Map</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-6-t6-p1">
+        Before trying to remove barriers, you need to know exactly where they are and how intensely they operate. The <strong class="text-emerald-400">Friction Map</strong> and a practical tool for that: a collaborative exercise that maps every point where the process slows down, stops, or dies along an idea’s journey — from its emergence to its launch. Unlike a generic culture assessment, the Friction Map is specific, visual, and actionable.
+      </p>
+<!-- Conceito: Como fazer o Mapa de Friccao -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔧</span> How to Build a Friction Map in 4 Steps
+        </h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">1</span>
+<div>
+<strong class="text-white">Map the Idea Journey</strong>
+<p class="text-neutral-400 text-sm mt-1">List every step an idea goes through from the moment it emerges to launch: conception → proposal → approval → resources → development → testing → launch. Use a physical or digital canvas.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">2</span>
+<div>
+<strong class="text-white">Identify the Points of Friction</strong>
+<p class="text-neutral-400 text-sm mt-1">For each stage, ask: "What's the biggest obstacle here?" Classify it as fear (emotional), process (structural), resource (financial/time), politics (hierarchical), or silo (collaboration).</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">3</span>
+<div>
+<strong class="text-white">Score Impact and Removability</strong>
+<p class="text-neutral-400 text-sm mt-1">For each friction point, assess impact (1–5: how much does this barrier slow innovation?) and removability (1–5: how easy would it be to remove using the levers you have?). Prioritize those with high impact and high removability.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">4</span>
+<div>
+<strong class="text-white">Define Removal Experiments</strong>
+<p class="text-neutral-400 text-sm mt-1">For each priority barrier, define a small, testable intervention: a simplified approval pilot, a cross-functional sprint, an autonomous experiment budget for 90 days. Measure the impact before scaling.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tabela de Friccoes Comuns -->
+<h3 class="text-lg font-semibold text-emerald-400 mb-4">Most Common Frictions and Their Interventions</h3>
+<div class="space-y-3 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-2">
+<div class="flex items-center space-x-2">
+<span class="text-red-400 font-bold">🦠</span>
+<span class="font-semibold text-white">Fear of proposing ideas</span>
+</div>
+<span class="text-xs font-semibold px-2 py-1 rounded-full bg-red-500/20 text-red-400 w-fit">Emotional</span>
+</div>
+<p class="text-neutral-400 text-sm mb-2"><strong class="text-neutral-300">Symptom:</strong> Silent meetings; ideas come only from senior people; suggestion forms are empty.</p>
+<p class="text-neutral-400 text-sm"><strong class="text-emerald-400">Intervention:</strong> “Worst possible idea” sessions to unfreeze the group; anonymity in the first suggestion cycle; leaders publicly sharing their own failures.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-2">
+<div class="flex items-center space-x-2">
+<span class="text-yellow-400 font-bold">📋</span>
+<span class="font-semibold text-white">Slow, multi-level approvals</span>
+</div>
+<span class="text-xs font-semibold px-2 py-1 rounded-full bg-yellow-500/20 text-yellow-400 w-fit">Structural</span>
+</div>
+<p class="text-neutral-400 text-sm mb-2"><strong class="text-neutral-300">Symptom:</strong> Average approval time exceeding 4 weeks; more than 3 signatures required.</p>
+<p class="text-neutral-400 text-sm"><strong class="text-emerald-400">Intervention:</strong> “Sandbox” pilot — sets a budget and scope envelope where the team can act without prior approval for 90 days. Measures the experiment rate versus results.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-2">
+<div class="flex items-center space-x-2">
+<span class="text-blue-400 font-bold">🏚️</span>
+<span class="font-semibold text-white">Silos blocking cross-functional projects</span>
+</div>
+<span class="text-xs font-semibold px-2 py-1 rounded-full bg-blue-500/20 text-blue-400 w-fit">Collaboration</span>
+</div>
+<p class="text-neutral-400 text-sm mb-2"><strong class="text-neutral-300">Symptom:</strong> Projects that depend on more than one department die in coordination; long, unproductive alignment meetings.</p>
+<p class="text-neutral-400 text-sm"><strong class="text-emerald-400">Intervention:</strong> Assign a leadership “collaboration sponsor” to each cross-functional initiative; create a dedicated channel for each project (not each department); use a simplified RACI.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-2">
+<div class="flex items-center space-x-2">
+<span class="text-purple-400 font-bold">⏱️</span>
+<span class="font-semibold text-white">Lack of protected time</span>
+</div>
+<span class="text-xs font-semibold px-2 py-1 rounded-full bg-purple-500/20 text-purple-400 w-fit">Resource</span>
+</div>
+<p class="text-neutral-400 text-sm mb-2"><strong class="text-neutral-300">Symptom:</strong> All innovation initiatives are ad hoc, happen outside working hours, or die from lack of continuity.</p>
+<p class="text-neutral-400 text-sm"><strong class="text-emerald-400">Intervention:</strong> Set aside 4 hours/week per person as “innovation time” — non-cancelable and not replaceable by core requests. Start with a pilot in one team, then measure engagement and deliverables.</p>
+</div>
+</div>
+<!-- Dica Final -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">🎯</span> The Principle of the Least Possible Friction
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-6-t6-p2">Jeff Bezos says Amazon's innovation culture is built on a simple premise: make the cost of trying a new idea as low as possible. It's not about funding big bets — it's about removing every unnecessary obstacle between the idea and the first real test. Every point of friction removed multiplies the number of possible experiments. And more experiments mean more learning and, eventually, more innovation.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</section>
+<!-- RESUMO DO MODULO -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Module Summary
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Cultural antibodies operate in silence</strong>
+<span class="text-neutral-400"> — Fear of failure and "we've always done it this way" don't show up as declared obstacles; they arrive disguised as prudence, experience, and common sense</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Bureaucracy kills through attrition</strong>
+<span class="text-neutral-400"> — Slow approval processes don't block ideas directly: they drain the innovator's energy and momentum until they give up on their own</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Silos destroy the raw material of innovation</strong>
+<span class="text-neutral-400"> — Innovation emerges from friction between different perspectives. Without cross-functional collaboration, ideas stay trapped within each department's boundaries</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Short-termism is the rational antibody</strong>
+<span class="text-neutral-400"> — The hardest to fight because its argument is valid. The solution is to protect budget and time for innovation as non-negotiable, even under pressure</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Incentives matter more than speeches</strong>
+<span class="text-neutral-400"> — If innovation doesn't show up in OKRs, performance reviews, and promotions, the real message is that innovation isn't a priority. What the company rewards is what it really wants</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">The Friction Map makes barriers visible</strong>
+<span class="text-neutral-400"> — You can't remove what you can't see. The map turns vague obstacles into specific points with defined impact, removability, and intervention</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-emerald-400 mb-2">Next Module:</h3>
+<p class="text-neutral-300">1.7 - Innovation Metrics</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Back to Track
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-7.html">
+            1.7 - Innovation Metrics →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Innovation Culture - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Innovation Governance | Innovation Culture</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha purple) */
+    html:not(.dark) .text-purple-400 { color: #7c3aed; }
+    html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
+    html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
+    html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
+    html:not(.dark) .hover\:bg-purple-500\/30:hover { background-color: rgba(124, 58, 237, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-9.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-9.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-9.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-9.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-9.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-9.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentals</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Technical</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Advanced</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-purple-400" href="../../index.html">Start</a>
+<span>/</span>
+<a class="hover:text-purple-400" href="index.html">Track 3</a>
+<span>/</span>
+<span class="text-purple-400">Module 3.9</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULE 3.9</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🥈 Innovation Governance</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Committees, sponsors, and clearly defined roles. Stage-gate funnel vs. lean approach. How to make kill/continue/pivot decisions using clear criteria—without stifling innovators.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">6</div>
+<div class="text-xs text-neutral-400">Topics</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">55</div>
+<div class="text-xs text-neutral-400">Minutes</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Advanced</div>
+<div class="text-xs text-neutral-400">Level</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Management</div>
+<div class="text-xs text-neutral-400">Type</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-9" data-inema-track="3">
+<!-- TOPICO 1: Por que governanca de inovacao -->
+<section class="mb-16" data-inema-topic="modulo-3-9#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🎯 Why Innovation Governance</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-9-t1-p1">
+        Innovation governance is the set of <strong class="text-purple-400">structures, processes, and roles</strong> that define how an organization makes decisions about where to invest, what to continue, what to kill, and how to allocate people and budget across innovation projects. Without them, innovation is a lottery: some projects move forward because of their owner's political clout, not their merit; others die in bureaucracy before proving anything.
+      </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
+<h3 class="text-lg font-semibold text-white mb-4 flex items-center">
+<span class="mr-2">📊</span> The cost of lacking governance
+          </h3>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span><strong>Zombie projects:</strong> initiatives with no clear results that consume resources for years because no one has the courage to kill them</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span><strong>Invisible duplication:</strong> three teams solving the same problem without knowing about one another (common in companies with &gt;500 employees)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span><strong>Unbalanced portfolio:</strong> 100% in the core (H1), zero in H2/H3, the company wakes up disrupted in 5 years</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400 mt-0.5">✗</span>
+<span><strong>Decisions by hierarchy:</strong> the VP’s project moves forward, while the analyst’s dies — regardless of which has more potential</span>
+</li>
+</ul>
+</div>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
+<span class="mr-2">📈</span> Data that justifies the structure
+          </h3>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li>• Companies with formal innovation governance generate <strong>2.7x more</strong> return on R&amp;D investment (BCG Innovation Survey, 2023)</li>
+<li>• <strong>68%</strong> of corporate innovation programs are discontinued for lack of clear decision criteria (McKinsey)</li>
+<li>• Teams with an active innovation committee deliver projects <strong>40% faster</strong> through reduced ambiguity (HBR, 2022)</li>
+<li>• Amazon attributes part of AWS’s success to a <strong>structured decision-making mechanism</strong> (“two-pizza team” + 6-page review)</li>
+</ul>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Governance is not bureaucracy
+        </h3>
+<p class="text-neutral-300">The most common criticism is: "governance will stifle innovation." That’s true of poorly designed governance—heavy, slow, with cascading approvals. Good innovation governance does the opposite: <strong>accelerates</strong> by eliminating ambiguity, <strong>protects</strong> projects involving political interference and <strong>releases</strong> teams that experiment within clear limits. The difference lies in the design of the mechanisms, not in whether they exist.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 2: Comites, sponsors e papeis -->
+<section class="mb-16" data-inema-topic="modulo-3-9#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">👥 Committees, Sponsors, and Roles</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-9-t2-p1">
+        The backbone of innovation governance consists of <strong class="text-purple-400">three layers of roles</strong>: who sponsors (provides legitimacy and resources), who decides (evaluates and approves), and who executes (delivers results). Confusing these roles—or leaving them vague—is the number one reason projects die in internal politics.
+      </p>
+<!-- Timeline de papeis -->
+<div class="space-y-6 mb-8">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+<span class="text-purple-400 font-bold text-sm">S</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-purple-400 mb-1">Executive Sponsor (C-level)</h4>
+<p class="text-xs text-neutral-400 mb-2">Layer 1 — Legitimacy and political protection</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-9-t2-sponsor">The sponsor isn’t window dressing. They remove systemic obstacles the team can’t remove: unlock the budget during crises, protect the program from short-term cuts, and signal to the rest of the organization that innovation is a real priority. Without an active sponsor, the program disappears at the first change in leadership. Companies like Natura and Magazine Luiza credit the continued presence of a C-level executive as champion for the longevity of their programs.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+<span class="text-purple-400 font-bold text-sm">C</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-purple-400 mb-1">Innovation Committee</h4>
+<p class="text-xs text-neutral-400 mb-2">Layer 2 — Decision-making and portfolio balancing</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-9-t2-comite">The committee has a clear mandate: evaluate projects at the gates, allocate resources, rebalance the portfolio, and—crucially—make kill decisions. Ideal composition: representatives from business, technology, finance, and operations. Monthly meetings (not weekly—an overburdened committee brings progress to a halt). Document every decision with its criteria, so teams understand the "why," not just the "what."</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+<span class="text-purple-400 font-bold text-sm">G</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-purple-400 mb-1">Innovation Manager (Innovation Lead)</h4>
+<p class="text-xs text-neutral-400 mb-2">Layer 3 — Orchestration and enablement</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-9-t2-lead">The Innovation Lead is the program’s day-to-day manager. They prepare teams for the gates, facilitate rituals, connect projects that could build on each other, monitor funnel metrics, and report to the committee. They’re not the person with the ideas — they create the conditions for ideas to emerge and move forward. A role equivalent to Chief Innovation Officer at larger companies.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+<span class="text-purple-400 font-bold text-sm">T</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-purple-400 mb-1">Innovation Teams</h4>
+<p class="text-xs text-neutral-400 mb-2">Layer 4 — Execution and learning</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-9-t2-times">Small teams (ideally 4-6 people), multidisciplinary, with real autonomy within the limits set by the gate. Responsible for formulating hypotheses, running experiments, documenting learnings, and presenting results to the committee. The key is autonomy with accountability: the team decides HOW, the committee decides WHETHER to continue.</p>
+</div>
+</div>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
+<span class="mr-2">⚠️</span> Trap: Approval Committee vs. Support Committee
+        </h3>
+<p class="text-neutral-300 text-sm">There is a critical difference between a committee that <em>approves</em> each step (bureaucracy) is a committee that <em>supports</em> e <em>decides at the gates</em> (governance). The first requires validation for everything — weekly meetings, long presentations, paralysis. The second intervenes only at defined inflection points. Approval committees send teams spending 90% of their time in PowerPoint, not on experiments.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 3: Funil/stage-gate vs abordagem lean -->
+<section class="mb-16" data-inema-topic="modulo-3-9#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🔌 Stage-Gate Funnel vs. Lean Approach</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-9-t3-p1">
+        The debate between the <strong class="text-purple-400">Classic Stage-Gate</strong> (Robert Cooper, 1990) and the <strong class="text-purple-400">lean funnel approach</strong> (inspired by Lean Startup + Design Thinking) and is one of the most relevant approaches in modern governance. The right answer isn't to choose one or the other — it's to understand when to apply each logic and how to combine them without creating dysfunctional hybrid monsters.
+      </p>
+<!-- SVG: Comparativo Funil Stage-Gate vs Lean -->
+<div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
+<svg aria-label="Comparison diagram: classic Stage-Gate (linear funnel with gates G1-G4) vs. Lean Funnel (iterative learning cycles with feedback loops), both in purple and cyan" class="w-full h-auto" role="img" viewbox="0 0 920 380">
+<defs>
+<lineargradient id="m3-9-grad" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop>
+</lineargradient>
+<lineargradient id="m3-9-grad2" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#38bdf8"></stop><stop offset="1" stop-color="#0ea5e9"></stop>
+</lineargradient>
+<filter height="180%" id="m3-9-glow" width="180%" x="-40%" y="-40%">
+<fegaussianblur result="b" stddeviation="2"></fegaussianblur>
+<femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="28" id="m3-9-grid" patternunits="userSpaceOnUse" width="28">
+<circle cx="1.2" cy="1.2" fill="#a855f7" opacity="0.10" r="1.2"></circle>
+</pattern>
+</defs>
+<rect fill="url(#m3-9-grid)" height="380" width="920" x="0" y="0"></rect>
+<!-- Titulo esquerdo: Stage-Gate -->
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="230" y="32">Classic Stage-Gate</text>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="230" y="50">Linear, formal gates, deliverables</text>
+<!-- Funil Stage-Gate (lado esquerdo) -->
+<!-- Stage 0: Ideias -->
+<rect fill="#1e1040" height="40" rx="8" stroke="#c084fc" stroke-width="1.5" width="90" x="30" y="65"></rect>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="75" y="82">Ideas</text>
+<text fill="#e2e8f0" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="75" y="96">100 ideas</text>
+<!-- Gate 1 -->
+<line stroke="#a855f7" stroke-dasharray="4 3" stroke-width="1.5" x1="120" x2="148" y1="85" y2="85"></line>
+<polygon fill="#a855f7" points="148,78 160,85 148,92"></polygon>
+<text fill="#a855f7" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="140" y="73">G1</text>
+<!-- Stage 1: Triagem -->
+<rect fill="#1e1040" height="32" rx="8" stroke="#c084fc" stroke-width="1.5" width="80" x="162" y="70"></rect>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="202" y="83">Screening</text>
+<text fill="#e2e8f0" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="202" y="96">30 ideas</text>
+<!-- Gate 2 -->
+<line stroke="#a855f7" stroke-dasharray="4 3" stroke-width="1.5" x1="242" x2="268" y1="86" y2="86"></line>
+<polygon fill="#a855f7" points="268,79 280,86 268,93"></polygon>
+<text fill="#a855f7" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="260" y="74">G2</text>
+<!-- Stage 2: Conceito -->
+<rect fill="#1e1040" height="28" rx="8" stroke="#c084fc" stroke-width="1.5" width="72" x="282" y="72"></rect>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="318" y="84">Concept</text>
+<text fill="#e2e8f0" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="318" y="95">10 projects</text>
+<!-- Gate 3 -->
+<line stroke="#a855f7" stroke-dasharray="4 3" stroke-width="1.5" x1="354" x2="374" y1="86" y2="86"></line>
+<polygon fill="#a855f7" points="374,80 384,86 374,92"></polygon>
+<text fill="#a855f7" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="366" y="74">G3</text>
+<!-- Stage 3: Desenvolvimento -->
+<rect fill="#1e1040" height="24" rx="8" stroke="#c084fc" stroke-width="1.5" width="68" x="386" y="74"></rect>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="420" y="84">Dev.</text>
+<text fill="#e2e8f0" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="420" y="93">4 proj.</text>
+<!-- Gate 4 -->
+<line stroke="#a855f7" stroke-dasharray="4 3" stroke-width="1.5" x1="454" x2="470" y1="86" y2="86"></line>
+<polygon fill="#a855f7" points="470,80 480,86 470,92"></polygon>
+<text fill="#a855f7" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="462" y="74">G4</text>
+<!-- Stage 4: Lancamento -->
+<g filter="url(#m3-9-glow)">
+<rect fill="#1e1040" height="20" rx="8" stroke="url(#m3-9-grad)" stroke-width="2" width="58" x="482" y="76"></rect>
+</g>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="511" y="90">Launch</text>
+<!-- Label volume -->
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" opacity="0.7" text-anchor="middle" x="511" y="109">1–2 proj.</text>
+<!-- Linha divisoria central -->
+<line stroke="#374151" stroke-dasharray="6 4" stroke-width="1" x1="460" x2="460" y1="130" y2="370"></line>
+<text fill="#4b5563" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="460" y="145">vs</text>
+<!-- Titulo direito: Lean -->
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="690" y="32">Lean Funnel (Iterative)</text>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="690" y="50">Short cycles, learning, rapid pivots</text>
+<!-- Loop lean: 3 ciclos iterativos -->
+<!-- Ciclo 1 -->
+<rect fill="#0c2a38" height="40" rx="10" stroke="#38bdf8" stroke-width="1.5" width="90" x="490" y="65"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="535" y="82">Hypothesis</text>
+<text fill="#e2e8f0" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="535" y="96">1 week</text>
+<path d="M580,85 Q610,60 640,85" fill="none" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.5"></path>
+<polygon fill="#38bdf8" points="637,80 644,88 630,88"></polygon>
+<rect fill="#0c2a38" height="40" rx="10" stroke="#38bdf8" stroke-width="1.5" width="90" x="642" y="65"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="687" y="82">Experiment</text>
+<text fill="#e2e8f0" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="687" y="96">2-4 weeks</text>
+<path d="M732,85 Q762,60 792,85" fill="none" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.5"></path>
+<polygon fill="#38bdf8" points="789,80 796,88 782,88"></polygon>
+<rect fill="#0c2a38" height="40" rx="10" stroke="#38bdf8" stroke-width="1.5" width="90" x="795" y="65"></rect>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="840" y="82">Learning</text>
+<text fill="#e2e8f0" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="840" y="96">Continue/Pivot</text>
+<!-- Seta de feedback do aprendizado de volta -->
+<path d="M840,105 Q840,130 687,130 Q534,130 535,106" fill="none" opacity="0.5" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.2"></path>
+<polygon fill="#38bdf8" opacity="0.5" points="530,108 535,100 540,108"></polygon>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" opacity="0.6" text-anchor="middle" x="687" y="145">learning loop</text>
+<!-- Linha de escada comparativa embaixo -->
+<!-- Dimensoes comparativas -->
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="230" y="175">Comparative dimensions</text>
+<!-- Tabela comparativa estilizada -->
+<rect fill="#1e1040" height="28" opacity="0.7" rx="6" stroke="#a855f7" stroke-width="1" width="400" x="30" y="185"></rect>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="11" x="50" y="204">Decision cycle</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="210" y="204">4-6 months</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="310" y="204">1–4 weeks</text>
+<rect fill="#111827" height="28" opacity="0.7" rx="6" stroke="#374151" stroke-width="1" width="400" x="30" y="218"></rect>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="11" x="50" y="237">Cost of error</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="210" y="237">High (cumulative investment)</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="310" y="237">Low (fail fast)</text>
+<rect fill="#1e1040" height="28" opacity="0.7" rx="6" stroke="#a855f7" stroke-width="1" width="400" x="30" y="251"></rect>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="11" x="50" y="270">Best for</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="210" y="270">H1 (scale, regulation)</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="310" y="270">H2/H3 (exploration)</text>
+<rect fill="#111827" height="28" opacity="0.7" rx="6" stroke="#374151" stroke-width="1" width="400" x="30" y="284"></rect>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="11" x="50" y="303">Documentation</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="210" y="303">Heavyweight (business case)</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="310" y="303">Lightweight (hypothesis + test)</text>
+<rect fill="#1e1040" height="28" opacity="0.7" rx="6" stroke="#a855f7" stroke-width="1" width="400" x="30" y="317"></rect>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="11" x="50" y="336">Pivot</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="210" y="336">Expensive and rare</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" x="310" y="336">Expected and cheap</text>
+<!-- Labels colunas -->
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="9" opacity="0.7" text-anchor="middle" x="230" y="178">Stage-Gate →</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" opacity="0.7" text-anchor="middle" x="360" y="178">Lean →</text>
+</svg>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Hybrid Approach: the best of both worlds
+        </h3>
+<p class="text-neutral-300 text-sm">The most advanced practice is to use <strong>Lightweight Stage-Gate for H1</strong> (where predictability and scalability matter) and <strong>iterative lean funnel for H2/H3</strong> (where uncertainty is high and the cost of error needs to be low). H2/H3 gates assess learning — "did we validate the hypothesis?" — not deliverables — "is the document ready?" Google uses exactly this model: OKRs for core projects and "20% time" without a formal gate for exploration.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 4: Decisoes kill/continue/pivot -->
+<section class="mb-16" data-inema-topic="modulo-3-9#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">⚖️ Kill / Continue / Pivot Decisions</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-9-t4-p1">
+        The ability to <strong class="text-purple-400">kill projects without drama</strong> and the superpower of innovation governance. Organizations that can’t kill projects accumulate a “zombie portfolio” — undead initiatives that consume resources without delivering anything. The problem isn’t a lack of individual courage; it’s the absence of <strong class="text-purple-400">pre-agreed criteria and a clear process</strong> to make these decisions.
+      </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="flex items-center space-x-2 mb-3">
+<span class="w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">✓</span>
+<h4 class="font-semibold text-emerald-400">Continue</h4>
+</div>
+<p class="text-xs text-neutral-400 mb-3">Criteria for advancing to the next stage</p>
+<ul class="space-y-2 text-xs text-neutral-300">
+<li>• Main hypothesis validated with real data</li>
+<li>• At least 10 customers/users tested it</li>
+<li>• Team demonstrates learning, not just execution</li>
+<li>• Next experiment clearly defined</li>
+<li>• Resources needed are proportional to the current risk</li>
+</ul>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="flex items-center space-x-2 mb-3">
+<span class="w-8 h-8 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-400 font-bold text-sm">⇔</span>
+<h4 class="font-semibold text-amber-400">Pivot</h4>
+</div>
+<p class="text-xs text-neutral-400 mb-3">When to change direction, not close</p>
+<ul class="space-y-2 text-xs text-neutral-300">
+<li>• Problem validated, but the solution was wrong</li>
+<li>• A different-than-expected segment has greater demand</li>
+<li>• Original distribution channel doesn’t work</li>
+<li>• Technology enables a better approach</li>
+<li>• Team believes in the problem, not the current solution</li>
+</ul>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="flex items-center space-x-2 mb-3">
+<span class="w-8 h-8 rounded-full bg-red-500/20 flex items-center justify-center text-red-400 font-bold text-sm">✗</span>
+<h4 class="font-semibold text-red-400">Kill</h4>
+</div>
+<p class="text-xs text-neutral-400 mb-3">When to close with honor and without drama</p>
+<ul class="space-y-2 text-xs text-neutral-300">
+<li>• Central hypothesis refuted by clear evidence</li>
+<li>• Market smaller than the minimum viable size for the business</li>
+<li>• Team can't recruit customers even with an incentive</li>
+<li>• Unit economics impossible to make work, even after optimization</li>
+<li>• Strategic shift made the problem irrelevant</li>
+</ul>
+</div>
+</div>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
+<span class="mr-2">📈</span> “Kill It Well” — How to End Without Stifling
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<h4 class="text-sm font-semibold text-white mb-2">Healthy wrap-up rituals</h4>
+<ul class="space-y-2 text-xs text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-purple-400">•</span>
+<span><strong>Structured postmortem:</strong> what did we learn? What works for other initiatives?</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-purple-400">•</span>
+<span><strong>Celebrating learning:</strong> Amazon and Google celebrate “productive failures” at all-hands meetings</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-purple-400">•</span>
+<span><strong>Hypothesis repository:</strong> project insights remain accessible to future teams</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-purple-400">•</span>
+<span><strong>Dignified redeployment:</strong> the team is valued and reassigned, not punished</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-white mb-2">The mistake that prevents the kill</h4>
+<p class="text-xs text-neutral-300 mb-2">Companies don’t kill projects for three main reasons (MIT Sloan, 2021):</p>
+<ul class="space-y-2 text-xs text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">1.</span>
+<span><strong>Sunk cost:</strong> “we’ve already invested too much to stop now” — a costly logical fallacy</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">2.</span>
+<span><strong>Political protection:</strong> the VP's project cannot be killed by the manager</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">3.</span>
+<span><strong>Lack of criteria:</strong> without a pre-agreed KPI, any result is "promising"</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 5: Orcamento e gestao de portfolio -->
+<section class="mb-16" data-inema-topic="modulo-3-9#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">💵 Budgeting and Portfolio Management</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-9-t5-p1">
+        Budget allocation is the <strong class="text-purple-400">more political decision</strong> of innovation governance. Everyone wants H1 money (predictable, clear ROI) for H3 projects (high uncertainty, distant ROI). Without a structured portfolio management model — explicitly dividing investment among core, adjacent, and transformational initiatives — the innovation budget will always be the first victim of any financial contingency.
+      </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Allocation Best Practices</h4>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Budget separated by horizon:</strong> a specific budget line for H1, H2, H3—not a single "innovation" fund</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Funding in tranches:</strong> small initial investment, with a larger tranche only after the hypothesis is validated (reduces risk)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Metrics differentiated by H:</strong> H1 = ROI/payback; H2 = NPS + growth; H3 = learning + options created</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Quarterly review:</strong> rebalance allocation based on results instead of waiting for the annual budget</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Mistakes That Destroy the Portfolio</h4>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Measure H3 projects with H1 KPIs (immediate ROI) — it kills 100% of long-term bets</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Taking budget from H2/H3 to “plug a hole” in the core business during a crisis — leaves the company more vulnerable in 3 years</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Overly concentrated portfolio: 20 tiny projects that never scale vs. 3–5 real bets</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Not communicating the portfolio to the board — without visibility, the investment looks like "spending with no return"</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-5 flex items-center">
+<span class="mr-2">📋</span> Portfolio Model: Core / Adjacent / Transformational
+        </h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-14 text-center">
+<div class="text-lg font-bold text-purple-400">70%</div>
+<div class="text-xs text-neutral-400">Core</div>
+</div>
+<div class="flex-1">
+<p class="text-sm text-neutral-300" data-inema-block="m3-9-t5-core">Optimize, improve, and defend the existing business. Expected ROI in 0-12 months. Metrics: incremental revenue, efficiency, NPS, market share. Low risk. Amazon example: logistics improvements, category expansion, faster Prime.</p>
+</div>
+</div>
+<div class="border-t border-dark-600 pt-4 flex items-start space-x-4">
+<div class="flex-shrink-0 w-14 text-center">
+<div class="text-lg font-bold text-purple-400">20%</div>
+<div class="text-xs text-neutral-400">Adj.</div>
+</div>
+<div class="flex-1">
+<p class="text-sm text-neutral-300" data-inema-block="m3-9-t5-adj">Expand into adjacent markets or capabilities. Projected ROI in 1–3 years. Metrics: new users, conversion rate in the new segment, partners activated. Medium risk. Nubank example: expansion into insurance and investments from its account customer base.</p>
+</div>
+</div>
+<div class="border-t border-dark-600 pt-4 flex items-start space-x-4">
+<div class="flex-shrink-0 w-14 text-center">
+<div class="text-lg font-bold text-purple-400">10%</div>
+<div class="text-xs text-neutral-400">Trans.</div>
+</div>
+<div class="flex-1">
+<p class="text-sm text-neutral-300" data-inema-block="m3-9-t5-trans">Create new businesses and markets. Projected ROI in 3-7 years. Metrics: validated hypotheses, options created, strategic learning. High risk, exponential returns. Natura example: incubating digital wellness brands that weren’t in the original portfolio.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> The portfolio as a narrative for the board
+        </h3>
+<p class="text-neutral-300 text-sm">The innovation committee needs to present the portfolio to the board as one coherent whole, not project by project. The narrative is: "we have X% of revenue protected in the core, Y% invested in adjacent areas that should mature in 18 months, and Z% in long-term exploration." This turns innovation from a "cost center" into a "portfolio of strategic options"—language the board understands and values (BCG, 2022).</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 6: Equilibrio entre controle e autonomia -->
+<section class="mb-16" data-inema-topic="modulo-3-9#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">⚖️ Balance: Control vs. Autonomy</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-9-t6-p1">
+        The tension between <strong class="text-purple-400">control and autonomy</strong> and the central paradox of innovation governance. Too much control stifles it: the best innovators leave, bureaucracy takes over, and projects become too conservative. Too much autonomy leads to fragmentation: resources are lost to exploration without convergence, the portfolio loses coherence, and the committee loses visibility. The goal of mature governance is to <strong class="text-purple-400">maximize autonomy within well-designed constraints</strong>.
+      </p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-5 flex items-center">
+<span class="mr-2">⚖️</span> The Control Spectrum
+        </h3>
+<div class="space-y-4">
+<div class="flex items-center space-x-4">
+<div class="w-32 text-xs text-red-400 font-semibold text-right">Total Control</div>
+<div class="flex-1 h-2 rounded-full bg-dark-700 relative overflow-hidden">
+<div class="absolute left-0 top-0 h-full w-full bg-gradient-to-r from-red-500/60 via-purple-500/60 to-emerald-500/60 rounded-full"></div>
+</div>
+<div class="w-32 text-xs text-emerald-400 font-semibold">Total Autonomy</div>
+</div>
+<div class="flex items-start justify-between text-xs text-neutral-400 mt-1">
+<div class="w-32 text-right space-y-1">
+<p>Approval for everything</p>
+<p>Teams without decision-making authority</p>
+<p>Analysis paralysis</p>
+</div>
+<div class="flex-1 mx-4 text-center space-y-1 text-neutral-300">
+<p class="text-purple-400 font-semibold">Ideal zone</p>
+<p>Autonomy within guardrails</p>
+<p>Gates at inflection points</p>
+</div>
+<div class="w-32 space-y-1">
+<p>Zero accountability</p>
+<p>Incoherent portfolio</p>
+<p>Scattered resources</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Autonomy with Guardrails</h4>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Define the problem, release the solution:</strong> the committee chooses the strategic challenges; the teams choose how to solve them</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Micro-funding:</strong> teams receive a small budget without a gate; a higher gate unlocks more resources</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Exploration OKR:</strong> the expected outcome is learning, not the product—which frees the team to fail fast</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span><strong>Radical transparency:</strong> a portfolio dashboard visible to everyone — creates accountability without micromanagement</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Signs of Imbalance</h4>
+<ul class="space-y-3 text-neutral-300 text-sm">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Teams spend more than 30% of their time preparing presentations for the committee (too much control)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>No project has been closed in more than 6 months (too much autonomy / no criteria)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Top talent avoids the program (“too much politics”)—a classic sign of bureaucracy</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Portfolio has more than 15 active projects at the same time for a team of fewer than 50 people</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
+<span class="mr-2">🌟</span> Reference cases: how companies calibrated the balance
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Google</h4>
+<p class="text-xs text-neutral-300">"20% time" for free exploration (autonomy), OKRs and monthly reviews for large-scale projects (control). Result: Gmail, AdSense, and Maps were born from 20%.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Amazon</h4>
+<p class="text-xs text-neutral-300">“Two-pizza team” (small-team autonomy), mandatory “6-pager” before any decision meeting (structured control). No PowerPoint, no ambiguity.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Nubank</h4>
+<p class="text-xs text-neutral-300">Autonomous “squads” with a clear mission (autonomy), quarterly chapter reviews, and a “tech radar” to align technology (lightweight control). Scaled from 3 to 300 squads while maintaining agility.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Mark as read</span>
+<span class="inema-label-done">Read</span>
+</button>
+</div>
+</section>
+<!-- RESUMO FINAL -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Module Summary
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Governance accelerates; bureaucracy doesn't</strong>
+<span class="text-neutral-400"> — when well designed, it eliminates ambiguity and protects projects from internal politics</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Sponsor + Committee + Lead + Teams</strong>
+<span class="text-neutral-400"> — four layers of clear roles, each with a distinct mandate and no overlap</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Stage-Gate for H1, Lean for H2/H3</strong>
+<span class="text-neutral-400"> — a hybrid model that applies the right logic for each horizon’s level of uncertainty</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Kill with pre-agreed criteria</strong>
+<span class="text-neutral-400"> — killing projects is not failure; it’s portfolio hygiene. Celebrate the learning, reassign the team</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Autonomy within guardrails</strong>
+<span class="text-neutral-400"> — the committee defines the strategic problem; teams choose how to solve it, within the agreed budget and timeline</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-purple-400 mb-2">Next Module:</h3>
+<p class="text-neutral-300">3.10 - Community of Practice</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Back to Track
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-10.html">
+            3.10 - Community of Practice →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Innovation Culture - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

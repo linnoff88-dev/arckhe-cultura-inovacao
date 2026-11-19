@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Mentalidad de crecimiento | Cultura de innovación</title>
+<!-- ANTI-FOUC: bloqueante, antes de tudo -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides - OBRIGATORIO */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha emerald) */
+    html:not(.dark) .text-emerald-400 { color: #059669; }
+    html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
+    html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
+    html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
+    html:not(.dark) .hover\:bg-emerald-500\/30:hover { background-color: rgba(5, 150, 105, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas e linhas divisorias mais suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG pulse animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentos</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Técnicas</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Avanzado</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-emerald-400" href="../../index.html">Inicio</a>
+<span>/</span>
+<a class="hover:text-emerald-400" href="index.html">Ruta 1</a>
+<span>/</span>
+<span class="text-emerald-400">Módulo 1.4</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">
+        MÓDULO 1.4
+      </span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🌱 Mentalidad de crecimiento</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">La mentalidad que distingue a quienes innovan continuamente de quienes se detienen ante el primer obstáculo. Dweck, la neuroplasticidad y el "todavía no" que lo cambia todo.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">6</div>
+<div class="text-xs text-neutral-400">Temas</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">45</div>
+<div class="text-xs text-neutral-400">Minutos</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Básico</div>
+<div class="text-xs text-neutral-400">Nivel</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-emerald-400">Teoría</div>
+<div class="text-xs text-neutral-400">Tipo</div>
+</div>
+</div>
+</div>
+</header>
+<!-- CONTEUDO -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-4" data-inema-track="1">
+<!-- TOPICO 1: Mindset fixo vs mindset de crescimento -->
+<section class="mb-16" data-inema-topic="modulo-1-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🧠 Mentalidad fija vs. mentalidad de crecimiento</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t1-p1">
+        Carol Dweck, psicóloga de la Universidad de Stanford, pasó tres décadas estudiando por qué algunas personas prosperan ante los desafíos mientras otras retroceden. Su conclusión: todo comienza con una creencia fundamental sobre la propia inteligencia y capacidad. A eso lo llamó <strong class="text-emerald-400">mentalidad</strong> — e identificó dos tipos opuestos que moldean profundamente el comportamiento humano y organizacional.
+      </p>
+<!-- Diagrama SVG: Mindset Fixo vs Crescimento -->
+<div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
+<svg aria-label="Diagrama comparativo: mentalidad fija (izquierda, neutro) vs. mentalidad de crecimiento (derecha, esmeralda/cian). Dos paneles muestran creencias, reacción al error y trayectoria resultante" class="w-full h-auto" role="img" viewbox="0 0 820 420">
+<defs>
+<lineargradient id="m1-4-grad-em" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
+</lineargradient>
+<lineargradient id="m1-4-grad-cy" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#38bdf8"></stop><stop offset="1" stop-color="#0ea5e9"></stop>
+</lineargradient>
+<filter height="160%" id="m1-4-glow" width="160%" x="-30%" y="-30%">
+<fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
+<femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="28" id="m1-4-grid" patternunits="userSpaceOnUse" width="28">
+<circle cx="1.2" cy="1.2" fill="#10b981" opacity="0.10" r="1.2"></circle>
+</pattern>
+</defs>
+<rect fill="url(#m1-4-grid)" height="420" width="820" x="0" y="0"></rect>
+<!-- Painel Esquerdo: Mindset Fixo -->
+<rect fill="#26201a" height="380" rx="16" stroke="#9ca3af" stroke-width="2" width="370" x="20" y="20"></rect>
+<text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="205" y="58">MENTALIDAD FIJA</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="205" y="78">"La inteligencia y el talento son innatos"</text>
+<!-- Items mindset fixo -->
+<rect fill="#1f1a12" height="44" rx="8" stroke="#6b7280" stroke-width="1.4" width="330" x="40" y="94"></rect>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" x="60" y="114">✗  Evita los desafíos (puede fallar y parecer tonto)</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" x="60" y="130">    El desafío = una amenaza para la identidad</text>
+<rect fill="#1f1a12" height="44" rx="8" stroke="#6b7280" stroke-width="1.4" width="330" x="40" y="148"></rect>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" x="60" y="168">✗  Se rinde ante los obstáculos</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" x="60" y="184">    El esfuerzo = señal de falta de talento</text>
+<rect fill="#1f1a12" height="44" rx="8" stroke="#6b7280" stroke-width="1.4" width="330" x="40" y="202"></rect>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" x="60" y="222">✗  Ignora los comentarios críticos</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" x="60" y="238">    Crítica = ataque personal</text>
+<rect fill="#1f1a12" height="44" rx="8" stroke="#6b7280" stroke-width="1.4" width="330" x="40" y="256"></rect>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" x="60" y="276">✗  El éxito de los demás se percibe como una amenaza</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" x="60" y="292">    Comparación = competencia por el valor personal</text>
+<!-- Resultado fixo -->
+<rect fill="#2a1a1a" height="64" rx="10" stroke="#ef4444" stroke-width="1.8" width="330" x="40" y="316"></rect>
+<text fill="#f87171" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="205" y="342">Estancamiento prematuro</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="205" y="362">Potencial desaprovechado, innovación bloqueada</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="205" y="376">El miedo a equivocarse paraliza la experimentación</text>
+<!-- Painel Direito: Mindset de Crescimento -->
+<g filter="url(#m1-4-glow)">
+<rect fill="#0e2018" height="380" rx="16" stroke="url(#m1-4-grad-em)" stroke-width="2" width="370" x="430" y="20"></rect>
+</g>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="615" y="58">MENTALIDAD DE CRECIMIENTO</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="615" y="78">"Las capacidades se desarrollan con esfuerzo"</text>
+<!-- Items mindset crescimento -->
+<rect fill="#0a1a12" height="44" rx="8" stroke="#34d399" stroke-width="1.4" width="330" x="450" y="94"></rect>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" x="470" y="114">✓  Abraza los desafíos como una oportunidad</text>
+<text fill="#6ee7b7" font-family="Inter,sans-serif" font-size="11" x="470" y="130">    El desafío = una oportunidad para crecer</text>
+<rect fill="#0a1a12" height="44" rx="8" stroke="#34d399" stroke-width="1.4" width="330" x="450" y="148"></rect>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" x="470" y="168">✓  Persiste ante los obstáculos</text>
+<text fill="#6ee7b7" font-family="Inter,sans-serif" font-size="11" x="470" y="184">    El esfuerzo = camino hacia la maestría</text>
+<rect fill="#0a1a12" height="44" rx="8" stroke="#38bdf8" stroke-width="1.4" width="330" x="450" y="202"></rect>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" x="470" y="222">✓  Aprende de las críticas y los comentarios</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" x="470" y="238">    Crítica = dato valioso para ajustar</text>
+<rect fill="#0a1a12" height="44" rx="8" stroke="#38bdf8" stroke-width="1.4" width="330" x="450" y="256"></rect>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" x="470" y="276">✓  Se inspira en el éxito de los demás</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" x="470" y="292">    La excelencia ajena = modelo y motivación</text>
+<!-- Resultado crescimento -->
+<rect fill="#0a2218" height="64" rx="10" stroke="#34d399" stroke-width="2" width="330" x="450" y="316"></rect>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="615" y="342">Crecimiento continuo</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="615" y="362">Potencial en expansión, innovación orgánica</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="615" y="376">El error = combustible para el siguiente ciclo</text>
+<!-- Seta central -->
+<line opacity="0.7" stroke="#38bdf8" stroke-width="2.5" x1="395" x2="425" y1="210" y2="210"></line>
+<polygon fill="#38bdf8" opacity="0.7" points="425,204 435,210 425,216"></polygon>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="410" y="198">cambio</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="410" y="226">posible</text>
+</svg>
+</div>
+<!-- Conceito: neurociencia -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🔬</span> La neurociencia detrás del concepto
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-4-t1-p2">
+          Lo que Dweck identificó en el comportamiento encontró respaldo en la neurociencia: el cerebro humano muestra <strong class="text-emerald-400">neuroplasticidad</strong> — la capacidad de formar nuevas conexiones neuronales a lo largo de toda la vida. Cada vez que aprendemos algo nuevo o practicamos una habilidad, las sinapsis se fortalecen y se forman nuevos circuitos. La inteligencia no es un dato fijo de nacimiento; es un sistema biológico dinámico que responde al uso.
+        </p>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span>Estudios de EEG mostraron que las personas con mentalidad de crecimiento presentan mayor actividad cerebral al procesar errores: el cerebro literalmente "presta atención" a la retroalimentación negativa como una oportunidad</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span>Las personas con mentalidad fija muestran menos actividad neuronal después de cometer errores; el cerebro tiende a ignorar la información que contradice la propia imagen</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400 mt-1">•</span>
+<span>La propia creencia sobre la plasticidad cerebral influye en el rendimiento: en estudios longitudinales, los estudiantes a quienes se les enseña sobre neuroplasticidad tienen un rendimiento superior en matemáticas</span>
+</li>
+</ul>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 2: Como o mindset molda a inovacao -->
+<section class="mb-16" data-inema-topic="modulo-1-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🚀 Mentalidad e innovación: miedo al error vs. experimentación</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t2-p1">
+        Innovar exige intentar lo que aún no se ha hecho y, por lo tanto, aceptar que la mayoría de los intentos fracasarán. En una organización dominada por una mentalidad fija, esa realidad paraliza: cada fracaso amenaza la reputación y el valor percibido de quien lo intenta. El resultado práctico es una cultura donde <strong class="text-emerald-400">nadie se arriesga porque el costo de equivocarse es demasiado alto</strong>. La experimentación muere antes de empezar.
+      </p>
+<!-- Grid: impacto no ciclo de inovacao -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">Organización con mentalidad fija</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Los proyectos de innovación se presentan como ya "seguros"; nadie admite una incertidumbre real</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Los post-mortems se convierten en sesiones para culpar, no para aprender</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Las ideas radicales se filtran antes de llegar al liderazgo para "no hacer el ridículo"</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Los pilotos fallidos se ocultan o se minimizan en los informes</span>
+</li>
+</ul>
+</div>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">Organización con mentalidad de crecimiento</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Los proyectos comienzan con hipótesis explícitas y criterios de éxito/fracaso definidos</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Los post-mortems son rituales celebrados: «¿qué aprendimos?» es la pregunta central</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Las ideas radicales ascienden sin filtro; el liderazgo espera sorpresas</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Los fracasos de los pilotos se documentan y se comparten como activos de conocimiento</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Dados de Pesquisa -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Impacto medible de la mentalidad en la innovación
+        </h3>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span>Las empresas que sus propios empleados identifican como poseedoras de una "cultura de crecimiento" generan <strong>34% más ingresos por innovación</strong> (productos/servicios lanzados en los últimos 3 años) frente a organizaciones de cultura fija (Deloitte, 2022)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span>En estudios experimentales de Dweck con ejecutivos, los grupos a los que se enseñó sobre la mentalidad de crecimiento propusieron <strong>2,3x más ideas fuera de lo común</strong> en sesiones de ideación frente a grupos de control</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>47%</strong> de los profesionales de innovación señalan el «miedo a fracasar públicamente» como la principal barrera para proponer ideas nuevas (InnoLead Research, 2023)</span>
+</li>
+</ul>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Señal diagnóstica inmediata
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-4-t2-p2">Pregúntale a tu equipo: "¿Cuál fue el último experimento que hiciste y no salió bien?" Si nadie responde en 10 segundos —o si la respuesta viene seguida de excusas—, tu organización tiene un problema de mentalidad, no de competencia técnica. Los equipos que innovan hablan de los fracasos con tanta naturalidad como de los éxitos.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 3: O poder do "ainda nao" -->
+<section class="mb-16" data-inema-topic="modulo-1-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">⏳ El poder del «todavía no» (The Power of Yet)</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t3-p1">
+        En 2014, Dweck dio una charla TED que se convirtió en una de las más vistas sobre educación. El concepto central: una escuela en Chicago había sustituido la calificación de "reprobado" por "aún no aprobado". Dos palabritas — <em>«todavía no»</em> — cambiaron por completo el mensaje que recibe el alumno. En vez de «fallaste», el mensaje pasa a ser: <strong class="text-emerald-400">«vas por buen camino»</strong>. Este cambio de enfoque tiene profundas implicaciones para la forma en que las organizaciones abordan los errores y el desarrollo.
+      </p>
+<!-- Conceito Central -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🌱</span> "Aún no" vs. "Reprobado": la psicología del encuadre
+        </h3>
+<p class="text-neutral-300 mb-4" data-inema-block="m1-4-t3-p2">
+          Cuando alguien oye "no lo lograste", el significado implícito es: <em>no tienes lo necesario</em>. El pasado define el futuro. Cuando escuchas «todavía no lo has logrado», significa: <em>estás en tránsito</em>. Hay un camino. El tiempo verbal de «todavía» apunta hacia adelante.
+        </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600 text-center">
+<div class="text-2xl mb-2">📝</div>
+<div class="text-sm font-semibold text-emerald-400 mb-1">Elogia el proceso</div>
+<div class="text-xs text-neutral-400">No "eres inteligente", sino "te esforzaste mucho en esto"</div>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600 text-center">
+<div class="text-2xl mb-2">🔄</div>
+<div class="text-sm font-semibold text-emerald-400 mb-1">Replantea el error</div>
+<div class="text-xs text-neutral-400">No "fracasamos", sino "descubrimos lo que no funciona: ¿cuál es el siguiente paso?"</div>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600 text-center">
+<div class="text-2xl mb-2">🎯</div>
+<div class="text-sm font-semibold text-emerald-400 mb-1">Define el siguiente paso</div>
+<div class="text-xs text-neutral-400">Todo comentario negativo lleva a una pregunta: «¿qué aprendimos y cómo ajustamos el rumbo?»</div>
+</div>
+</div>
+</div>
+<!-- Timeline: da nota "F" ao "ainda nao" -->
+<h3 class="text-lg font-semibold text-emerald-400 mb-4">Cómo aplicar el "Todavía no" en un contexto corporativo</h3>
+<div class="space-y-4 mb-6">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-sm">1</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-white mb-1">En las evaluaciones de desempeño</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t3-p3">Sustituye «no alcanzó la meta» por «todavía no la alcanzó y hemos identificado dos obstáculos específicos: X e Y. Plan para el próximo ciclo: Z». Esto transforma la evaluación de un juicio en planificación.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-sm">2</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-white mb-1">En proyectos de innovación</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t3-p4">¿El piloto falló? El lenguaje importa: "este camino aún no funcionó; ¿qué nos dice el dato sobre el próximo experimento?" Así mantienes al equipo en modo de investigación, no a la defensiva.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<span class="text-emerald-400 font-bold text-sm">3</span>
+</div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
+<h4 class="font-semibold text-white mb-1">En el desarrollo de personas</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t3-p5">Los líderes que dicen «todavía no dominas esto, pero mira cuánto has avanzado en los últimos 90 días» generan más motivación intrínseca que las metas de bonificación. El progreso visible motiva más que la recompensa futura.</p>
+</div>
+</div>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 4: Erro como dado (Amy Edmondson) -->
+<section class="mb-16" data-inema-topic="modulo-1-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">🔬 El error como dato: fallo inteligente vs. negligente</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t4-p1">
+        Amy Edmondson, profesora de Harvard Business School y creadora del concepto de seguridad psicológica, fue más allá de Dweck al distinguir tipos de fallas. No todos los errores son iguales: algunos se deben a negligencia o falta de atención; otros son inevitables en sistemas complejos; y otros son el resultado de hipótesis probadas deliberadamente, lo que ella llama <strong class="text-emerald-400">fallas inteligentes</strong>. La cultura que castiga todos los errores de la misma manera destruye justamente el tipo de fallo más valioso para la innovación.
+      </p>
+<!-- Conceito Principal: tipologia de falhas -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
+<span class="mr-2">🗂️</span> Taxonomía de Edmondson: tres tipos de fallas
+        </h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 px-3 py-1 rounded-full bg-red-500/20 text-red-400 text-xs font-bold">EVITAR</div>
+<div>
+<div class="font-semibold text-white mb-1">Falla por negligencia</div>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t4-p2">Ocurre cuando no se siguen procedimientos conocidos, hay descuido o el conocimiento ya existe, pero no se aplica. Debe investigarse, reducirse y abordarse con capacitación o mejoras en los procesos. Ejemplo: falla en el control de calidad durante la producción por omitir un paso estándar.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 px-3 py-1 rounded-full bg-yellow-500/20 text-yellow-400 text-xs font-bold">ACEPTAR</div>
+<div>
+<div class="font-semibold text-white mb-1">Falla por complejidad</div>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t4-p3">Ocurre en sistemas con múltiples variables que interactúan de forma imprevista. Nadie cometió un error: el sistema simplemente era demasiado opaco para prever el resultado. Debe investigarse para comprender mejor el sistema, pero no genera culpa individual. Ejemplo: falla en la cadena de suministro por una combinación poco frecuente de eventos.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex-shrink-0 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold">CELEBRAR</div>
+<div>
+<div class="font-semibold text-white mb-1">Falla inteligente</div>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t4-p4">Ocurre en la frontera del conocimiento, cuando una hipótesis bien formulada se prueba deliberadamente y revela una respuesta negativa. Es el fracaso más valioso de todos: cada «no funciona» en este contexto elimina una posibilidad y refina el espacio de soluciones. Debe documentarse, celebrarse y difundirse. Ejemplo: piloto de un nuevo modelo de negocio que fracasó, pero generó información valiosa sobre el segmento.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Dados de Pesquisa -->
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> El problema cultural: todo se trata por igual
+        </h3>
+<p class="text-neutral-300 mb-3" data-inema-block="m1-4-t4-p5">En una investigación con más de 2.000 ejecutivos en 17 países (HBS, 2011), Edmondson identificó que:</p>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>70% de las organizaciones</strong> castigan todos los tipos de fracaso por igual, destruyendo la distinción entre negligencia y experimentación inteligente</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span>En los mejores hospitales estudiados, los equipos reportaban <strong>más errores</strong> — no porque cometieran más errores, sino porque tenían la seguridad para comunicarlos y aprender de ellos</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span>La proporción ideal de "fracasos inteligentes documentados por proyecto" en las empresas más innovadoras era de <strong>1 por cada 3 experimentos</strong> realizados — evidencia de que realmente estaban en la frontera del conocimiento</span>
+</li>
+</ul>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 5: Praticas para cultivar mindset em times -->
+<section class="mb-16" data-inema-topic="modulo-1-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🛠️ Prácticas para cultivar una mentalidad de crecimiento en los equipos</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t5-p1">
+        La mentalidad no es un rasgo de personalidad inmutable: es un patrón de respuesta que puede moldearse mediante el entorno, el liderazgo y los rituales de un equipo. La buena noticia: no tienes que esperar a que todos "cambien de mentalidad" por cuenta propia. Las estructuras y prácticas adecuadas crean las condiciones para que la mentalidad de crecimiento surja y se consolide con el tiempo.
+      </p>
+<!-- Grid de praticas -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🔁</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Retrospectivas de aprendizaje</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t5-p2">Al final de cada sprint, proyecto o trimestre, dedica tiempo no solo a preguntar "qué salió bien o mal", sino también "¿qué aprendimos que no sabíamos antes?" Separa los aprendizajes de los errores; esto fomenta la producción deliberada de conocimiento nuevo, no solo el análisis a posteriori.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🏆</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Premio al Mejor Fracaso</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t5-p3">Empresas como Tata Group (Premio al Mejor Fracaso Cancelado), Grey Advertising y Amazon reconocen públicamente el experimento que fracasó de la forma más inteligente. El ritual del reconocimiento público rompe el tabú cultural del error más rápido que cualquier capacitación.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">💬</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Feedback formulado como aprendizaje</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t5-p4">Entrena a los líderes para dar feedback con el modelo «qué estuvo bien + qué se puede mejorar + cómo». No digas «te equivocaste aquí», sino «esta decisión generó el resultado X; con lo que sabemos ahora, ¿qué harías diferente?». Orienta la conversación hacia el futuro, no hacia el pasado.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">📋</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Hipótesis antes de ejecutar</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t5-p5">Antes de cualquier iniciativa, documenta: "¿Cuál es nuestra hipótesis? ¿Qué esperamos que ocurra y por qué?" Esto convierte cualquier resultado —éxito o fracaso— en un dato valioso, porque había una predicción previa con la que compararlo. Sin una hipótesis explícita, no hay aprendizaje, solo reacción.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">🗣️</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Liderazgo vulnerable</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t5-p6">Nada instala una mentalidad de crecimiento más rápido que un líder que dice públicamente: "Me equivoqué en esto. Esto es lo que aprendí." La vulnerabilidad desde arriba libera la seguridad desde abajo. Brené Brown y Amy Edmondson coinciden en este punto: la vulnerabilidad estratégica del liderazgo es el detonador de la cultura de crecimiento.</p>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
+<div class="text-2xl mb-2">📚</div>
+<h4 class="font-semibold text-emerald-400 mb-2">Biblioteca de experimentos</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t5-p7">Documenta los experimentos anteriores en un repositorio accesible: hipótesis, método, resultado y aprendizaje. Esto crea activos de conocimiento organizacional, evita repetir los mismos errores y demuestra institucionalmente que se valora experimentar: «nuestros fracasos se convierten en un archivo de conocimiento».</p>
+</div>
+</div>
+<!-- Dica Pratica -->
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">🚀</span> Por dónde empezar mañana
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-4-t5-p8">Elige UNA práctica, no seis. Empieza por la más fácil de implementar en tu contexto. Si lideras un equipo pequeño, empieza por la retrospectiva de aprendizaje. Si eres un gerente sénior, empieza por la vulnerabilidad pública — comparte un error que cometiste y lo que aprendiste. La señal que esto envía a la organización tiene un valor desproporcionado respecto al esfuerzo.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- TOPICO 6: Armadilhas — "False Growth Mindset" -->
+<section class="mb-16" data-inema-topic="modulo-1-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">⚠️ Trampas: el «false growth mindset» y cómo evitarlo</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t6-p1">
+        En 2015, Dweck publicó un artículo crítico sobre la forma en que el concepto de growth mindset había sido adoptado por el mundo corporativo y educativo. Su conclusión fue preocupante: la mayoría de las organizaciones que "adoptaron" la mentalidad de crecimiento estaba practicando una versión superficial y distorsionada — lo que ella llamó <strong class="text-emerald-400">mentalidad de crecimiento falsa</strong>. Entender estas distorsiones es tan importante como entender el concepto original.
+      </p>
+<!-- Alerta Principal -->
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center">
+<span class="mr-2">⚠️</span> Las 4 distorsiones más comunes
+        </h3>
+<div class="space-y-5">
+<div>
+<h4 class="font-semibold text-white mb-2">1. "El esfuerzo es lo único que importa"</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t6-p2">Elogiar solo el esfuerzo sin vincularlo con el aprendizaje crea lo que Dweck llama "esfuerzo sin estrategia". Un estudiante o profesional que se esfuerza mucho pero usa el enfoque equivocado no está creciendo: se está agotando. La mentalidad de crecimiento auténtica implica esfuerzo <em>más</em> estrategia <em>más</em> aprendizaje. Limitarse a elogiar «trabajaste mucho» sin analizar el método es incompleto.</p>
+</div>
+<div>
+<h4 class="font-semibold text-white mb-2">2. "Tengo mentalidad de crecimiento en todo"</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t6-p3">Nadie tiene una mentalidad de crecimiento en todas las áreas al mismo tiempo. Dweck admite que ella misma tiene desencadenantes que la hacen volver a una mentalidad fija: situaciones de mucha presión o en las que su identidad está en juego. La honestidad sobre los contextos específicos en los que operas con una mentalidad fija es el verdadero punto de partida para cambiar.</p>
+</div>
+<div>
+<h4 class="font-semibold text-white mb-2">3. «Basta con predicar el concepto»</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t6-p4">Las organizaciones que solo declaran "aquí valoramos la mentalidad de crecimiento" sin cambiar prácticas, incentivos y rituales están haciendo exactamente lo que Schein llamó un cambio de artefacto sin tocar los supuestos. Si el sistema de evaluación todavía castiga los errores, el discurso sobre el crecimiento es ruido vacío — e incluso contraproducente, pues genera desconfianza.</p>
+</div>
+<div>
+<h4 class="font-semibold text-white mb-2">4. «El fracaso siempre es bueno»</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m1-4-t6-p5">La romantización del fracaso —"fallar rápido, fallar a menudo" sin criterio— es otra forma de superficialidad. No todo fracaso es inteligente. Un experimento mal diseñado, sin una hipótesis clara o sin aprendizajes extraídos, no es innovación: es desperdicio de recursos. La mentalidad de crecimiento defiende aprender del fracaso, no celebrarlo en sí mismo.</p>
+</div>
+</div>
+</div>
+<!-- Grid: Falso vs Autentico -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">False Growth Mindset</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Workshop de "mentalidad" sin cambiar el sistema de evaluación</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>«Valoramos el error», pero el bono disminuye cuando un piloto no se convierte en producto</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>¿Elogiar el esfuerzo sin preguntar "qué aprendiste?"</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Declarar la mentalidad de crecimiento como un valor en el mural de valores</span>
+</li>
+</ul>
+</div>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">Mentalidad de crecimiento auténtica</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Las métricas de innovación incluyen «experimentos ejecutados y documentados» como KPI</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Los pilotos que fracasan pero generan aprendizajes se reconocen en las reuniones generales</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>El feedback vincula el esfuerzo con un aprendizaje específico: "¿qué cambiarías de tu enfoque?"</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>El liderazgo modela la vulnerabilidad y el aprendizaje público de forma constante</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Conceito Final -->
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center">
+<span class="mr-2">🔑</span> La prueba de autenticidad
+        </h3>
+<p class="text-neutral-300" data-inema-block="m1-4-t6-p6">La pregunta definitiva para saber si una organización tiene una mentalidad de crecimiento auténtica o falsa: <em>"¿Al último profesional cuyo piloto se canceló por un resultado negativo lo ascendieron, lo mantuvieron en su puesto o lo despidieron?"</em> La respuesta a esta pregunta vale más que cualquier declaración de valores. El sistema de incentivos es el verdadero ADN cultural, no lo que está escrito en el sitio web.</p>
+</div>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</section>
+<!-- RESUMO DO MODULO -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Resumen del módulo
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Dos tipos de creencias sobre la capacidad</strong>
+<span class="text-neutral-400"> - Mentalidad fija (capacidad innata e inmutable) vs. mentalidad de crecimiento (la capacidad se desarrolla con esfuerzo, estrategia y aprendizaje). La neuroplasticidad confirma la segunda.</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">La mentalidad fija paraliza la innovación</strong>
+<span class="text-neutral-400"> - Las organizaciones donde predomina la mentalidad fija filtran ideas radicales, ocultan fracasos y hacen que experimentar sea psicológicamente inseguro.</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">"Aún no" reencuadra el fracaso</strong>
+<span class="text-neutral-400"> - Sustituir «no lo lograste» por «todavía no lo lograste» cambia el enfoque del juicio al proceso y mantiene abierto el camino.</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">No todos los errores son iguales</strong>
+<span class="text-neutral-400"> - Edmondson distingue entre fallas por negligencia (evitar), por complejidad (aceptar) e inteligentes (celebrar). Castigarlas todas por igual destruye precisamente el tipo de falla más valioso.</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Las prácticas crean el entorno</strong>
+<span class="text-neutral-400"> - Las retrospectivas de aprendizaje, las hipótesis documentadas antes de ejecutar, la retroalimentación orientada al futuro y el liderazgo vulnerable son las palancas prácticas para cultivar una mentalidad de crecimiento.</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-emerald-400 mt-1">✓</span>
+<div>
+<strong class="text-white">False growth mindset es peor que no tener ninguno</strong>
+<span class="text-neutral-400"> - Promover el crecimiento sin cambiar los incentivos genera desconfianza. La prueba real: ¿qué pasa con quien tiene un piloto cancelado?</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-emerald-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">1.5 - Papel del liderazgo</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Volver a la Ruta
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-5.html">
+            1.5 - Papel del liderazgo →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Cultura de innovación - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

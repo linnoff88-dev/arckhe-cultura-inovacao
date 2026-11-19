@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Comunidad de Práctica | Cultura de Innovación</title>
+<!-- ANTI-FOUC -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark');
+      else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr);
+      else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system'
+        ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura'
+          ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif'
+          : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = {
+        emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66],
+        amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60]
+      };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0] + '');
+      s.setProperty('--accent-s', a[1] + '%');
+      s.setProperty('--accent-l', a[2] + '%');
+      s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
+    } catch (err) {
+      try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {}
+    }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+
+    /* Light mode overrides */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - cores de acento (trilha purple) */
+    html:not(.dark) .text-purple-400 { color: #7c3aed; }
+    html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
+    html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
+    html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
+    html:not(.dark) .hover\:bg-purple-500\/30:hover { background-color: rgba(124, 58, 237, 0.18); }
+
+    /* Light mode - remove gradientes */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+
+    /* Light mode - cores especiais */
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+
+    /* SVG animation */
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+  </style>
+<!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
+<script data-inema-manifest="" type="application/json">
+{
+  "course": "cultura-inovacao",
+  "tracks": [
+    { "n": "1", "title": "Fundamentos", "modules": [
+      { "id": "1-1", "title": "O que e Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+      { "id": "1-2", "title": "Pilares da Cultura de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+      { "id": "1-3", "title": "Modelos de Referencia", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+      { "id": "1-4", "title": "Mindset de Crescimento", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+      { "id": "1-5", "title": "Papel da Lideranca", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+      { "id": "1-6", "title": "Barreiras Comuns", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" },
+      { "id": "1-7", "title": "Metricas de Inovacao", "topics": 6, "href": "curso/trilha1/modulo-1-7.html" }
+    ]},
+    { "n": "2", "title": "Tecnicas e Ferramentas", "modules": [
+      { "id": "2-1", "title": "Design Thinking", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+      { "id": "2-2", "title": "Lean Startup", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-3", "title": "Sprint Design", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+      { "id": "2-4", "title": "SCAMPER e Brainstorming", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Jobs To Be Done", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-6", "title": "OKRs para Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" },
+      { "id": "2-7", "title": "Criatividade Sistematica", "topics": 6, "href": "curso/trilha2/modulo-2-7.html" },
+      { "id": "2-8", "title": "Prototipagem Rapida", "topics": 6, "href": "curso/trilha2/modulo-2-8.html" },
+      { "id": "2-9", "title": "Feedback Loops", "topics": 6, "href": "curso/trilha2/modulo-2-9.html" },
+      { "id": "2-10", "title": "Rituais de Inovacao", "topics": 6, "href": "curso/trilha2/modulo-2-10.html" }
+    ]},
+    { "n": "3", "title": "Avancado", "modules": [
+      { "id": "3-1", "title": "Programa Corporativo", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
+      { "id": "3-2", "title": "Intraempreendedorismo", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
+      { "id": "3-3", "title": "Inovacao Aberta", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+      { "id": "3-4", "title": "Ambidestria Organizacional", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
+      { "id": "3-5", "title": "IA como Acelerador", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
+      { "id": "3-6", "title": "Casos Reais", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" },
+      { "id": "3-7", "title": "ROI de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-7.html" },
+      { "id": "3-8", "title": "Escalando Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-8.html" },
+      { "id": "3-9", "title": "Governanca de Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-9.html" },
+      { "id": "3-10", "title": "Comunidade de Pratica", "topics": 6, "href": "curso/trilha3/modulo-3-10.html" },
+      { "id": "3-11", "title": "Futuro da Inovacao", "topics": 6, "href": "curso/trilha3/modulo-3-11.html" }
+    ]}
+  ]
+}
+  </script>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-10.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-10.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-10.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-10.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-10.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-10.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentos</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Técnicas</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Avanzado</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-purple-400" href="../../index.html">Inicio</a>
+<span>/</span>
+<a class="hover:text-purple-400" href="index.html">Ruta 3</a>
+<span>/</span>
+<span class="text-purple-400">Módulo 3.10</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.10</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">👥 Comunidad de práctica</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Cómo las redes internas de aprendizaje colectivo —las Comunidades de Práctica de Etienne Wenger— sostienen y amplifican la cultura de innovación mucho más de lo que cualquier programa formal puede lograr por sí solo.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">6</div>
+<div class="text-xs text-neutral-400">Temas</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">45</div>
+<div class="text-xs text-neutral-400">Minutos</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Avanzado</div>
+<div class="text-xs text-neutral-400">Nivel</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-purple-400">Cultura</div>
+<div class="text-xs text-neutral-400">Tipo</div>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-10" data-inema-track="3">
+<!-- TOPICO 1: O que e uma CoP -->
+<section class="mb-16" data-inema-topic="modulo-3-10#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">📚 Qué es una comunidad de práctica</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t1-p1">
+        En 1991, el investigador Jean Lave y el teórico social Etienne Wenger acuñaron el concepto de <strong class="text-purple-400">Comunidad de Práctica (CoP)</strong> al estudiar cómo aprenden realmente los aprendices — no en las aulas, sino practicando junto a maestros. Wenger desarrolló el concepto durante décadas y lo formalizó en «Communities of Practice: Learning, Meaning, and Identity» (1998). La definición es precisa: una CoP es un grupo de personas que comparten un interés o profesión y <em>aprenden a hacerlo mejor mientras interactúan con regularidad</em>.
+      </p>
+<!-- SVG: Estrutura de uma CoP (malha de nos conectados) -->
+<div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-4 mb-6">
+<svg aria-label="Diagrama de la estructura de una Comunidad de Práctica: núcleo, comunidad activa y periferia conectados en red" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 700 320" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="m3-10-grad-purple" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#a855f7" stop-opacity="0.7"></stop>
+<stop offset="100%" stop-color="#7c3aed" stop-opacity="0.4"></stop>
+</lineargradient>
+<lineargradient id="m3-10-grad-cyan" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"></stop>
+<stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.4"></stop>
+</lineargradient>
+<filter id="m3-10-glow">
+<fegaussianblur result="blur" stddeviation="1.8"></fegaussianblur>
+<femerge><femergenode in="blur"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
+</filter>
+<pattern height="28" id="m3-10-grid" patternunits="userSpaceOnUse" width="28">
+<path d="M 28 0 L 0 0 0 28" fill="none" stroke="#a855f7" stroke-opacity="0.2" stroke-width="0.3"></path>
+</pattern>
+</defs>
+<!-- Fundo grid -->
+<rect fill="url(#m3-10-grid)" height="320" rx="12" width="700"></rect>
+<!-- Circulos concentricos representando camadas -->
+<circle cx="350" cy="160" fill="none" r="120" stroke="#a855f7" stroke-dasharray="6 4" stroke-opacity="0.2" stroke-width="1"></circle>
+<circle cx="350" cy="160" fill="none" r="70" stroke="#a855f7" stroke-dasharray="4 3" stroke-opacity="0.3" stroke-width="1"></circle>
+<!-- Nucleo -->
+<circle cx="350" cy="160" fill="url(#m3-10-grad-purple)" filter="url(#m3-10-glow)" r="32" stroke="#a855f7" stroke-width="2"></circle>
+<text fill="#e9d5ff" font-size="10" font-weight="600" text-anchor="middle" x="350" y="155">Núcleo</text>
+<text fill="#c4b5fd" font-size="9" text-anchor="middle" x="350" y="169">Champions</text>
+<!-- Nos da comunidade ativa -->
+<circle class="wf-a" cx="230" cy="100" fill="url(#m3-10-grad-purple)" r="20" stroke="#a855f7" stroke-width="1.5"></circle>
+<text fill="#e9d5ff" font-size="9" text-anchor="middle" x="230" y="105">Activo</text>
+<circle class="wf-a" cx="470" cy="100" fill="url(#m3-10-grad-purple)" r="20" stroke="#a855f7" stroke-width="1.5"></circle>
+<text fill="#e9d5ff" font-size="9" text-anchor="middle" x="470" y="105">Activo</text>
+<circle class="wf-a" cx="230" cy="220" fill="url(#m3-10-grad-purple)" r="20" stroke="#a855f7" stroke-width="1.5"></circle>
+<text fill="#e9d5ff" font-size="9" text-anchor="middle" x="230" y="225">Activo</text>
+<circle class="wf-a" cx="470" cy="220" fill="url(#m3-10-grad-purple)" r="20" stroke="#a855f7" stroke-width="1.5"></circle>
+<text fill="#e9d5ff" font-size="9" text-anchor="middle" x="470" y="225">Activo</text>
+<!-- Nos da periferia -->
+<circle class="wf-a" cx="130" cy="80" fill="url(#m3-10-grad-cyan)" r="13" stroke="#38bdf8" stroke-width="1.5"></circle>
+<text fill="#bae6fd" font-size="8" text-anchor="middle" x="130" y="84">Periferia</text>
+<circle class="wf-a" cx="570" cy="80" fill="url(#m3-10-grad-cyan)" r="13" stroke="#38bdf8" stroke-width="1.5"></circle>
+<text fill="#bae6fd" font-size="8" text-anchor="middle" x="570" y="84">Periferia</text>
+<circle class="wf-a" cx="130" cy="240" fill="url(#m3-10-grad-cyan)" r="13" stroke="#38bdf8" stroke-width="1.5"></circle>
+<text fill="#bae6fd" font-size="8" text-anchor="middle" x="130" y="244">Periferia</text>
+<circle class="wf-a" cx="570" cy="240" fill="url(#m3-10-grad-cyan)" r="13" stroke="#38bdf8" stroke-width="1.5"></circle>
+<text fill="#bae6fd" font-size="8" text-anchor="middle" x="570" y="244">Periferia</text>
+<!-- Linhas de conexao: nucleo -> ativos -->
+<line stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.5" x1="320" x2="248" y1="140" y2="112"></line>
+<line stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.5" x1="380" x2="452" y1="140" y2="112"></line>
+<line stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.5" x1="320" x2="248" y1="180" y2="208"></line>
+<line stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.5" x1="380" x2="452" y1="180" y2="208"></line>
+<!-- Linhas: ativos -> periferia -->
+<line stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" x1="212" x2="143" y1="92" y2="82"></line>
+<line stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" x1="452" x2="557" y1="92" y2="82"></line>
+<line stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" x1="212" x2="143" y1="228" y2="238"></line>
+<line stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" x1="452" x2="557" y1="228" y2="238"></line>
+<!-- Labels das camadas -->
+<text fill="#a855f7" font-size="10" font-weight="600" text-anchor="middle" x="350" y="296">Comunidad Activa</text>
+<text fill="#38bdf8" font-size="9" text-anchor="middle" x="100" y="296">Periferia</text>
+<text fill="#38bdf8" font-size="9" text-anchor="middle" x="600" y="296">Periferia</text>
+<!-- Titulo -->
+<text fill="#d8b4fe" font-size="12" font-weight="600" text-anchor="middle" x="350" y="22">Estructura de una comunidad de práctica</text>
+</svg>
+</div>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
+<span class="mr-2">📝</span> Los 3 elementos constitutivos de Wenger
+        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Domain (dominio)</h4>
+<p class="text-xs text-neutral-300">El área de conocimiento compartida que le da identidad al grupo. Ej.: «innovación en producto digital». Sin un dominio claro, la CoP es solo un grupo de chat.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Comunidad (Comunidad)</h4>
+<p class="text-xs text-neutral-300">Las relaciones entre miembros: quién ayuda a quién, cómo intercambian experiencias y cómo construyen confianza y reputación con el tiempo.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Práctica</h4>
+<p class="text-xs text-neutral-300">El repertorio compartido: herramientas, frameworks, historias, casos, vocabulario y formas de resolver problemas que el grupo va acumulando.</p>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-3">📊 Las CoPs en cifras</h3>
+<ul class="space-y-2 text-neutral-300 text-sm">
+<li><strong class="text-purple-400">World Bank:</strong> redujo en 40% el tiempo de elaboración de informes tras implementar CoPs de conocimiento sectorial (Wenger, McDermott &amp; Snyder, 2002).</li>
+<li><strong class="text-purple-400">Schlumberger:</strong> ahorró US$ 200 millones en 5 años mediante la reutilización del conocimiento a través de CoPs de ingeniería (McKinsey Quarterly, 2003).</li>
+<li><strong class="text-purple-400">Xerox:</strong> las «Eureka communities» de técnicos de campo generaron más de 5.000 consejos que ahorraron US$ 100 millones en atenciones redundantes.</li>
+</ul>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 2: Por que CoPs sustentam a cultura -->
+<section class="mb-16" data-inema-topic="modulo-3-10#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🌎 Por qué las CoPs sostienen la cultura de innovación</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t2-p1">
+        Los programas formales de innovación dependen del presupuesto, los patrocinadores y la prioridad estratégica: tres cosas que cambian con cada ciclo de liderazgo. Las CoP son diferentes: sobreviven gracias a <strong class="text-purple-400">legitimidad social, no por mandato jerárquico</strong>. Cuando un ingeniero aprende algo útil en una CoP y resuelve un problema real al día siguiente, la comunidad gana credibilidad de forma orgánica, algo que ningún programa vertical puede comprar.
+      </p>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4">🔗 Los 4 mecanismos mediante los cuales las CoPs cultivan la innovación</h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">1</span>
+<div>
+<strong class="text-white">Transferencia de conocimiento tácito</strong>
+<p class="text-neutral-400 text-sm mt-1">El conocimiento tácito (cómo navegar la política, cómo conseguir una aprobación rápida, qué atajos funcionan) solo se transfiere mediante la interacción social, no mediante la documentación. Las CoPs son el canal natural.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">2</span>
+<div>
+<strong class="text-white">Psicología de la seguridad ampliada</strong>
+<p class="text-neutral-400 text-sm mt-1">Dentro de una CoP, los miembros experimentan y se equivocan ante pares que los respetan, no ante jefes que los evalúan. Esto reduce el costo percibido del riesgo y aumenta la frecuencia de los experimentos.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">3</span>
+<div>
+<strong class="text-white">Polinización cruzada</strong>
+<p class="text-neutral-400 text-sm mt-1">Una CoP de innovación reúne a personas de distintas áreas en torno a un dominio. Cuando el equipo de TI y el área comercial resuelven juntos el mismo problema, surgen soluciones que ninguno de los dos habría encontrado por su cuenta.</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">4</span>
+<div>
+<strong class="text-white">Identidad de innovador</strong>
+<p class="text-neutral-400 text-sm mt-1">Wenger argumenta que la participación en comunidades moldea <em>quiénes somos</em>, no solo lo que sabemos. Ser miembro activo de una CoP de innovación hace que la persona se identifique como innovadora, y eso cambia su comportamiento.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+<div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
+<h4 class="text-sm font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">✓</span> CoP que sostiene la cultura</h4>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Agenda guiada por los miembros, no por RR. HH.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Participación voluntaria con valor intrínseco</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Repertorio generado por los propios miembros</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Éxito medido por el impacto en el trabajo real</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
+<h4 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">✗</span> CoP que se convierte en burocracia</h4>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Agenda dictada por el gestor o por el programa</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>La asistencia es obligatoria y queda registrada en el sistema</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Diapositivas corporativas recicladas en cada reunión</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>KPI de cantidad (miembros, encuentros, publicaciones)</span></li>
+</ul>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 3: Papeis -->
+<section class="mb-16" data-inema-topic="modulo-3-10#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🌟 Roles: Champions, Sponsors y Facilitadores</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t3-p1">
+        Wenger y sus colegas identificaron que las CoP exitosas no son democráticas en el sentido de carecer de roles; al contrario, tienen roles claros, pero <strong class="text-purple-400">legitimados por la comunidad, no por la jerarquía</strong>. La confusión entre el rol organizacional y el rol en la CoP es una de las principales causas de mortalidad prematura.
+      </p>
+<!-- Timeline de papeis -->
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-5">🏆 Los tres roles esenciales</h3>
+<div class="space-y-5">
+<div class="flex items-start space-x-4">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/40 text-purple-400 font-bold text-sm flex-shrink-0">C</div>
+<div class="flex-1">
+<h4 class="font-semibold text-purple-400 mb-1">Champion (líder de la comunidad)</h4>
+<p class="text-sm text-neutral-300 mb-2">El motor de la CoP. Conoce a fondo el dominio, cataloga el repertorio y sus pares lo reconocen como referente: <em>independiente</em> del cargo formal. En el modelo de Wenger, el champion es elegido por la práctica, no por designación gerencial.</p>
+<div class="text-xs text-neutral-400 bg-dark-700/50 rounded-lg p-2">
+<strong>Dedicación típica:</strong> 20-30% del tiempo. Ejemplos: el ingeniero a quien todos consultan antes de abrir un incidente; el diseñador que organiza las retrospectivas mensuales.
+              </div>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/40 text-purple-400 font-bold text-sm flex-shrink-0">S</div>
+<div class="flex-1">
+<h4 class="font-semibold text-purple-400 mb-1">Sponsor (patrocinador ejecutivo)</h4>
+<p class="text-sm text-neutral-300 mb-2">Alguien de la gerencia media o sénior que elimina barreras operativas: libera horas en el calendario, garantiza presupuesto para eventos presenciales y defiende la CoP en reuniones de portafolio. El sponsor no participa en el día a día, pero <strong>protege el espacio</strong>.</p>
+<div class="text-xs text-neutral-400 bg-dark-700/50 rounded-lg p-2">
+<strong>Error clásico:</strong> que el sponsor se convierta en el "dueño" de la CoP y defina la agenda de las reuniones. Esto elimina la autonomía que genera un compromiso genuino.
+              </div>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/40 text-purple-400 font-bold text-sm flex-shrink-0">F</div>
+<div class="flex-1">
+<h4 class="font-semibold text-purple-400 mb-1">Facilitador (Core Team)</h4>
+<p class="text-sm text-neutral-300 mb-2">Un grupo pequeño (3-7 personas) que colidera la comunidad junto con el champion. Se encarga de la logística, la integración de nuevos miembros, la selección de contenidos y la organización de rituales. El rol debe rotarse cada 12-18 meses para evitar una oligarquía.</p>
+<div class="text-xs text-neutral-400 bg-dark-700/50 rounded-lg p-2">
+<strong>Referencia:</strong> Wenger, McDermott &amp; Snyder (2002) llaman a este grupo "core group" y recomiendan un tamaño máximo del 15% de la comunidad activa.
+              </div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
+<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Consejo práctico: separar la jerarquía del rol</h3>
+<p class="text-neutral-300 text-sm">Nunca designes al champion según su cargo. Pregunta a los miembros: «¿A quién buscas cuando tienes una duda difícil sobre X?». La respuesta colectiva identifica al champion natural. Formaliza ese papel sin cambiar la remuneración; el reconocimiento simbólico (visibilidad interna, invitaciones a eventos externos) ya es suficiente en la mayoría de las organizaciones.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 4: Rituais, canais e cadencia -->
+<section class="mb-16" data-inema-topic="modulo-3-10#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">📅 Rituales, canales y cadencia</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t4-p1">
+        Wenger describe el <strong class="text-purple-400">repertorio compartido</strong> como uno de los tres pilares de la CoP; buena parte de este repertorio se construye mediante rituales. Los rituales son encuentros recurrentes con un formato reconocible que crean un sentido de pertenencia y continuidad. Sin rituales, la comunidad es un grupo con buenas intenciones; con rituales, tiene identidad e historia.
+      </p>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4">🆕 Cadencia recomendada</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<div class="text-purple-400 font-bold text-sm mb-1">Semanal</div>
+<div class="text-xs text-neutral-300 mb-2">Canal asíncrono (Slack/Teams)</div>
+<ul class="text-xs text-neutral-400 space-y-1">
+<li>• Publicación con una idea clave / artículo de la semana</li>
+<li>• "Lo que aprendí esta semana"</li>
+<li>• Pregunta abierta para la comunidad</li>
+</ul>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<div class="text-purple-400 font-bold text-sm mb-1">Quincenal / Mensual</div>
+<div class="text-xs text-neutral-300 mb-2">Encuentro sincrónico (60-90 min)</div>
+<ul class="text-xs text-neutral-400 space-y-1">
+<li>• Intercambio de casos: alguien presenta un problema real</li>
+<li>• Taller práctico (herramienta, framework)</li>
+<li>• Invitado externo / investigador</li>
+</ul>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<div class="text-purple-400 font-bold text-sm mb-1">Trimestral / Semestral</div>
+<div class="text-xs text-neutral-300 mb-2">Evento presencial (medio día)</div>
+<ul class="text-xs text-neutral-400 space-y-1">
+<li>• Hackathon interno de dominio</li>
+<li>• Revisión del repertorio compartido</li>
+<li>• Ceremonia de reconocimiento</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-4">📱 Stack de canales</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-dark-700/50 rounded-lg p-3">
+<span class="text-purple-400 font-semibold text-xs block mb-1">Asíncrono (texto)</span>
+<span class="text-neutral-300 text-xs">Canal de Slack/Teams con temas fijos: #duvidas, #casos, #recursos. Evita un canal único: la polisemia mata la señal.</span>
+</div>
+<div class="bg-dark-700/50 rounded-lg p-3">
+<span class="text-purple-400 font-semibold text-xs block mb-1">Sincronización (video)</span>
+<span class="text-neutral-300 text-xs">Llamada por Zoom/Meet con grabación y resumen publicado en 24h para quienes no participaron.</span>
+</div>
+<div class="bg-dark-700/50 rounded-lg p-3">
+<span class="text-purple-400 font-semibold text-xs block mb-1">Repositorio</span>
+<span class="text-neutral-300 text-xs">Notion/Confluence con casos, glosario vivo y plantillas. Es el conocimiento que permanece cuando las personas se van.</span>
+</div>
+<div class="bg-dark-700/50 rounded-lg p-3">
+<span class="text-purple-400 font-semibold text-xs block mb-1">Presencial</span>
+<span class="text-neutral-300 text-xs">Mínimo 1 vez al año. Microsoft (2022): los vínculos débiles se deterioran un 25% al año en entornos 100% remotos.</span>
+</div>
+</div>
+<p class="text-neutral-400 text-xs mt-3">⚠ Trampa: demasiada cadencia mata la espontaneidad. La mejor cadencia es la <strong class="text-white">más dispersa que aún mantenga continuidad</strong> — si los miembros llegan cansados, reduce la frecuencia y aumenta la calidad.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 5: Reconhecimento e gamificacao -->
+<section class="mb-16" data-inema-topic="modulo-3-10#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🏆 Reconocimiento y gamificación</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t5-p1">
+        La paradoja del reconocimiento en las CoPs: el dinero mata la motivación intrínseca. Edward Deci y Richard Ryan (Teoría de la Autodeterminación, 1985-2000) demostraron que las recompensas extrínsecas reducen el compromiso con actividades que las personas ya realizan por placer. Esto no significa ignorar el reconocimiento, sino <strong class="text-purple-400">reconocer de una forma que amplifique la motivación intrínseca</strong>, no que la reemplace.
+      </p>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4">🌟 Sistema de reconocimiento en 3 capas</h3>
+<div class="space-y-4">
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<div class="flex items-center justify-between mb-2">
+<h4 class="text-sm font-semibold text-purple-400">Capa 1: Visibilidad interna</h4>
+<span class="text-xs text-neutral-500">Costo cero</span>
+</div>
+<p class="text-xs text-neutral-300">Mención pública en el boletín interno, publicación en el canal general de la empresa y presentación de casos en reuniones generales. La visibilidad entre colegas motiva más que el bono individual (Amabile &amp; Kramer, "The Progress Principle", 2011).</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<div class="flex items-center justify-between mb-2">
+<h4 class="text-sm font-semibold text-purple-400">Capa 2: Acceso a oportunidades</h4>
+<span class="text-xs text-neutral-500">Bajo costo</span>
+</div>
+<p class="text-xs text-neutral-300">Los miembros activos tienen prioridad para representar a la empresa en conferencias, participar en pilotos de nuevos proyectos, acceder a cursos externos y presentar junto con el C-level en eventos. El reconocimiento abre la puerta a más aprendizaje y cierra el ciclo de la motivación intrínseca.</p>
+</div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
+<div class="flex items-center justify-between mb-2">
+<h4 class="text-sm font-semibold text-purple-400">Capa 3: Gamificación ligera</h4>
+<span class="text-xs text-neutral-500">Usar con cuidado</span>
+</div>
+<p class="text-xs text-neutral-300">Las insignias, las tablas de clasificación y los puntos funcionan bien para <em>nuevos miembros</em> que aún no han interiorizado el valor de la comunidad. Para los veteranos, la gamificación intensa resulta paternalista. Regla: gamifica la incorporación, no la participación a largo plazo.</p>
+</div>
+</div>
+</div>
+<!-- Grid Fazer vs Evitar -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+<div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
+<h4 class="text-sm font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">✓</span> Reconocimiento que funciona</h4>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Específico: «Tu caso sobre X ayudó a Y personas»</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Inmediato: publicado justo después de la contribución</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Entre pares: validado por la comunidad, no solo por el gerente</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Vinculado al impacto en el negocio</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
+<h4 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">✗</span> Reconocimiento que distorsiona</h4>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Bonos por participación: crean presencia pasiva</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Clasificación individual — genera competencia, no colaboración</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Premiación solo en un evento anual: ciclo demasiado largo</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Vinculado a la evaluación formal del desempeño</span></li>
+</ul>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
+<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Referencia: el modelo de Toyota</h3>
+<p class="text-neutral-300 text-sm">Las CoPs de ingeniería de Toyota (obeya y jishuken) no usan puntos ni badges. El reconocimiento es la responsabilidad por un kaizen real que genera resultados visibles en la línea de producción. El trabajo es el premio — y es la razón por la que el Toyota Production System sobrevivió a 70 años de rotación gerencial.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- TOPICO 6: Como comecar e manter viva -->
+<section class="mb-16" data-inema-topic="modulo-3-10#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🚀 Cómo iniciar y mantener viva la comunidad</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t6-p1">
+        Wenger advirtió: <em>"Las CoP no se crean: se cultivan."</em> La metáfora del jardín es más precisa que la de la ingeniería. No construyes una CoP como construyes un proceso; preparas el suelo, plantas semillas, eliminas obstáculos y esperas a que los organismos vivos se desarrollen a su propio ritmo. El papel del gestor es crear las condiciones, no controlar los resultados.
+      </p>
+<!-- Timeline de lancamento -->
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
+<h3 class="text-lg font-semibold text-white mb-5">📅 Roadmap de lanzamiento (0-6 meses)</h3>
+<div class="space-y-3">
+<div class="flex items-start space-x-3">
+<div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M1</div>
+<div><strong class="text-white text-sm">Meses 1-2: Encuentra a los entusiastas</strong>
+<p class="text-neutral-400 text-xs mt-1">Identifica a 5-8 personas que ya lo practican informalmente. Entrevistas individuales: «¿Qué te gustaría aprender? ¿Qué podrías enseñar?». No lo anuncies todavía — evita la adhesión por estatus.</p></div>
+</div>
+<div class="flex items-start space-x-3">
+<div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M2</div>
+<div><strong class="text-white text-sm">Meses 2-3: Encuentro fundador</strong>
+<p class="text-neutral-400 text-xs mt-1">Reunión de 2h para cocrear el dominio, definir el core team y acordar el primer ritual. El encuentro no es de presentación: es trabajo real sobre un problema real.</p></div>
+</div>
+<div class="flex items-start space-x-3">
+<div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M3</div>
+<div><strong class="text-white text-sm">Meses 3-4: Apertura controlada</strong>
+<p class="text-neutral-400 text-xs mt-1">Invita a 15-20 personas por recomendación de los fundadores. Abre el canal y publica el primer caso. Las recomendaciones garantizan una alta densidad de interés antes de escalar.</p></div>
+</div>
+<div class="flex items-start space-x-3">
+<div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M4</div>
+<div><strong class="text-white text-sm">Meses 4-6: Primer resultado tangible</strong>
+<p class="text-neutral-400 text-xs mt-1">La CoP necesita un "resultado visible": un problema resuelto, un framework generado, un ahorro documentado. Ese resultado legitima su existencia ante los sponsors y los miembros periféricos indecisos.</p></div>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-purple-400 mb-4">🌿 Señales de salud de la CoP</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<h4 class="text-xs font-semibold text-purple-400 mb-2 uppercase tracking-wide">Saludable</h4>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Los nuevos miembros llegan por recomendación de quienes ya están</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Las preguntas surgen espontáneamente en el canal</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Los miembros se ayudan sin la mediación del champion</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>El repertorio crece sin fuerzas externas</span></li>
+</ul>
+</div>
+<div>
+<h4 class="text-xs font-semibold text-red-400 mb-2 uppercase tracking-wide">En riesgo</h4>
+<ul class="space-y-2 text-sm text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Solo el champion publica en el canal</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>La asistencia cae cuando el champion está ausente</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Las discusiones se quedan en la superficie, sin desacuerdos</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Ningún miembro nuevo en más de 3 meses</span></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
+<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> La regla de Wenger para la longevidad</h3>
+<p class="text-neutral-300 text-sm">En una entrevista con Harvard Business Review (2000), Wenger dijo: <em>"La CoP más duradera es la que aprende a reinventarse. Cuando se resuelve el dominio original, la comunidad necesita encontrar el siguiente problema relevante o disolverse con dignidad."</em> Que una CoP haya cumplido su propósito y deba cerrarse es una señal de éxito, no de fracaso.</p>
+</div>
+<div class="flex justify-start mt-6">
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
+</button>
+</div>
+</section>
+<!-- RESUMO FINAL -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Resumen del módulo
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">CoP = dominio + comunidad + práctica (Wenger)</strong>
+<span class="text-neutral-400"> — sin los tres elementos, es solo un grupo de interés</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Las CoP sobreviven gracias a la legitimidad social, no por mandato</strong>
+<span class="text-neutral-400"> — por eso resisten los cambios de liderazgo que acaban con los programas formales</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Roles claros sin jerarquía: champion, sponsor, facilitadores</strong>
+<span class="text-neutral-400"> — el champion se elige por lo que hace, no por su cargo</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Los rituales crean identidad; una cadencia espaciada mantiene la calidad</strong>
+<span class="text-neutral-400"> — async semanal + sync mensual + presencial semestral es el estándar probado</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-purple-400 mt-1">✓</span>
+<div>
+<strong class="text-white">El reconocimiento intrínseco supera a los bonos; la gamificación solo durante la incorporación</strong>
+<span class="text-neutral-400"> — 0-6 meses: cultivar entusiastas reales, no reclutar por estatus</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-purple-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">3.11 - Futuro de la Innovación</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
+            ← Volver a la Ruta
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-11.html">
+            3.11 - Futuro de la Innovación →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>Cultura de innovación - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      if (moduleCard) {
+        moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+          if (exp !== explanation) exp.classList.remove('active');
+        });
+      }
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeModal() {
+      document.querySelectorAll('.modal').forEach(modal => modal.classList.add('hidden'));
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>
