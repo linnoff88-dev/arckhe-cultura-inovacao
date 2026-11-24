@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Trilha 1 - Fundamentos | Cultura de Inovacao</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -84,7 +84,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -203,19 +203,19 @@
       transition: width 0.6s ease;
     }
   </style>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha1/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha1/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha1/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -251,13 +251,13 @@
 </div>
 </nav>
 <!-- HERO DA TRILHA -->
-<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="1">
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="1">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
 <!-- Texto do hero -->
 <div>
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4 uppercase tracking-wider">Trilha 1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4 text-neutral-100">🌱 Fundamentos da Cultura de Inovacao</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4 text-neutral-100">ðŸŒ± Fundamentos da Cultura de Inovacao</h1>
 <p class="text-neutral-300 text-lg mb-6">Entenda o que e, como funciona e por que a cultura vem antes de qualquer metodologia. O alicerce de tudo.</p>
 <!-- Stats -->
 <div class="grid grid-cols-3 gap-4 mb-6">
@@ -278,12 +278,12 @@
 <div class="bg-dark-800 rounded-xl p-4 border border-dark-600">
 <div class="flex justify-between items-center mb-2">
 <span class="text-sm text-neutral-400">Seu progresso</span>
-<span class="text-sm text-emerald-400 font-semibold inema-meter-pct">0%</span>
+<span class="text-sm text-emerald-400 font-semibold ARCKHÉ-meter-pct">0%</span>
 </div>
 <div class="t1-meter-bar mb-2">
-<div aria-label="Progresso da trilha 1" aria-valuemax="100" aria-valuemin="0" class="t1-meter-fill" data-inema-meter="trilha:1" role="progressbar"></div>
+<div aria-label="Progresso da trilha 1" aria-valuemax="100" aria-valuemin="0" class="t1-meter-fill" data-ARCKHÉ-meter="trilha:1" role="progressbar"></div>
 </div>
-<div class="text-xs text-neutral-500 inema-meter-count">0 de 42 topicos concluidos</div>
+<div class="text-xs text-neutral-500 ARCKHÉ-meter-count">0 de 42 topicos concluidos</div>
 </div>
 </div>
 <!-- SVG Hero futurista (emerald + ciano) -->
@@ -313,50 +313,50 @@
 <text fill="#34d399" font-size="11" font-weight="600" text-anchor="middle" x="240" y="160">INOVACAO</text>
 <text fill="#6ee7b7" font-size="9" text-anchor="middle" x="240" y="172">sistema vivo</text>
 </g>
-<!-- Nos satelites — 7 modulos em arco -->
-<!-- M1.1 — topo esq -->
+<!-- Nos satelites â€” 7 modulos em arco -->
+<!-- M1.1 â€” topo esq -->
 <g class="t1-a">
 <line opacity="0.5" stroke="#10b981" stroke-dasharray="4 3" stroke-width="1.2" x1="220" x2="140" y1="120" y2="72"></line>
 <rect fill="#1f2937" height="42" rx="8" stroke="#10b981" stroke-width="1.5" width="112" x="84" y="46"></rect>
 <text fill="#6ee7b7" font-size="9" font-weight="600" text-anchor="middle" x="140" y="64">1.1 O que e</text>
 <text fill="#9ca3af" font-size="8" text-anchor="middle" x="140" y="76">Cultura de Inovacao</text>
 </g>
-<!-- M1.2 — topo dir -->
+<!-- M1.2 â€” topo dir -->
 <g class="t1-a">
 <line opacity="0.5" stroke="#10b981" stroke-dasharray="4 3" stroke-width="1.2" x1="260" x2="340" y1="120" y2="72"></line>
 <rect fill="#1f2937" height="42" rx="8" stroke="#10b981" stroke-width="1.5" width="112" x="284" y="46"></rect>
 <text fill="#6ee7b7" font-size="9" font-weight="600" text-anchor="middle" x="340" y="64">1.2 Pilares</text>
 <text fill="#9ca3af" font-size="8" text-anchor="middle" x="340" y="76">da Cultura</text>
 </g>
-<!-- M1.3 — esq -->
+<!-- M1.3 â€” esq -->
 <g class="t1-a">
 <line opacity="0.5" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.2" x1="170" x2="96" y1="148" y2="148"></line>
 <rect fill="#1f2937" height="42" rx="8" stroke="#38bdf8" stroke-width="1.5" width="112" x="18" y="126"></rect>
 <text fill="#7dd3fc" font-size="9" font-weight="600" text-anchor="middle" x="74" y="144">1.3 Modelos</text>
 <text fill="#9ca3af" font-size="8" text-anchor="middle" x="74" y="156">de Referencia</text>
 </g>
-<!-- M1.4 — dir -->
+<!-- M1.4 â€” dir -->
 <g class="t1-a">
 <line opacity="0.5" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.2" x1="310" x2="384" y1="148" y2="148"></line>
 <rect fill="#1f2937" height="42" rx="8" stroke="#38bdf8" stroke-width="1.5" width="112" x="350" y="126"></rect>
 <text fill="#7dd3fc" font-size="9" font-weight="600" text-anchor="middle" x="406" y="144">1.4 Mindset</text>
 <text fill="#9ca3af" font-size="8" text-anchor="middle" x="406" y="156">de Crescimento</text>
 </g>
-<!-- M1.5 — baixo esq -->
+<!-- M1.5 â€” baixo esq -->
 <g class="t1-a">
 <line opacity="0.5" stroke="#10b981" stroke-dasharray="4 3" stroke-width="1.2" x1="220" x2="148" y1="176" y2="224"></line>
 <rect fill="#1f2937" height="42" rx="8" stroke="#10b981" stroke-width="1.5" width="112" x="84" y="210"></rect>
 <text fill="#6ee7b7" font-size="9" font-weight="600" text-anchor="middle" x="140" y="228">1.5 Lideranca</text>
 <text fill="#9ca3af" font-size="8" text-anchor="middle" x="140" y="240">Papel do lider</text>
 </g>
-<!-- M1.6 — baixo centro -->
+<!-- M1.6 â€” baixo centro -->
 <g class="t1-a">
 <line opacity="0.5" stroke="#10b981" stroke-dasharray="4 3" stroke-width="1.2" x1="240" x2="240" y1="176" y2="230"></line>
 <rect fill="#1f2937" height="42" rx="8" stroke="#10b981" stroke-width="1.5" width="112" x="178" y="232"></rect>
 <text fill="#6ee7b7" font-size="9" font-weight="600" text-anchor="middle" x="234" y="250">1.6 Barreiras</text>
 <text fill="#9ca3af" font-size="8" text-anchor="middle" x="234" y="262">Anticorpos culturais</text>
 </g>
-<!-- M1.7 — baixo dir -->
+<!-- M1.7 â€” baixo dir -->
 <g class="t1-a">
 <line opacity="0.5" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.2" x1="260" x2="332" y1="176" y2="224"></line>
 <rect fill="#1f2937" height="42" rx="8" stroke="#38bdf8" stroke-width="1.5" width="112" x="284" y="210"></rect>
@@ -364,7 +364,7 @@
 <text fill="#9ca3af" font-size="8" text-anchor="middle" x="340" y="240">de Inovacao</text>
 </g>
 <!-- Label inferior -->
-<text fill="#4b5563" font-size="8" text-anchor="middle" x="240" y="308">7 modulos · 42 topicos · ~4h</text>
+<text fill="#4b5563" font-size="8" text-anchor="middle" x="240" y="308">7 modulos Â· 42 topicos Â· ~4h</text>
 </svg>
 </div>
 </div>
@@ -381,7 +381,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.1</span>
 <span class="text-neutral-500 text-xs">~40 min</span>
 </div>
-<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">💡 O que e Cultura</h3>
+<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">ðŸ’¡ O que e Cultura</h3>
 <p class="text-xs text-neutral-500">Sistema vs. lampada acesa</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-2">
@@ -389,7 +389,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.2</span>
 <span class="text-neutral-500 text-xs">~35 min</span>
 </div>
-<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">🏛️ Pilares da Cultura</h3>
+<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">ðŸ›ï¸ Pilares da Cultura</h3>
 <p class="text-xs text-neutral-500">Sem base, nada se sustenta</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-3">
@@ -397,7 +397,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.3</span>
 <span class="text-neutral-500 text-xs">~35 min</span>
 </div>
-<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">📐 Modelos de Referencia</h3>
+<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">ðŸ“ Modelos de Referencia</h3>
 <p class="text-xs text-neutral-500">Google, 3M, Toyota: o mapa</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-4">
@@ -405,7 +405,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.4</span>
 <span class="text-neutral-500 text-xs">~35 min</span>
 </div>
-<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">🌱 Mindset de Crescimento</h3>
+<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">ðŸŒ± Mindset de Crescimento</h3>
 <p class="text-xs text-neutral-500">Mentalidade antes de metodo</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-5">
@@ -413,7 +413,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.5</span>
 <span class="text-neutral-500 text-xs">~35 min</span>
 </div>
-<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">🧭 Papel da Lideranca</h3>
+<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">ðŸ§­ Papel da Lideranca</h3>
 <p class="text-xs text-neutral-500">Jardineiro, nao heroi</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-6">
@@ -421,7 +421,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.6</span>
 <span class="text-neutral-500 text-xs">~35 min</span>
 </div>
-<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">🧱 Barreiras Comuns</h3>
+<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">ðŸ§± Barreiras Comuns</h3>
 <p class="text-xs text-neutral-500">Anticorpos que matam a ideia</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all sm:col-span-2 lg:col-span-1" href="#modulo-1-7">
@@ -429,7 +429,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.7</span>
 <span class="text-neutral-500 text-xs">~40 min</span>
 </div>
-<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">📊 Metricas de Inovacao</h3>
+<h3 class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors mb-1">ðŸ“Š Metricas de Inovacao</h3>
 <p class="text-xs text-neutral-500">Medir sem virar teatro</p>
 </a>
 </div>
@@ -437,13 +437,13 @@
 <!-- CONTEUDO DETALHADO -->
 <h2 class="text-2xl font-bold mb-6">Conteudo detalhado</h2>
 <!-- ===================== MODULO 1.1 ===================== -->
-<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-inema-module="1-1" id="modulo-1-1">
+<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-ARCKHÉ-module="1-1" id="modulo-1-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-start justify-between flex-wrap gap-3 mb-3">
 <span class="text-emerald-400 font-bold text-sm">Modulo 1.1</span>
 <span class="text-neutral-500 text-sm">~40 min</span>
 </div>
-<h2 class="text-2xl font-bold mb-2">💡 O que e Cultura de Inovacao</h2>
+<h2 class="text-2xl font-bold mb-2">ðŸ’¡ O que e Cultura de Inovacao</h2>
 <p class="text-neutral-400">A diferenca entre ter uma ideia e ter um sistema que gera ideias.</p>
 </div>
 <div class="p-6">
@@ -453,7 +453,7 @@
 <button aria-controls="t1m1-exp1" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔍 O que e cultura organizacional</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ” O que e cultura organizacional</span>
 <p class="text-xs text-neutral-500 mt-0.5">Antes de inovar, entender o terreno</p>
 </div>
 </button>
@@ -478,7 +478,7 @@
 <button aria-controls="t1m1-exp2" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">💡 Inovacao como sistema, nao evento</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ’¡ Inovacao como sistema, nao evento</span>
 <p class="text-xs text-neutral-500 mt-0.5">Da lampada acesa ao processo repetivel</p>
 </div>
 </button>
@@ -503,7 +503,7 @@
 <button aria-controls="t1m1-exp3" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🏢 Tipos de inovacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ¢ Tipos de inovacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">Incremental, disruptiva ou de modelo</p>
 </div>
 </button>
@@ -528,7 +528,7 @@
 <button aria-controls="t1m1-exp4" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🌍 Contexto brasileiro de inovacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŒ Contexto brasileiro de inovacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">O ecossistema que moldou nosso ponto de partida</p>
 </div>
 </button>
@@ -536,7 +536,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">O Brasil tem particularidades de cultura organizacional — hierarquia, jeitinho, aversao ao risco — que impactam diretamente a adocao de praticas inovadoras.</p>
+<p class="text-sm text-neutral-300">O Brasil tem particularidades de cultura organizacional â€” hierarquia, jeitinho, aversao ao risco â€” que impactam diretamente a adocao de praticas inovadoras.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -553,7 +553,7 @@
 <button aria-controls="t1m1-exp5" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔗 Cultura e estrategia</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ”— Cultura e estrategia</span>
 <p class="text-xs text-neutral-500 mt-0.5">Drucker tinha razao: cultura come estrategia</p>
 </div>
 </button>
@@ -578,7 +578,7 @@
 <button aria-controls="t1m1-exp6" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🚀 Como comecar a mudar a cultura</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸš€ Como comecar a mudar a cultura</span>
 <p class="text-xs text-neutral-500 mt-0.5">Primeiros passos sem reformar tudo</p>
 </div>
 </button>
@@ -586,7 +586,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Mudanca cultural comeca por comportamentos observaveis e simbolos — nao por declaracoes. Pequenas vitorias comprovam que e possivel e criam momento.</p>
+<p class="text-sm text-neutral-300">Mudanca cultural comeca por comportamentos observaveis e simbolos â€” nao por declaracoes. Pequenas vitorias comprovam que e possivel e criam momento.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -602,19 +602,19 @@
 </div>
 <div class="mt-6 flex justify-start">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-400 font-semibold rounded-xl border border-emerald-500/30 transition-colors text-sm" href="modulo-1-1.html">
-            Ver Completo →
+            Ver Completo â†’
           </a>
 </div>
 </div>
 </div>
 <!-- ===================== MODULO 1.2 ===================== -->
-<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-inema-module="1-2" id="modulo-1-2">
+<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-ARCKHÉ-module="1-2" id="modulo-1-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-start justify-between flex-wrap gap-3 mb-3">
 <span class="text-emerald-400 font-bold text-sm">Modulo 1.2</span>
 <span class="text-neutral-500 text-sm">~35 min</span>
 </div>
-<h2 class="text-2xl font-bold mb-2">🏛️ Pilares da Cultura de Inovacao</h2>
+<h2 class="text-2xl font-bold mb-2">ðŸ›ï¸ Pilares da Cultura de Inovacao</h2>
 <p class="text-neutral-400">Os alicerces sem os quais nada se sustenta.</p>
 </div>
 <div class="p-6">
@@ -624,7 +624,7 @@
 <button aria-controls="t1m2-exp1" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🧪 Psicologia da seguranca</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ§ª Psicologia da seguranca</span>
 <p class="text-xs text-neutral-500 mt-0.5">Falhar sem medo de consequencia</p>
 </div>
 </button>
@@ -632,11 +632,11 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Seguranca psicologica e a crenca compartilhada de que e seguro assumir riscos interpessoais — questionar, discordar, propor ideias loucas sem medo de ridiculo.</p>
+<p class="text-sm text-neutral-300">Seguranca psicologica e a crenca compartilhada de que e seguro assumir riscos interpessoais â€” questionar, discordar, propor ideias loucas sem medo de ridiculo.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">O Projeto Aristoteles do Google mostrou que seguranca psicologica e o principal preditor de desempenho em equipes — acima de experiencia ou QI.</p>
+<p class="text-sm text-neutral-300">O Projeto Aristoteles do Google mostrou que seguranca psicologica e o principal preditor de desempenho em equipes â€” acima de experiencia ou QI.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -649,7 +649,7 @@
 <button aria-controls="t1m2-exp2" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔄 Tolerancia ao erro calculado</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ”„ Tolerancia ao erro calculado</span>
 <p class="text-xs text-neutral-500 mt-0.5">A diferenca entre erro inteligente e negligencia</p>
 </div>
 </button>
@@ -657,7 +657,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Tolerancia ao erro nao e aceitar qualquer falha — e criar condicoes para erros rapidos, baratos e aprendidos. Erro sem aprendizado e apenas custo.</p>
+<p class="text-sm text-neutral-300">Tolerancia ao erro nao e aceitar qualquer falha â€” e criar condicoes para erros rapidos, baratos e aprendidos. Erro sem aprendizado e apenas custo.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -674,7 +674,7 @@
 <button aria-controls="t1m2-exp3" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🤝 Colaboracao e diversidade</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ¤ Colaboracao e diversidade</span>
 <p class="text-xs text-neutral-500 mt-0.5">Perspectivas diferentes, resultados melhores</p>
 </div>
 </button>
@@ -699,7 +699,7 @@
 <button aria-controls="t1m2-exp4" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🎯 Foco no cliente e curiosidade</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŽ¯ Foco no cliente e curiosidade</span>
 <p class="text-xs text-neutral-500 mt-0.5">Problema real primeiro, solucao depois</p>
 </div>
 </button>
@@ -724,7 +724,7 @@
 <button aria-controls="t1m2-exp5" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">⚡ Autonomia e velocidade de decisao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">âš¡ Autonomia e velocidade de decisao</span>
 <p class="text-xs text-neutral-500 mt-0.5">Times que decidem, times que inovam</p>
 </div>
 </button>
@@ -732,7 +732,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Autonomia nao e ausencia de alinhamento — e delegacao clara de escopo de decisao para o nivel mais proximo da informacao relevante.</p>
+<p class="text-sm text-neutral-300">Autonomia nao e ausencia de alinhamento â€” e delegacao clara de escopo de decisao para o nivel mais proximo da informacao relevante.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -749,7 +749,7 @@
 <button aria-controls="t1m2-exp6" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">📣 Reconhecimento e incentivos alinhados</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ“£ Reconhecimento e incentivos alinhados</span>
 <p class="text-xs text-neutral-500 mt-0.5">O que voce celebra molda quem voce se torna</p>
 </div>
 </button>
@@ -757,7 +757,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Os sistemas de reconhecimento e recompensa codificam implicitamente o que a organizacao valoriza de verdade — e os colaboradores decodificam isso mais rapido que qualquer discurso.</p>
+<p class="text-sm text-neutral-300">Os sistemas de reconhecimento e recompensa codificam implicitamente o que a organizacao valoriza de verdade â€” e os colaboradores decodificam isso mais rapido que qualquer discurso.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -773,19 +773,19 @@
 </div>
 <div class="mt-6 flex justify-start">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-400 font-semibold rounded-xl border border-emerald-500/30 transition-colors text-sm" href="modulo-1-2.html">
-            Ver Completo →
+            Ver Completo â†’
           </a>
 </div>
 </div>
 </div>
 <!-- ===================== MODULO 1.3 ===================== -->
-<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-inema-module="1-3" id="modulo-1-3">
+<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-ARCKHÉ-module="1-3" id="modulo-1-3">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-start justify-between flex-wrap gap-3 mb-3">
 <span class="text-emerald-400 font-bold text-sm">Modulo 1.3</span>
 <span class="text-neutral-500 text-sm">~35 min</span>
 </div>
-<h2 class="text-2xl font-bold mb-2">📐 Modelos de Referencia</h2>
+<h2 class="text-2xl font-bold mb-2">ðŸ“ Modelos de Referencia</h2>
 <p class="text-neutral-400">Como Google, Amazon, 3M e Toyota estruturam a sua.</p>
 </div>
 <div class="p-6">
@@ -795,7 +795,7 @@
 <button aria-controls="t1m3-exp1" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔍 Google e a cultura de dados e experimentos</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ” Google e a cultura de dados e experimentos</span>
 <p class="text-xs text-neutral-500 mt-0.5">20% do tempo, burocracia zero</p>
 </div>
 </button>
@@ -807,7 +807,7 @@
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">O modelo Google mostra que inovacao pode ser politica deliberada, nao acidente — e que suas praticas podem ser adaptadas para qualquer empresa.</p>
+<p class="text-sm text-neutral-300">O modelo Google mostra que inovacao pode ser politica deliberada, nao acidente â€” e que suas praticas podem ser adaptadas para qualquer empresa.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -820,7 +820,7 @@
 <button aria-controls="t1m3-exp2" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🚀 Amazon e a obsessao pelo cliente</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸš€ Amazon e a obsessao pelo cliente</span>
 <p class="text-xs text-neutral-500 mt-0.5">Day one forever</p>
 </div>
 </button>
@@ -832,7 +832,7 @@
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">A Amazon demonstrou que e possivel manter cultura de startup com dezenas de milhares de colaboradores — desde que os principios culturais sejam operacionalizados.</p>
+<p class="text-sm text-neutral-300">A Amazon demonstrou que e possivel manter cultura de startup com dezenas de milhares de colaboradores â€” desde que os principios culturais sejam operacionalizados.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -845,7 +845,7 @@
 <button aria-controls="t1m3-exp3" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🎨 3M e a inovacao distribuida</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŽ¨ 3M e a inovacao distribuida</span>
 <p class="text-xs text-neutral-500 mt-0.5">Post-it nao foi planejado</p>
 </div>
 </button>
@@ -853,11 +853,11 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">A 3M e pioneira na inovacao distribuida: desde os anos 1940 permite que pesquisadores usem 15% do tempo em projetos proprios — o que gerou mais de 100 mil patentes e o Post-it.</p>
+<p class="text-sm text-neutral-300">A 3M e pioneira na inovacao distribuida: desde os anos 1940 permite que pesquisadores usem 15% do tempo em projetos proprios â€” o que gerou mais de 100 mil patentes e o Post-it.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">O modelo 3M prova que inovacao nao precisa vir do topo — pode emergir de qualquer nivel quando a cultura cria espaco para isso.</p>
+<p class="text-sm text-neutral-300">O modelo 3M prova que inovacao nao precisa vir do topo â€” pode emergir de qualquer nivel quando a cultura cria espaco para isso.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -870,7 +870,7 @@
 <button aria-controls="t1m3-exp4" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🏭 Toyota e a melhoria continua</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ­ Toyota e a melhoria continua</span>
 <p class="text-xs text-neutral-500 mt-0.5">Kaizen: cada um melhora algo todo dia</p>
 </div>
 </button>
@@ -882,7 +882,7 @@
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">Toyota prova que inovacao incremental consistente supera aposta em grandes saltos — e cria uma organizacao que aprende continuamente.</p>
+<p class="text-sm text-neutral-300">Toyota prova que inovacao incremental consistente supera aposta em grandes saltos â€” e cria uma organizacao que aprende continuamente.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -895,7 +895,7 @@
 <button aria-controls="t1m3-exp5" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🌟 Netflix e a cultura de liberdade com responsabilidade</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŒŸ Netflix e a cultura de liberdade com responsabilidade</span>
 <p class="text-xs text-neutral-500 mt-0.5">O deck que mudou o RH mundial</p>
 </div>
 </button>
@@ -920,7 +920,7 @@
 <button aria-controls="t1m3-exp6" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🇧🇷 Casos brasileiros de referencia</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ‡§ðŸ‡· Casos brasileiros de referencia</span>
 <p class="text-xs text-neutral-500 mt-0.5">Nubank, Embraer, Natura: o que podemos aprender</p>
 </div>
 </button>
@@ -928,11 +928,11 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Empresas brasileiras tambem construiram culturas de inovacao relevantes — e em contextos muito mais desafiadores que os dos casos americanos mais citados.</p>
+<p class="text-sm text-neutral-300">Empresas brasileiras tambem construiram culturas de inovacao relevantes â€” e em contextos muito mais desafiadores que os dos casos americanos mais citados.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">Casos locais tem muito mais valor pratico para o profissional brasileiro — mesmos desafios, mesmo contexto regulatorio, mesma cultura-base.</p>
+<p class="text-sm text-neutral-300">Casos locais tem muito mais valor pratico para o profissional brasileiro â€” mesmos desafios, mesmo contexto regulatorio, mesma cultura-base.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -944,19 +944,19 @@
 </div>
 <div class="mt-6 flex justify-start">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-400 font-semibold rounded-xl border border-emerald-500/30 transition-colors text-sm" href="modulo-1-3.html">
-            Ver Completo →
+            Ver Completo â†’
           </a>
 </div>
 </div>
 </div>
 <!-- ===================== MODULO 1.4 ===================== -->
-<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-inema-module="1-4" id="modulo-1-4">
+<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-ARCKHÉ-module="1-4" id="modulo-1-4">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-start justify-between flex-wrap gap-3 mb-3">
 <span class="text-emerald-400 font-bold text-sm">Modulo 1.4</span>
 <span class="text-neutral-500 text-sm">~35 min</span>
 </div>
-<h2 class="text-2xl font-bold mb-2">🌱 Mindset de Crescimento</h2>
+<h2 class="text-2xl font-bold mb-2">ðŸŒ± Mindset de Crescimento</h2>
 <p class="text-neutral-400">Por que a mentalidade vem antes da metodologia (Dweck).</p>
 </div>
 <div class="p-6">
@@ -966,7 +966,7 @@
 <button aria-controls="t1m4-exp1" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🧠 Fixed vs. Growth Mindset (Dweck)</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ§  Fixed vs. Growth Mindset (Dweck)</span>
 <p class="text-xs text-neutral-500 mt-0.5">A crenca que muda tudo</p>
 </div>
 </button>
@@ -974,11 +974,11 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Carol Dweck demonstrou que a crenca sobre a natureza da inteligencia — fixa ou crescente — prediz comportamento, resiliencia e desempenho de forma consistente.</p>
+<p class="text-sm text-neutral-300">Carol Dweck demonstrou que a crenca sobre a natureza da inteligencia â€” fixa ou crescente â€” prediz comportamento, resiliencia e desempenho de forma consistente.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">Times com fixed mindset evitam desafios para nao falhar publicamente. Com growth mindset, cada desafio e oportunidade de aprender — o que e o nucleo de toda inovacao.</p>
+<p class="text-sm text-neutral-300">Times com fixed mindset evitam desafios para nao falhar publicamente. Com growth mindset, cada desafio e oportunidade de aprender â€” o que e o nucleo de toda inovacao.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -991,7 +991,7 @@
 <button aria-controls="t1m4-exp2" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔄 Aprender a aprender em velocidade de startup</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ”„ Aprender a aprender em velocidade de startup</span>
 <p class="text-xs text-neutral-500 mt-0.5">Meta-aprendizagem como vantagem competitiva</p>
 </div>
 </button>
@@ -1003,7 +1003,7 @@
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">O conhecimento tecnico tem vida util cada vez menor. A capacidade de aprender — e desaprender — e o unico ativo profissional duravel no longo prazo.</p>
+<p class="text-sm text-neutral-300">O conhecimento tecnico tem vida util cada vez menor. A capacidade de aprender â€” e desaprender â€” e o unico ativo profissional duravel no longo prazo.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -1016,7 +1016,7 @@
 <button aria-controls="t1m4-exp3" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🎯 Tolerancia a ambiguidade</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŽ¯ Tolerancia a ambiguidade</span>
 <p class="text-xs text-neutral-500 mt-0.5">Agir sem todas as informacoes</p>
 </div>
 </button>
@@ -1028,7 +1028,7 @@
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text=" neutral-300"="">Inovacao por definicao acontece em territorio desconhecido. Profissionais paralisados pela falta de certeza nao inovam — eles esperam por um permissao que nunca chega.</p>
+<p class="text-sm text=" neutral-300"="">Inovacao por definicao acontece em territorio desconhecido. Profissionais paralisados pela falta de certeza nao inovam â€” eles esperam por um permissao que nunca chega.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -1041,7 +1041,7 @@
 <button aria-controls="t1m4-exp4" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">💪 Resiliencia e persistencia no ciclo de inovacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ’ª Resiliencia e persistencia no ciclo de inovacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">Grit: talento nao e o fator</p>
 </div>
 </button>
@@ -1049,7 +1049,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Angela Duckworth demonstrou que grit — a combinacao de paixao e persistencia de longo prazo — prediz sucesso melhor que talento ou QI em contextos desafiadores.</p>
+<p class="text-sm text-neutral-300">Angela Duckworth demonstrou que grit â€” a combinacao de paixao e persistencia de longo prazo â€” prediz sucesso melhor que talento ou QI em contextos desafiadores.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1066,7 +1066,7 @@
 <button aria-controls="t1m4-exp5" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🌐 Pensamento sistemico</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŒ Pensamento sistemico</span>
 <p class="text-xs text-neutral-500 mt-0.5">Ver o todo, nao so as partes</p>
 </div>
 </button>
@@ -1091,7 +1091,7 @@
 <button aria-controls="t1m4-exp6" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🚀 Como cultivar growth mindset na equipe</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸš€ Como cultivar growth mindset na equipe</span>
 <p class="text-xs text-neutral-500 mt-0.5">Praticas diarias que mudam crencas</p>
 </div>
 </button>
@@ -1115,19 +1115,19 @@
 </div>
 <div class="mt-6 flex justify-start">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-400 font-semibold rounded-xl border border-emerald-500/30 transition-colors text-sm" href="modulo-1-4.html">
-            Ver Completo →
+            Ver Completo â†’
           </a>
 </div>
 </div>
 </div>
 <!-- ===================== MODULO 1.5 ===================== -->
-<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-inema-module="1-5" id="modulo-1-5">
+<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-ARCKHÉ-module="1-5" id="modulo-1-5">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-start justify-between flex-wrap gap-3 mb-3">
 <span class="text-emerald-400 font-bold text-sm">Modulo 1.5</span>
 <span class="text-neutral-500 text-sm">~35 min</span>
 </div>
-<h2 class="text-2xl font-bold mb-2">🧭 Papel da Lideranca</h2>
+<h2 class="text-2xl font-bold mb-2">ðŸ§­ Papel da Lideranca</h2>
 <p class="text-neutral-400">O lider como jardineiro, nao como heroi.</p>
 </div>
 <div class="p-6">
@@ -1137,7 +1137,7 @@
 <button aria-controls="t1m5-exp1" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🌱 Lider como jardineiro</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŒ± Lider como jardineiro</span>
 <p class="text-xs text-neutral-500 mt-0.5">Criar condicoes, nao dar ordens</p>
 </div>
 </button>
@@ -1145,7 +1145,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">O lider inovador nao e o mais criativo da sala — e quem cria o ambiente onde a criatividade dos outros prospera. Como um jardineiro, cultiva o terreno certo.</p>
+<p class="text-sm text-neutral-300">O lider inovador nao e o mais criativo da sala â€” e quem cria o ambiente onde a criatividade dos outros prospera. Como um jardineiro, cultiva o terreno certo.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1162,7 +1162,7 @@
 <button aria-controls="t1m5-exp2" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🛡️ Proteger o espaco de experimentacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ›¡ï¸ Proteger o espaco de experimentacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">Blindar o time das pressoes do curto prazo</p>
 </div>
 </button>
@@ -1187,7 +1187,7 @@
 <button aria-controls="t1m5-exp3" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🗣️ Comunicar o porque da inovacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ—£ï¸ Comunicar o porque da inovacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">Proposito como combustivel interno</p>
 </div>
 </button>
@@ -1195,7 +1195,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">O lider inovador conecta as iniciativas de inovacao a um proposito maior — nao apenas a resultados financeiros. O "porque" sustenta o engajamento quando os resultados demoram.</p>
+<p class="text-sm text-neutral-300">O lider inovador conecta as iniciativas de inovacao a um proposito maior â€” nao apenas a resultados financeiros. O "porque" sustenta o engajamento quando os resultados demoram.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1212,7 +1212,7 @@
 <button aria-controls="t1m5-exp4" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">👂 Escuta ativa e curiosidade deliberada</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ‘‚ Escuta ativa e curiosidade deliberada</span>
 <p class="text-xs text-neutral-500 mt-0.5">O lider que pergunta mais do que responde</p>
 </div>
 </button>
@@ -1220,7 +1220,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Lideres inovadores modelam a curiosidade que querem ver nos times — fazendo mais perguntas poderosas do que dando respostas, e escutando ativamente o que emerge.</p>
+<p class="text-sm text-neutral-300">Lideres inovadores modelam a curiosidade que querem ver nos times â€” fazendo mais perguntas poderosas do que dando respostas, e escutando ativamente o que emerge.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1237,7 +1237,7 @@
 <button aria-controls="t1m5-exp5" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔗 Conectar silos e promover fluxo de conhecimento</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ”— Conectar silos e promover fluxo de conhecimento</span>
 <p class="text-xs text-neutral-500 mt-0.5">O lider como ponte, nao como porteiro</p>
 </div>
 </button>
@@ -1245,7 +1245,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Silos organizacionais sao um dos maiores assassinos da inovacao. O lider inovador age como conector — promovendo colisoes ferteis entre areas que nao se falam.</p>
+<p class="text-sm text-neutral-300">Silos organizacionais sao um dos maiores assassinos da inovacao. O lider inovador age como conector â€” promovendo colisoes ferteis entre areas que nao se falam.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1262,7 +1262,7 @@
 <button aria-controls="t1m5-exp6" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">📊 Medir a saude da cultura de inovacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ“Š Medir a saude da cultura de inovacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">O que o lider nao mede, nao gerencia</p>
 </div>
 </button>
@@ -1270,7 +1270,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Lideres inovadores monitoram indicadores de saude cultural — nao so outputs financeiros. Isso inclui pulso de seguranca psicologica, volume de ideias geradas e velocidade de experimentacao.</p>
+<p class="text-sm text-neutral-300">Lideres inovadores monitoram indicadores de saude cultural â€” nao so outputs financeiros. Isso inclui pulso de seguranca psicologica, volume de ideias geradas e velocidade de experimentacao.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1286,19 +1286,19 @@
 </div>
 <div class="mt-6 flex justify-start">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-400 font-semibold rounded-xl border border-emerald-500/30 transition-colors text-sm" href="modulo-1-5.html">
-            Ver Completo →
+            Ver Completo â†’
           </a>
 </div>
 </div>
 </div>
 <!-- ===================== MODULO 1.6 ===================== -->
-<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-inema-module="1-6" id="modulo-1-6">
+<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-ARCKHÉ-module="1-6" id="modulo-1-6">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-start justify-between flex-wrap gap-3 mb-3">
 <span class="text-emerald-400 font-bold text-sm">Modulo 1.6</span>
 <span class="text-neutral-500 text-sm">~35 min</span>
 </div>
-<h2 class="text-2xl font-bold mb-2">🧱 Barreiras Comuns</h2>
+<h2 class="text-2xl font-bold mb-2">ðŸ§± Barreiras Comuns</h2>
 <p class="text-neutral-400">Os anticorpos culturais que matam a inovacao.</p>
 </div>
 <div class="p-6">
@@ -1308,7 +1308,7 @@
 <button aria-controls="t1m6-exp1" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🦠 Anticorpos organizacionais</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ¦  Anticorpos organizacionais</span>
 <p class="text-xs text-neutral-500 mt-0.5">Por que o sistema rejeita o novo</p>
 </div>
 </button>
@@ -1316,7 +1316,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Anticorpos organizacionais sao mecanismos imunologicos da cultura que automaticamente rejeitam qualquer coisa percebida como ameaca ao status quo — mesmo quando a mudanca seria benefica.</p>
+<p class="text-sm text-neutral-300">Anticorpos organizacionais sao mecanismos imunologicos da cultura que automaticamente rejeitam qualquer coisa percebida como ameaca ao status quo â€” mesmo quando a mudanca seria benefica.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1333,7 +1333,7 @@
 <button aria-controls="t1m6-exp2" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">😰 Medo do fracasso e cultura punitiva</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ˜° Medo do fracasso e cultura punitiva</span>
 <p class="text-xs text-neutral-500 mt-0.5">A paralisia que nao se assume</p>
 </div>
 </button>
@@ -1358,7 +1358,7 @@
 <button aria-controls="t1m6-exp3" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">📋 Burocracia e processos como fim em si mesmos</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ“‹ Burocracia e processos como fim em si mesmos</span>
 <p class="text-xs text-neutral-500 mt-0.5">Quando o mapa virou o territorio</p>
 </div>
 </button>
@@ -1366,7 +1366,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Processos e procedimentos existem para servir a organizacao. Quando a organizacao passa a servir aos processos, a burocracia virou barreira — e um sinal preocupante de ossificacao cultural.</p>
+<p class="text-sm text-neutral-300">Processos e procedimentos existem para servir a organizacao. Quando a organizacao passa a servir aos processos, a burocracia virou barreira â€” e um sinal preocupante de ossificacao cultural.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1383,7 +1383,7 @@
 <button aria-controls="t1m6-exp4" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🏝️ Silos e politica interna</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸï¸ Silos e politica interna</span>
 <p class="text-xs text-neutral-500 mt-0.5">Guerras de territorio que ninguem admite</p>
 </div>
 </button>
@@ -1391,7 +1391,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Silos nao sao apenas estrutura organizacional — sao mentalidade. Quando areas competem por budget, visibilidade e credito em vez de colaborar, a inovacao paga o preco.</p>
+<p class="text-sm text-neutral-300">Silos nao sao apenas estrutura organizacional â€” sao mentalidade. Quando areas competem por budget, visibilidade e credito em vez de colaborar, a inovacao paga o preco.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1408,7 +1408,7 @@
 <button aria-controls="t1m6-exp5" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">💰 Foco excessivo no curto prazo</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ’° Foco excessivo no curto prazo</span>
 <p class="text-xs text-neutral-500 mt-0.5">Trimestralizacao que mata o horizonte 3</p>
 </div>
 </button>
@@ -1416,7 +1416,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">A tirania do trimestre faz lideres cancelarem investimentos em inovacao quando o resultado do mes e ruim — exatamente quando deveriam investir para o futuro.</p>
+<p class="text-sm text-neutral-300">A tirania do trimestre faz lideres cancelarem investimentos em inovacao quando o resultado do mes e ruim â€” exatamente quando deveriam investir para o futuro.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1433,7 +1433,7 @@
 <button aria-controls="t1m6-exp6" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🛠️ Como diagnosticar e remover barreiras</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ› ï¸ Como diagnosticar e remover barreiras</span>
 <p class="text-xs text-neutral-500 mt-0.5">Mapeamento, priorizacao e cirurgia cultural</p>
 </div>
 </button>
@@ -1441,7 +1441,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Diagnosticar barreiras requer metodos para tornar o invisivel visivel — pesquisas de clima especificas, entrevistas profundas, analise de onde as ideias morrem no funil.</p>
+<p class="text-sm text-neutral-300">Diagnosticar barreiras requer metodos para tornar o invisivel visivel â€” pesquisas de clima especificas, entrevistas profundas, analise de onde as ideias morrem no funil.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1457,19 +1457,19 @@
 </div>
 <div class="mt-6 flex justify-start">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-400 font-semibold rounded-xl border border-emerald-500/30 transition-colors text-sm" href="modulo-1-6.html">
-            Ver Completo →
+            Ver Completo â†’
           </a>
 </div>
 </div>
 </div>
 <!-- ===================== MODULO 1.7 ===================== -->
-<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-inema-module="1-7" id="modulo-1-7">
+<div class="bg-dark-800 rounded-2xl border border-dark-600 mb-8 overflow-hidden scroll-mt-20" data-ARCKHÉ-module="1-7" id="modulo-1-7">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-start justify-between flex-wrap gap-3 mb-3">
 <span class="text-emerald-400 font-bold text-sm">Modulo 1.7</span>
 <span class="text-neutral-500 text-sm">~40 min</span>
 </div>
-<h2 class="text-2xl font-bold mb-2">📊 Metricas de Inovacao</h2>
+<h2 class="text-2xl font-bold mb-2">ðŸ“Š Metricas de Inovacao</h2>
 <p class="text-neutral-400">Medir o que importa sem virar teatro de numeros.</p>
 </div>
 <div class="p-6">
@@ -1479,7 +1479,7 @@
 <button aria-controls="t1m7-exp1" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">📏 Por que medir inovacao e dificil</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ“ Por que medir inovacao e dificil</span>
 <p class="text-xs text-neutral-500 mt-0.5">O paradoxo do intangivel que cria valor tangivel</p>
 </div>
 </button>
@@ -1504,7 +1504,7 @@
 <button aria-controls="t1m7-exp2" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🌡️ Metricas de input, throughput e output</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŒ¡ï¸ Metricas de input, throughput e output</span>
 <p class="text-xs text-neutral-500 mt-0.5">Medir o ciclo completo, nao so o fim</p>
 </div>
 </button>
@@ -1516,7 +1516,7 @@
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">So medir output e como gerenciar um jardim olhando so para os frutos — sem ver o solo, a agua, ou as pragas. O sistema inteiro precisa de monitoramento.</p>
+<p class="text-sm text-neutral-300">So medir output e como gerenciar um jardim olhando so para os frutos â€” sem ver o solo, a agua, ou as pragas. O sistema inteiro precisa de monitoramento.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -1529,7 +1529,7 @@
 <button aria-controls="t1m7-exp3" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🎯 OKRs como ferramenta de inovacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸŽ¯ OKRs como ferramenta de inovacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">Objetivos que puxam, metricas que orientam</p>
 </div>
 </button>
@@ -1537,11 +1537,11 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">OKRs (Objectives and Key Results) quando usados corretamente criam tensao criativa entre ambicao e execucao — exatamente o que inovacao exige. O objetivo inspira; os KRs orientam sem microgerir.</p>
+<p class="text-sm text-neutral-300">OKRs (Objectives and Key Results) quando usados corretamente criam tensao criativa entre ambicao e execucao â€” exatamente o que inovacao exige. O objetivo inspira; os KRs orientam sem microgerir.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">OKRs mal implementados viram mais uma burocracia. OKRs bem implementados criam alinhamento sem engessamento — um requisito para inovacao com velocidade.</p>
+<p class="text-sm text-neutral-300">OKRs mal implementados viram mais uma burocracia. OKRs bem implementados criam alinhamento sem engessamento â€” um requisito para inovacao com velocidade.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -1554,7 +1554,7 @@
 <button aria-controls="t1m7-exp4" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔬 Metricas de aprendizado e velocidade</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ”¬ Metricas de aprendizado e velocidade</span>
 <p class="text-xs text-neutral-500 mt-0.5">Velocidade de ciclo como vantagem competitiva</p>
 </div>
 </button>
@@ -1562,7 +1562,7 @@
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">O que e</p>
-<p class="text-sm text-neutral-300">Em inovacao, a empresa que aprende mais rapido vence. Metricas de aprendizado capturam quanto a organizacao melhora por ciclo de experimentacao — nao so o que produziu.</p>
+<p class="text-sm text-neutral-300">Em inovacao, a empresa que aprende mais rapido vence. Metricas de aprendizado capturam quanto a organizacao melhora por ciclo de experimentacao â€” nao so o que produziu.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
@@ -1579,7 +1579,7 @@
 <button aria-controls="t1m7-exp5" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">📈 Como montar um dashboard de inovacao</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ“ˆ Como montar um dashboard de inovacao</span>
 <p class="text-xs text-neutral-500 mt-0.5">Visibilidade sem complexidade excessiva</p>
 </div>
 </button>
@@ -1591,7 +1591,7 @@
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Por que aprender</p>
-<p class="text-sm text-neutral-300">Dashboard de 40 metricas nao informa — paralisa. O paradoxo da escolha se aplica a indicadores: menos, mais focados, mais acaonaveis.</p>
+<p class="text-sm text-neutral-300">Dashboard de 40 metricas nao informa â€” paralisa. O paradoxo da escolha se aplica a indicadores: menos, mais focados, mais acaonaveis.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-4 border border-dark-600">
 <p class="text-xs font-semibold text-emerald-400 mb-2">Conceitos-chave</p>
@@ -1604,7 +1604,7 @@
 <button aria-controls="t1m7-exp6" aria-expanded="false" class="w-full flex items-center justify-start gap-3 text-left group" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
 <div>
-<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">🔄 Revisao e evolucao do sistema de metricas</span>
+<span class="font-semibold text-neutral-100 group-hover:text-emerald-400 transition-colors">ðŸ”„ Revisao e evolucao do sistema de metricas</span>
 <p class="text-xs text-neutral-500 mt-0.5">Metricas que evoluem com a maturidade</p>
 </div>
 </button>
@@ -1628,7 +1628,7 @@
 </div>
 <div class="mt-6 flex justify-start">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-400 font-semibold rounded-xl border border-emerald-500/30 transition-colors text-sm" href="modulo-1-7.html">
-            Ver Completo →
+            Ver Completo â†’
           </a>
 </div>
 </div>
@@ -1636,10 +1636,10 @@
 <!-- NAVEGACAO -->
 <div class="flex justify-between items-center mt-10 pt-8 border-t border-dark-600">
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-dark-700 hover:bg-dark-600 text-neutral-300 font-semibold rounded-xl border border-dark-600 transition-colors text-sm" href="../../index.html">
-        ← Pagina inicial
+        â† Pagina inicial
       </a>
 <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-500/20 hover:bg-blue-500/30 text-blue-400 font-semibold rounded-xl border border-blue-500/30 transition-colors text-sm" href="../trilha2/index.html">
-        Trilha 2: Tecnicas →
+        Trilha 2: Tecnicas â†’
       </a>
 </div>
 </main>
@@ -1647,8 +1647,8 @@
 <footer class="border-t border-dark-600 mt-16 py-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 <p class="text-neutral-500 text-sm">
-        Cultura de Inovacao · Trilha 1 — Fundamentos ·
-        <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+        Cultura de Inovacao Â· Trilha 1 â€” Fundamentos Â·
+        <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </p>
 </div>
 </footer>
@@ -1697,8 +1697,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

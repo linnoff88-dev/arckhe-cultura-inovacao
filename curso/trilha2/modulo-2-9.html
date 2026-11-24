@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Feedback Loops | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-9.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-9.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-9.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-9.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-9.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-9.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-9.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-9.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-9.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,7 +236,7 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULO 2.9</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔁 Feedback Loops</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ” Feedback Loops</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">Encurtar o ciclo entre fazer e aprender e a alavanca mais poderosa da inovacao. Times que aprendem rapido vencem times que apenas executam rapido. Aqui voce aprende a projetar, medir e acelerar seus loops de aprendizado.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -259,15 +259,15 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-9" data-inema-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-9" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: O ciclo construir-medir-aprender -->
-<section class="mb-16" data-inema-topic="modulo-2-9#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">⚙ O ciclo construir-medir-aprender</h2>
+<h2 class="text-2xl font-bold">âš™ O ciclo construir-medir-aprender</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-9-t1-p1">
-        O ciclo <strong class="text-blue-400">Construir-Medir-Aprender</strong> e o nucleo do movimento Lean Startup, descrito por Eric Ries em 2011. A ideia fundamental e simples e radical ao mesmo tempo: em vez de planejar longamente antes de agir, voce constroi o menor experimento possivel, mede o que acontece e aprende com o resultado — repetindo o processo o mais rapido possivel. A velocidade do loop, nao a perfeicao de cada etapa, e o que diferencia empresas que inovam das que ficam paradas.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t1-p1">
+        O ciclo <strong class="text-blue-400">Construir-Medir-Aprender</strong> e o nucleo do movimento Lean Startup, descrito por Eric Ries em 2011. A ideia fundamental e simples e radical ao mesmo tempo: em vez de planejar longamente antes de agir, voce constroi o menor experimento possivel, mede o que acontece e aprende com o resultado â€” repetindo o processo o mais rapido possivel. A velocidade do loop, nao a perfeicao de cada etapa, e o que diferencia empresas que inovam das que ficam paradas.
       </p>
 <!-- SVG futurista: ciclo CML -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-4 mb-8">
@@ -323,10 +323,10 @@
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">💡</span> Por que o loop, nao a etapa isolada
+<span class="mr-2">ðŸ’¡</span> Por que o loop, nao a etapa isolada
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m2-9-t1-p2">
-          A maioria das empresas executa as tres etapas — constroem produtos, medem algo e extraem conclusoes. O problema e que fazem isso com ciclos de <strong class="text-blue-400">6 a 18 meses</strong>. Startups que vencem fazem o mesmo loop em dias ou semanas. Um estudo da McKinsey (2022) mostrou que empresas com ciclos de feedback inferiores a 2 semanas lancam features 4x mais rapido e tem 38% menos desperdicio em desenvolvimento. O loop nao e metodo — e cadencia.
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-9-t1-p2">
+          A maioria das empresas executa as tres etapas â€” constroem produtos, medem algo e extraem conclusoes. O problema e que fazem isso com ciclos de <strong class="text-blue-400">6 a 18 meses</strong>. Startups que vencem fazem o mesmo loop em dias ou semanas. Um estudo da McKinsey (2022) mostrou que empresas com ciclos de feedback inferiores a 2 semanas lancam features 4x mais rapido e tem 38% menos desperdicio em desenvolvimento. O loop nao e metodo â€” e cadencia.
         </p>
 <div class="grid grid-cols-3 gap-3 mt-4">
 <div class="bg-dark-800/60 rounded-lg p-3 text-center">
@@ -343,21 +343,21 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 2: Encurtar o loop -->
-<section class="mb-16" data-inema-topic="modulo-2-9#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">⏲ Encurtar o loop — reduzir lead time e tempo de ciclo</h2>
+<h2 class="text-2xl font-bold">â² Encurtar o loop â€” reduzir lead time e tempo de ciclo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-9-t2-p1">
-<strong class="text-blue-400">Lead time</strong> e o tempo total desde a ideia ate o aprendizado validado. <strong class="text-blue-400">Tempo de ciclo</strong> e o tempo de execucao de uma unica etapa do loop. Ambos precisam ser reduzidos, mas por razoes diferentes: o lead time define quao rapido voce aprende algo novo; o tempo de ciclo define a capacidade de throughput do time. A disciplina de encurtar loops vem do Toyota Production System — o conceito de <em>kaizen</em> aplicado ao fluxo de informacao.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t2-p1">
+<strong class="text-blue-400">Lead time</strong> e o tempo total desde a ideia ate o aprendizado validado. <strong class="text-blue-400">Tempo de ciclo</strong> e o tempo de execucao de uma unica etapa do loop. Ambos precisam ser reduzidos, mas por razoes diferentes: o lead time define quao rapido voce aprende algo novo; o tempo de ciclo define a capacidade de throughput do time. A disciplina de encurtar loops vem do Toyota Production System â€” o conceito de <em>kaizen</em> aplicado ao fluxo de informacao.
       </p>
 <!-- Timeline de reducao de lead time -->
 <div class="mb-8">
@@ -366,161 +366,161 @@
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold">1</div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-4 flex-1">
-<div class="font-semibold text-white mb-1">Nivel 0 — Ciclo anual</div>
+<div class="font-semibold text-white mb-1">Nivel 0 â€” Ciclo anual</div>
 <p class="text-sm text-neutral-400">Pesquisa de satisfacao uma vez por ano. Produto lancado sem feedback intermediario. Comum em empresas tradicionais.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold">2</div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-4 flex-1">
-<div class="font-semibold text-white mb-1">Nivel 1 — Ciclo trimestral</div>
+<div class="font-semibold text-white mb-1">Nivel 1 â€” Ciclo trimestral</div>
 <p class="text-sm text-neutral-400">OKRs trimestrais com revisoes. Beta testing ao final de cada sprint. Ja elimina grande parte do desperdicio.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold">3</div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-4 flex-1">
-<div class="font-semibold text-white mb-1">Nivel 2 — Ciclo semanal/bisemanal</div>
+<div class="font-semibold text-white mb-1">Nivel 2 â€” Ciclo semanal/bisemanal</div>
 <p class="text-sm text-neutral-400">Sprints de 1-2 semanas com demo para usuarios reais. Metricas acompanhadas continuamente. Padrao de times de produto maduros.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold">4</div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-4 flex-1">
-<div class="font-semibold text-white mb-1">Nivel 3 — Ciclo continuo (CD/CI)</div>
+<div class="font-semibold text-white mb-1">Nivel 3 â€” Ciclo continuo (CD/CI)</div>
 <p class="text-sm text-neutral-400">Deploys multiplos por dia. Observabilidade em tempo real. Feature flags para testes controlados. Referencia: Amazon (milhares de deploys/dia), Netflix.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h3 class="font-semibold text-primary mb-3">💡 Dica pratica — identifique o seu maior gargalo</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-9-t2-p2">
-          Antes de tentar acelerar tudo, mapeie onde o tempo e perdido: aprovacoes? reunioes de alinhamento? espera por dados? Muitas empresas descobrem que <strong>80% do lead time</strong> fica em filas de espera — nao em trabalho ativo. Use um Value Stream Map simples: liste cada etapa do loop e anote o tempo de espera vs. tempo de execucao. Elimine filas antes de otimizar a execucao.
+<h3 class="font-semibold text-primary mb-3">ðŸ’¡ Dica pratica â€” identifique o seu maior gargalo</h3>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t2-p2">
+          Antes de tentar acelerar tudo, mapeie onde o tempo e perdido: aprovacoes? reunioes de alinhamento? espera por dados? Muitas empresas descobrem que <strong>80% do lead time</strong> fica em filas de espera â€” nao em trabalho ativo. Use um Value Stream Map simples: liste cada etapa do loop e anote o tempo de espera vs. tempo de execucao. Elimine filas antes de otimizar a execucao.
         </p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 3: Feedback qualitativo vs quantitativo -->
-<section class="mb-16" data-inema-topic="modulo-2-9#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">📊 Feedback qualitativo vs quantitativo</h2>
+<h2 class="text-2xl font-bold">ðŸ“Š Feedback qualitativo vs quantitativo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-9-t3-p1">
-        Dados quantitativos dizem <strong class="text-blue-400">o que</strong> esta acontecendo; dados qualitativos dizem <strong class="text-blue-400">por que</strong>. Equipes que dependem apenas de metricas acabam otimizando para o numero errado — o fenomeno que Goodhart chamou de "quando uma medida vira alvo, ela deixa de ser uma boa medida". Times de produto de alto desempenho combinam as duas fontes de forma deliberada, usando quanti para detectar sinais e quali para interpretar causas.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t3-p1">
+        Dados quantitativos dizem <strong class="text-blue-400">o que</strong> esta acontecendo; dados qualitativos dizem <strong class="text-blue-400">por que</strong>. Equipes que dependem apenas de metricas acabam otimizando para o numero errado â€” o fenomeno que Goodhart chamou de "quando uma medida vira alvo, ela deixa de ser uma boa medida". Times de produto de alto desempenho combinam as duas fontes de forma deliberada, usando quanti para detectar sinais e quali para interpretar causas.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">📊 Feedback quantitativo</h4>
+<h4 class="font-bold text-blue-400 mb-4">ðŸ“Š Feedback quantitativo</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Escala:</strong> analisa milhoes de eventos simultaneamente</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Ferramentas:</strong> Mixpanel, Amplitude, Google Analytics, Metabase</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Ideal para:</strong> detectar anomalias, medir conversao, comparar variantes (A/B)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Limitacao:</strong> nao explica motivacao ou emocao por tras do comportamento</span>
 </li>
 </ul>
 </div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-6">
-<h4 class="font-bold text-neutral-100 mb-4">💬 Feedback qualitativo</h4>
+<h4 class="font-bold text-neutral-100 mb-4">ðŸ’¬ Feedback qualitativo</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Profundidade:</strong> 5 entrevistas bem feitas valem mais que 500 respostas de survey</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Ferramentas:</strong> entrevistas, session recordings (Hotjar), testes de usabilidade</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Ideal para:</strong> entender o "por que", descobrir problemas nao previstos</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">✓</span>
+<span class="text-blue-400 mt-0.5">âœ“</span>
 <span><strong>Limitacao:</strong> amostra pequena, sujeito a vies de selecao e entrevistador</span>
 </li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h3 class="font-semibold text-primary mb-3">💡 Framework QUANT + QUAL — sequencia recomendada</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-9-t3-p2">
+<h3 class="font-semibold text-primary mb-3">ðŸ’¡ Framework QUANT + QUAL â€” sequencia recomendada</h3>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t3-p2">
           Use dados quantitativos para identificar <strong>onde</strong> ha um problema (ex.: abandono na etapa 3 do onboarding subiu 15%). Entao, faca 5-8 entrevistas ou session recordings para entender <strong>por que</strong> isso acontece. Com a hipotese de causa em maos, volte ao quanti para confirmar em escala. Esse ciclo "quanti-identifica / quali-explica / quanti-confirma" e o padrao usado por Spotify, Nubank e Airbnb em seus squads de produto.
         </p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 4: A/B testing e experimentacao controlada -->
-<section class="mb-16" data-inema-topic="modulo-2-9#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">🔬 A/B testing e experimentacao controlada</h2>
+<h2 class="text-2xl font-bold">ðŸ”¬ A/B testing e experimentacao controlada</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-9-t4-p1">
-        O teste A/B e a forma mais rigorosa de feedback quantitativo: voce divide o trafego em dois grupos, expoe cada um a uma variante diferente e mede qual produz o resultado desejado. A premissa fundamental e que <strong class="text-blue-400">correlacao nao e causalidade</strong> — o A/B test isola a variavel e permite inferencia causal. Amazon atribui parte relevante de seu crescimento de receita a uma cultura de testes: mais de 10.000 experimentos controlados rodaram so em 2023, segundo Jeff Wilke (ex-CEO Worldwide Consumer).
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t4-p1">
+        O teste A/B e a forma mais rigorosa de feedback quantitativo: voce divide o trafego em dois grupos, expoe cada um a uma variante diferente e mede qual produz o resultado desejado. A premissa fundamental e que <strong class="text-blue-400">correlacao nao e causalidade</strong> â€” o A/B test isola a variavel e permite inferencia causal. Amazon atribui parte relevante de seu crescimento de receita a uma cultura de testes: mais de 10.000 experimentos controlados rodaram so em 2023, segundo Jeff Wilke (ex-CEO Worldwide Consumer).
       </p>
 <!-- Grid Fazer vs Evitar -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">✓ Boas praticas de A/B testing</h4>
+<h4 class="font-bold text-blue-400 mb-4">âœ“ Boas praticas de A/B testing</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
-<span>Definir <strong>metrica primaria</strong> antes de rodar — nunca escolher apos ver os dados</span>
+<span class="text-blue-400">âœ“</span>
+<span>Definir <strong>metrica primaria</strong> antes de rodar â€” nunca escolher apos ver os dados</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
+<span class="text-blue-400">âœ“</span>
 <span>Calcular <strong>tamanho de amostra</strong> necessario antes de iniciar (80% de poder estatistico)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
+<span class="text-blue-400">âœ“</span>
 <span>Rodar o teste por <strong>ciclos completos</strong> (ex.: semana inteira para capturar sazonalidade semanal)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
+<span class="text-blue-400">âœ“</span>
 <span>Documentar <strong>hipotese, resultado e aprendizado</strong> em repositorio compartilhado</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Erros comuns que invalidam testes</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Erros comuns que invalidam testes</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span><strong>Peeking:</strong> parar o teste assim que ver resultado positivo antes do tempo previsto</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span><strong>Multiplas variaveis:</strong> testar duas mudancas ao mesmo tempo sem controle multivariado</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span><strong>Amostra contaminada:</strong> usuarios que viram as duas variantes por bug de assignment</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span><strong>P-hacking:</strong> testar dezenas de metricas ate uma aparecer significativa por acaso</span>
 </li>
 </ul>
@@ -531,7 +531,7 @@
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-700/60 rounded-lg p-3 text-center">
 <div class="font-semibold text-white text-sm">Optimizely</div>
-<div class="text-xs text-neutral-400 mt-1">Enterprise — full-stack experiments</div>
+<div class="text-xs text-neutral-400 mt-1">Enterprise â€” full-stack experiments</div>
 </div>
 <div class="bg-dark-700/60 rounded-lg p-3 text-center">
 <div class="font-semibold text-white text-sm">LaunchDarkly</div>
@@ -547,26 +547,26 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 5: Loops internos (retros) e externos (cliente) -->
-<section class="mb-16" data-inema-topic="modulo-2-9#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">👥 Loops internos (retros) e externos (cliente)</h2>
+<h2 class="text-2xl font-bold">ðŸ‘¥ Loops internos (retros) e externos (cliente)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-9-t5-p1">
-        Existem dois planos de feedback que precisam funcionar em paralelo: o <strong class="text-blue-400">loop interno</strong> — o time refletindo sobre seus proprios processos e entregas — e o <strong class="text-blue-400">loop externo</strong> — o mercado e o cliente respondendo ao produto. Negligenciar o loop interno leva a debito tecnico e burnout; negligenciar o loop externo leva a construir a coisa certa da forma errada, ou a coisa errada da forma certa. Times de alta performance cadenciam os dois de forma intencional.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t5-p1">
+        Existem dois planos de feedback que precisam funcionar em paralelo: o <strong class="text-blue-400">loop interno</strong> â€” o time refletindo sobre seus proprios processos e entregas â€” e o <strong class="text-blue-400">loop externo</strong> â€” o mercado e o cliente respondendo ao produto. Negligenciar o loop interno leva a debito tecnico e burnout; negligenciar o loop externo leva a construir a coisa certa da forma errada, ou a coisa errada da forma certa. Times de alta performance cadenciam os dois de forma intencional.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <!-- Loop interno -->
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">👥 Loop interno — o time melhora a si mesmo</h4>
+<h4 class="font-bold text-blue-400 mb-4">ðŸ‘¥ Loop interno â€” o time melhora a si mesmo</h4>
 <div class="space-y-4">
 <div>
 <div class="font-semibold text-white text-sm mb-1">Retrospectiva (Agile)</div>
@@ -574,7 +574,7 @@
 </div>
 <div>
 <div class="font-semibold text-white text-sm mb-1">Pre-mortem</div>
-<p class="text-neutral-400 text-sm">Antes do lancamento: "imaginem que fracassamos — o que deu errado?" Tecnica criada por Gary Klein, usada intensamente no Google.</p>
+<p class="text-neutral-400 text-sm">Antes do lancamento: "imaginem que fracassamos â€” o que deu errado?" Tecnica criada por Gary Klein, usada intensamente no Google.</p>
 </div>
 <div>
 <div class="font-semibold text-white text-sm mb-1">Blameless post-mortem</div>
@@ -584,7 +584,7 @@
 </div>
 <!-- Loop externo -->
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-6">
-<h4 class="font-bold text-neutral-100 mb-4">🌎 Loop externo — o mercado responde</h4>
+<h4 class="font-bold text-neutral-100 mb-4">ðŸŒŽ Loop externo â€” o mercado responde</h4>
 <div class="space-y-4">
 <div>
 <div class="font-semibold text-white text-sm mb-1">NPS e CSAT continuos</div>
@@ -602,11 +602,11 @@
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h3 class="font-semibold text-primary mb-3">💡 Cadencia recomendada de loops</h3>
+<h3 class="font-semibold text-primary mb-3">ðŸ’¡ Cadencia recomendada de loops</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-2">
 <div class="bg-dark-800/40 rounded-lg p-3 text-center">
 <div class="font-bold text-white text-sm">Daily</div>
-<div class="text-xs text-neutral-400 mt-1">Standup — impedimentos do dia</div>
+<div class="text-xs text-neutral-400 mt-1">Standup â€” impedimentos do dia</div>
 </div>
 <div class="bg-dark-800/40 rounded-lg p-3 text-center">
 <div class="font-bold text-white text-sm">Semanal</div>
@@ -622,71 +622,71 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 6: Vies de confirmacao e como evitar -->
-<section class="mb-16" data-inema-topic="modulo-2-9#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🧠 Vies de confirmacao e como evitar</h2>
+<h2 class="text-2xl font-bold">ðŸ§  Vies de confirmacao e como evitar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-9-t6-p1">
-        O vies de confirmacao e a tendencia de buscar, interpretar e lembrar informacoes de forma que confirme crencas preexistentes. Em loops de feedback, ele e letal: voce cria um sistema sofisticado de coleta de dados e depois seleciona apenas os dados que validam o que ja acreditava. Daniel Kahneman descreve isso como o "Sistema 1" dominando a analise — a intuicao racionalizando resultados em vez de aprender com eles. Pesquisa da Harvard Business Review (2019) mostrou que <strong class="text-blue-400">68% dos times de produto</strong> descartam resultados negativos de testes A/B sem investigar as causas.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t6-p1">
+        O vies de confirmacao e a tendencia de buscar, interpretar e lembrar informacoes de forma que confirme crencas preexistentes. Em loops de feedback, ele e letal: voce cria um sistema sofisticado de coleta de dados e depois seleciona apenas os dados que validam o que ja acreditava. Daniel Kahneman descreve isso como o "Sistema 1" dominando a analise â€” a intuicao racionalizando resultados em vez de aprender com eles. Pesquisa da Harvard Business Review (2019) mostrou que <strong class="text-blue-400">68% dos times de produto</strong> descartam resultados negativos de testes A/B sem investigar as causas.
       </p>
 <!-- Alerta -->
 <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-5 mb-8">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠</span> Armadilha — "Nossos usuarios adoram isso"
+<span class="mr-2">âš </span> Armadilha â€” "Nossos usuarios adoram isso"
         </h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-9-t6-p2">
-          O entrevistador ouve o que quer ouvir. O usuario que concorda e convidado a falar mais; o que discorda e interrompido ou reencaminhado. Times inteiros escolhem o segmento de usuario que ama o produto para validar decisoes — ignorando o segmento que nao usa porque encontra um problema fundamental. <strong>Cuidado especial:</strong> quanto mais tempo e dinheiro foram investidos na ideia, maior o vies de confirmacao para validar ela.
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t6-p2">
+          O entrevistador ouve o que quer ouvir. O usuario que concorda e convidado a falar mais; o que discorda e interrompido ou reencaminhado. Times inteiros escolhem o segmento de usuario que ama o produto para validar decisoes â€” ignorando o segmento que nao usa porque encontra um problema fundamental. <strong>Cuidado especial:</strong> quanto mais tempo e dinheiro foram investidos na ideia, maior o vies de confirmacao para validar ela.
         </p>
 </div>
 <!-- Grid Fazer vs Evitar -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">✓ Tecnicas para neutralizar o vies</h4>
+<h4 class="font-bold text-blue-400 mb-4">âœ“ Tecnicas para neutralizar o vies</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
-<span><strong>Pre-registro de hipoteses:</strong> documente o que voce espera encontrar ANTES de coletar dados — como ensaios clinicos fazem</span>
+<span class="text-blue-400">âœ“</span>
+<span><strong>Pre-registro de hipoteses:</strong> documente o que voce espera encontrar ANTES de coletar dados â€” como ensaios clinicos fazem</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
+<span class="text-blue-400">âœ“</span>
 <span><strong>Red team:</strong> designar alguem para defender o resultado oposto ao esperado antes de decidir</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
+<span class="text-blue-400">âœ“</span>
 <span><strong>Entrevistas por terceiros:</strong> usuario fala mais honestamente com alguem que nao criou o produto</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400">✓</span>
-<span><strong>Metricas de comportamento:</strong> prefira o que o usuario <em>faz</em> ao que ele <em>diz</em> — o comportamento nao mente</span>
+<span class="text-blue-400">âœ“</span>
+<span><strong>Metricas de comportamento:</strong> prefira o que o usuario <em>faz</em> ao que ele <em>diz</em> â€” o comportamento nao mente</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Sinais de que voce esta com vies</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Sinais de que voce esta com vies</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Voce so entrevista usuarios que ja usam e gostam do produto</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Resultados negativos sao atribuidos a "falha metodologica" enquanto positivos sao aceitos como verdade</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>O time para o A/B test cedo quando a variante vencedora e a preferida do PM</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Ninguem consegue citar um experimento que <strong>mudou</strong> a direcao do produto nos ultimos 6 meses</span>
 </li>
 </ul>
@@ -694,40 +694,40 @@
 </div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-5 mb-6">
 <h3 class="text-base font-semibold text-blue-400 mb-3">O teste da "falsificabilidade" (Popper)</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-9-t6-p3">
-          Karl Popper ensinou que uma hipotese cientifica valida deve ser falsificavel — deve existir algum resultado que, se observado, a refutaria. Aplique isso ao seu loop: antes de cada experimento, pergunte ao time "que resultado nos levaria a desistir dessa ideia?". Se ninguem consegue responder, voce nao esta fazendo ciencia — esta fazendo confirmacao. O Nubank aplica versao desse principio em seus experimentos de produto: toda hipotese deve declarar antecipadamente a "condicao de matanca" (kill condition).
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t6-p3">
+          Karl Popper ensinou que uma hipotese cientifica valida deve ser falsificavel â€” deve existir algum resultado que, se observado, a refutaria. Aplique isso ao seu loop: antes de cada experimento, pergunte ao time "que resultado nos levaria a desistir dessa ideia?". Se ninguem consegue responder, voce nao esta fazendo ciencia â€” esta fazendo confirmacao. O Nubank aplica versao desse principio em seus experimentos de produto: toda hipotese deve declarar antecipadamente a "condicao de matanca" (kill condition).
         </p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
 <section class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-2xl border border-blue-500/30 p-8 mb-8">
-<h2 class="text-2xl font-bold mb-6">📝 Resumo do modulo</h2>
+<h2 class="text-2xl font-bold mb-6">ðŸ“ Resumo do modulo</h2>
 <div class="space-y-3 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<span class="text-neutral-300">O ciclo <strong class="text-white">Construir-Medir-Aprender</strong> e a unidade basica de inovacao — a velocidade do loop define a vantagem competitiva, nao a perfeicao de cada etapa.</span>
+<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-neutral-300">O ciclo <strong class="text-white">Construir-Medir-Aprender</strong> e a unidade basica de inovacao â€” a velocidade do loop define a vantagem competitiva, nao a perfeicao de cada etapa.</span>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <span class="text-neutral-300">Encurtar o loop exige identificar e eliminar <strong class="text-white">filas de espera</strong> (aprovacoes, reunioes, espera por dados), que geralmente consomem 80% do lead time.</span>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<span class="text-neutral-300">Dados <strong class="text-white">quantitativos</strong> detectam "onde"; dados <strong class="text-white">qualitativos</strong> explicam "por que" — use os dois em sequencia deliberada.</span>
+<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-neutral-300">Dados <strong class="text-white">quantitativos</strong> detectam "onde"; dados <strong class="text-white">qualitativos</strong> explicam "por que" â€” use os dois em sequencia deliberada.</span>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<span class="text-neutral-300">Testes A/B rigorosos exigem hipotese previa, tamanho de amostra calculado e rodada completa — peeking e p-hacking invalidam os resultados.</span>
+<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-neutral-300">Testes A/B rigorosos exigem hipotese previa, tamanho de amostra calculado e rodada completa â€” peeking e p-hacking invalidam os resultados.</span>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<span class="text-neutral-300">O <strong class="text-white">vies de confirmacao</strong> e o maior inimigo do aprendizado real — contra-medidas: pre-registro de hipoteses, red team e "condicao de matanca" pre-definida.</span>
+<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-neutral-300">O <strong class="text-white">vies de confirmacao</strong> e o maior inimigo do aprendizado real â€” contra-medidas: pre-registro de hipoteses, red team e "condicao de matanca" pre-definida.</span>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
@@ -736,10 +736,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-          ← Voltar para Trilha
+          â† Voltar para Trilha
         </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-10.html">
-          2.10 - Rituais de Inovacao →
+          2.10 - Rituais de Inovacao â†’
         </a>
 </div>
 </section>
@@ -793,8 +793,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

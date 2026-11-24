@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Track 2 - Techniques and Tools | Innovation Culture</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -143,7 +143,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,19 +184,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -232,11 +232,11 @@
 </div>
 </nav>
 <!-- HERO HEADER -->
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="2">
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">TRACK 2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔧 Techniques and Tools</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">From Design Thinking to Innovation Rituals: the practical toolkit for those who don’t just want to talk about innovation—they want to execute it. Each module is a tool; you assemble the kit your organization needs.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ”§ Techniques and Tools</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">From Design Thinking to Innovation Rituals: the practical toolkit for those who donâ€™t just want to talk about innovationâ€”they want to execute it. Each module is a tool; you assemble the kit your organization needs.</p>
 <!-- Stats -->
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -260,14 +260,14 @@
 <div class="mt-8 max-w-2xl">
 <div class="flex items-center justify-between mb-2">
 <span class="text-sm text-neutral-400">Track progress</span>
-<div aria-label="Track 2 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter" data-inema-meter="trilha:2" role="progressbar">
-<span class="text-sm text-blue-400 font-semibold inema-meter-pct">0%</span>
+<div aria-label="Track 2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:2" role="progressbar">
+<span class="text-sm text-blue-400 font-semibold ARCKHÉ-meter-pct">0%</span>
 </div>
 </div>
 <div class="w-full bg-dark-700 rounded-full h-2">
 <div class="bg-blue-500 h-2 rounded-full transition-all duration-500" id="trilha2-progress-bar" style="width:0%"></div>
 </div>
-<p class="text-xs text-neutral-500 mt-1"><span class="inema-meter-count">0 of 60</span> completed topics</p>
+<p class="text-xs text-neutral-500 mt-1"><span class="ARCKHÉ-meter-count">0 of 60</span> completed topics</p>
 </div>
 <!-- SVG Hero futurista -->
 <div class="mt-10 rounded-2xl border border-blue-500/30 bg-dark-900/40 p-4 max-w-3xl overflow-hidden">
@@ -317,8 +317,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="70" y="124">Design</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="70" y="139">Thinking</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="70" y="153">🎨</text>
-<!-- Conector 1→2 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="70" y="153">ðŸŽ¨</text>
+<!-- Conector 1â†’2 -->
 <line stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" x1="110" x2="145" y1="130" y2="130"></line>
 <polygon fill="#38bdf8" opacity="0.6" points="143,126 151,130 143,134"></polygon>
 <!-- No 2: Lean + Sprint -->
@@ -327,8 +327,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="192" y="124">Lean &amp;</text>
 <text fill="#e0f2fe" font-size="10" text-anchor="middle" x="192" y="139">Sprint</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="192" y="153">🚀</text>
-<!-- Conector 2→3 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="192" y="153">ðŸš€</text>
+<!-- Conector 2â†’3 -->
 <line stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5" x1="232" x2="267" y1="130" y2="130"></line>
 <polygon fill="#3b82f6" opacity="0.6" points="265,126 273,130 265,134"></polygon>
 <!-- No 3: JTBD + SCAMPER -->
@@ -337,8 +337,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="314" y="124">JTBD &amp;</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="314" y="139">SCAMPER</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="314" y="153">🎯</text>
-<!-- Conector 3→4 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="314" y="153">ðŸŽ¯</text>
+<!-- Conector 3â†’4 -->
 <line stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" x1="354" x2="389" y1="130" y2="130"></line>
 <polygon fill="#38bdf8" opacity="0.6" points="387,126 395,130 387,134"></polygon>
 <!-- No 4: OKRs + Criatividade -->
@@ -347,8 +347,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="436" y="124">OKRs &amp;</text>
 <text fill="#e0f2fe" font-size="10" text-anchor="middle" x="436" y="139">Creativity</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="436" y="153">🧮</text>
-<!-- Conector 4→5 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="436" y="153">ðŸ§®</text>
+<!-- Conector 4â†’5 -->
 <line stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5" x1="476" x2="511" y1="130" y2="130"></line>
 <polygon fill="#3b82f6" opacity="0.6" points="509,126 517,130 509,134"></polygon>
 <!-- No 5: Rituais + Feedback -->
@@ -357,7 +357,7 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="558" y="124">Rituals &amp;</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="558" y="139">Feedback</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="558" y="153">🔥</text>
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="558" y="153">ðŸ”¥</text>
 <!-- Label de saida: Output -->
 <rect fill="#0f172a" height="34" rx="8" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" width="60" x="624" y="113"></rect>
 <text fill="#38bdf8" font-size="10" font-weight="600" text-anchor="middle" x="654" y="127">Output</text>
@@ -392,7 +392,7 @@
 <span class="text-blue-400 font-bold text-sm">2.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🎨 Design Thinking</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŽ¨ Design Thinking</h3>
 <p class="text-xs text-neutral-400">Empathy before solutions</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-2">
@@ -400,7 +400,7 @@
 <span class="text-blue-400 font-bold text-sm">2.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🚀 Lean Startup</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸš€ Lean Startup</h3>
 <p class="text-xs text-neutral-400">Build less, learn more</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-3">
@@ -408,7 +408,7 @@
 <span class="text-blue-400 font-bold text-sm">2.3</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">⚡ Design Sprint</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">âš¡ Design Sprint</h3>
 <p class="text-xs text-neutral-400">5 days, 1 validated decision</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-4">
@@ -416,7 +416,7 @@
 <span class="text-blue-400 font-bold text-sm">2.4</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔀 SCAMPER and Brainstorming</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”€ SCAMPER and Brainstorming</h3>
 <p class="text-xs text-neutral-400">Disagreement with a method</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-5">
@@ -424,15 +424,15 @@
 <span class="text-blue-400 font-bold text-sm">2.5</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🎯 Jobs To Be Done</h3>
-<p class="text-xs text-neutral-400">The user hires; they don’t buy</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŽ¯ Jobs To Be Done</h3>
+<p class="text-xs text-neutral-400">The user hires; they donâ€™t buy</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-6">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.6</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🧮 OKRs for Innovation</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ§® OKRs for Innovation</h3>
 <p class="text-xs text-neutral-400">Ambition without rigidity</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-7">
@@ -440,7 +440,7 @@
 <span class="text-blue-400 font-bold text-sm">2.7</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔭 Systematic Creativity</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”­ Systematic Creativity</h3>
 <p class="text-xs text-neutral-400">TRIZ: innovate on demand</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-8">
@@ -448,7 +448,7 @@
 <span class="text-blue-400 font-bold text-sm">2.8</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔨 Rapid Prototyping</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”¨ Rapid Prototyping</h3>
 <p class="text-xs text-neutral-400">The Right Fidelity at the Right Time</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-9">
@@ -456,7 +456,7 @@
 <span class="text-blue-400 font-bold text-sm">2.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔁 Feedback Loops</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ” Feedback Loops</h3>
 <p class="text-xs text-neutral-400">Short cycle, fast learning</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-10">
@@ -464,7 +464,7 @@
 <span class="text-blue-400 font-bold text-sm">2.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔥 Innovation Rituals</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”¥ Innovation Rituals</h3>
 <p class="text-xs text-neutral-400">Habit beats inspiration every time</p>
 </a>
 </div>
@@ -478,19 +478,19 @@
 <span class="text-blue-400 font-bold">2.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🎨 Design Thinking</h3>
-<p class="text-neutral-400 text-sm">Empathize, define, ideate, prototype, and test — the human-centered cycle that Stanford and IDEO made global.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸŽ¨ Design Thinking</h3>
+<p class="text-neutral-400 text-sm">Empathize, define, ideate, prototype, and test â€” the human-centered cycle that Stanford and IDEO made global.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-1-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🧠</span>
+<span class="text-lg">ðŸ§ </span>
 <div><span class="font-medium">The 5 phases of the process</span><span class="text-neutral-500 text-sm ml-2">- Empathize to Test</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The d.school's 5-phase model: Empathize, Define, Ideate, Prototype, and Test. It's not linear — you revisit phases as many times as needed.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The d.school's 5-phase model: Empathize, Define, Ideate, Prototype, and Test. It's not linear â€” you revisit phases as many times as needed.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Having a shared framework reduces language conflicts between teams and speeds up alignment on the problem before discussing a solution.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">How Might We, empathy map, point of view (POV), low-fidelity prototype, test success criteria.</p></div>
 </div>
@@ -499,21 +499,21 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">👁</span>
+<span class="text-lg">ðŸ‘</span>
 <div><span class="font-medium">Qualitative research and immersion</span><span class="text-neutral-500 text-sm ml-2">- Listen before designing</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Observation, in-depth interview, and shadowing techniques to capture what users CANNOT articulate in questionnaires.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Most products fail because they solve the wrong problem. Real empathy drastically reduces wasted development effort.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">“5 whys” interview, shadowing, diary study, user journey map, insight vs. observation.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">â€œ5 whysâ€ interview, shadowing, diary study, user journey map, insight vs. observation.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🌟</span>
+<span class="text-lg">ðŸŒŸ</span>
 <div><span class="font-medium">Ideation and creative divergence</span><span class="text-neutral-500 text-sm ml-2">- Volume before quality</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-3">
@@ -527,7 +527,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🛠</span>
+<span class="text-lg">ðŸ› </span>
 <div><span class="font-medium">Low-fidelity prototyping</span><span class="text-neutral-500 text-sm ml-2">- Cheap to fail fast</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-4">
@@ -541,7 +541,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">Multidisciplinary teams and facilitation</span><span class="text-neutral-500 text-sm ml-2">- Diversity as an asset</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-5">
@@ -555,7 +555,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">DT in a corporate environment</span><span class="text-neutral-500 text-sm ml-2">- Adapt without losing the essence</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-6">
@@ -578,14 +578,14 @@
 <span class="text-blue-400 font-bold">2.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🚀 Lean Startup</h3>
-<p class="text-neutral-400 text-sm">Build-Measure-Learn with minimal waste—the Eric Ries method that redefined how startups and large companies test ideas.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸš€ Lean Startup</h3>
+<p class="text-neutral-400 text-sm">Build-Measure-Learn with minimal wasteâ€”the Eric Ries method that redefined how startups and large companies test ideas.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-2-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🔄</span>
+<span class="text-lg">ðŸ”„</span>
 <div><span class="font-medium">The Build-Measure-Learn loop</span><span class="text-neutral-500 text-sm ml-2">- The fundamental cycle</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-1">
@@ -599,7 +599,7 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📋</span>
+<span class="text-lg">ðŸ“‹</span>
 <div><span class="font-medium">MVP: Minimum Viable Product</span><span class="text-neutral-500 text-sm ml-2">- The smallest valid experiment</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-2">
@@ -613,12 +613,12 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Pirate metrics (AARRR)</span><span class="text-neutral-500 text-sm ml-2">- Measure what matters</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">AARRR Framework: Acquisition, Activation, Retention, Revenue, and Referral — the 5 funnel stages that reveal where the product is bleeding.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">AARRR Framework: Acquisition, Activation, Retention, Revenue, and Referral â€” the 5 funnel stages that reveal where the product is bleeding.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Vanity metrics (pageviews, downloads) hide real problems. AARRR forces you to measure actual user behavior at each stage.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">North Star Metric, cohort analysis, churn rate, retention curve, NPS as a referral proxy.</p></div>
 </div>
@@ -627,7 +627,7 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🏳</span>
+<span class="text-lg">ðŸ³</span>
 <div><span class="font-medium">Pivot or persevere</span><span class="text-neutral-500 text-sm ml-2">- The hardest decision</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-4">
@@ -641,7 +641,7 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">Lean in large companies</span><span class="text-neutral-500 text-sm ml-2">- Scale without adding rigidity</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-5">
@@ -655,12 +655,12 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">⚠</span>
+<span class="text-lg">âš </span>
 <div><span class="font-medium">Common Lean traps</span><span class="text-neutral-500 text-sm ml-2">- What kills the method</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The most common mistakes: an MVP that doesn’t validate a real hypothesis, pivoting in a panic without enough data, and vanity metrics disguised as KPIs.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The most common mistakes: an MVP that doesnâ€™t validate a real hypothesis, pivoting in a panic without enough data, and vanity metrics disguised as KPIs.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Poorly applied Lean leads to fast cycles of learning the wrong things. Recognizing the anti-patterns saves months of misdirected effort.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">MVP that's too minimal (doesn't validate), pivot mania, vague hypothesis, cohort vs. total aggregate, analysis paralysis.</p></div>
 </div>
@@ -678,14 +678,14 @@
 <span class="text-blue-400 font-bold">2.3</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">⚡ Design Sprint</h3>
-<p class="text-neutral-400 text-sm">From idea to validated test in 5 days — the GV Sprint method Jake Knapp created at Google Ventures.</p>
+<h3 class="text-2xl font-bold mb-2">âš¡ Design Sprint</h3>
+<p class="text-neutral-400 text-sm">From idea to validated test in 5 days â€” the GV Sprint method Jake Knapp created at Google Ventures.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-3-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">📅</span>
+<span class="text-lg">ðŸ“…</span>
 <div><span class="font-medium">The 5 Days of the Sprint</span><span class="text-neutral-500 text-sm ml-2">- Monday through Friday, with a steady rhythm</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-1">
@@ -699,13 +699,13 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📊</span>
+<span class="text-lg">ðŸ“Š</span>
 <div><span class="font-medium">Problem map and Sprint question</span><span class="text-neutral-500 text-sm ml-2">- Focus before speed</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Build a map of the problem (stakeholders, flow, pain points) and formulate the “Sprint Question”—the most critical hypothesis the sprint will test.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">A Sprint without a clear focus produces a prototype that answers nothing. The Sprint Question is the compass that ensures Friday’s test validates what really matters.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Build a map of the problem (stakeholders, flow, pain points) and formulate the â€œSprint Questionâ€â€”the most critical hypothesis the sprint will test.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">A Sprint without a clear focus produces a prototype that answers nothing. The Sprint Question is the compass that ensures Fridayâ€™s test validates what really matters.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Sprint map, How Might We in the context of the Sprint, target selection on the map, decider vs. facilitator.</p></div>
 </div>
 </div>
@@ -713,13 +713,13 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🎨</span>
+<span class="text-lg">ðŸŽ¨</span>
 <div><span class="font-medium">Realistic prototype in 1 day</span><span class="text-neutral-500 text-sm ml-2">- A facade that deceives (in a good way)</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Build a prototype that looks real enough for users to suspend disbelief and react as if it were the real product—in just 1 day.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">A Sprint prototype doesn't need to work — it needs to provoke authentic reactions. Knowing the threshold between “realistic enough” and “too finished” is a critical skill.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Build a prototype that looks real enough for users to suspend disbelief and react as if it were the real productâ€”in just 1 day.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">A Sprint prototype doesn't need to work â€” it needs to provoke authentic reactions. Knowing the threshold between â€œrealistic enoughâ€ and â€œtoo finishedâ€ is a critical skill.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Goldilocks quality, Keynote/Figma as a prototyping tool, division of work among Maker/Writer/Asset, prototype rehearsal.</p></div>
 </div>
 </div>
@@ -727,7 +727,7 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">👁</span>
+<span class="text-lg">ðŸ‘</span>
 <div><span class="font-medium">Test with 5 users in 1 day</span><span class="text-neutral-500 text-sm ml-2">- Five is the magic number</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-4">
@@ -741,12 +741,12 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🔧</span>
+<span class="text-lg">ðŸ”§</span>
 <div><span class="font-medium">Sprint vs. Agile vs. Design Thinking</span><span class="text-neutral-500 text-sm ml-2">- Complementary tools</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Comparison of the 3 frameworks: when to use each, how they work together, and how to avoid confusion between each methodology’s vocabulary and pace.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Comparison of the 3 frameworks: when to use each, how they work together, and how to avoid confusion between each methodologyâ€™s vocabulary and pace.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Teams that mix all 3 without a clear rationale create dysfunctional hybrids. Knowing the purpose of each tool is a prerequisite for using them well together.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Discovery sprint vs. delivery sprint, DT for problem framing, Sprint for validation, Agile for development, double diamond.</p></div>
 </div>
@@ -755,7 +755,7 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏛</span>
+<span class="text-lg">ðŸ›</span>
 <div><span class="font-medium">Remote and hybrid sprint</span><span class="text-neutral-500 text-sm ml-2">- Distance is no excuse</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-6">
@@ -778,19 +778,19 @@
 <span class="text-blue-400 font-bold">2.4</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔀 SCAMPER and Brainstorming</h3>
-<p class="text-neutral-400 text-sm">Divergent idea-generation techniques — from classic brainstorming to structured SCAMPER for creative forces under pressure.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”€ SCAMPER and Brainstorming</h3>
+<p class="text-neutral-400 text-sm">Divergent idea-generation techniques â€” from classic brainstorming to structured SCAMPER for creative forces under pressure.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-4-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🌟</span>
+<span class="text-lg">ðŸŒŸ</span>
 <div><span class="font-medium">Brainstorming: rules that work</span><span class="text-neutral-500 text-sm ml-2">- Why most people get it wrong</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">IDEO’s 7 brainstorming rules: defer judgment, encourage wild ideas, build on others’ ideas, stay focused on the topic, one conversation at a time, be visual, and aim for volume.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">IDEOâ€™s 7 brainstorming rules: defer judgment, encourage wild ideas, build on othersâ€™ ideas, stay focused on the topic, one conversation at a time, be visual, and aim for volume.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Brainstorming without rules produces average ideas dominated by the most extroverted people. The rules create a safe space for unusual ideas to emerge.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Production blocking, social loafing, brainwriting as an alternative, quantity over quality, HMW as a warm-up.</p></div>
 </div>
@@ -799,7 +799,7 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🔧</span>
+<span class="text-lg">ðŸ”§</span>
 <div><span class="font-medium">SCAMPER: creativity with a checklist</span><span class="text-neutral-500 text-sm ml-2">- 7 verbs that generate 100 ideas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-2">
@@ -813,12 +813,12 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🕐</span>
+<span class="text-lg">ðŸ•</span>
 <div><span class="font-medium">Creative warm-up techniques</span><span class="text-neutral-500 text-sm ml-2">- Warm up before creating</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">5–10-minute exercises to get the team into creative mode: 30 Circles, Worst Possible Idea, Yes And!, and other improv games adapted for business.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">5â€“10-minute exercises to get the team into creative mode: 30 Circles, Worst Possible Idea, Yes And!, and other improv games adapted for business.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Jumping straight into a product brainstorm in a corporate meeting brings a judgment mindset. A warm-up calibrates the mental state for divergence in minutes.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">30 circles (IDEO), Worst Possible Idea (reversal), Yes-And (improv), flow state, social inhibition vs. psychological safety.</p></div>
 </div>
@@ -827,21 +827,21 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🎯</span>
+<span class="text-lg">ðŸŽ¯</span>
 <div><span class="font-medium">Select ideas without killing creativity</span><span class="text-neutral-500 text-sm ml-2">- Converge intelligently</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Convergence techniques: dot voting, impact x feasibility matrix, effort x novelty 2x2, and how to present selection criteria WITHOUT killing the creative energy.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Poorly facilitated selection brings back HiPPO (Highest Paid Person's Opinion) and kills ideas that have no “sponsor” in the room.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The HiPPO effect, dot voting, a 2x2 matrix, “how weird is it” as a novelty criterion, a portfolio of ideas vs. a single bet.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Poorly facilitated selection brings back HiPPO (Highest Paid Person's Opinion) and kills ideas that have no â€œsponsorâ€ in the room.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The HiPPO effect, dot voting, a 2x2 matrix, â€œhow weird is itâ€ as a novelty criterion, a portfolio of ideas vs. a single bet.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🎤</span>
+<span class="text-lg">ðŸŽ¤</span>
 <div><span class="font-medium">Facilitating creative sessions</span><span class="text-neutral-500 text-sm ml-2">- The facilitator as architect</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-5">
@@ -855,14 +855,14 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">⚖</span>
+<span class="text-lg">âš–</span>
 <div><span class="font-medium">Analogies and lateral thinking</span><span class="text-neutral-500 text-sm ml-2">- Borrow from other industries</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Use analogies from distant fields (nature, sports, the military, the arts) to transfer solutions to the problem at hand—the Synectics method by Gordon.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Use analogies from distant fields (nature, sports, the military, the arts) to transfer solutions to the problem at handâ€”the Synectics method by Gordon.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Analogies force the brain to step outside its usual frame for a problem. Biomimicry, for example, has generated engineering solutions by copying billions of years of optimization in nature.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Synectics, direct vs. personal analogy, biomimicry, De Bono’s lateral thinking, and the 6 Thinking Hats applied to ideation.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Synectics, direct vs. personal analogy, biomimicry, De Bonoâ€™s lateral thinking, and the 6 Thinking Hats applied to ideation.</p></div>
 </div>
 </div>
 </div>
@@ -878,15 +878,15 @@
 <span class="text-blue-400 font-bold">2.5</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🎯 Jobs To Be Done</h3>
-<p class="text-neutral-400 text-sm">People don’t buy products—they hire solutions for a job. Clayton Christensen’s framework for rethinking competition.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸŽ¯ Jobs To Be Done</h3>
+<p class="text-neutral-400 text-sm">People donâ€™t buy productsâ€”they hire solutions for a job. Clayton Christensenâ€™s framework for rethinking competition.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-5-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">📜</span>
-<div><span class="font-medium">What a “job” is</span><span class="text-neutral-500 text-sm ml-2">- Functional, social, and emotional</span></div>
+<span class="text-lg">ðŸ“œ</span>
+<div><span class="font-medium">What a â€œjobâ€ is</span><span class="text-neutral-500 text-sm ml-2">- Functional, social, and emotional</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
@@ -899,7 +899,7 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🔍</span>
+<span class="text-lg">ðŸ”</span>
 <div><span class="font-medium">JTBD research: hiring interviews</span><span class="text-neutral-500 text-sm ml-2">- The purchase as a unit of analysis</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-2">
@@ -913,12 +913,12 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Outcome-Driven Innovation (ODI)</span><span class="text-neutral-500 text-sm ml-2">- Measure the job with metrics</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Tony Ulwick’s framework that turns jobs into measurable “desired outcomes”—metrics people use to evaluate success when completing the job.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Tony Ulwickâ€™s framework that turns jobs into measurable â€œdesired outcomesâ€â€”metrics people use to evaluate success when completing the job.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">ODI connects JTBD with quantification: which outcomes are most underserved (high importance, low current satisfaction) indicate where innovation will yield the greatest returns.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Opportunity score, desired outcome statement, importance x satisfaction matrix, 8-step job map, overserved vs. underserved.</p></div>
 </div>
@@ -927,42 +927,42 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">Segment by job, not by demographics</span><span class="text-neutral-500 text-sm ml-2">- Personas vs. situations</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Group customers by similar jobs rather than by age or income bracket—people with opposite demographic profiles may have the same job and respond to the same product.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Group customers by similar jobs rather than by age or income bracketâ€”people with opposite demographic profiles may have the same job and respond to the same product.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Traditional demographic segmentation is imprecise for predicting purchasing behavior. Job-based segmentation improves communication accuracy and feature prioritization.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Job-based segmentation, “same job, different persona,” context switching, non-obvious competitors (the milkshake vs. a banana vs. eating nothing).</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Job-based segmentation, â€œsame job, different persona,â€ context switching, non-obvious competitors (the milkshake vs. a banana vs. eating nothing).</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-5-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🔴</span>
+<span class="text-lg">ðŸ”´</span>
 <div><span class="font-medium">Competition for the job</span><span class="text-neutral-500 text-sm ml-2">- Your rivals may surprise you</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">When the focus is on the job, the competition expands: Netflix competes with sleep, Spotify with conversations among friends, Duolingo with Instagram. “Doing nothing” is always a competitor.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Companies that only look at direct competitors are disrupted by alternatives that weren’t on their radar. JTBD reveals the real competitive landscape.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Jobs-based competition map, nonconsumption as a market, workaround solution, “fire the product” (firing the product), Christensen’s theory of disruption.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">When the focus is on the job, the competition expands: Netflix competes with sleep, Spotify with conversations among friends, Duolingo with Instagram. â€œDoing nothingâ€ is always a competitor.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Companies that only look at direct competitors are disrupted by alternatives that werenâ€™t on their radar. JTBD reveals the real competitive landscape.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Jobs-based competition map, nonconsumption as a market, workaround solution, â€œfire the productâ€ (firing the product), Christensenâ€™s theory of disruption.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-5-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">JTBD in product strategy</span><span class="text-neutral-500 text-sm ml-2">- From insight to roadmap</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">How to use JTBD insights to prioritize features, define positioning, and build a job-oriented roadmap instead of one driven by requests from vocal users.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">A feature roadmap without JTBD is a wish list. With JTBD, every feature has a clear rationale: "Which job does this feature help you do better?"</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Jobs-based roadmap, opportunity solution tree (Teresa Torres), “outcome over output,” jobs as the unit of value measurement, retiring features because a job is obsolete.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Jobs-based roadmap, opportunity solution tree (Teresa Torres), â€œoutcome over output,â€ jobs as the unit of value measurement, retiring features because a job is obsolete.</p></div>
 </div>
 </div>
 </div>
@@ -978,19 +978,19 @@
 <span class="text-blue-400 font-bold">2.6</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🧮 OKRs for Innovation</h3>
-<p class="text-neutral-400 text-sm">Align ambition and focus without constraining the team—how Google, Intel, and Spotify use Objectives and Key Results to scale innovation.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ§® OKRs for Innovation</h3>
+<p class="text-neutral-400 text-sm">Align ambition and focus without constraining the teamâ€”how Google, Intel, and Spotify use Objectives and Key Results to scale innovation.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-6-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🎯</span>
-<div><span class="font-medium">Anatomy of a good OKR</span><span class="text-neutral-500 text-sm ml-2">- The O and KR aren’t the same thing</span></div>
+<span class="text-lg">ðŸŽ¯</span>
+<div><span class="font-medium">Anatomy of a good OKR</span><span class="text-neutral-500 text-sm ml-2">- The O and KR arenâ€™t the same thing</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Objective = an inspiring qualitative direction. Key Results = 3 to 5 quantitative metrics that prove the objective was achieved. Without metrics, it’s a mission; without direction, it’s a standalone KPI.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Objective = an inspiring qualitative direction. Key Results = 3 to 5 quantitative metrics that prove the objective was achieved. Without metrics, itâ€™s a mission; without direction, itâ€™s a standalone KPI.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Most poorly written OKRs are disguised KPIs ("increase sales by 10%"). Innovation OKRs require aspirational goals that go beyond the status quo.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Moonshot OKRs (70% is success), rooftop OKRs (operational), leading vs. lagging indicators, input vs. output OKRs, the rule of "how will we know we got there".</p></div>
 </div>
@@ -999,27 +999,27 @@
 <div class="topic-item">
 <button aria-controls="t2-6-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🌍</span>
+<span class="text-lg">ðŸŒ</span>
 <div><span class="font-medium">Innovation vs. operations OKRs</span><span class="text-neutral-500 text-sm ml-2">- Two speeds in the same company</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Innovation (exploration) and operations (exploitation) OKRs have completely different cadences, failure tolerances, and success criteria—and they need to coexist.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Innovation (exploration) and operations (exploitation) OKRs have completely different cadences, failure tolerances, and success criteriaâ€”and they need to coexist.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Applying the same operating OKR to innovation teams is a recipe for failure: risk tolerance and progress metrics are fundamentally different.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Organizational ambidexterity through OKRs, McKinsey’s Horizon 1/2/3 as an OKR framework, quarterly vs. annual cadence, learning OKRs for innovation.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Organizational ambidexterity through OKRs, McKinseyâ€™s Horizon 1/2/3 as an OKR framework, quarterly vs. annual cadence, learning OKRs for innovation.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Waterfall vs. two-way alignment</span><span class="text-neutral-500 text-sm ml-2">- Hierarchy or autonomy?</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">OKRs should not be “cascaded” top-down like traditional goals—the ideal is for 50-60% to be defined bottom-up and aligned with the company’s objectives.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Cascaded OKRs become bureaucracy in disguise. The system’s power lies in autonomous alignment: each team contributes to the larger objective with the freedom to define the “how.”</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">OKRs should not be â€œcascadedâ€ top-down like traditional goalsâ€”the ideal is for 50-60% to be defined bottom-up and aligned with the companyâ€™s objectives.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Cascaded OKRs become bureaucracy in disguise. The systemâ€™s power lies in autonomous alignment: each team contributes to the larger objective with the freedom to define the â€œhow.â€</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Bidirectional OKRs (John Doerr), alignment vs. cascading, CFR (Conversations, Feedback, Recognition), OKRs as a conversation, not a contract.</p></div>
 </div>
 </div>
@@ -1027,42 +1027,42 @@
 <div class="topic-item">
 <button aria-controls="t2-6-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🕐</span>
+<span class="text-lg">ðŸ•</span>
 <div><span class="font-medium">OKR cycle rituals</span><span class="text-neutral-500 text-sm ml-2">- The system and the rituals together</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The rituals that make the system work: quarterly planning (write), weekly check-in (update confidence), retrospective (learn), final grading (score without punishing).</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">OKRs without check-in rituals become forgotten documents. The rituals are what turn the framework into a habit of execution and continuous learning.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Confidence rating (0.0-1.0), 0.7 grading as success, “set and forget” as an anti-pattern, OKR scoring without salary consequences, celebration of learning.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Confidence rating (0.0-1.0), 0.7 grading as success, â€œset and forgetâ€ as an anti-pattern, OKR scoring without salary consequences, celebration of learning.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">⚖</span>
-<div><span class="font-medium">OKRs and the compensation problem</span><span class="text-neutral-500 text-sm ml-2">- Don’t tie it to the bonus</span></div>
+<span class="text-lg">âš–</span>
+<div><span class="font-medium">OKRs and the compensation problem</span><span class="text-neutral-500 text-sm ml-2">- Donâ€™t tie it to the bonus</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Why tying OKRs to bonuses destroys the system: teams set easy goals (sandbagging), lose ambition, and OKRs become a political game to protect pay.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Google, Intel, and most success stories explicitly separate OKRs from performance reviews. Understanding why is essential to defending the system at your company.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Sandbagging, grade inflation, OKR vs. MBO (Management by Objectives), separating OKRs from performance, “John Doerr’s superpowers”: focus, alignment, tracking, stretch.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Sandbagging, grade inflation, OKR vs. MBO (Management by Objectives), separating OKRs from performance, â€œJohn Doerrâ€™s superpowersâ€: focus, alignment, tracking, stretch.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🚀</span>
+<span class="text-lg">ðŸš€</span>
 <div><span class="font-medium">Implementing OKRs from Scratch</span><span class="text-neutral-500 text-sm ml-2">- 1-quarter pilot</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">How to structure an OKR pilot in 1 quarter: choose 1–2 teams, facilitate the writing process, define minimum rituals, and gather learnings before scaling.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">How to structure an OKR pilot in 1 quarter: choose 1â€“2 teams, facilitate the writing process, define minimum rituals, and gather learnings before scaling.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Implementing OKRs company-wide all at once is the fastest way to get rejected. A controlled pilot builds organizational confidence and allows adjustments without risk.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">OKR champion, tracking software (Lattice, Perdoo, Google Sheets), common resistance (“another methodology”), a quick win to generate buy-in, rollout in the second quarter.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">OKR champion, tracking software (Lattice, Perdoo, Google Sheets), common resistance (â€œanother methodologyâ€), a quick win to generate buy-in, rollout in the second quarter.</p></div>
 </div>
 </div>
 </div>
@@ -1078,19 +1078,19 @@
 <span class="text-blue-400 font-bold">2.7</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔭 Systematic Creativity</h3>
-<p class="text-neutral-400 text-sm">TRIZ and methods for on-demand creativity — how Soviet engineers discovered that innovation has recurring, catalogable patterns.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”­ Systematic Creativity</h3>
+<p class="text-neutral-400 text-sm">TRIZ and methods for on-demand creativity â€” how Soviet engineers discovered that innovation has recurring, catalogable patterns.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-7-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🎉</span>
+<span class="text-lg">ðŸŽ‰</span>
 <div><span class="font-medium">TRIZ: origins and principles</span><span class="text-neutral-500 text-sm ml-2">- 400,000 patents studied</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Genrich Altshuller analyzed 400,000 Soviet patents and discovered that 95% of invention problems had already been solved in another field — cataloging 40 recurring inventive principles.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Genrich Altshuller analyzed 400,000 Soviet patents and discovered that 95% of invention problems had already been solved in another field â€” cataloging 40 recurring inventive principles.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">TRIZ shows that creativity has structure. Instead of waiting for spontaneous insight, you apply cataloged principles to solve technical and physical contradictions.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">40 inventive principles, contradiction matrix, Ideality (ideal solution), Contradiction Matrix, levels of innovation (1 to 5).</p></div>
 </div>
@@ -1099,7 +1099,7 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🔧</span>
+<span class="text-lg">ðŸ”§</span>
 <div><span class="font-medium">Contradictions and how to resolve them</span><span class="text-neutral-500 text-sm ml-2">- The core of the method</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-2">
@@ -1113,7 +1113,7 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">⚡</span>
+<span class="text-lg">âš¡</span>
 <div><span class="font-medium">SIT: Systematic Inventive Thinking</span><span class="text-neutral-500 text-sm ml-2">- Simplified TRIZ for business</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-3">
@@ -1127,13 +1127,13 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🌐</span>
+<span class="text-lg">ðŸŒ</span>
 <div><span class="font-medium">Distributed creativity: crowdsourcing innovation</span><span class="text-neutral-500 text-sm ml-2">- The crowd as a laboratory</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Platforms like InnoCentive, Kaggle, and Topcoder show that external communities solve complex technical problems faster and more cheaply than internal R&amp;D.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Eli Lilly, NASA, and P&amp;G demonstrated massive ROI from crowdsourcing innovation. The challenge isn’t the platform — it’s framing the problem so an outsider can solve it.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Eli Lilly, NASA, and P&amp;G demonstrated massive ROI from crowdsourcing innovation. The challenge isnâ€™t the platform â€” itâ€™s framing the problem so an outsider can solve it.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">InnoCentive case studies, prize vs. contract as motivation, problem decomposition for crowds, intellectual property in crowdsourcing, quality filters.</p></div>
 </div>
 </div>
@@ -1141,27 +1141,27 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🧠</span>
+<span class="text-lg">ðŸ§ </span>
 <div><span class="font-medium">Individual vs. collective creativity</span><span class="text-neutral-500 text-sm ml-2">- When you need both</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Research by Adam Grant and Charlan Nemeth shows that individual creativity produces more novelty, while collective creativity produces more refinement. Session design should reflect the goal.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Groupthink is real. Teams that always brainstorm together converge on the group's average. Alternating individual and group cycles maximizes the quality and quantity of ideas.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Brainwriting 6-3-5, solo → group → solo cycle, devil’s advocate as a structured role, productive dissent, Charlan Nemeth’s research on creative minorities.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Brainwriting 6-3-5, solo â†’ group â†’ solo cycle, devilâ€™s advocate as a structured role, productive dissent, Charlan Nemethâ€™s research on creative minorities.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-7-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏝</span>
+<span class="text-lg">ðŸ</span>
 <div><span class="font-medium">An environment that amplifies creativity</span><span class="text-neutral-500 text-sm ml-2">- Space as a tool</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Csikszentmihalyi, Amabile, and neuroscience research show that physical and digital space affects creative output: color, noise, light, ceiling height, and “accidental distraction” influence results.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Creativity doesn’t emerge from the individual alone—it emerges from the interaction between the individual and the context. Designing the innovation environment is an underused lever with measurable ROI.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Csikszentmihalyi, Amabile, and neuroscience research show that physical and digital space affects creative output: color, noise, light, ceiling height, and â€œaccidental distractionâ€ influence results.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Creativity doesnâ€™t emerge from the individual aloneâ€”it emerges from the interaction between the individual and the context. Designing the innovation environment is an underused lever with measurable ROI.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Innovation labs, "messy desk" effect, ambient noise at 70dB, natural light, Pixar campus design, "happy accidents" as intentional design, transition space.</p></div>
 </div>
 </div>
@@ -1178,20 +1178,20 @@
 <span class="text-blue-400 font-bold">2.8</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔨 Rapid Prototyping</h3>
-<p class="text-neutral-400 text-sm">The right fidelity, at the right time, at the lowest cost — the prototyping spectrum from paper to production code.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”¨ Rapid Prototyping</h3>
+<p class="text-neutral-400 text-sm">The right fidelity, at the right time, at the lowest cost â€” the prototyping spectrum from paper to production code.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-8-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">📄</span>
+<span class="text-lg">ðŸ“„</span>
 <div><span class="font-medium">Fidelity Spectrum</span><span class="text-neutral-500 text-sm ml-2">- From paper to code</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The prototyping continuum: paper (low-cost, fast), wireframe (structure), mockup (visual), interactive prototype, proof of concept (technical), MVP (minimal production version).</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">The right level of fidelity depends on the question. High fidelity too early kills feedback; low fidelity too late doesn’t validate what needs to be validated. The right mapping saves weeks.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">The right level of fidelity depends on the question. High fidelity too early kills feedback; low fidelity too late doesnâ€™t validate what needs to be validated. The right mapping saves weeks.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Paper prototype, lo-fi/hi-fi wireframe, Figma prototype, Storybook, technical spike, production MVP, "prototype as a question".</p></div>
 </div>
 </div>
@@ -1199,7 +1199,7 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🎶</span>
+<span class="text-lg">ðŸŽ¶</span>
 <div><span class="font-medium">Physical and digital prototype</span><span class="text-neutral-500 text-sm ml-2">- Hardware, software, and service</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-2">
@@ -1213,12 +1213,12 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">👁</span>
+<span class="text-lg">ðŸ‘</span>
 <div><span class="font-medium">Test the right prototype with the right question</span><span class="text-neutral-500 text-sm ml-2">- Hypothesis before building</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Before prototyping, formulate the hypothesis the prototype will test. “Users will pay X for Y” is the hypothesis; the prototype is the experiment that confirms or refutes it.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Before prototyping, formulate the hypothesis the prototype will test. â€œUsers will pay X for Yâ€ is the hypothesis; the prototype is the experiment that confirms or refutes it.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Without a clear hypothesis, the test produces friendly data. The question determines the required level of fidelity: testing visual appeal requires visuals; testing a workflow requires interactivity.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Risky assumption first, hypothesis, test card (Strategyzer), learning card, predefined pass/fail criteria, invalidation vs. partial validation.</p></div>
 </div>
@@ -1227,7 +1227,7 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">📊</span>
+<span class="text-lg">ðŸ“Š</span>
 <div><span class="font-medium">Rapid iteration and minimal documentation</span><span class="text-neutral-500 text-sm ml-2">- Version without bureaucracy</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-4">
@@ -1241,26 +1241,26 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🔥</span>
+<span class="text-lg">ðŸ”¥</span>
 <div><span class="font-medium">Fail fast: disposable prototype culture</span><span class="text-neutral-500 text-sm ml-2">- Zero attachment to the work</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The organizational ability to discard a prototype that didn’t validate without drama—treating the discard as valuable information, not failure.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The organizational ability to discard a prototype that didnâ€™t validate without dramaâ€”treating the discard as valuable information, not failure.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Attachment to invested effort (the sunk cost fallacy) is the biggest enemy of rapid iteration. Teams with a culture of letting go reach the right product much faster.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Sunk cost fallacy, “kill your darlings,” prototype as hypothesis (not product), celebrating invalidation, “what did we learn” as a closing ritual.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Sunk cost fallacy, â€œkill your darlings,â€ prototype as hypothesis (not product), celebrating invalidation, â€œwhat did we learnâ€ as a closing ritual.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-8-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">Prototyping in hardware vs. enterprise software</span><span class="text-neutral-500 text-sm ml-2">- Constraints change the game</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Corporate constraints (compliance, legacy system integration, IT approval) change what can be prototyped and how quickly—and how to navigate this without getting stuck.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Corporate constraints (compliance, legacy system integration, IT approval) change what can be prototyped and how quicklyâ€”and how to navigate this without getting stuck.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Ignoring corporate constraints leads to prototypes that never make it to production. Understanding the "safe sandbox" for prototyping within large companies is the difference between theory and practice.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Innovation sandbox, shadow IT vs. approved IT, compliance-first prototype, "ask forgiveness vs. ask permission," internal user proxy as the first customer.</p></div>
 </div>
@@ -1278,28 +1278,28 @@
 <span class="text-blue-400 font-bold">2.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔁 Feedback Loops</h3>
-<p class="text-neutral-400 text-sm">Shortening the cycle between doing and learning — how rapid feedback systems change the pace of innovation in organizations.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ” Feedback Loops</h3>
+<p class="text-neutral-400 text-sm">Shortening the cycle between doing and learning â€” how rapid feedback systems change the pace of innovation in organizations.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-9-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🔄</span>
+<span class="text-lg">ðŸ”„</span>
 <div><span class="font-medium">Feedback loops: anatomy</span><span class="text-neutral-500 text-sm ml-2">- Reinforcement vs. balancing</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Reinforcing loops (R) amplify changes—virality, exponential growth. Balancing loops (B) stabilize systems—controlled churn, budget constraints.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Reinforcing loops (R) amplify changesâ€”virality, exponential growth. Balancing loops (B) stabilize systemsâ€”controlled churn, budget constraints.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Understanding the type of loop that governs your product or process is essential for knowing where to intervene and predicting unintended effects of changes.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Reinforcing loop (R), balancing loop (B), System Dynamics (Forrester), loop delay, Donella Meadows’ leverage point.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Reinforcing loop (R), balancing loop (B), System Dynamics (Forrester), loop delay, Donella Meadowsâ€™ leverage point.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-9-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Real-time vs. lagging metrics</span><span class="text-neutral-500 text-sm ml-2">- See the present, not the past</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-2">
@@ -1313,7 +1313,7 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">User Feedback: Continuous Systems</span><span class="text-neutral-500 text-sm ml-2">- Listen without stopping building</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-3">
@@ -1327,26 +1327,26 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">📋</span>
+<span class="text-lg">ðŸ“‹</span>
 <div><span class="font-medium">Internal Feedback: Retrospectives and Postmortems</span><span class="text-neutral-500 text-sm ml-2">- Learn from the team</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Structured internal feedback rituals: agile retrospective (what went well / could improve / try), blameless post-mortem, pre-mortem (imagine the failure in advance).</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Teams without internal feedback rituals repeat the same mistakes. Effective retrospectives increase the pace of continuous improvement in the innovation process itself.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Blameless post-mortem (Google SRE), pre-mortem (Gary Klein), 4Ls retrospective (liked/learned/lacked/longed for), action items with an owner and deadline, “team radar.”</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Blameless post-mortem (Google SRE), pre-mortem (Gary Klein), 4Ls retrospective (liked/learned/lacked/longed for), action items with an owner and deadline, â€œteam radar.â€</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-9-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">⚡</span>
+<span class="text-lg">âš¡</span>
 <div><span class="font-medium">Cycle Time Reduction</span><span class="text-neutral-500 text-sm ml-2">- Speed as a competitive advantage</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The time between a hypothesis and the data that confirms or refutes it. Amazon reduces this with “two-pizza teams.” Spotify does it with squads. Netflix uses feature flags and continuous deployment.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The time between a hypothesis and the data that confirms or refutes it. Amazon reduces this with â€œtwo-pizza teams.â€ Spotify does it with squads. Netflix uses feature flags and continuous deployment.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">A company that runs 1 experiment per month loses to one that runs 100. Learning speed is the only sustainable competitive advantage in the long run (Bezos, Hastings).</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Cycle time, DORA metrics, deployment frequency, feature flags, A/B testing as learning infrastructure, "day-1 mentality" (Amazon).</p></div>
 </div>
@@ -1355,13 +1355,13 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🌐</span>
+<span class="text-lg">ðŸŒ</span>
 <div><span class="font-medium">Feedback Loops in the Organization: Learning Systems</span><span class="text-neutral-500 text-sm ml-2">- From the team to the company</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">How to turn a team’s learning into organizational knowledge: decision wikis, “lunch and learns,” experiment repositories, and internal knowledge-sharing systems.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Learning that doesn’t spread across the organization is wasted. A learning organization (Peter Senge) has a compounding advantage: every well-documented experiment speeds up the next ones.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">How to turn a teamâ€™s learning into organizational knowledge: decision wikis, â€œlunch and learns,â€ experiment repositories, and internal knowledge-sharing systems.</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Learning that doesnâ€™t spread across the organization is wasted. A learning organization (Peter Senge) has a compounding advantage: every well-documented experiment speeds up the next ones.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Learning organization (Senge), after-action review (U.S. military), experiment repository, knowledge half-life, "build the knowledge, not the product."</p></div>
 </div>
 </div>
@@ -1378,14 +1378,14 @@
 <span class="text-blue-400 font-bold">2.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔥 Innovation Rituals</h3>
-<p class="text-neutral-400 text-sm">The rhythms that keep innovation alive day to day—because without rituals, the techniques people learned die in the second week back at the office.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”¥ Innovation Rituals</h3>
+<p class="text-neutral-400 text-sm">The rhythms that keep innovation alive day to dayâ€”because without rituals, the techniques people learned die in the second week back at the office.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-10-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🕐</span>
+<span class="text-lg">ðŸ•</span>
 <div><span class="font-medium">Why Rituals Beat Techniques</span><span class="text-neutral-500 text-sm ml-2">- Habit beats inspiration</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-1">
@@ -1399,12 +1399,12 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📋</span>
+<span class="text-lg">ðŸ“‹</span>
 <div><span class="font-medium">Daily and weekly rituals</span><span class="text-neutral-500 text-sm ml-2">- Innovation micro-habits</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Examples of short-cadence rituals: innovation daily stand-up (what did I observe in the market today?), weekly trend news digest, a shared “experiment of the week.”</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Examples of short-cadence rituals: innovation daily stand-up (what did I observe in the market today?), weekly trend news digest, a shared â€œexperiment of the week.â€</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Daily/weekly rituals are the most powerful because frequent repetition builds habits faster. Five-minute daily micro-rituals build a mindset more than quarterly workshops.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Morning Pages (Julia Cameron), a daily "one thing," a weekly digest of weak signals, 15-minute peer learning, "what surprised you this week?" as an opening ritual.</p></div>
 </div>
@@ -1413,26 +1413,26 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🏠</span>
+<span class="text-lg">ðŸ </span>
 <div><span class="font-medium">Monthly and quarterly rituals</span><span class="text-neutral-500 text-sm ml-2">- Review and bet cycles</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Higher-frequency rituals: monthly internal shark tank (teams pitch experiments for funding), quarterly hackathon, "innovation showcase" to celebrate learnings (not just successes).</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Monthly/quarterly rituals create accountability milestones and visibility for innovation initiatives. Without milestones, projects die quietly without anyone noticing.</p></div>
-<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Internal shark tank, corporate hackathon, innovation showcase, “failure resume” as a learning ritual, quarterly experiment portfolio review.</p></div>
+<div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Internal shark tank, corporate hackathon, innovation showcase, â€œfailure resumeâ€ as a learning ritual, quarterly experiment portfolio review.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-10-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🎉</span>
+<span class="text-lg">ðŸŽ‰</span>
 <div><span class="font-medium">Celebrate failures: reframing mistakes</span><span class="text-neutral-500 text-sm ml-2">- Learning trophy rooms</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Rituals that institutionalize learning from failure: "Failure Resume" (résumé of mistakes), corporate "FuckUp Nights," a gallery of failed experiments with documented lessons.</p></div>
+<div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Rituals that institutionalize learning from failure: "Failure Resume" (rÃ©sumÃ© of mistakes), corporate "FuckUp Nights," a gallery of failed experiments with documented lessons.</p></div>
 <div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">A culture that punishes public mistakes creates risk aversion. Rituals that celebrate informed failure signal that failing fast and cheaply is a valued skill, not a weakness.</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">FuckUp Nights (global movement), failure resume (Tim Harford), "heroic failure" award (Tata Group), blameless culture, lesson learned as a deliverable from failure.</p></div>
 </div>
@@ -1441,13 +1441,13 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">Customer co-creation rituals</span><span class="text-neutral-500 text-sm ml-2">- The customer inside the company</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Rituals that bring customers into the innovation process: "customer for a day," resident customer panel, monthly customer advisory board, open usability lab.</p></div>
-<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Companies that interact with real customers more than once a month make product decisions with 2-3x more accuracy (Bain &amp; Company, 2022). Contact is the antidote to the “ivory tower.”</p></div>
+<div><span class="text-blue-400 font-semibold">Why Learn:</span><p class="text-neutral-300 text-sm">Companies that interact with real customers more than once a month make product decisions with 2-3x more accuracy (Bain &amp; Company, 2022). Contact is the antidote to the â€œivory tower.â€</p></div>
 <div><span class="text-blue-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Customer for a day, customer advisory board (CAB), continuous discovery (Teresa Torres), "follow me home" (IDEO), co-creation vs. traditional research.</p></div>
 </div>
 </div>
@@ -1455,7 +1455,7 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🔥</span>
+<span class="text-lg">ðŸ”¥</span>
 <div><span class="font-medium">Sustaining rituals over the long term</span><span class="text-neutral-500 text-sm ml-2">- The enemy is routine</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-6">
@@ -1474,20 +1474,20 @@
 <!-- NAVEGACAO -->
 <div class="flex justify-between items-center mt-10 pt-8 border-t border-dark-600">
 <a class="flex items-center space-x-2 px-5 py-3 bg-dark-700 hover:bg-dark-600 rounded-lg transition-colors text-sm" href="../trilha1/index.html">
-<span>←</span>
+<span>â†</span>
 <span>Track 1: Fundamentals</span>
 </a>
 <a class="flex items-center space-x-2 px-5 py-3 bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors text-sm" href="../trilha3/index.html">
 <span>Track 3: Advanced</span>
-<span>→</span>
+<span>â†’</span>
 </a>
 </div>
 </main>
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 mt-16 py-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Innovation Culture — Track 2: Techniques and Tools •
-         <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<p>Innovation Culture â€” Track 2: Techniques and Tools â€¢
+         <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </p>
 </div>
 </footer>
@@ -1535,8 +1535,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

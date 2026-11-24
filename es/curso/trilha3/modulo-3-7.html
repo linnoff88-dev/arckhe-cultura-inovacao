@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
-<title>ROI de Innovación | Cultura de Innovación</title>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
+<title>ROI de InnovaciÃ³n | Cultura de InnovaciÃ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -69,7 +69,7 @@
   })();
   </script>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-7.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-7.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-7.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-7.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-7.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-7.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-7.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-7.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-7.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+<span class="text-2xl">ðŸ’¡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciÃ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -204,7 +204,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Técnicas</span>
+<span class="hidden sm:inline">TÃ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
 <span class="sm:hidden">T3</span>
@@ -229,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-purple-400" href="index.html">Ruta 3</a>
 <span>/</span>
-<span class="text-purple-400">Módulo 3.7</span>
+<span class="text-purple-400">MÃ³dulo 3.7</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.7</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">💰 ROI de innovación</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Cómo demostrar el valor de la innovación sin acabar con la apuesta a largo plazo. Tipos de retorno, opciones reales, innovation accounting de Ries y cómo presentar el tema a la junta directiva sin destruir la cultura de experimentación.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.7</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ’° ROI de innovaciÃ³n</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">CÃ³mo demostrar el valor de la innovaciÃ³n sin acabar con la apuesta a largo plazo. Tipos de retorno, opciones reales, innovation accounting de Ries y cÃ³mo presentar el tema a la junta directiva sin destruir la cultura de experimentaciÃ³n.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">6</div>
@@ -259,78 +259,78 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-7" data-inema-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-7" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Por que medir ROI de inovacao e os perigos -->
-<section class="mb-16" data-inema-topic="modulo-3-7#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-7#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🔍 Por qué medir el ROI de la innovación — y sus peligros</h2>
+<h2 class="text-2xl font-bold">ðŸ” Por quÃ© medir el ROI de la innovaciÃ³n â€” y sus peligros</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-7-t1-p1">
-        Medir el ROI de la innovación y, al mismo tiempo, <strong class="text-purple-400">imprescindible y peligroso</strong>. Es indispensable porque, sin números, el programa pierde credibilidad, presupuesto y patrocinadores en cada ciclo de recortes. Es peligroso porque aplicar las métricas equivocadas en el momento equivocado puede acabar con apuestas que valdrían miles de millones. La trampa clásica: exigirle a un experimento H3 de 30 días el mismo estándar de ROI que se exigiría a una línea de negocio madura con 10 años de historial.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-7-t1-p1">
+        Medir el ROI de la innovaciÃ³n y, al mismo tiempo, <strong class="text-purple-400">imprescindible y peligroso</strong>. Es indispensable porque, sin nÃºmeros, el programa pierde credibilidad, presupuesto y patrocinadores en cada ciclo de recortes. Es peligroso porque aplicar las mÃ©tricas equivocadas en el momento equivocado puede acabar con apuestas que valdrÃ­an miles de millones. La trampa clÃ¡sica: exigirle a un experimento H3 de 30 dÃ­as el mismo estÃ¡ndar de ROI que se exigirÃ­a a una lÃ­nea de negocio madura con 10 aÃ±os de historial.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> La paradoja de la medición
+<span class="mr-2">ðŸ“Š</span> La paradoja de la mediciÃ³n
         </h3>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1 font-bold">•</span>
-<span><strong>76% de los CFO</strong> reportan dificultades para justificar inversiones en innovación sin un retorno a corto plazo (Deloitte CFO Survey, 2024)</span>
+<span class="text-purple-400 mt-1 font-bold">â€¢</span>
+<span><strong>76% de los CFO</strong> reportan dificultades para justificar inversiones en innovaciÃ³n sin un retorno a corto plazo (Deloitte CFO Survey, 2024)</span>
 </li>
 <li class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1 font-bold">•</span>
-<span><strong>84% de las innovaciones radicales</strong> que habrían generado más de US$ 1 bi se habrían descartado si se hubieran evaluado con métricas financieras tradicionales durante los primeros 2 años (HBR, «The Innovator's Dilemma at Work»)</span>
+<span class="text-purple-400 mt-1 font-bold">â€¢</span>
+<span><strong>84% de las innovaciones radicales</strong> que habrÃ­an generado mÃ¡s de US$ 1 bi se habrÃ­an descartado si se hubieran evaluado con mÃ©tricas financieras tradicionales durante los primeros 2 aÃ±os (HBR, Â«The Innovator's Dilemma at WorkÂ»)</span>
 </li>
 <li class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1 font-bold">•</span>
-<span><strong>Amazon Web Services</strong>: generó pérdidas durante 7 años antes de convertirse en el negocio más rentable de Amazon, con un margen operativo del 30% frente al 3% del comercio electrónico</span>
+<span class="text-purple-400 mt-1 font-bold">â€¢</span>
+<span><strong>Amazon Web Services</strong>: generÃ³ pÃ©rdidas durante 7 aÃ±os antes de convertirse en el negocio mÃ¡s rentable de Amazon, con un margen operativo del 30% frente al 3% del comercio electrÃ³nico</span>
 </li>
 <li class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1 font-bold">•</span>
-<span>Las empresas que exigen un ROI positivo en menos de 18 meses para todos los proyectos innovan <strong>2,8x menos</strong> que los competidores con visión de portafolio (BCG Innovation Report, 2023)</span>
+<span class="text-purple-400 mt-1 font-bold">â€¢</span>
+<span>Las empresas que exigen un ROI positivo en menos de 18 meses para todos los proyectos innovan <strong>2,8x menos</strong> que los competidores con visiÃ³n de portafolio (BCG Innovation Report, 2023)</span>
 </li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-4">🎯 La pregunta correcta</h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m3-7-t1-p2">El error no es medir el ROI de la innovación. El error es usar <strong>UNA sola métrica</strong> para evaluar <strong>TRES tipos fundamentalmente diferentes</strong> de apuesta. Cada horizonte de innovación exige un lenguaje de valor distinto:</p>
+<h3 class="text-lg font-semibold text-white mb-4">ðŸŽ¯ La pregunta correcta</h3>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m3-7-t1-p2">El error no es medir el ROI de la innovaciÃ³n. El error es usar <strong>UNA sola mÃ©trica</strong> para evaluar <strong>TRES tipos fundamentalmente diferentes</strong> de apuesta. Cada horizonte de innovaciÃ³n exige un lenguaje de valor distinto:</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4 border border-purple-500/20">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">H1 — Núcleo</h4>
-<p class="text-xs text-neutral-300">El ROI financiero clásico es adecuado. Payback, VPL, TIR. El negocio está maduro, el flujo es predecible.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">H1 â€” NÃºcleo</h4>
+<p class="text-xs text-neutral-300">El ROI financiero clÃ¡sico es adecuado. Payback, VPL, TIR. El negocio estÃ¡ maduro, el flujo es predecible.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4 border border-purple-500/20">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">H2 — Adyacente</h4>
-<p class="text-xs text-neutral-300">Combinación de métricas financieras y aprendizaje. Costo de adquisición, retención, unit economics emergentes.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">H2 â€” Adyacente</h4>
+<p class="text-xs text-neutral-300">CombinaciÃ³n de mÃ©tricas financieras y aprendizaje. Costo de adquisiciÃ³n, retenciÃ³n, unit economics emergentes.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4 border border-purple-500/20">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">H3 — Transformacional</h4>
-<p class="text-xs text-neutral-300">Contabilidad de la innovación: el ROI es el aprendizaje validado. El resultado financiero aparece años después.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">H3 â€” Transformacional</h4>
+<p class="text-xs text-neutral-300">Contabilidad de la innovaciÃ³n: el ROI es el aprendizaje validado. El resultado financiero aparece aÃ±os despuÃ©s.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Tipos de retorno -->
-<section class="mb-16" data-inema-topic="modulo-3-7#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-7#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🎁 Tipos de retorno: financiero, estratégico, aprendizaje y opción</h2>
+<h2 class="text-2xl font-bold">ðŸŽ Tipos de retorno: financiero, estratÃ©gico, aprendizaje y opciÃ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-7-t2-p1">
-        El lenguaje financiero tradicional solo reconoce el retorno monetario directo. Pero la innovación genera <strong class="text-purple-400">cuatro categorías de valor</strong> — e ignorar las tres últimas es como evaluar un iceberg por lo que se ve sobre el agua. Cada categoría tiene métricas propias y un horizonte temporal diferente.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-7-t2-p1">
+        El lenguaje financiero tradicional solo reconoce el retorno monetario directo. Pero la innovaciÃ³n genera <strong class="text-purple-400">cuatro categorÃ­as de valor</strong> â€” e ignorar las tres Ãºltimas es como evaluar un iceberg por lo que se ve sobre el agua. Cada categorÃ­a tiene mÃ©tricas propias y un horizonte temporal diferente.
       </p>
 <!-- SVG: 4 tipos de retorno em diagrama de camadas -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Diagrama de los 4 tipos de retorno de innovación: financiero (base, visible), estratégico, aprendizaje y opción (parte superior, invisible a corto plazo), dispuestos en capas de profundidad creciente" class="w-full h-auto" role="img" viewbox="0 0 900 320">
+<svg aria-label="Diagrama de los 4 tipos de retorno de innovaciÃ³n: financiero (base, visible), estratÃ©gico, aprendizaje y opciÃ³n (parte superior, invisible a corto plazo), dispuestos en capas de profundidad creciente" class="w-full h-auto" role="img" viewbox="0 0 900 320">
 <defs>
 <lineargradient id="m3-7-grad" x1="0" x2="1" y1="0" y2="1">
 <stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop>
@@ -355,16 +355,16 @@
 <rect fill="#1a1230" height="110" rx="12" stroke="url(#m3-7-grad)" stroke-width="2" width="180" x="60" y="30"></rect>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="150" y="65">Financiero</text>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="150" y="85">Ingresos, margen,</text>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="150" y="100">período de recuperación, VPL</text>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="150" y="122">Corto plazo → inmediato</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="150" y="100">perÃ­odo de recuperaciÃ³n, VPL</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="150" y="122">Corto plazo â†’ inmediato</text>
 </g>
 <!-- Retorno Estrategico -->
 <g class="wf-a">
 <rect fill="#1a1230" height="110" opacity="0.9" rx="12" stroke="#a855f7" stroke-width="1.5" width="180" x="280" y="30"></rect>
-<text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="370" y="65">Estratégico</text>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="370" y="85">Posición, ventaja,</text>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="370" y="100">participación, barreras</text>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="370" y="122">Medio plazo → 1-3 años</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="370" y="65">EstratÃ©gico</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="370" y="85">PosiciÃ³n, ventaja,</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="370" y="100">participaciÃ³n, barreras</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="370" y="122">Medio plazo â†’ 1-3 aÃ±os</text>
 </g>
 <!-- Retorno de Aprendizado (abaixo da linha) -->
 <g class="wf-a" filter="url(#m3-7-glow)">
@@ -373,15 +373,15 @@
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="580" y="220">Aprendizaje</text>
 <text fill="#bae6fd" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="580" y="240">Conocimiento validado,</text>
 <text fill="#bae6fd" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="580" y="255">capacidad, cultura</text>
-<text fill="#a855f7" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="580" y="275">Se acumula → 2-5 años</text>
+<text fill="#a855f7" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="580" y="275">Se acumula â†’ 2-5 aÃ±os</text>
 <!-- Retorno de Opcao (abaixo da linha) -->
 <g class="wf-a" filter="url(#m3-7-glow)">
 <rect fill="#0f1a2a" height="110" rx="12" stroke="url(#m3-7-grad2)" stroke-width="1.5" width="160" x="700" y="180"></rect>
 </g>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="780" y="220">Opción</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="780" y="220">OpciÃ³n</text>
 <text fill="#bae6fd" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="780" y="240">Derecho a escalar</text>
-<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="780" y="255">sin obligación</text>
-<text fill="#a855f7" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="780" y="275">Largo plazo → 3-10 años</text>
+<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="780" y="255">sin obligaciÃ³n</text>
+<text fill="#a855f7" font-family="Inter,sans-serif" font-size="10" opacity="0.8" text-anchor="middle" x="780" y="275">Largo plazo â†’ 3-10 aÃ±os</text>
 <!-- Setas de conexao -->
 <path d="M240,85 L280,85" marker-end="url(#arr)" opacity="0.5" stroke="#a855f7" stroke-dasharray="5 3" stroke-width="1.5"></path>
 <path d="M460,85 L490,210" opacity="0.4" stroke="#38bdf8" stroke-dasharray="5 3" stroke-width="1"></path>
@@ -391,54 +391,54 @@
 </div>
 <div class="space-y-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">💵</span> Retorno financiero</h4>
-<p class="text-sm text-neutral-300 mb-2">Lo más fácil de medir es lo más fácil de manipular. Ingresos incrementales de nuevos productos, reducción de costos mediante automatización, margen de nuevos servicios. Es un buen indicador para H1, engañoso para H2 e inútil para H3 durante los primeros años.</p>
-<p class="text-xs text-neutral-400"><strong class="text-neutral-300">Métricas:</strong> VPL, TIR, payback, ingresos de nuevos productos como % del total (meta de McKinsey: 25% en 3 años)</p>
+<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ’µ</span> Retorno financiero</h4>
+<p class="text-sm text-neutral-300 mb-2">Lo mÃ¡s fÃ¡cil de medir es lo mÃ¡s fÃ¡cil de manipular. Ingresos incrementales de nuevos productos, reducciÃ³n de costos mediante automatizaciÃ³n, margen de nuevos servicios. Es un buen indicador para H1, engaÃ±oso para H2 e inÃºtil para H3 durante los primeros aÃ±os.</p>
+<p class="text-xs text-neutral-400"><strong class="text-neutral-300">MÃ©tricas:</strong> VPL, TIR, payback, ingresos de nuevos productos como % del total (meta de McKinsey: 25% en 3 aÃ±os)</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">⚖️</span> Retorno estratégico</h4>
-<p class="text-sm text-neutral-300 mb-2">Valor de posicionamiento competitivo. Conquistar un segmento antes que la competencia, construir una barrera de datos, adquirir capacidad crítica. Nubank invirtió años en tecnología propia sin ROI inmediato; el retorno estratégico fue una ventaja de costos estructural que le permitió crecer 10x.</p>
-<p class="text-xs text-neutral-400"><strong class="text-neutral-300">Métricas:</strong> participación de mercado, NPS relativo al mercado, tiempo que tarda la competencia en copiar, activos intangibles (patentes, datos, marca)</p>
+<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">âš–ï¸</span> Retorno estratÃ©gico</h4>
+<p class="text-sm text-neutral-300 mb-2">Valor de posicionamiento competitivo. Conquistar un segmento antes que la competencia, construir una barrera de datos, adquirir capacidad crÃ­tica. Nubank invirtiÃ³ aÃ±os en tecnologÃ­a propia sin ROI inmediato; el retorno estratÃ©gico fue una ventaja de costos estructural que le permitiÃ³ crecer 10x.</p>
+<p class="text-xs text-neutral-400"><strong class="text-neutral-300">MÃ©tricas:</strong> participaciÃ³n de mercado, NPS relativo al mercado, tiempo que tarda la competencia en copiar, activos intangibles (patentes, datos, marca)</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">🧠</span> Retorno del aprendizaje</h4>
-<p class="text-sm text-neutral-300 mb-2">El activo más infravalorado. Cada experimento que falla pero genera aprendizajes reduce el costo de los siguientes experimentos. Las organizaciones que sistematizan el aprendizaje llegan al producto adecuado entre un 40-60% más rápido en el segundo intento (MIT Sloan Management Review). Toyota lo llama «conocimiento acumulado»: el principal activo del Toyota Production System.</p>
-<p class="text-xs text-neutral-400"><strong class="text-neutral-300">Métricas:</strong> número de hipótesis probadas y documentadas, velocidad de iteración, reutilización de aprendizajes en nuevos proyectos</p>
+<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ§ </span> Retorno del aprendizaje</h4>
+<p class="text-sm text-neutral-300 mb-2">El activo mÃ¡s infravalorado. Cada experimento que falla pero genera aprendizajes reduce el costo de los siguientes experimentos. Las organizaciones que sistematizan el aprendizaje llegan al producto adecuado entre un 40-60% mÃ¡s rÃ¡pido en el segundo intento (MIT Sloan Management Review). Toyota lo llama Â«conocimiento acumuladoÂ»: el principal activo del Toyota Production System.</p>
+<p class="text-xs text-neutral-400"><strong class="text-neutral-300">MÃ©tricas:</strong> nÃºmero de hipÃ³tesis probadas y documentadas, velocidad de iteraciÃ³n, reutilizaciÃ³n de aprendizajes en nuevos proyectos</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">🎭</span> Retorno de opción</h4>
-<p class="text-sm text-neutral-300 mb-2">La teoría de las opciones reales aplicada. Un experimento H3 de R$ 500 mil no cuesta R$ 500 mil: compra la <em>derecho</em> de escalar un negocio de R$ 500 mi si se valida la hipótesis. El fracaso cuesta R$ 500 mil. El éxito abre una opción valorada en órdenes de magnitud superiores. Google X (moonshot factory) opera exactamente así.</p>
-<p class="text-xs text-neutral-400"><strong class="text-neutral-300">Métricas:</strong> valor esperado de la opción (probabilidad × tamaño del mercado), costo del experimento como % del mercado potencial</p>
+<h4 class="font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸŽ­</span> Retorno de opciÃ³n</h4>
+<p class="text-sm text-neutral-300 mb-2">La teorÃ­a de las opciones reales aplicada. Un experimento H3 de R$ 500 mil no cuesta R$ 500 mil: compra la <em>derecho</em> de escalar un negocio de R$ 500 mi si se valida la hipÃ³tesis. El fracaso cuesta R$ 500 mil. El Ã©xito abre una opciÃ³n valorada en Ã³rdenes de magnitud superiores. Google X (moonshot factory) opera exactamente asÃ­.</p>
+<p class="text-xs text-neutral-400"><strong class="text-neutral-300">MÃ©tricas:</strong> valor esperado de la opciÃ³n (probabilidad Ã— tamaÃ±o del mercado), costo del experimento como % del mercado potencial</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Real Options e visao de portfolio -->
-<section class="mb-16" data-inema-topic="modulo-3-7#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-7#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">📈 Opciones reales y visión de portafolio</h2>
+<h2 class="text-2xl font-bold">ðŸ“ˆ Opciones reales y visiÃ³n de portafolio</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-7-t3-p1">
-        La teoría de las <strong class="text-purple-400">opciones reales</strong> (Real Options Analysis — ROA), desarrollada por Stewart Myers en el MIT en 1977 y popularizada por Aswath Damodaran, traslada la lógica de las opciones financieras a las decisiones estratégicas. La premisa: en entornos de alta incertidumbre, el valor de una decisión no está en el flujo de caja esperado — está en la <strong class="text-purple-400">flexibilidad para actuar en el futuro con información que hoy no existe</strong>.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-7-t3-p1">
+        La teorÃ­a de las <strong class="text-purple-400">opciones reales</strong> (Real Options Analysis â€” ROA), desarrollada por Stewart Myers en el MIT en 1977 y popularizada por Aswath Damodaran, traslada la lÃ³gica de las opciones financieras a las decisiones estratÃ©gicas. La premisa: en entornos de alta incertidumbre, el valor de una decisiÃ³n no estÃ¡ en el flujo de caja esperado â€” estÃ¡ en la <strong class="text-purple-400">flexibilidad para actuar en el futuro con informaciÃ³n que hoy no existe</strong>.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-5">📊 Los 3 tipos de opción en innovación</h3>
+<h3 class="text-lg font-semibold text-white mb-5">ðŸ“Š Los 3 tipos de opciÃ³n en innovaciÃ³n</h3>
 <div class="space-y-5">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
 <span class="text-purple-400 font-bold text-sm">G</span>
 </div>
 <div class="flex-1">
-<h4 class="font-semibold text-purple-400 mb-1">Opción de crecimiento (Growth Option)</h4>
-<p class="text-sm text-neutral-300">Inversión pequeña hoy que abre la posibilidad de una inversión grande mañana. Ej.: Embraer invirtió R$ 80 mi en I+D de biocombustible de aviación durante 4 años — sin ROI inmediato. En 2027, cuando entren en vigor las regulaciones, la empresa ya tendrá la capacidad instalada. Los competidores pagarán 5 veces más para construir desde cero bajo presión regulatoria.</p>
+<h4 class="font-semibold text-purple-400 mb-1">OpciÃ³n de crecimiento (Growth Option)</h4>
+<p class="text-sm text-neutral-300">InversiÃ³n pequeÃ±a hoy que abre la posibilidad de una inversiÃ³n grande maÃ±ana. Ej.: Embraer invirtiÃ³ R$ 80 mi en I+D de biocombustible de aviaciÃ³n durante 4 aÃ±os â€” sin ROI inmediato. En 2027, cuando entren en vigor las regulaciones, la empresa ya tendrÃ¡ la capacidad instalada. Los competidores pagarÃ¡n 5 veces mÃ¡s para construir desde cero bajo presiÃ³n regulatoria.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -446,8 +446,8 @@
 <span class="text-purple-400 font-bold text-sm">D</span>
 </div>
 <div class="flex-1">
-<h4 class="font-semibold text-purple-400 mb-1">Opción de aplazamiento (Deferral Option)</h4>
-<p class="text-sm text-neutral-300">Derecho a esperar hasta tener más información antes de comprometer capital. Un piloto con 200 usuarios no es una «demora»: es comprar información barata antes de escalar con un costo alto. Magazine Luiza realizó pilotos regionales de marketplace durante 18 meses antes de escalar a nivel nacional, y así evitó un error logístico que le costó R$ 2 bi a un competidor.</p>
+<h4 class="font-semibold text-purple-400 mb-1">OpciÃ³n de aplazamiento (Deferral Option)</h4>
+<p class="text-sm text-neutral-300">Derecho a esperar hasta tener mÃ¡s informaciÃ³n antes de comprometer capital. Un piloto con 200 usuarios no es una Â«demoraÂ»: es comprar informaciÃ³n barata antes de escalar con un costo alto. Magazine Luiza realizÃ³ pilotos regionales de marketplace durante 18 meses antes de escalar a nivel nacional, y asÃ­ evitÃ³ un error logÃ­stico que le costÃ³ R$ 2 bi a un competidor.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -455,41 +455,41 @@
 <span class="text-purple-400 font-bold text-sm">A</span>
 </div>
 <div class="flex-1">
-<h4 class="font-semibold text-purple-400 mb-1">Opción de abandono (Abandonment Option)</h4>
-<p class="text-sm text-neutral-300">El derecho a parar antes de perder más. Tener criterios claros para kill forma parte del valor: reduce el costo promedio del portafolio al evitar «proyectos zombi» que consumen recursos sin entregar resultados. BCG estima que el 30% de los proyectos de innovación en grandes corporaciones son zombis que se mantienen por política interna, no por mérito.</p>
+<h4 class="font-semibold text-purple-400 mb-1">OpciÃ³n de abandono (Abandonment Option)</h4>
+<p class="text-sm text-neutral-300">El derecho a parar antes de perder mÃ¡s. Tener criterios claros para kill forma parte del valor: reduce el costo promedio del portafolio al evitar Â«proyectos zombiÂ» que consumen recursos sin entregar resultados. BCG estima que el 30% de los proyectos de innovaciÃ³n en grandes corporaciones son zombis que se mantienen por polÃ­tica interna, no por mÃ©rito.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3">💡 La lógica del portafolio de apuestas</h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m3-7-t3-p2">Ningún venture capitalist espera que CADA inversión genere retornos. El modelo es: 6 apuestas fracasan, 2 recuperan el capital, 1 genera un retorno de 3x y 1, de 30x. El retorno del portafolio supera el de cualquier apuesta individual. Las empresas innovadoras deben pensar igual al gestionar H3: el valor esperado del portafolio es positivo incluso con una mayoría de fracasos, siempre que el costo de cada experimento se ajuste al tamaño potencial del mercado.</p>
-<p class="text-neutral-300"><strong class="text-primary">Fórmula práctica:</strong> El costo del experimento debe ser &lt; 1% del mercado objetivo. Si el mercado vale R$ 1 bi, gastar hasta R$ 10 mi para validar la hipótesis es económicamente racional.</p>
+<h3 class="text-lg font-semibold text-primary mb-3">ðŸ’¡ La lÃ³gica del portafolio de apuestas</h3>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m3-7-t3-p2">NingÃºn venture capitalist espera que CADA inversiÃ³n genere retornos. El modelo es: 6 apuestas fracasan, 2 recuperan el capital, 1 genera un retorno de 3x y 1, de 30x. El retorno del portafolio supera el de cualquier apuesta individual. Las empresas innovadoras deben pensar igual al gestionar H3: el valor esperado del portafolio es positivo incluso con una mayorÃ­a de fracasos, siempre que el costo de cada experimento se ajuste al tamaÃ±o potencial del mercado.</p>
+<p class="text-neutral-300"><strong class="text-primary">FÃ³rmula prÃ¡ctica:</strong> El costo del experimento debe ser &lt; 1% del mercado objetivo. Si el mercado vale R$ 1 bi, gastar hasta R$ 10 mi para validar la hipÃ³tesis es econÃ³micamente racional.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3">⚠️ Trampa: correlacionar el tamaño de la inversión con la importancia</h3>
-<p class="text-neutral-300">Los gestores formados en proyectos tradicionales asocian automáticamente «poco dinero = poco importante». En innovación H3, el experimento más pequeño puede abrir el mercado más grande. Amazon invirtió US$ 6 mi en el Kindle MVP, un producto que redefinió el mercado de libros y generó US$ 3 bi en ingresos. Protege los experimentos pequeños para que no los recorten por parecer insignificantes en las reuniones de presupuesto.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-3">âš ï¸ Trampa: correlacionar el tamaÃ±o de la inversiÃ³n con la importancia</h3>
+<p class="text-neutral-300">Los gestores formados en proyectos tradicionales asocian automÃ¡ticamente Â«poco dinero = poco importanteÂ». En innovaciÃ³n H3, el experimento mÃ¡s pequeÃ±o puede abrir el mercado mÃ¡s grande. Amazon invirtiÃ³ US$ 6 mi en el Kindle MVP, un producto que redefiniÃ³ el mercado de libros y generÃ³ US$ 3 bi en ingresos. Protege los experimentos pequeÃ±os para que no los recorten por parecer insignificantes en las reuniones de presupuesto.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Innovation Accounting -->
-<section class="mb-16" data-inema-topic="modulo-3-7#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-7#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">📋 Innovation Accounting — Métricas de aprendizaje (Ries)</h2>
+<h2 class="text-2xl font-bold">ðŸ“‹ Innovation Accounting â€” MÃ©tricas de aprendizaje (Ries)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-7-t4-p1">
-        Eric Ries, en «The Lean Startup» (2011) y en el libro que le da continuidad, «The Startup Way» (2017), formalizó el concepto de <strong class="text-purple-400">contabilidad de la innovación</strong>: un sistema contable paralelo diseñado para medir el progreso en condiciones de extrema incertidumbre, donde las métricas financieras tradicionales no son aplicables porque el producto, el mercado y el modelo de negocio aún están por descubrirse.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-7-t4-p1">
+        Eric Ries, en Â«The Lean StartupÂ» (2011) y en el libro que le da continuidad, Â«The Startup WayÂ» (2017), formalizÃ³ el concepto de <strong class="text-purple-400">contabilidad de la innovaciÃ³n</strong>: un sistema contable paralelo diseÃ±ado para medir el progreso en condiciones de extrema incertidumbre, donde las mÃ©tricas financieras tradicionales no son aplicables porque el producto, el mercado y el modelo de negocio aÃºn estÃ¡n por descubrirse.
       </p>
 <div class="bg-gradient-to-br from-purple-900/20 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4">📈 Los 3 niveles de Innovation Accounting</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4">ðŸ“ˆ Los 3 niveles de Innovation Accounting</h3>
 <!-- Timeline dos 3 niveis -->
 <div class="relative">
 <div class="absolute left-5 top-0 bottom-0 w-0.5 bg-purple-500/30"></div>
@@ -498,237 +498,237 @@
 <div class="absolute -left-9 w-8 h-8 rounded-full bg-purple-500/30 border border-purple-500/50 flex items-center justify-center">
 <span class="text-purple-400 text-xs font-bold">N1</span>
 </div>
-<h4 class="font-semibold text-white mb-1">Nivel 1: Línea de base</h4>
-<p class="text-sm text-neutral-300 mb-2">Establecer el punto de partida real — no el plan. ¿Cuál es el compromiso inicial? ¿Cuál es la tasa de conversión sin optimización? ¿Cuál es el costo por experimento? Ries lo llama «baseline metrics»: el punto honesto en el que se encuentra hoy la startup/el proyecto.</p>
-<div class="text-xs text-neutral-400 bg-dark-800/60 rounded p-2">Ejemplo: un producto con 1.000 usuarios tiene una tasa de retención del 12%. Ese es el valor de referencia. Todo progreso se mide frente a este número real, no frente a proyecciones.</div>
+<h4 class="font-semibold text-white mb-1">Nivel 1: LÃ­nea de base</h4>
+<p class="text-sm text-neutral-300 mb-2">Establecer el punto de partida real â€” no el plan. Â¿CuÃ¡l es el compromiso inicial? Â¿CuÃ¡l es la tasa de conversiÃ³n sin optimizaciÃ³n? Â¿CuÃ¡l es el costo por experimento? Ries lo llama Â«baseline metricsÂ»: el punto honesto en el que se encuentra hoy la startup/el proyecto.</p>
+<div class="text-xs text-neutral-400 bg-dark-800/60 rounded p-2">Ejemplo: un producto con 1.000 usuarios tiene una tasa de retenciÃ³n del 12%. Ese es el valor de referencia. Todo progreso se mide frente a este nÃºmero real, no frente a proyecciones.</div>
 </div>
 <div class="relative">
 <div class="absolute -left-9 w-8 h-8 rounded-full bg-purple-500/30 border border-purple-500/50 flex items-center justify-center">
 <span class="text-purple-400 text-xs font-bold">N2</span>
 </div>
-<h4 class="font-semibold text-white mb-1">Nivel 2: Métricas del motor de crecimiento</h4>
-<p class="text-sm text-neutral-300 mb-2">Identificar cuál de las tres palancas es el motor de crecimiento del negocio: <strong class="text-purple-400">viral</strong> (coeficiente viral &gt; 1.0 = cada usuario trae a más de uno), <strong class="text-purple-400">pagado</strong> (LTV/CAC &gt; 3x en 12 meses), <strong class="text-purple-400">stickie</strong> (retención &gt; 40% en el mes 3). Medir solo el motor relevante elimina las "métricas de vanidad".</p>
-<div class="text-xs text-neutral-400 bg-dark-800/60 rounded p-2">Natura Digital: motor stickie: enfoque total en la retención de las consultoras en la plataforma digital. Cuando la retención en el mes 3 pasó del 18% al 41%, aumentaron la inversión. Antes de eso, no.</div>
+<h4 class="font-semibold text-white mb-1">Nivel 2: MÃ©tricas del motor de crecimiento</h4>
+<p class="text-sm text-neutral-300 mb-2">Identificar cuÃ¡l de las tres palancas es el motor de crecimiento del negocio: <strong class="text-purple-400">viral</strong> (coeficiente viral &gt; 1.0 = cada usuario trae a mÃ¡s de uno), <strong class="text-purple-400">pagado</strong> (LTV/CAC &gt; 3x en 12 meses), <strong class="text-purple-400">stickie</strong> (retenciÃ³n &gt; 40% en el mes 3). Medir solo el motor relevante elimina las "mÃ©tricas de vanidad".</p>
+<div class="text-xs text-neutral-400 bg-dark-800/60 rounded p-2">Natura Digital: motor stickie: enfoque total en la retenciÃ³n de las consultoras en la plataforma digital. Cuando la retenciÃ³n en el mes 3 pasÃ³ del 18% al 41%, aumentaron la inversiÃ³n. Antes de eso, no.</div>
 </div>
 <div class="relative">
 <div class="absolute -left-9 w-8 h-8 rounded-full bg-purple-500/30 border border-purple-500/50 flex items-center justify-center">
 <span class="text-purple-400 text-xs font-bold">N3</span>
 </div>
-<h4 class="font-semibold text-white mb-1">Nivel 3: Métricas para pivotar o perseverar</h4>
-<p class="text-sm text-neutral-300 mb-2">La decisión más costosa en innovación: cuándo dejar de optimizar lo que no funciona y cambiar de rumbo. La contabilidad de la innovación define umbrales: si la métrica clave no mejora en X% después de Y ciclos de iteración, el equipo presenta evidencias al consejo para decidir si pivota.</p>
-<div class="text-xs text-neutral-400 bg-dark-800/60 rounded p-2">Regla práctica de Ries: 3 sprints de 2 semanas sin una mejora significativa en la métrica principal = disparador obligatorio para revisar la hipótesis.</div>
+<h4 class="font-semibold text-white mb-1">Nivel 3: MÃ©tricas para pivotar o perseverar</h4>
+<p class="text-sm text-neutral-300 mb-2">La decisiÃ³n mÃ¡s costosa en innovaciÃ³n: cuÃ¡ndo dejar de optimizar lo que no funciona y cambiar de rumbo. La contabilidad de la innovaciÃ³n define umbrales: si la mÃ©trica clave no mejora en X% despuÃ©s de Y ciclos de iteraciÃ³n, el equipo presenta evidencias al consejo para decidir si pivota.</p>
+<div class="text-xs text-neutral-400 bg-dark-800/60 rounded p-2">Regla prÃ¡ctica de Ries: 3 sprints de 2 semanas sin una mejora significativa en la mÃ©trica principal = disparador obligatorio para revisar la hipÃ³tesis.</div>
 </div>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Métricas accionables</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ MÃ©tricas accionables</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Tasa de activación (% que llega al "momento ajá")</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Retención por cohorte (meses 1, 3, 6)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Disposición real a pagar</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>NPS transaccional (no anual)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Costo por aprendizaje validado</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Tasa de activaciÃ³n (% que llega al "momento ajÃ¡")</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>RetenciÃ³n por cohorte (meses 1, 3, 6)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>DisposiciÃ³n real a pagar</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>NPS transaccional (no anual)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Costo por aprendizaje validado</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-bold text-red-400 mb-4">✗ Métricas de vanidad</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— MÃ©tricas de vanidad</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Número total de usuarios registrados</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Descargas/instalaciones (sin activación)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Visualizaciones de página sin interacción</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Número de ideas enviadas (sin selección previa)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Ingresos de un único cliente (sin recurrencia)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>NÃºmero total de usuarios registrados</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Descargas/instalaciones (sin activaciÃ³n)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Visualizaciones de pÃ¡gina sin interacciÃ³n</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>NÃºmero de ideas enviadas (sin selecciÃ³n previa)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Ingresos de un Ãºnico cliente (sin recurrencia)</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Como comunicar valor para o board -->
-<section class="mb-16" data-inema-topic="modulo-3-7#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-7#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">👤 Cómo comunicar valor al consejo y a la dirección</h2>
+<h2 class="text-2xl font-bold">ðŸ‘¤ CÃ³mo comunicar valor al consejo y a la direcciÃ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-7-t5-p1">
-        El directorio habla el lenguaje del riesgo y el retorno. El equipo de innovación habla el lenguaje del aprendizaje y la experimentación. Esta diferencia lingüística acaba con más programas de innovación que cualquier fracaso técnico. <strong class="text-purple-400">La traducción es la habilidad más crítica del líder de innovación.</strong> No se trata de ocultar la incertidumbre: se trata de plantearla en términos que el consejo reconozca como una gestión responsable del riesgo.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-7-t5-p1">
+        El directorio habla el lenguaje del riesgo y el retorno. El equipo de innovaciÃ³n habla el lenguaje del aprendizaje y la experimentaciÃ³n. Esta diferencia lingÃ¼Ã­stica acaba con mÃ¡s programas de innovaciÃ³n que cualquier fracaso tÃ©cnico. <strong class="text-purple-400">La traducciÃ³n es la habilidad mÃ¡s crÃ­tica del lÃ­der de innovaciÃ³n.</strong> No se trata de ocultar la incertidumbre: se trata de plantearla en tÃ©rminos que el consejo reconozca como una gestiÃ³n responsable del riesgo.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-5">🎯 El dashboard del Board de innovación</h3>
+<h3 class="text-lg font-semibold text-white mb-5">ðŸŽ¯ El dashboard del Board de innovaciÃ³n</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4 border border-purple-500/20">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">1. Portafolio por horizonte</h4>
-<p class="text-xs text-neutral-300">Cuántos proyectos hay en H1/H2/H3 y qué presupuesto se asignó a cada uno. Muestra el equilibrio estratégico, un lenguaje que los CFO y los miembros del consejo entienden.</p>
+<p class="text-xs text-neutral-300">CuÃ¡ntos proyectos hay en H1/H2/H3 y quÃ© presupuesto se asignÃ³ a cada uno. Muestra el equilibrio estratÃ©gico, un lenguaje que los CFO y los miembros del consejo entienden.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4 border border-purple-500/20">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">2. Pipeline de valor futuro</h4>
-<p class="text-xs text-neutral-300">Proyección de ingresos de nuevos productos a 3/5 años, con intervalos de confianza. Sin falsa precisión: "creemos que este portafolio puede generar R$ 200-500 mi en 5 años".</p>
+<p class="text-xs text-neutral-300">ProyecciÃ³n de ingresos de nuevos productos a 3/5 aÃ±os, con intervalos de confianza. Sin falsa precisiÃ³n: "creemos que este portafolio puede generar R$ 200-500 mi en 5 aÃ±os".</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4 border border-purple-500/20">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">3. Métricas de velocidad</h4>
-<p class="text-xs text-neutral-300">Cuántos experimentos ejecutamos, cuántas hipótesis validamos o invalidamos, tiempo promedio del ciclo. Muestra que el programa funciona como una máquina de aprendizaje.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">3. MÃ©tricas de velocidad</h4>
+<p class="text-xs text-neutral-300">CuÃ¡ntos experimentos ejecutamos, cuÃ¡ntas hipÃ³tesis validamos o invalidamos, tiempo promedio del ciclo. Muestra que el programa funciona como una mÃ¡quina de aprendizaje.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4 border border-purple-500/20">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">4. Comparación de mercado</h4>
-<p class="text-xs text-neutral-300">Inversión en innovación como % de los ingresos frente al promedio del sector. Si el sector invierte 4% y la empresa invierte 1%, el directorio entiende el riesgo de invertir menos de lo necesario.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">4. ComparaciÃ³n de mercado</h4>
+<p class="text-xs text-neutral-300">InversiÃ³n en innovaciÃ³n como % de los ingresos frente al promedio del sector. Si el sector invierte 4% y la empresa invierte 1%, el directorio entiende el riesgo de invertir menos de lo necesario.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3">💡 El framework de los 3 niveles de narrativa</h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m3-7-t5-p2">Rita McGrath (Columbia Business School) recomienda tres niveles de narrativa para comunicar la innovación al board, según el horizonte:</p>
+<h3 class="text-lg font-semibold text-primary mb-3">ðŸ’¡ El framework de los 3 niveles de narrativa</h3>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m3-7-t5-p2">Rita McGrath (Columbia Business School) recomienda tres niveles de narrativa para comunicar la innovaciÃ³n al board, segÃºn el horizonte:</p>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <span class="text-primary font-bold mt-0.5">1.</span>
 <div>
-<strong class="text-white">H1 — Lenguaje de eficiencia:</strong>
-<span class="text-neutral-300"> "Este proyecto reduce los costos operativos en un 18% y tiene un período de recuperación de 14 meses con un 95% de confianza." El consejo lo aprueba en 3 minutos.</span>
+<strong class="text-white">H1 â€” Lenguaje de eficiencia:</strong>
+<span class="text-neutral-300"> "Este proyecto reduce los costos operativos en un 18% y tiene un perÃ­odo de recuperaciÃ³n de 14 meses con un 95% de confianza." El consejo lo aprueba en 3 minutos.</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="text-primary font-bold mt-0.5">2.</span>
 <div>
-<strong class="text-white">H2 — Lenguaje de Oportunidad:</strong>
-<span class="text-neutral-300"> "Estamos capturando un mercado adyacente de R$ 800 mi. Ya tenemos evidencia de una retención del 38%. Necesitamos 12 meses y R$ 3 mi para alcanzar el punto de equilibrio." Presenta un riesgo cuantificado y un potencial de crecimiento.</span>
+<strong class="text-white">H2 â€” Lenguaje de Oportunidad:</strong>
+<span class="text-neutral-300"> "Estamos capturando un mercado adyacente de R$ 800 mi. Ya tenemos evidencia de una retenciÃ³n del 38%. Necesitamos 12 meses y R$ 3 mi para alcanzar el punto de equilibrio." Presenta un riesgo cuantificado y un potencial de crecimiento.</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="text-primary font-bold mt-0.5">3.</span>
 <div>
-<strong class="text-white">H3 — Lenguaje de Opción:</strong>
-<span class="text-neutral-300"> "Estamos comprando una opción de R$ 1 mi para acceder a un mercado de R$ 2 bi. Si la hipótesis falla, perdemos R$ 1 mi. Si se valida, tenemos una ventaja de 3 años sobre el sector. Esta es una decisión de seguro estratégico."</span>
+<strong class="text-white">H3 â€” Lenguaje de OpciÃ³n:</strong>
+<span class="text-neutral-300"> "Estamos comprando una opciÃ³n de R$ 1 mi para acceder a un mercado de R$ 2 bi. Si la hipÃ³tesis falla, perdemos R$ 1 mi. Si se valida, tenemos una ventaja de 3 aÃ±os sobre el sector. Esta es una decisiÃ³n de seguro estratÃ©gico."</span>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-4">🎮 Errores de comunicación con el Board</h3>
+<h3 class="text-lg font-semibold text-white mb-4">ðŸŽ® Errores de comunicaciÃ³n con el Board</h3>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-3">
-<span class="text-red-400 mt-0.5 font-bold">✗</span>
-<span><strong class="text-red-300">Exageración de ventas:</strong> prometer un ROI que no existe. Cuando no se concreta, el board recorta todo, incluidos los proyectos que funcionarían.</span>
+<span class="text-red-400 mt-0.5 font-bold">âœ—</span>
+<span><strong class="text-red-300">ExageraciÃ³n de ventas:</strong> prometer un ROI que no existe. Cuando no se concreta, el board recorta todo, incluidos los proyectos que funcionarÃ­an.</span>
 </li>
 <li class="flex items-start space-x-3">
-<span class="text-red-400 mt-0.5 font-bold">✗</span>
-<span><strong class="text-red-300">Jerga sin traducir:</strong> usar "pivot", "MVP", "product-market fit" sin contexto. El board lo interpreta como falta de precisión, no como metodología.</span>
+<span class="text-red-400 mt-0.5 font-bold">âœ—</span>
+<span><strong class="text-red-300">Jerga sin traducir:</strong> usar "pivot", "MVP", "product-market fit" sin contexto. El board lo interpreta como falta de precisiÃ³n, no como metodologÃ­a.</span>
 </li>
 <li class="flex items-start space-x-3">
-<span class="text-red-400 mt-0.5 font-bold">✗</span>
-<span><strong class="text-red-300">Informar solo los fracasos sin aprendizajes:</strong> «el piloto no funcionó» sin «esto es lo que aprendimos y cómo cambia nuestra próxima apuesta» parece incompetencia, no experimentación sistemática.</span>
+<span class="text-red-400 mt-0.5 font-bold">âœ—</span>
+<span><strong class="text-red-300">Informar solo los fracasos sin aprendizajes:</strong> Â«el piloto no funcionÃ³Â» sin Â«esto es lo que aprendimos y cÃ³mo cambia nuestra prÃ³xima apuestaÂ» parece incompetencia, no experimentaciÃ³n sistemÃ¡tica.</span>
 </li>
 <li class="flex items-start space-x-3">
-<span class="text-emerald-400 mt-0.5 font-bold">✓</span>
-<span><strong class="text-emerald-300">Estructura correcta:</strong> Costo de todo el portafolio &gt; Hipótesis probadas &gt; Lo que validamos &gt; Lo que invalidamos &gt; Cómo cambia esto el rumbo &gt; Próximo ciclo de inversión.</span>
+<span class="text-emerald-400 mt-0.5 font-bold">âœ“</span>
+<span><strong class="text-emerald-300">Estructura correcta:</strong> Costo de todo el portafolio &gt; HipÃ³tesis probadas &gt; Lo que validamos &gt; Lo que invalidamos &gt; CÃ³mo cambia esto el rumbo &gt; PrÃ³ximo ciclo de inversiÃ³n.</span>
 </li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Erros classicos de ROI -->
-<section class="mb-16" data-inema-topic="modulo-3-7#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-7#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">⚠️ Errores clásicos: exigir ROI demasiado pronto y mirar solo el payback a corto plazo</h2>
+<h2 class="text-2xl font-bold">âš ï¸ Errores clÃ¡sicos: exigir ROI demasiado pronto y mirar solo el payback a corto plazo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-7-t6-p1">
-        La mayoría de las innovaciones que fracasan no lo hacen por falta de ideas o de ejecución: fracasan porque fueron <strong class="text-purple-400">muertas antes de alcanzar el punto de inflexión</strong>. Los dos errores más destructivos son exigir un retorno financiero antes de alcanzar el ajuste entre producto y mercado, y usar el periodo de recuperación a corto plazo como único criterio para asignar capital a la innovación exploratoria.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-7-t6-p1">
+        La mayorÃ­a de las innovaciones que fracasan no lo hacen por falta de ideas o de ejecuciÃ³n: fracasan porque fueron <strong class="text-purple-400">muertas antes de alcanzar el punto de inflexiÃ³n</strong>. Los dos errores mÃ¡s destructivos son exigir un retorno financiero antes de alcanzar el ajuste entre producto y mercado, y usar el periodo de recuperaciÃ³n a corto plazo como Ãºnico criterio para asignar capital a la innovaciÃ³n exploratoria.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-5">📈 La curva J de la innovación</h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m3-7-t6-p2">Todo proyecto de innovación H2/H3 sigue una curva en J: inversión creciente con retornos negativos al principio, un punto de inflexión cuando se valida la hipótesis y un crecimiento acelerado después. Quien corta el proyecto durante la fase negativa de la curva —justo cuando se está produciendo el aprendizaje— nunca llega al lado positivo.</p>
+<h3 class="text-lg font-semibold text-white mb-5">ðŸ“ˆ La curva J de la innovaciÃ³n</h3>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m3-7-t6-p2">Todo proyecto de innovaciÃ³n H2/H3 sigue una curva en J: inversiÃ³n creciente con retornos negativos al principio, un punto de inflexiÃ³n cuando se valida la hipÃ³tesis y un crecimiento acelerado despuÃ©s. Quien corta el proyecto durante la fase negativa de la curva â€”justo cuando se estÃ¡ produciendo el aprendizajeâ€” nunca llega al lado positivo.</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/20">
 <h4 class="text-sm font-semibold text-red-400 mb-2">Fase 1: Quema</h4>
-<p class="text-xs text-neutral-300">0-18 meses. Inversión sin retorno visible. Curva de aprendizaje en ascenso. Aquí es donde el 70% de los programas se interrumpen.</p>
+<p class="text-xs text-neutral-300">0-18 meses. InversiÃ³n sin retorno visible. Curva de aprendizaje en ascenso. AquÃ­ es donde el 70% de los programas se interrumpen.</p>
 </div>
 <div class="bg-purple-900/20 rounded-lg p-4 border border-purple-500/20">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 2: Inflexión</h4>
-<p class="text-xs text-neutral-300">Hipótesis validada, se encontró el ajuste producto-mercado. Las métricas de retención y crecimiento empiezan a confirmar el modelo.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 2: InflexiÃ³n</h4>
+<p class="text-xs text-neutral-300">HipÃ³tesis validada, se encontrÃ³ el ajuste producto-mercado. Las mÃ©tricas de retenciÃ³n y crecimiento empiezan a confirmar el modelo.</p>
 </div>
 <div class="bg-emerald-900/20 rounded-lg p-4 border border-emerald-500/20">
 <h4 class="text-sm font-semibold text-emerald-400 mb-2">Fase 3: Escala</h4>
-<p class="text-xs text-neutral-300">Crecimiento exponencial. El ROI financiero se hace visible. Es cuando los rezagados quieren entrar, pero quien se adelantó ya tiene una ventaja estructural.</p>
+<p class="text-xs text-neutral-300">Crecimiento exponencial. El ROI financiero se hace visible. Es cuando los rezagados quieren entrar, pero quien se adelantÃ³ ya tiene una ventaja estructural.</p>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Los 5 errores más costosos</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Los 5 errores mÃ¡s costosos</h4>
 <ul class="space-y-3 text-sm text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
-<span><strong>Payback &lt; 24 meses para H3:</strong> equivale a decir que quieres cosechar antes de sembrar. Ninguna innovación disruptiva se paga en 2 años.</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
+<span><strong>Payback &lt; 24 meses para H3:</strong> equivale a decir que quieres cosechar antes de sembrar. Ninguna innovaciÃ³n disruptiva se paga en 2 aÃ±os.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span><strong>La misma tasa de descuento para H1 y H3:</strong> ignorar el perfil de riesgo diferente de cada horizonte distorsiona el VPL y penaliza las apuestas a largo plazo.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
-<span><strong>Pedir un business case completo en el Gate 0:</strong> en H3, el caso de negocio es ficción. ¿Quién podía predecir el mercado del streaming en 2003?</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
+<span><strong>Pedir un business case completo en el Gate 0:</strong> en H3, el caso de negocio es ficciÃ³n. Â¿QuiÃ©n podÃ­a predecir el mercado del streaming en 2003?</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span><strong>Recortar el H3 en crisis financieras:</strong> justo cuando los competidores son vulnerables y el costo del talento es bajo: exactamente cuando se debe invertir.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
-<span><strong>Tratar todos los R$ de innovación como iguales:</strong> R$ 1 mi en H1 tiene un riesgo y un retorno completamente diferentes de R$ 1 mi en H3.</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
+<span><strong>Tratar todos los R$ de innovaciÃ³n como iguales:</strong> R$ 1 mi en H1 tiene un riesgo y un retorno completamente diferentes de R$ 1 mi en H3.</span>
 </li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Qué hacer en su lugar</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ QuÃ© hacer en su lugar</h4>
 <ul class="space-y-3 text-sm text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
-<span><strong>Definir métricas de éxito por horizonte</strong> antes de comenzar — no en el momento de la evaluación.</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
+<span><strong>Definir mÃ©tricas de Ã©xito por horizonte</strong> antes de comenzar â€” no en el momento de la evaluaciÃ³n.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
-<span><strong>Usar criterios claros para descartar</strong>: el proyecto muere SI no alcanza X en Y meses. Elimina la política de la decisión.</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
+<span><strong>Usar criterios claros para descartar</strong>: el proyecto muere SI no alcanza X en Y meses. Elimina la polÃ­tica de la decisiÃ³n.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
-<span><strong>Separar los presupuestos por horizonte</strong> con protección frente a recortes operativos: el presupuesto de H3 no financia crisis de H1.</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
+<span><strong>Separar los presupuestos por horizonte</strong> con protecciÃ³n frente a recortes operativos: el presupuesto de H3 no financia crisis de H1.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
-<span><strong>Revisar el portafolio trimestralmente</strong>, no anualmente: permite reasignar recursos más rápido a lo que está funcionando.</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
+<span><strong>Revisar el portafolio trimestralmente</strong>, no anualmente: permite reasignar recursos mÃ¡s rÃ¡pido a lo que estÃ¡ funcionando.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
-<span><strong>Celebrar los experimentos que invalidaron hipótesis</strong> — el aprendizaje negativo vale tanto como el positivo para reducir el riesgo del portafolio.</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
+<span><strong>Celebrar los experimentos que invalidaron hipÃ³tesis</strong> â€” el aprendizaje negativo vale tanto como el positivo para reducir el riesgo del portafolio.</span>
 </li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3">💡 El costo de oportunidad de la inversión insuficiente</h3>
-<p class="text-neutral-300 mb-2">Kodak inventó la cámara digital en 1975, 10 años antes que cualquier competidor. Recortó la inversión porque amenazaba el negocio de la película. En 2012, quebró. Nokia tenía el primer smartphone del mundo (Communicator, 1996). Recortó las inversiones en software porque no «encajaba con el ROI del hardware». En 2013, vendió la división de móviles a Microsoft por una fracción de su valor.</p>
-<p class="text-neutral-300"><strong class="text-primary">El costo real de la falta de inversión en H3 no es lo que gastaste, sino lo que ganó la competencia mientras esperabas el retorno de la inversión.</strong></p>
+<h3 class="text-lg font-semibold text-primary mb-3">ðŸ’¡ El costo de oportunidad de la inversiÃ³n insuficiente</h3>
+<p class="text-neutral-300 mb-2">Kodak inventÃ³ la cÃ¡mara digital en 1975, 10 aÃ±os antes que cualquier competidor. RecortÃ³ la inversiÃ³n porque amenazaba el negocio de la pelÃ­cula. En 2012, quebrÃ³. Nokia tenÃ­a el primer smartphone del mundo (Communicator, 1996). RecortÃ³ las inversiones en software porque no Â«encajaba con el ROI del hardwareÂ». En 2013, vendiÃ³ la divisiÃ³n de mÃ³viles a Microsoft por una fracciÃ³n de su valor.</p>
+<p class="text-neutral-300"><strong class="text-primary">El costo real de la falta de inversiÃ³n en H3 no es lo que gastaste, sino lo que ganÃ³ la competencia mientras esperabas el retorno de la inversiÃ³n.</strong></p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
@@ -736,55 +736,55 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumen del módulo
+<span class="mr-3">ðŸ“‹</span> Resumen del mÃ³dulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">Medir el ROI de la innovación es obligatorio, pero con la métrica adecuada para cada horizonte</strong>
-<span class="text-neutral-400"> — H1 requiere VPL, H3 requiere aprendizaje validado y valor de opción</span>
+<strong class="text-white">Medir el ROI de la innovaciÃ³n es obligatorio, pero con la mÃ©trica adecuada para cada horizonte</strong>
+<span class="text-neutral-400"> â€” H1 requiere VPL, H3 requiere aprendizaje validado y valor de opciÃ³n</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">4 tipos de retorno: financiero, estratégico, aprendizaje y opción</strong>
-<span class="text-neutral-400"> — los tres últimos son invisibles a corto plazo, pero constituyen la mayor parte del valor total</span>
+<strong class="text-white">4 tipos de retorno: financiero, estratÃ©gico, aprendizaje y opciÃ³n</strong>
+<span class="text-neutral-400"> â€” los tres Ãºltimos son invisibles a corto plazo, pero constituyen la mayor parte del valor total</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Opciones reales: cada experimento compra un derecho, no una certeza</strong>
-<span class="text-neutral-400"> — el costo del experimento debe ajustarse al tamaño del mercado potencial</span>
+<span class="text-neutral-400"> â€” el costo del experimento debe ajustarse al tamaÃ±o del mercado potencial</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">Contabilidad de la innovación de Ries: 3 niveles para medir el progreso en condiciones de incertidumbre</strong>
-<span class="text-neutral-400"> — baseline, motor de crecimiento y criterios para pivotar o perseverar</span>
+<strong class="text-white">Contabilidad de la innovaciÃ³n de Ries: 3 niveles para medir el progreso en condiciones de incertidumbre</strong>
+<span class="text-neutral-400"> â€” baseline, motor de crecimiento y criterios para pivotar o perseverar</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">El mayor error: recortar H3 en la fase negativa de la curva J</strong>
-<span class="text-neutral-400"> — Kodak y Nokia son el precio de la falta de inversión. El costo de oportunidad supera cualquier ahorro a corto plazo</span>
+<span class="text-neutral-400"> â€” Kodak y Nokia son el precio de la falta de inversiÃ³n. El costo de oportunidad supera cualquier ahorro a corto plazo</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">Siguiente módulo:</h3>
-<p class="text-neutral-300">3.8 - Escalar la Innovación: cómo llevar un piloto exitoso a toda la organización sin perder su esencia</p>
+<h3 class="font-semibold text-purple-400 mb-2">Siguiente mÃ³dulo:</h3>
+<p class="text-neutral-300">3.8 - Escalar la InnovaciÃ³n: cÃ³mo llevar un piloto exitoso a toda la organizaciÃ³n sin perder su esencia</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Volver a la Ruta
+            â† Volver a la Ruta
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-8.html">
-            3.8 - Escalar la Innovación →
+            3.8 - Escalar la InnovaciÃ³n â†’
           </a>
 </div>
 </div>
@@ -793,7 +793,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovación - 2026</p>
+<p>Cultura de innovaciÃ³n - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -839,8 +839,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

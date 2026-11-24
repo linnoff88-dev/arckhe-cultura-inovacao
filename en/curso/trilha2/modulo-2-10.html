@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Innovation Rituals | Innovation Culture</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-10.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-10.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-10.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-10.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-10.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-10.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-10.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-10.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-10.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,8 +236,8 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.10</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔥 Innovation Rituals</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">The repeated rhythms that keep innovation alive day to day. Culture isn’t what you declare—it’s what you practice every week. Learn to design, establish, and sustain rituals that truly stick.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ”¥ Innovation Rituals</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">The repeated rhythms that keep innovation alive day to day. Culture isnâ€™t what you declareâ€”itâ€™s what you practice every week. Learn to design, establish, and sustain rituals that truly stick.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">6</div>
@@ -259,18 +259,18 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-10" data-inema-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-10" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: Por que rituais -->
-<section class="mb-16" data-inema-topic="modulo-2-10#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-10#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🧠 Why Rituals — Culture Is Built Through Repetition</h2>
+<h2 class="text-2xl font-bold">ðŸ§  Why Rituals â€” Culture Is Built Through Repetition</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t1-p1">
         Every organization that sustains innovation over time shares an invisible trait: it has <strong class="text-blue-400">deliberate rituals</strong>. Not slogans on a wall, not values in a PDF, but repeated behaviors that create expectations, reinforce norms, and make innovation part of the operational fabric. Without a rhythm, any innovation initiative withers in weeks.
       </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t1-p2">
-        Neurologist Antonio Damasio showed that decisions and habits are inseparable: the brain encodes routines as a way to conserve cognitive effort. When a team knows that every Monday at 9 a.m. there's dedicated time for experiments, it stops treating innovation as an extra and starts planning for it. The ritual creates <strong class="text-blue-400">structural expectation</strong> — and a structural expectation becomes culture.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t1-p2">
+        Neurologist Antonio Damasio showed that decisions and habits are inseparable: the brain encodes routines as a way to conserve cognitive effort. When a team knows that every Monday at 9 a.m. there's dedicated time for experiments, it stops treating innovation as an extra and starts planning for it. The ritual creates <strong class="text-blue-400">structural expectation</strong> â€” and a structural expectation becomes culture.
       </p>
 <!-- SVG: ciclo de rituais -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -307,7 +307,7 @@
 <!-- No 4: Cultura (bottom) -->
 <ellipse class="wf-a" cx="340" cy="200" fill="#1e3a5f" filter="url(#m2-10-glow)" rx="90" ry="42" stroke="#3b82f6" stroke-width="1.5"></ellipse>
 <text fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" x="340" y="195">Culture</text>
-<text fill="#93c5fd" font-size="10" text-anchor="middle" x="340" y="213">“that’s how we do it”</text>
+<text fill="#93c5fd" font-size="10" text-anchor="middle" x="340" y="213">â€œthatâ€™s how we do itâ€</text>
 <!-- Centro: resultado -->
 <ellipse cx="800" cy="130" fill="#0f2027" filter="url(#m2-10-glow)" rx="80" ry="38" stroke="#38bdf8" stroke-width="2"></ellipse>
 <text fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle" x="800" y="125">Innovation</text>
@@ -328,52 +328,52 @@
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Why Most Fail Without Rituals
+<span class="mr-2">ðŸ“Š</span> Why Most Fail Without Rituals
         </h3>
 <ul class="space-y-2 text-neutral-300">
-<li><strong>74%</strong> of corporate innovation programs don’t survive into their second year (BCG, 2023)—the absence of a ritualized cadence is the #1 factor</li>
+<li><strong>74%</strong> of corporate innovation programs donâ€™t survive into their second year (BCG, 2023)â€”the absence of a ritualized cadence is the #1 factor</li>
 <li><strong>3x</strong> higher learning retention when practices are repeated weekly vs. one-off training (MIT Sloan, 2022)</li>
-<li><strong>Google, Amazon, and Pixar</strong> explicitly name their rituals: "Weekly 1:1," "6-pager review," "Dailies" — these aren’t coincidences; they’re deliberate cultural infrastructure</li>
+<li><strong>Google, Amazon, and Pixar</strong> explicitly name their rituals: "Weekly 1:1," "6-pager review," "Dailies" â€” these arenâ€™t coincidences; theyâ€™re deliberate cultural infrastructure</li>
 </ul>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">🕐</div>
+<div class="text-2xl mb-2">ðŸ•</div>
 <h4 class="font-semibold text-blue-400 text-sm mb-1">Cadence</h4>
 <p class="text-xs text-neutral-400">A predictable frequency the brain can anticipate</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">🎯</div>
+<div class="text-2xl mb-2">ðŸŽ¯</div>
 <h4 class="font-semibold text-blue-400 text-sm mb-1">Intent</h4>
 <p class="text-xs text-neutral-400">Each ritual serves an explicit, measurable purpose</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">👥</div>
+<div class="text-2xl mb-2">ðŸ‘¥</div>
 <h4 class="font-semibold text-blue-400 text-sm mb-1">Participation</h4>
 <p class="text-xs text-neutral-400">Rituals require active participation, not a passive audience</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Daily/weekly de inovacao -->
-<section class="mb-16" data-inema-topic="modulo-2-10#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-10#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">📅 Innovation Daily and Weekly Meetings and Visible Boards</h2>
+<h2 class="text-2xl font-bold">ðŸ“… Innovation Daily and Weekly Meetings and Visible Boards</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t2-p1">
-        The Agile daily scrum was designed for synchronization—but it can be extended to include exploration. Companies like <strong class="text-blue-400">Spotify and ING Bank</strong> introduced a weekly block called "Innovation Stand-up": 15 minutes every Friday when any team member shares a user observation, an experiment they tried, or a lesson from failure. It's not a status meeting—it's a ritual for amplifying weak signals.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t2-p1">
+        The Agile daily scrum was designed for synchronizationâ€”but it can be extended to include exploration. Companies like <strong class="text-blue-400">Spotify and ING Bank</strong> introduced a weekly block called "Innovation Stand-up": 15 minutes every Friday when any team member shares a user observation, an experiment they tried, or a lesson from failure. It's not a status meetingâ€”it's a ritual for amplifying weak signals.
       </p>
 <!-- Timeline: estrutura do weekly de inovacao -->
 <div class="space-y-4 mb-8">
-<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">🕐</span> Innovation Weekly Structure (15 min)</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ðŸ•</span> Innovation Weekly Structure (15 min)</h3>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center">
 <span class="text-blue-400 font-bold text-xs">0-3</span>
@@ -398,106 +398,106 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">Commitment to the next action</h4>
-<p class="text-sm text-neutral-400">Each person names ONE micro-experiment or learning goal they’ll pursue next week. It stays on the board.</p>
+<p class="text-sm text-neutral-400">Each person names ONE micro-experiment or learning goal theyâ€™ll pursue next week. It stays on the board.</p>
 </div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t2-p2">
-        The <strong class="text-blue-400">visible boards</strong> — physical or digital — are the second pillar. Toyota’s Innovation Board (part of Toyota Kata) is a classic example: a board with four columns (Current challenge, Target condition, Current condition, Obstacles and experiments in progress) visible to the entire team. Visibility creates social accountability without hierarchy — people hold each other accountable when they see the board standing still.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t2-p2">
+        The <strong class="text-blue-400">visible boards</strong> â€” physical or digital â€” are the second pillar. Toyotaâ€™s Innovation Board (part of Toyota Kata) is a classic example: a board with four columns (Current challenge, Target condition, Current condition, Obstacles and experiments in progress) visible to the entire team. Visibility creates social accountability without hierarchy â€” people hold each other accountable when they see the board standing still.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
-<h4 class="font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">✓</span> Put it on the visible board</h4>
+<h4 class="font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> Put it on the visible board</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Active hypotheses with an owner and deadline</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Experiment results (including failures)</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Learning accumulated per sprint</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Innovation metrics updated weekly</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Active hypotheses with an owner and deadline</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Experiment results (including failures)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Learning accumulated per sprint</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Innovation metrics updated weekly</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">✗</span> Avoid on the visible board</h4>
+<h4 class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âœ—</span> Avoid on the visible board</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Cards unchanged for more than 2 weeks</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Operational project status (confuses innovation with delivery)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>A board that only the current leader updates</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Lagging metrics (sales) without leading metrics (experiments)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Cards unchanged for more than 2 weeks</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Operational project status (confuses innovation with delivery)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>A board that only the current leader updates</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Lagging metrics (sales) without leading metrics (experiments)</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Demo Days e Showcases -->
-<section class="mb-16" data-inema-topic="modulo-2-10#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-10#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🎉 Demo Days and Showcases</h2>
+<h2 class="text-2xl font-bold">ðŸŽ‰ Demo Days and Showcases</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t3-p1">
-        Demo Day — popularized by Y Combinator — is one of the most powerful tools for making corporate innovation a ritual. When teams know that every 6-8 weeks they’ll present what they’ve built and learned to a real audience (peers, leadership, users), the work gains <strong class="text-blue-400">gravity and purpose</strong>. It is not a PowerPoint presentation—it is a demonstration of a working prototype, real data, and honest learning.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t3-p1">
+        Demo Day â€” popularized by Y Combinator â€” is one of the most powerful tools for making corporate innovation a ritual. When teams know that every 6-8 weeks theyâ€™ll present what theyâ€™ve built and learned to a real audience (peers, leadership, users), the work gains <strong class="text-blue-400">gravity and purpose</strong>. It is not a PowerPoint presentationâ€”it is a demonstration of a working prototype, real data, and honest learning.
       </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Anatomy of an effective Demo Day
+<span class="mr-2">ðŸ’¡</span> Anatomy of an effective Demo Day
         </h3>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-primary mt-1">•</span>
-<span><strong class="text-primary">Fixed format per team (5+3 min):</strong> 5 minutes of live demo + 3 for Q&amp;A. No context slides — you start by showing the product/experiment in action.</span>
+<span class="text-primary mt-1">â€¢</span>
+<span><strong class="text-primary">Fixed format per team (5+3 min):</strong> 5 minutes of live demo + 3 for Q&amp;A. No context slides â€” you start by showing the product/experiment in action.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-primary mt-1">•</span>
+<span class="text-primary mt-1">â€¢</span>
 <span><strong class="text-primary">Required metrics:</strong> what the hypothesis was, how it was tested, the measurable result, and what the team learned. Without these four, the presentation is not accepted.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-primary mt-1">•</span>
+<span class="text-primary mt-1">â€¢</span>
 <span><strong class="text-primary">Mixed audience:</strong> product, engineering, and business teams, plus at least one real user or proxy (a CS or sales representative with a first-hand account).</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-primary mt-1">•</span>
-<span><strong class="text-primary">Post-demo ritual:</strong> "Decision within 48 hours"—leadership communicates within 2 days whether the project will receive more resources, pivot, or be discontinued. Transparency in decision-making is part of the cultural contract.</span>
+<span class="text-primary mt-1">â€¢</span>
+<span><strong class="text-primary">Post-demo ritual:</strong> "Decision within 48 hours"â€”leadership communicates within 2 days whether the project will receive more resources, pivot, or be discontinued. Transparency in decision-making is part of the cultural contract.</span>
 </li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t3-p2">
-        Companies such as <strong class="text-blue-400">Intuit, Adobe, and Nubank</strong> hold quarterly Demo Days open to the whole company. Intuit reports that its “Lean Start-In” program—which culminates in internal demos—has generated more than 150 internal products launched, with an adoption rate 4x higher than traditional R&amp;D initiatives. The side effect is just as valuable: visibility for talent that would otherwise be invisible in the hierarchy.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t3-p2">
+        Companies such as <strong class="text-blue-400">Intuit, Adobe, and Nubank</strong> hold quarterly Demo Days open to the whole company. Intuit reports that its â€œLean Start-Inâ€ programâ€”which culminates in internal demosâ€”has generated more than 150 internal products launched, with an adoption rate 4x higher than traditional R&amp;D initiatives. The side effect is just as valuable: visibility for talent that would otherwise be invisible in the hierarchy.
       </p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> Trap: The Empty Demo Day
+<span class="mr-2">âš ï¸</span> Trap: The Empty Demo Day
         </h3>
-<p class="text-neutral-300">If Demo Day becomes an internal marketing event — polished, with no real tension or decision — it turns into theater. The warning sign: every project is celebrated equally, nothing is discontinued, and no resources are reallocated. When everything is excellent, nothing is excellent. The ritual only works if the decision after the demo has real consequences.</p>
+<p class="text-neutral-300">If Demo Day becomes an internal marketing event â€” polished, with no real tension or decision â€” it turns into theater. The warning sign: every project is celebrated equally, nothing is discontinued, and no resources are reallocated. When everything is excellent, nothing is excellent. The ritual only works if the decision after the demo has real consequences.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Retrospectivas e post-mortems sem culpa -->
-<section class="mb-16" data-inema-topic="modulo-2-10#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-10#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">📋 Blameless Retrospectives and Postmortems</h2>
+<h2 class="text-2xl font-bold">ðŸ“‹ Blameless Retrospectives and Postmortems</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t4-p1">
-        The retrospective — inherited from Agile — is the most underrated innovation ritual. Done well, it turns failure into organizational capital. The problem is that most corporate retrospectives are either a show of positivity or a complaint session with no action. The antidote is the <strong class="text-blue-400">blameless post-mortem</strong>, systematized by Google’s SRE (Site Reliability Engineering) and adopted by high-performing organizations such as Netflix, Etsy, and Basecamp.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t4-p1">
+        The retrospective â€” inherited from Agile â€” is the most underrated innovation ritual. Done well, it turns failure into organizational capital. The problem is that most corporate retrospectives are either a show of positivity or a complaint session with no action. The antidote is the <strong class="text-blue-400">blameless post-mortem</strong>, systematized by Googleâ€™s SRE (Site Reliability Engineering) and adopted by high-performing organizations such as Netflix, Etsy, and Basecamp.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📄</span> The Google SRE Postmortem Model
+<span class="mr-2">ðŸ“„</span> The Google SRE Postmortem Model
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-10-t4-goog">The framework assumes that people generally do the best they can with the information they had. Therefore, the analysis focuses on <strong class="text-blue-400">systems and processes</strong>, not individuals. The standard Google SRE document has 5 required sections:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-10-t4-goog">The framework assumes that people generally do the best they can with the information they had. Therefore, the analysis focuses on <strong class="text-blue-400">systems and processes</strong>, not individuals. The standard Google SRE document has 5 required sections:</p>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">1</span>
@@ -509,68 +509,68 @@
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">3</span>
-<div><strong class="text-white">What went well:</strong> <span class="text-neutral-300">preserve what worked — the post-mortem is not just an autopsy of failure.</span></div>
+<div><strong class="text-white">What went well:</strong> <span class="text-neutral-300">preserve what worked â€” the post-mortem is not just an autopsy of failure.</span></div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">4</span>
-<div><strong class="text-white">Corrective actions:</strong> <span class="text-neutral-300">every action has an owner, a deadline, and a success metric. Without that, it’s just reflection.</span></div>
+<div><strong class="text-white">Corrective actions:</strong> <span class="text-neutral-300">every action has an owner, a deadline, and a success metric. Without that, itâ€™s just reflection.</span></div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">5</span>
-<div><strong class="text-white">Internal publication:</strong> <span class="text-neutral-300">the document is shared widely — public vulnerability builds trust and accelerates organizational learning.</span></div>
+<div><strong class="text-white">Internal publication:</strong> <span class="text-neutral-300">the document is shared widely â€” public vulnerability builds trust and accelerates organizational learning.</span></div>
 </div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t4-p2">
-        Cadence matters as much as content. High-performing teams hold retrospectives at the end of every sprint (2 weeks) and conduct formal postmortems for any significant event within 72h of its occurrence—while the memory is still fresh. Etsy published research showing that teams that practice blameless postmortems have <strong class="text-blue-400">26% fewer recurring incidents</strong> than teams that practice blame analysis (HBR, 2021).
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t4-p2">
+        Cadence matters as much as content. High-performing teams hold retrospectives at the end of every sprint (2 weeks) and conduct formal postmortems for any significant event within 72h of its occurrenceâ€”while the memory is still fresh. Etsy published research showing that teams that practice blameless postmortems have <strong class="text-blue-400">26% fewer recurring incidents</strong> than teams that practice blame analysis (HBR, 2021).
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
-<h4 class="font-semibold text-blue-400 mb-3">✓ Effective Retrospective</h4>
+<h4 class="font-semibold text-blue-400 mb-3">âœ“ Effective Retrospective</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Neutral facilitator (ideally rotating)</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>"Start / Stop / Continue" format with voting</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Maximum of 3 actions per retrospective — focus over volume</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Review of actions from the previous retrospective as an opening</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Neutral facilitator (ideally rotating)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>"Start / Stop / Continue" format with voting</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Maximum of 3 actions per retrospective â€” focus over volume</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Review of actions from the previous retrospective as an opening</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-semibold text-red-400 mb-3">✗ Retrospective That Fails</h4>
+<h4 class="font-semibold text-red-400 mb-3">âœ— Retrospective That Fails</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Leader as facilitator (inhibits honesty)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>20 actions with no owner or deadline</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Without reviewing previous actions</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Canceled when the sprint was "smooth"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Leader as facilitator (inhibits honesty)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>20 actions with no owner or deadline</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Without reviewing previous actions</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Canceled when the sprint was "smooth"</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Hackathons e ship-it days bem feitos -->
-<section class="mb-16" data-inema-topic="modulo-2-10#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-10#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🔥 Hackathons and Ship-It Days Done Right</h2>
+<h2 class="text-2xl font-bold">ðŸ”¥ Hackathons and Ship-It Days Done Right</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t5-p1">
-        A poorly executed hackathon is one of the most common and most damaging rituals for an innovation culture. It creates a burst of excitement, consumes enormous energy, and rarely produces anything that goes into production—which sends the subliminal message that innovation is fun but not serious. The hackathon <strong class="text-blue-400">well executed</strong> and the opposite: it has planned continuity, clear evaluation criteria, and a dedicated team to carry out the best projects.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t5-p1">
+        A poorly executed hackathon is one of the most common and most damaging rituals for an innovation culture. It creates a burst of excitement, consumes enormous energy, and rarely produces anything that goes into productionâ€”which sends the subliminal message that innovation is fun but not serious. The hackathon <strong class="text-blue-400">well executed</strong> and the opposite: it has planned continuity, clear evaluation criteria, and a dedicated team to carry out the best projects.
       </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-4 flex items-center">
-<span class="mr-2">💡</span> Google's “20% Time” model and Atlassian's Ship-It
+<span class="mr-2">ðŸ’¡</span> Google's â€œ20% Timeâ€ model and Atlassian's Ship-It
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-10-t5-goo">Google’s “20% Time” (now reworked) produced Gmail, Google News, and AdSense. The model wasn’t unrestricted: there was a pitch process, strategic alignment criteria, and, crucially, the expectation that the project would be “shipped” — put into production or discarded with documented learnings.</p>
-<p class="text-neutral-300" data-inema-block="m2-10-t5-atl">O <strong class="text-primary">ShipIt</strong> by Atlassian (formerly called FedEx Day: “deliver something in 24 hours”) runs on a quarterly cadence. Rules: the project must solve a real problem for a user or internal team, a team of 2–4 people, 24 hours to build something demonstrable, and a 2-minute pitch the next morning. Production adoption rate: more than 35% of projects become a feature or internal tool within 6 months.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-10-t5-goo">Googleâ€™s â€œ20% Timeâ€ (now reworked) produced Gmail, Google News, and AdSense. The model wasnâ€™t unrestricted: there was a pitch process, strategic alignment criteria, and, crucially, the expectation that the project would be â€œshippedâ€ â€” put into production or discarded with documented learnings.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-10-t5-atl">O <strong class="text-primary">ShipIt</strong> by Atlassian (formerly called FedEx Day: â€œdeliver something in 24 hoursâ€) runs on a quarterly cadence. Rules: the project must solve a real problem for a user or internal team, a team of 2â€“4 people, 24 hours to build something demonstrable, and a 2-minute pitch the next morning. Production adoption rate: more than 35% of projects become a feature or internal tool within 6 months.</p>
 </div>
 <!-- Timeline: anatomia de um hackathon que funciona -->
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🕐</span> Before / During / After—what separates the good from the theater</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ðŸ•</span> Before / During / Afterâ€”what separates the good from the theater</h3>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
@@ -579,10 +579,10 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Before (2 weeks ahead)</h4>
 <ul class="space-y-1 text-sm text-neutral-400">
-<li>• Define a target problem or opportunity space (not "anything")</li>
-<li>• Published evaluation criteria: user impact, technical feasibility, scalability potential</li>
-<li>• Pre-formed mixed teams or a team formation rule (e.g., must have at least 1 technical and 1 business team member)</li>
-<li>• Mentors confirmed with actual availability during the event</li>
+<li>â€¢ Define a target problem or opportunity space (not "anything")</li>
+<li>â€¢ Published evaluation criteria: user impact, technical feasibility, scalability potential</li>
+<li>â€¢ Pre-formed mixed teams or a team formation rule (e.g., must have at least 1 technical and 1 business team member)</li>
+<li>â€¢ Mentors confirmed with actual availability during the event</li>
 </ul>
 </div>
 </div>
@@ -593,9 +593,9 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">During (24-48h)</h4>
 <ul class="space-y-1 text-sm text-neutral-400">
-<li>• Mandatory midpoint check-in: "what have you learned so far?" — forces an early pivot</li>
-<li>• No slide presentation in the final pitch — just a working demo</li>
-<li>• Judges include real users or proxies, not just internal leadership</li>
+<li>â€¢ Mandatory midpoint check-in: "what have you learned so far?" â€” forces an early pivot</li>
+<li>â€¢ No slide presentation in the final pitch â€” just a working demo</li>
+<li>â€¢ Judges include real users or proxies, not just internal leadership</li>
 </ul>
 </div>
 </div>
@@ -604,37 +604,37 @@
 <span class="text-blue-400 font-bold text-xs">POST</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">After (critical — most fail here)</h4>
+<h4 class="font-semibold text-white mb-2">After (critical â€” most fail here)</h4>
 <ul class="space-y-1 text-sm text-neutral-400">
-<li>• Top 3 projects receive a pre-approved "Innovation Budget" for a validation sprint (4 weeks)</li>
-<li>• Winning team gets 10% of its time freed up for 2 sprints to continue the project</li>
-<li>• All other projects: lessons documented and published on the internal wiki</li>
-<li>• Review in 6 months: how many made it to production? Metric published for the next hackathon.</li>
+<li>â€¢ Top 3 projects receive a pre-approved "Innovation Budget" for a validation sprint (4 weeks)</li>
+<li>â€¢ Winning team gets 10% of its time freed up for 2 sprints to continue the project</li>
+<li>â€¢ All other projects: lessons documented and published on the internal wiki</li>
+<li>â€¢ Review in 6 months: how many made it to production? Metric published for the next hackathon.</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Como instituir rituais que pegam -->
-<section class="mb-16" data-inema-topic="modulo-2-10#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-10#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🌍 How to Establish Rituals That Stick — and Don’t Become Theater</h2>
+<h2 class="text-2xl font-bold">ðŸŒ How to Establish Rituals That Stick â€” and Donâ€™t Become Theater</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t6-p1">
-        The difference between a ritual that becomes part of the culture and one that dies in three months comes down to four variables: <strong class="text-blue-400">clarity of purpose, low cost of entry, immediate social reinforcement, and real consequences</strong>. BJ Fogg (Stanford Persuasive Tech Lab) showed in the "tiny habits" model that new behaviors persist only when anchored to existing routines and rewarded immediately—not later. The same applies to organizational rituals.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t6-p1">
+        The difference between a ritual that becomes part of the culture and one that dies in three months comes down to four variables: <strong class="text-blue-400">clarity of purpose, low cost of entry, immediate social reinforcement, and real consequences</strong>. BJ Fogg (Stanford Persuasive Tech Lab) showed in the "tiny habits" model that new behaviors persist only when anchored to existing routines and rewarded immediatelyâ€”not later. The same applies to organizational rituals.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📈</span> HABIT Framework for Corporate Rituals
+<span class="mr-2">ðŸ“ˆ</span> HABIT Framework for Corporate Rituals
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-5 gap-3">
 <div class="bg-dark-800 rounded-lg p-3 text-center border border-dark-600">
@@ -660,60 +660,60 @@
 <div class="bg-dark-800 rounded-lg p-3 text-center border border-dark-600">
 <div class="text-xl font-bold text-blue-400 mb-1">T</div>
 <div class="text-xs font-semibold text-white mb-1">Tenure</div>
-<p class="text-xs text-neutral-400">90 days of practice before evaluating effectiveness — resist the urge to change too soon</p>
+<p class="text-xs text-neutral-400">90 days of practice before evaluating effectiveness â€” resist the urge to change too soon</p>
 </div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-10-t6-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-10-t6-p2">
         The most common mistake when introducing a ritual is starting too big. An innovation program with 3 simultaneous rituals (innovation weekly + demo day + enhanced retro) consumes more attention than most teams have to give. The research-based recommendation (Kotter, "Accelerate," 2014): start with <strong class="text-blue-400">a single, low-cost ritual</strong>, practice for 90 days, measure the impact, and only then add the second. Rituals piled on without time to mature become bureaucracy.
       </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> The 3-Month Test
+<span class="mr-2">ðŸ’¡</span> The 3-Month Test
         </h3>
 <p class="text-neutral-300 mb-3">After 90 days of a new ritual, ask the team these questions:</p>
 <ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span>If we canceled this ritual, would anyone complain? (real value test)</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span>Can we name 3 decisions that changed because of it?</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span>Does the ritual still need the leader to happen, or is it already self-managed?</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span>Did people outside the original team ask to participate?</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>If we canceled this ritual, would anyone complain? (real value test)</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>Can we name 3 decisions that changed because of it?</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>Does the ritual still need the leader to happen, or is it already self-managed?</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>Did people outside the original team ask to participate?</span></li>
 </ul>
-<p class="text-neutral-400 text-sm mt-3">If the answer is “no” for most of these, the ritual hasn’t taken hold — redesign it before insisting. Persisting with a ritual that doesn’t work is worse than having no ritual: it makes the organization immune to future attempts.</p>
+<p class="text-neutral-400 text-sm mt-3">If the answer is â€œnoâ€ for most of these, the ritual hasnâ€™t taken hold â€” redesign it before insisting. Persisting with a ritual that doesnâ€™t work is worse than having no ritual: it makes the organization immune to future attempts.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
-<h4 class="font-semibold text-blue-400 mb-3">✓ Rituals That Stick</h4>
+<h4 class="font-semibold text-blue-400 mb-3">âœ“ Rituals That Stick</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>They start small and grow organically</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Has an "owner" on the team, not just in leadership</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Generated at least one visible decision</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>They’re defended by the team when threatened</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>They evolve with the team — they aren’t frozen in their initial format</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>They start small and grow organically</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Has an "owner" on the team, not just in leadership</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Generated at least one visible decision</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Theyâ€™re defended by the team when threatened</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>They evolve with the team â€” they arenâ€™t frozen in their initial format</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-semibold text-red-400 mb-3">✗ Rituals That Become Theater</h4>
+<h4 class="font-semibold text-red-400 mb-3">âœ— Rituals That Become Theater</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Launched with fanfare and a 30-slide deck</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>They depend on the leader to make it happen</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>No traceable decisions resulted from them</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Mandatory participation by policy, not because of value</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Format unchanged since day 1</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Launched with fanfare and a 30-slide deck</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>They depend on the leader to make it happen</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>No traceable decisions resulted from them</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Mandatory participation by policy, not because of value</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Format unchanged since day 1</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> Critical Mistake: Rituals Without Power
+<span class="mr-2">âš ï¸</span> Critical Mistake: Rituals Without Power
         </h3>
-<p class="text-neutral-300">Even the best-designed ritual fails if participants don’t have the power to act on what they discover. A weekly innovation meeting where the team identifies an opportunity and leadership never authorizes the experiment breeds cynicism—the opposite of an innovation culture. Rituals must come with <strong class="text-red-400">proportional autonomy</strong>: if you ask the team to identify problems, you should give them the power to test solutions with a small pre-approved budget.</p>
+<p class="text-neutral-300">Even the best-designed ritual fails if participants donâ€™t have the power to act on what they discover. A weekly innovation meeting where the team identifies an opportunity and leadership never authorizes the experiment breeds cynicismâ€”the opposite of an innovation culture. Rituals must come with <strong class="text-red-400">proportional autonomy</strong>: if you ask the team to identify problems, you should give them the power to test solutions with a small pre-approved budget.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
@@ -721,55 +721,55 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Module Summary
+<span class="mr-3">ðŸ“‹</span> Module Summary
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Culture is built through repetition, not declaration</strong>
-<span class="text-neutral-400"> — rituals are the invisible infrastructure of sustainable innovation</span>
+<span class="text-neutral-400"> â€” rituals are the invisible infrastructure of sustainable innovation</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Daily/weekly innovation meeting + visible board</strong>
-<span class="text-neutral-400"> — a short cadence and public visibility create accountability without hierarchy</span>
+<span class="text-neutral-400"> â€” a short cadence and public visibility create accountability without hierarchy</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Demo Days require real consequences</strong>
-<span class="text-neutral-400"> — treating everything as equally important is the death of ritual; a decision within 48h and the cultural contract</span>
+<span class="text-neutral-400"> â€” treating everything as equally important is the death of ritual; a decision within 48h and the cultural contract</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Blameless postmortems turn failure into capital</strong>
-<span class="text-neutral-400"> — the Google SRE model: systems, not people; internal publication as the norm</span>
+<span class="text-neutral-400"> â€” the Google SRE model: systems, not people; internal publication as the norm</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Start with one ritual, practice it for 90 days, measure, and only then scale</strong>
-<span class="text-neutral-400"> — rituals piled on top of one another without time to mature become bureaucracy and create immunity to innovation</span>
+<span class="text-neutral-400"> â€” rituals piled on top of one another without time to mature become bureaucracy and create immunity to innovation</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Next Module — Learning Path 3:</h3>
+<h3 class="font-semibold text-blue-400 mb-2">Next Module â€” Learning Path 3:</h3>
 <p class="text-neutral-300">3.1 - Corporate Program: how to structure an end-to-end innovation program within a large organization</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../../index.html">
-            ← Home
+            â† Home
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../trilha3/modulo-3-1.html">
-            3.1 - Corporate Program →
+            3.1 - Corporate Program â†’
           </a>
 </div>
 </div>
@@ -824,8 +824,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

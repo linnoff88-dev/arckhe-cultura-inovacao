@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Track 3 - Advanced | Innovation Culture</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,7 +236,7 @@
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4 uppercase tracking-wide">
         TRACK 3
       </span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🚀 Advanced — Building Solutions</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸš€ Advanced â€” Building Solutions</h1>
 <p class="text-lg text-neutral-400 max-w-3xl mb-8">
         From theory to execution: build corporate innovation, scale results, prove ROI, and prepare the company for the future. Here, you turn culture into a system that works without you in the room.
       </p>
@@ -268,7 +268,7 @@
 <!-- No 1: Programa -->
 <g class="wf-a" filter="url(#t3-glow)">
 <rect fill="#1f1035" height="64" rx="10" stroke="#a855f7" stroke-width="2" width="82" x="20" y="78"></rect>
-<text fill="#a855f7" font-size="18" text-anchor="middle" x="61" y="105">🏠</text>
+<text fill="#a855f7" font-size="18" text-anchor="middle" x="61" y="105">ðŸ </text>
 <text fill="#e2e8f0" font-size="9" font-weight="600" text-anchor="middle" x="61" y="122">Program</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="61" y="134">Corporate</text>
 </g>
@@ -277,7 +277,7 @@
 <!-- No 2: Intraempreend -->
 <g class="wf-a" filter="url(#t3-glow)">
 <rect fill="#0f1a2e" height="64" rx="10" stroke="#7c3aed" stroke-width="2" width="82" x="118" y="78"></rect>
-<text fill="#a855f7" font-size="18" text-anchor="middle" x="159" y="105">🦾</text>
+<text fill="#a855f7" font-size="18" text-anchor="middle" x="159" y="105">ðŸ¦¾</text>
 <text fill="#e2e8f0" font-size="9" font-weight="600" text-anchor="middle" x="159" y="122">Intrapreneurship</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="159" y="134">Autonomy</text>
 </g>
@@ -286,7 +286,7 @@
 <!-- No 3: Inovacao Aberta -->
 <g class="wf-a" filter="url(#t3-glow)">
 <rect fill="#0a1a20" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="82" x="216" y="78"></rect>
-<text fill="#38bdf8" font-size="18" text-anchor="middle" x="257" y="105">🌐</text>
+<text fill="#38bdf8" font-size="18" text-anchor="middle" x="257" y="105">ðŸŒ</text>
 <text fill="#e2e8f0" font-size="9" font-weight="600" text-anchor="middle" x="257" y="122">Innovation</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="257" y="134">Open</text>
 </g>
@@ -295,7 +295,7 @@
 <!-- No 4: Ambidestria -->
 <g class="wf-a" filter="url(#t3-glow)">
 <rect fill="#1a1010" height="64" rx="10" stroke="#a855f7" stroke-width="2" width="82" x="314" y="78"></rect>
-<text fill="#a855f7" font-size="18" text-anchor="middle" x="355" y="105">⚖️</text>
+<text fill="#a855f7" font-size="18" text-anchor="middle" x="355" y="105">âš–ï¸</text>
 <text fill="#e2e8f0" font-size="9" font-weight="600" text-anchor="middle" x="355" y="122">Ambidexterity</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="355" y="134">Balance</text>
 </g>
@@ -304,7 +304,7 @@
 <!-- No 5: IA Acelerador -->
 <g class="wf-a" filter="url(#t3-glow)">
 <rect fill="#0a1a20" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="82" x="412" y="78"></rect>
-<text fill="#38bdf8" font-size="18" text-anchor="middle" x="453" y="105">🤖</text>
+<text fill="#38bdf8" font-size="18" text-anchor="middle" x="453" y="105">ðŸ¤–</text>
 <text fill="#e2e8f0" font-size="9" font-weight="600" text-anchor="middle" x="453" y="122">AI as</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="453" y="134">Accelerator</text>
 </g>
@@ -313,10 +313,10 @@
 <!-- No 6: Impacto -->
 <g class="wf-a" filter="url(#t3-glow)">
 <rect fill="#150e28" height="96" rx="12" stroke="url(#t3-grad-purple)" stroke-width="2.5" width="168" x="510" y="62"></rect>
-<text fill="#a855f7" font-size="20" text-anchor="middle" x="594" y="95">🏅</text>
+<text fill="#a855f7" font-size="20" text-anchor="middle" x="594" y="95">ðŸ…</text>
 <text fill="#e2e8f0" font-size="10" font-weight="600" text-anchor="middle" x="594" y="115">Impact</text>
-<text fill="#38bdf8" font-size="9" text-anchor="middle" x="594" y="129">ROI • Scale • Future</text>
-<text fill="#94a3b8" font-size="8" text-anchor="middle" x="594" y="143">Governance • Community</text>
+<text fill="#38bdf8" font-size="9" text-anchor="middle" x="594" y="129">ROI â€¢ Scale â€¢ Future</text>
+<text fill="#94a3b8" font-size="8" text-anchor="middle" x="594" y="143">Governance â€¢ Community</text>
 </g>
 <!-- Marcadores de seta -->
 <defs>
@@ -361,7 +361,7 @@
 </div>
 <!-- Barra de progresso da trilha -->
 <div class="mt-6 max-w-2xl">
-<div class="flex items-center space-x-3" data-inema-meter="trilha:3">
+<div class="flex items-center space-x-3" data-ARCKHÉ-meter="trilha:3">
 <div class="flex-1 bg-dark-700 rounded-full h-2">
 <div class="bg-purple-500 h-2 rounded-full" style="width:0%"></div>
 </div>
@@ -380,7 +380,7 @@
 <span class="text-purple-400 font-bold text-sm">3.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🏠 Corporate Program</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ  Corporate Program</h3>
 <p class="text-xs text-neutral-400">A Structure That Delivers Results</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-2">
@@ -388,7 +388,7 @@
 <span class="text-purple-400 font-bold text-sm">3.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🦾 Intrapreneurship</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ¦¾ Intrapreneurship</h3>
 <p class="text-xs text-neutral-400">Autonomy with guardrails</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-3">
@@ -396,7 +396,7 @@
 <span class="text-purple-400 font-bold text-sm">3.3</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🌐 Open Innovation</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸŒ Open Innovation</h3>
 <p class="text-xs text-neutral-400">Ecosystem as an advantage</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-4">
@@ -404,7 +404,7 @@
 <span class="text-purple-400 font-bold text-sm">3.4</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">⚖️ Organizational Ambidexterity</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">âš–ï¸ Organizational Ambidexterity</h3>
 <p class="text-xs text-neutral-400">Explore without abandoning the core</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-5">
@@ -412,7 +412,7 @@
 <span class="text-purple-400 font-bold text-sm">3.5</span>
 <span class="text-xs text-neutral-500">~40 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🤖 AI as an Accelerator</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ¤– AI as an Accelerator</h3>
 <p class="text-xs text-neutral-400">AI that multiplies the system</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-6">
@@ -420,7 +420,7 @@
 <span class="text-purple-400 font-bold text-sm">3.6</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🏆 Real Cases</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ† Real Cases</h3>
 <p class="text-xs text-neutral-400">Right and wrong in practice</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-7">
@@ -428,7 +428,7 @@
 <span class="text-purple-400 font-bold text-sm">3.7</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">💰 Innovation ROI</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ’° Innovation ROI</h3>
 <p class="text-xs text-neutral-400">Prove value without killing the bet</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-8">
@@ -436,7 +436,7 @@
 <span class="text-purple-400 font-bold text-sm">3.8</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">📈 Scaling Innovation</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ“ˆ Scaling Innovation</h3>
 <p class="text-xs text-neutral-400">From pilot to full impact</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-9">
@@ -444,7 +444,7 @@
 <span class="text-purple-400 font-bold text-sm">3.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🧰 Innovation Governance</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ§° Innovation Governance</h3>
 <p class="text-xs text-neutral-400">Decide whether to kill or continue</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-10">
@@ -452,7 +452,7 @@
 <span class="text-purple-400 font-bold text-sm">3.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">👥 Community of Practice</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ‘¥ Community of Practice</h3>
 <p class="text-xs text-neutral-400">Networks that sustain culture</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-11">
@@ -460,7 +460,7 @@
 <span class="text-purple-400 font-bold text-sm">3.11</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🔮 The Future of Innovation</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ”® The Future of Innovation</h3>
 <p class="text-xs text-neutral-400">Trends that have already arrived</p>
 </a>
 </div>
@@ -474,7 +474,7 @@
 <span class="text-purple-400 font-bold">3.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🏠 Corporate Innovation Program</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸ  Corporate Innovation Program</h3>
 <p class="text-neutral-400 text-sm">Build an innovation program that delivers real results, not just attractive workshops.</p>
 </div>
 <div class="divide-y divide-dark-600">
@@ -482,11 +482,11 @@
 <div class="topic-item">
 <button aria-controls="t3-1-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🎯 Why Most Programs Fail Within 18 Months</span>
+<span class="font-medium text-sm text-left">ðŸŽ¯ Why Most Programs Fail Within 18 Months</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-1-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Diagnosis of the structural errors that doom corporate innovation programs before they deliver measurable value.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Avoiding the same mistakes saves 12–18 months of wasted work and preserves the program’s internal credibility.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Avoiding the same mistakes saves 12â€“18 months of wasted work and preserves the programâ€™s internal credibility.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> sponsorship without commitment, vanity KPIs, isolation from operations, lack of a formal mandate, absence of a diversified portfolio.</p>
 </div>
 </div>
@@ -494,7 +494,7 @@
 <div class="topic-item">
 <button aria-controls="t3-1-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🏠 The H1-H2-H3 Model in Corporate Practice</span>
+<span class="font-medium text-sm text-left">ðŸ  The H1-H2-H3 Model in Corporate Practice</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-1-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The McKinsey three horizons framework applied to the corporate innovation portfolio: defend the core (H1), expand adjacencies (H2), create the future (H3).</p>
@@ -506,7 +506,7 @@
 <div class="topic-item">
 <button aria-controls="t3-1-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🆕 Minimum Viable Program Structure</span>
+<span class="font-medium text-sm text-left">ðŸ†• Minimum Viable Program Structure</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-1-exp-3">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The 5 elements no program can survive without: C-level sponsorship, a clear mandate, a dedicated team, a protected budget, and a stage-gate process.</p>
@@ -518,7 +518,7 @@
 <div class="topic-item">
 <button aria-controls="t3-1-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">📊 Stage-Gate Adapted for Innovation</span>
+<span class="font-medium text-sm text-left">ðŸ“Š Stage-Gate Adapted for Innovation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-1-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> An adaptation of the classic stage-gate process for innovation projects, with advancement criteria based on hypothesis validation instead of a complete business case.</p>
@@ -530,11 +530,11 @@
 <div class="topic-item">
 <button aria-controls="t3-1-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">⚡ Quick wins: the program's political fuel</span>
+<span class="font-medium text-sm text-left">âš¡ Quick wins: the program's political fuel</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-1-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> First 90 days strategy: choose and deliver visible results that build credibility for larger, longer initiatives.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Without quick wins, the first 6 months look like “doing nothing,” and the program gets canceled before it matures.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Without quick wins, the first 6 months look like â€œdoing nothing,â€ and the program gets canceled before it matures.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> selection criteria (visible impact, low complexity, high speed), a 30-60-90-day plan, communication of results to the C-level.</p>
 </div>
 </div>
@@ -542,10 +542,10 @@
 <div class="topic-item">
 <button aria-controls="t3-1-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">📈 Metrics That Prove the Program’s Value</span>
+<span class="font-medium text-sm text-left">ðŸ“ˆ Metrics That Prove the Programâ€™s Value</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-1-exp-6">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> A three-layer metrics system—activity (input), learning (process), and value (output)—that demonstrates the program’s impact to different stakeholders.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> A three-layer metrics systemâ€”activity (input), learning (process), and value (output)â€”that demonstrates the programâ€™s impact to different stakeholders.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Measuring activity alone (number of workshops) does not convince finance. Measuring only the final result does not capture intermediate progress.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> innovation accounting, innovation funnel metrics, innovator NPS, revenue from new businesses as a % of the total, validation speed.</p>
 </div>
@@ -564,14 +564,14 @@
 <span class="text-purple-400 font-bold">3.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🦾 Intrapreneurship</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸ¦¾ Intrapreneurship</h3>
 <p class="text-neutral-400 text-sm">How to create internal entrepreneurs who innovate with the security and resources of a large company.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-2-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🦾 What Sets an Intrapreneur Apart from an Innovative Employee</span>
+<span class="font-medium text-sm text-left">ðŸ¦¾ What Sets an Intrapreneur Apart from an Innovative Employee</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-2-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Profile, motivation, and behaviors that define a real intrapreneur versus a creative employee or a "paper intrapreneur."</p>
@@ -582,7 +582,7 @@
 <div class="topic-item">
 <button aria-controls="t3-2-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">😎 Identification and Development Programs</span>
+<span class="font-medium text-sm text-left">ðŸ˜Ž Identification and Development Programs</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-2-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to map potential intrapreneurs, create internal acceleration programs, and develop an entrepreneurial mindset within the corporation.</p>
@@ -593,7 +593,7 @@
 <div class="topic-item">
 <button aria-controls="t3-2-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🍽 Giving Autonomy Without Losing Control</span>
+<span class="font-medium text-sm text-left">ðŸ½ Giving Autonomy Without Losing Control</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-2-exp-3">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Mechanisms that give innovation teams real autonomy without exposing the company to unnecessary legal, financial, or reputational risks.</p>
@@ -604,7 +604,7 @@
 <div class="topic-item">
 <button aria-controls="t3-2-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">👑 Incentives and Recognition for Intrapreneurs</span>
+<span class="font-medium text-sm text-left">ðŸ‘‘ Incentives and Recognition for Intrapreneurs</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-2-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Financial and non-financial incentive models that motivate and retain intrapreneurs, including virtual equity, performance bonuses, and public recognition.</p>
@@ -615,7 +615,7 @@
 <div class="topic-item">
 <button aria-controls="t3-2-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">👥 Innovation Teams: Ideal Composition</span>
+<span class="font-medium text-sm text-left">ðŸ‘¥ Innovation Teams: Ideal Composition</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-2-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to build multidisciplinary teams for innovation projects, balancing technical, business, design, and execution skills.</p>
@@ -626,7 +626,7 @@
 <div class="topic-item">
 <button aria-controls="t3-2-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">🚫 Common Intrapreneurship Pitfalls</span>
+<span class="font-medium text-sm text-left">ðŸš« Common Intrapreneurship Pitfalls</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-2-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The most common mistakes that destroy intrapreneurship initiatives: support in name only, returning to the core business at the first obstacle, and internal politics as a blocker.</p>
@@ -648,14 +648,14 @@
 <span class="text-purple-400 font-bold">3.3</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🌐 Open Innovation</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸŒ Open Innovation</h3>
 <p class="text-neutral-400 text-sm">Innovating with startups, universities, and the external ecosystem as a competitive advantage.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-3-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">📚 The Chesbrough Paradigm: From Closed to Open</span>
+<span class="font-medium text-sm text-left">ðŸ“š The Chesbrough Paradigm: From Closed to Open</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-3-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The model by Henry Chesbrough, which defines open innovation as the intentional use of external and internal knowledge flows to accelerate your own innovation.</p>
@@ -666,7 +666,7 @@
 <div class="topic-item">
 <button aria-controls="t3-3-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🚀 Corporate Accelerator Programs</span>
+<span class="font-medium text-sm text-left">ðŸš€ Corporate Accelerator Programs</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-3-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to structure and run startup acceleration programs for corporations: selection, mentoring, PoCs, and investment or acquisition potential.</p>
@@ -677,10 +677,10 @@
 <div class="topic-item">
 <button aria-controls="t3-3-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🏫 Partnerships with Universities and R&amp;D Centers</span>
+<span class="font-medium text-sm text-left">ðŸ« Partnerships with Universities and R&amp;D Centers</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-3-exp-3">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Company-university partnership models for applied research, master’s and doctoral theses guided by business problems, and technology transfer.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Company-university partnership models for applied research, masterâ€™s and doctoral theses guided by business problems, and technology transfer.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> University partnerships provide access to cutting-edge research at marginal cost, with the possibility of exclusive rights to the results.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> shared intellectual property, academic NDA, EMBRAPII, commissioned research, researcher in residence.</p>
 </div>
@@ -688,18 +688,18 @@
 <div class="topic-item">
 <button aria-controls="t3-3-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">🚀 Corporate Venture Capital (CVC)</span>
+<span class="font-medium text-sm text-left">ðŸš€ Corporate Venture Capital (CVC)</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-3-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Structure and operation of a corporate venture capital arm: when it makes sense, how to structure the fund, investment thesis criteria, and portfolio management.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> CVC is one of the most powerful open innovation tools, but it requires clear governance and a clear mandate so it doesn’t become “strategic investment without a strategy.”</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> CVC is one of the most powerful open innovation tools, but it requires clear governance and a clear mandate so it doesnâ€™t become â€œstrategic investment without a strategy.â€</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> strategic vs. financial return, deal flow, portfolio diversity, follow-on investment, right of first refusal in M&amp;A.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-3-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">🤝 Managing Startup–Corporate Partnerships</span>
+<span class="font-medium text-sm text-left">ðŸ¤ Managing Startupâ€“Corporate Partnerships</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-3-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to manage the culture clash between startup speed and corporate processes, protecting the startup from being stifled by bureaucracy.</p>
@@ -710,7 +710,7 @@
 <div class="topic-item">
 <button aria-controls="t3-3-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">🌏 Innovation Ecosystems and Regional Hubs</span>
+<span class="font-medium text-sm text-left">ðŸŒ Innovation Ecosystems and Regional Hubs</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-3-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to position yourself and get value from regional innovation ecosystems (such as Porto Digital, Cubo, CESAR, Tecnosinos) and international ones (Silicon Valley, Tel Aviv, Berlin).</p>
@@ -732,17 +732,17 @@
 <span class="text-purple-400 font-bold">3.4</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">⚖️ Organizational Ambidexterity</h3>
-<p class="text-neutral-400 text-sm">How to explore the future without abandoning what sustains the present—the hardest challenge in innovation management.</p>
+<h3 class="text-2xl font-bold mb-2">âš–ï¸ Organizational Ambidexterity</h3>
+<p class="text-neutral-400 text-sm">How to explore the future without abandoning what sustains the presentâ€”the hardest challenge in innovation management.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-4-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">📖 March’s Concept: Exploration vs. Exploitation</span>
+<span class="font-medium text-sm text-left">ðŸ“– Marchâ€™s Concept: Exploration vs. Exploitation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-4-exp-1">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> James March’s seminal framework (1991) on the tension between exploring new knowledge (exploration) and deepening what you already know how to do well (exploitation).</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> James Marchâ€™s seminal framework (1991) on the tension between exploring new knowledge (exploration) and deepening what you already know how to do well (exploitation).</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Companies that only explore die from inefficiency; those that only exploit die from irrelevance. Balance is the core competency.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> competency trap, success trap, organizational learning, dynamic capabilities, adaptive capacity.</p>
 </div>
@@ -750,29 +750,29 @@
 <div class="topic-item">
 <button aria-controls="t3-4-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🏠 Structural Ambidexterity: Separate Units</span>
+<span class="font-medium text-sm text-left">ðŸ  Structural Ambidexterity: Separate Units</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-4-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> A model that physically separates exploration and exploitation units, with different metrics, processes, cultures, and leadership, integrated at the top.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> When a culture of exploration and exploitation coexist on the same team, exploitation always wins—it’s more urgent and easier to measure.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> When a culture of exploration and exploitation coexist on the same team, exploitation always winsâ€”itâ€™s more urgent and easier to measure.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> internal spin-off, separate lab, independent P&amp;L, C-level integration, different success metrics by unit.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-4-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🛠 Contextual Ambidexterity: Time Allocation</span>
+<span class="font-medium text-sm text-left">ðŸ›  Contextual Ambidexterity: Time Allocation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-4-exp-3">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> An alternative model in which the same people switch between exploitation and exploration depending on the context, without rigid structural separation.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> For smaller companies or those that can't create separate units, contextual ambidexterity is the practical way to innovate without paralyzing the core business.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> 20% time (Google), alternating rules, context switching cost, "day job + innovation," leader’s calendar design.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> 20% time (Google), alternating rules, context switching cost, "day job + innovation," leaderâ€™s calendar design.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-4-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">👑 Leadership’s Role in Ambidexterity</span>
+<span class="font-medium text-sm text-left">ðŸ‘‘ Leadershipâ€™s Role in Ambidexterity</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-4-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How CEOs and C-level executives manage the tension between exploration and exploitation: agenda allocation, signaling priorities, and arbitrating conflicts.</p>
@@ -783,23 +783,23 @@
 <div class="topic-item">
 <button aria-controls="t3-4-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">📈 Separate Metrics: Two Management Systems</span>
+<span class="font-medium text-sm text-left">ðŸ“ˆ Separate Metrics: Two Management Systems</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-4-exp-5">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to create two coexisting measurement systems—one for the current business (results) and another for the new business (learning and validated hypotheses).</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Applying mature-business metrics to exploration is fatal. An internal startup can’t be evaluated by EBITDA in year 1.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to create two coexisting measurement systemsâ€”one for the current business (results) and another for the new business (learning and validated hypotheses).</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Applying mature-business metrics to exploration is fatal. An internal startup canâ€™t be evaluated by EBITDA in year 1.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> dual dashboard, leading vs. lagging indicators, innovation accounting (Ries), discovery vs. delivery metrics.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-4-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">🌟 Cases: who managed to become ambidextrous</span>
+<span class="font-medium text-sm text-left">ðŸŒŸ Cases: who managed to become ambidextrous</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-4-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Analysis of real cases of successful ambidexterity: Amazon (AWS as exploration), Apple (iPhone while selling iPod), Natura (open innovation alongside its cosmetics core).</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Concrete cases translate abstract concepts into repeatable practical decisions.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> Amazon’s model for new initiatives (Working Backwards), Apple as a platform company, Natura Startups, Magazine Luiza, and its digital ecosystem.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> Amazonâ€™s model for new initiatives (Working Backwards), Apple as a platform company, Natura Startups, Magazine Luiza, and its digital ecosystem.</p>
 </div>
 </div>
 </div>
@@ -816,14 +816,14 @@
 <span class="text-purple-400 font-bold">3.5</span>
 <span class="text-xs text-neutral-500">~40 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🤖 AI as an Innovation Accelerator</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸ¤– AI as an Innovation Accelerator</h3>
 <p class="text-neutral-400 text-sm">Where and how Artificial Intelligence multiplies every stage of the corporate innovation system.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-5-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🔍 AI in Research and Insight Generation</span>
+<span class="font-medium text-sm text-left">ðŸ” AI in Research and Insight Generation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-5-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to use generative and analytical AI to accelerate trend research, competitor analysis, weak signal mapping, and market insight generation.</p>
@@ -834,7 +834,7 @@
 <div class="topic-item">
 <button aria-controls="t3-5-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">💡 AI in Idea Generation and Enrichment</span>
+<span class="font-medium text-sm text-left">ðŸ’¡ AI in Idea Generation and Enrichment</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-5-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Techniques for using LLMs as brainstorming partners, expanding ideas, identifying contradictions, offering constructive criticism, and drawing cross-industry analogies.</p>
@@ -845,18 +845,18 @@
 <div class="topic-item">
 <button aria-controls="t3-5-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🛠 AI for Rapid Prototyping and Validation</span>
+<span class="font-medium text-sm text-left">ðŸ›  AI for Rapid Prototyping and Validation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-5-exp-3">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How AI shortens the prototyping cycle: generating mockups, simulating personas, running synthetic hypothesis tests, and quickly analyzing user feedback.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Prototyping that used to take days now takes hours. Whoever validates faster learns more and invests less in the wrong directions.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> AI-generated wireframes, synthetic user testing, hypothesis vs. real data (when AI isn’t enough), pair testing with AI + a real user.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> AI-generated wireframes, synthetic user testing, hypothesis vs. real data (when AI isnâ€™t enough), pair testing with AI + a real user.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-5-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">🚀 AI in Innovation Program Operations</span>
+<span class="font-medium text-sm text-left">ðŸš€ AI in Innovation Program Operations</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-5-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to use AI to automate program management tasks: proposal screening, progress reports, mentor matching, portfolio analysis.</p>
@@ -867,23 +867,23 @@
 <div class="topic-item">
 <button aria-controls="t3-5-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">⚠️ Risks and Limitations of AI in Innovation</span>
+<span class="font-medium text-sm text-left">âš ï¸ Risks and Limitations of AI in Innovation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-5-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The real risks of using AI in innovation processes: amplified confirmation bias, homogenized ideas, dependence on historical data, and IP and privacy issues.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Using AI without understanding its limits creates a false sense of security and leads to decisions based on outputs that seem reliable but aren’t.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Using AI without understanding its limits creates a false sense of security and leads to decisions based on outputs that seem reliable but arenâ€™t.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> AI confirmation bias, idea homogenization, hallucinations in critical contexts, intellectual property of outputs, data sovereignty.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-5-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">📊 Building AI Skills on the Innovation Team</span>
+<span class="font-medium text-sm text-left">ðŸ“Š Building AI Skills on the Innovation Team</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-5-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to build AI fluency on the innovation team: a learning path, essential tools, a culture of experimentation, and adoption measurement.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> It's not enough to have access to the tools — the team needs to know when and how to use them to deliver real value, not just novelty.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> AI fluency ladder, tools for each stage of the process, “AI office hours,” adoption and impact measurement, AI community of practice.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> It's not enough to have access to the tools â€” the team needs to know when and how to use them to deliver real value, not just novelty.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> AI fluency ladder, tools for each stage of the process, â€œAI office hours,â€ adoption and impact measurement, AI community of practice.</p>
 </div>
 </div>
 </div>
@@ -900,17 +900,17 @@
 <span class="text-purple-400 font-bold">3.6</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🏆 Real Innovation Cases</h3>
-<p class="text-neutral-400 text-sm">What sets successful programs apart from those that become failure case studies—and what you can learn from both.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ† Real Innovation Cases</h3>
+<p class="text-neutral-400 text-sm">What sets successful programs apart from those that become failure case studiesâ€”and what you can learn from both.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-6-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🎯 Amazon: Innovation as an Operating System</span>
+<span class="font-medium text-sm text-left">ðŸŽ¯ Amazon: Innovation as an Operating System</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-6-exp-1">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Analysis of Amazon’s innovation system—Working Backwards, two-pizza mechanisms, 6-pagers, Leadership Principles—as a coherent set of practices.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Analysis of Amazonâ€™s innovation systemâ€”Working Backwards, two-pizza mechanisms, 6-pagers, Leadership Principlesâ€”as a coherent set of practices.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Amazon is the most studied case of systematic innovation. Understanding the whole system is more useful than copying isolated practices.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> Internal Press Release, Two Pizza Teams, 6-pager, Day 1 culture, customer obsession as an operating principle.</p>
 </div>
@@ -918,29 +918,29 @@
 <div class="topic-item">
 <button aria-controls="t3-6-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🏧 Nubank and Magazine Luiza: Innovation in Brazil</span>
+<span class="font-medium text-sm text-left">ðŸ§ Nubank and Magazine Luiza: Innovation in Brazil</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-6-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Comparison of two Brazilian cases: Nubank (a startup that became an innovative incumbent) and Magazine Luiza (an incumbent that transformed into a technology company).</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Brazilian case studies show what works in the local cultural, regulatory, and economic context—more applicable than American case studies as-is.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Brazilian case studies show what works in the local cultural, regulatory, and economic contextâ€”more applicable than American case studies as-is.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> platform shift (Magalu), localized customer obsession, Nubank engineering culture, scale with low marginal cost.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-6-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🚫 Failure Cases: What Went Wrong</span>
+<span class="font-medium text-sm text-left">ðŸš« Failure Cases: What Went Wrong</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-6-exp-3">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Analysis of emblematic failures—Kodak, Nokia, GE Digital—and the common patterns that led each to miss obvious innovation opportunities.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Learning from others’ failures is cheaper than learning from your own. The patterns repeat and can be avoided.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Analysis of emblematic failuresâ€”Kodak, Nokia, GE Digitalâ€”and the common patterns that led each to miss obvious innovation opportunities.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Learning from othersâ€™ failures is cheaper than learning from your own. The patterns repeat and can be avoided.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> innovator's dilemma (Christensen), organizational inertia, incumbency trap, protecting the existing business at the cost of the future.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-6-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">🛠 Digital Transformation as an Innovation Case Study</span>
+<span class="font-medium text-sm text-left">ðŸ›  Digital Transformation as an Innovation Case Study</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-6-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How large incumbents have led successful digital transformations: DBS Bank (banking), Haier (industrial), Natura (FMCG).</p>
@@ -951,18 +951,18 @@
 <div class="topic-item">
 <button aria-controls="t3-6-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">📄 How to Create an Innovation Case Study</span>
+<span class="font-medium text-sm text-left">ðŸ“„ How to Create an Innovation Case Study</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-6-exp-5">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Methodology for systematically documenting and learning from internal innovation projects—both successes and failures.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Without structured documentation, learning stays in people’s heads and leaves when they do. The case study turns experience into organizational capital.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Methodology for systematically documenting and learning from internal innovation projectsâ€”both successes and failures.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Without structured documentation, learning stays in peopleâ€™s heads and leaves when they do. The case study turns experience into organizational capital.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> internal case template, after-action review, blameless postmortem, innovation library, storytelling for internal dissemination.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-6-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">🔎 Common Patterns in Successful Cases</span>
+<span class="font-medium text-sm text-left">ðŸ”Ž Common Patterns in Successful Cases</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-6-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Synthesis of the elements that consistently appear in successful innovation programs: sponsorship, mandate, iteration, learning from failure, and selective scaling.</p>
@@ -984,14 +984,14 @@
 <span class="text-purple-400 font-bold">3.7</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">💰 Innovation ROI</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸ’° Innovation ROI</h3>
 <p class="text-neutral-400 text-sm">How to prove innovation's financial and strategic value without killing long-term bets with short-term metrics.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-7-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">📉 Why Innovation ROI Differs from Regular ROI</span>
+<span class="font-medium text-sm text-left">ðŸ“‰ Why Innovation ROI Differs from Regular ROI</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-7-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The fundamental difference between evaluating optimization projects (classic ROI) and innovation projects, where value is uncertain, payback takes longer, and risk is asymmetric.</p>
@@ -1002,10 +1002,10 @@
 <div class="topic-item">
 <button aria-controls="t3-7-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🔩 Innovation Accounting (Eric Ries)</span>
+<span class="font-medium text-sm text-left">ðŸ”© Innovation Accounting (Eric Ries)</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-7-exp-2">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Eric Ries’s framework for measuring progress in startups and innovation: define the baseline, tune the engine, and pivot or persevere based on learning metrics.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Eric Riesâ€™s framework for measuring progress in startups and innovation: define the baseline, tune the engine, and pivot or persevere based on learning metrics.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Innovation accounting brings financial language to conversations about uncertain innovation, allowing you to defend it rigorously without using the wrong ROI.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> learning milestones, actionable vs. vanity metrics, cohort analysis, hypothesis baseline, unit economics metrics in the early stages.</p>
 </div>
@@ -1013,18 +1013,18 @@
 <div class="topic-item">
 <button aria-controls="t3-7-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">📊 Portfolio Metrics: Three Horizons</span>
+<span class="font-medium text-sm text-left">ðŸ“Š Portfolio Metrics: Three Horizons</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-7-exp-3">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to structure an innovation portfolio dashboard with different metrics for each horizon: H1 (financial results), H2 (traction and growth), H3 (learning and hypotheses).</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> A single dashboard with H1 metrics kills H3. Stakeholders need visibility appropriate to each type of initiative.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> portfolio dashboard, stage-appropriate metrics, innovation funnel (ideas → concepts → pilots → scale), reporting to the board.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> portfolio dashboard, stage-appropriate metrics, innovation funnel (ideas â†’ concepts â†’ pilots â†’ scale), reporting to the board.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-7-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">💰 Strategic Value vs. Financial Value</span>
+<span class="font-medium text-sm text-left">ðŸ’° Strategic Value vs. Financial Value</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-7-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to quantify and communicate innovation's strategic value (future positioning, reduced disruption risk, talent attraction) beyond direct financial value.</p>
@@ -1035,7 +1035,7 @@
 <div class="topic-item">
 <button aria-controls="t3-7-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">👑 How to Present Innovation ROI to the CFO</span>
+<span class="font-medium text-sm text-left">ðŸ‘‘ How to Present Innovation ROI to the CFO</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-7-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Financial storytelling techniques for presenting the value of the innovation program to financial audiences who think in terms of payback period and EBITDA.</p>
@@ -1046,7 +1046,7 @@
 <div class="topic-item">
 <button aria-controls="t3-7-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">🔎 Portfolio Audit: What to Kill and What to Nurture</span>
+<span class="font-medium text-sm text-left">ðŸ”Ž Portfolio Audit: What to Kill and What to Nurture</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-7-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Systematic process for reviewing the innovation portfolio and deciding which initiatives should be ended, accelerated, pivoted, or maintained at their current pace.</p>
@@ -1068,14 +1068,14 @@
 <span class="text-purple-400 font-bold">3.8</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">📈 Scaling Innovation</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸ“ˆ Scaling Innovation</h3>
 <p class="text-neutral-400 text-sm">How to turn promising pilots into real impact across the organization without losing what made them successful.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-8-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🎯 What Scaling Means (and What It Doesn't)</span>
+<span class="font-medium text-sm text-left">ðŸŽ¯ What Scaling Means (and What It Doesn't)</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-8-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> A precise definition of scaling in innovation: increasing impact while preserving the essence of the validated model, versus merely expanding geographically or in volume without learning.</p>
@@ -1086,56 +1086,56 @@
 <div class="topic-item">
 <button aria-controls="t3-8-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🛠 Pilot → Scale: The Transition Framework</span>
+<span class="font-medium text-sm text-left">ðŸ›  Pilot â†’ Scale: The Transition Framework</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-8-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Structured process for transitioning from pilot to scale: go/no-go criteria, phased scale-up plan, transition risk management, integration with the core business.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> The transition from pilot → scale kills more initiatives than the pilot itself. It’s the most neglected phase of innovation programs.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> The transition from pilot â†’ scale kills more initiatives than the pilot itself. Itâ€™s the most neglected phase of innovation programs.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> scale-up criteria, phased rollout, integrated change management, handover to operations, preservation of the DNA that worked.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-8-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">👥 Managing Change at Scale</span>
+<span class="font-medium text-sm text-left">ðŸ‘¥ Managing Change at Scale</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-8-exp-3">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to manage resistance and adoption as an innovation expands from the pioneering team to the entire organization.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Technical innovations scale easily; organizational innovations face cultural resistance. Without change management, the rollout fails.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> innovation adoption curve (Rogers), early majority as a realistic scaling target, change champions, communication of “what changes for me?”, resistance as data.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> innovation adoption curve (Rogers), early majority as a realistic scaling target, change champions, communication of â€œwhat changes for me?â€, resistance as data.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-8-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">📈 Infrastructure for Scaling Innovation</span>
+<span class="font-medium text-sm text-left">ðŸ“ˆ Infrastructure for Scaling Innovation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-8-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The organizational enablers needed to scale: technology, processes, people, structure, and governance that support rapid growth without collapse.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Scaling without infrastructure is like building on sand—the initiative grows until the structure breaks.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Scaling without infrastructure is like building on sandâ€”the initiative grows until the structure breaks.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> technical debt management, process standardization without bureaucratization, scaling hiring plan, API-first integration, architectural modularity.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-8-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">🛡 Preserving the Culture as You Scale</span>
+<span class="font-medium text-sm text-left">ðŸ›¡ Preserving the Culture as You Scale</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-8-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to preserve the values and behaviors that made the initiative work as the team grows from 5 to 50 to 500 people.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Culture dilution is the biggest scaling risk. What worked with 10 people is often lost with 100 without active management.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> culture carriers, hiring as a culture gate, rituals that scale, documenting the “why,” not just the “how,” leadership as a cultural example.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> culture carriers, hiring as a culture gate, rituals that scale, documenting the â€œwhy,â€ not just the â€œhow,â€ leadership as a cultural example.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-8-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">🔎 Scaling Metrics: What to Monitor</span>
+<span class="font-medium text-sm text-left">ðŸ”Ž Scaling Metrics: What to Monitor</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-8-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Which metrics to track during the scaling process to identify bottlenecks, adoption issues, and deviations from the original model before they become irreversible.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Scaling without monitoring is like driving in the dark. Problems detected early cost 10x less to fix than after they become the norm.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> adoption rate by segment, innovators’ NPS, time-to-value in the rollout, defection rate (who returns to the old way), impact on business KPIs.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> adoption rate by segment, innovatorsâ€™ NPS, time-to-value in the rollout, defection rate (who returns to the old way), impact on business KPIs.</p>
 </div>
 </div>
 </div>
@@ -1152,39 +1152,39 @@
 <span class="text-purple-400 font-bold">3.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🧰 Innovation Governance</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸ§° Innovation Governance</h3>
 <p class="text-neutral-400 text-sm">How to make decisions to kill, pivot, or accelerate initiatives with sound judgment, speed, and transparency.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-9-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🏛 Innovation Committee: Structure and Cadence</span>
+<span class="font-medium text-sm text-left">ðŸ› Innovation Committee: Structure and Cadence</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-9-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to structure the innovation committee: membership, meeting frequency, standard agenda, decision criteria, and the committee's formal authority.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> A poorly structured committee becomes bureaucracy that slows everything down. A well-structured committee is the portfolio’s main accelerator.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> A poorly structured committee becomes bureaucracy that slows everything down. A well-structured committee is the portfolioâ€™s main accelerator.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> ideal composition (CEO, CFO, CHRO, innovation lead), monthly vs. quarterly meetings, portfolio review agenda, authority to kill/fund, decision minutes.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-9-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🚫 Kill Criteria: When to End an Initiative</span>
+<span class="font-medium text-sm text-left">ðŸš« Kill Criteria: When to End an Initiative</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-9-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> A framework of objective criteria for deciding when to end an innovation initiative, distinguishing a genuinely dead project from one that needs more time.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Ending initiatives early is one of the most valuable skills — it frees up resources for better initiatives and avoids the emotional and financial cost of zombie projects.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Ending initiatives early is one of the most valuable skills â€” it frees up resources for better initiatives and avoids the emotional and financial cost of zombie projects.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> kill criteria vs. success criteria, sunk cost fallacy, falsified vs. untested hypothesis, pivot as an alternative to kill, how to communicate the shutdown.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-9-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🛠 Innovation Funnel: From Idea to Product</span>
+<span class="font-medium text-sm text-left">ðŸ›  Innovation Funnel: From Idea to Product</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-9-exp-3">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Structure of the innovation funnel with clear stages — idea, concept, MVP, pilot, scale — and transition gates between each phase with the required criteria and resources.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Structure of the innovation funnel with clear stages â€” idea, concept, MVP, pilot, scale â€” and transition gates between each phase with the required criteria and resources.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Without a visible funnel, the portfolio looks like a black box to stakeholders. A clear funnel sets realistic expectations and enables proactive management.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> conversion rate by stage, average time per step, investment escalation by phase, funnel as a communication tool with the board.</p>
 </div>
@@ -1192,18 +1192,18 @@
 <div class="topic-item">
 <button aria-controls="t3-9-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">📄 Innovation Policies and Rules</span>
+<span class="font-medium text-sm text-left">ðŸ“„ Innovation Policies and Rules</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-9-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> A minimal set of policies that enable innovation without creating bureaucracy: intellectual property policy, use of exploration budget, confidentiality rules, failure policy.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> A lack of clear policies creates fear of acting. Excessive policies create paralysis. The minimum necessary is the sweet spot.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> “celebrated failure policy” (vs. tolerated), IP ownership framework, simplified expense policy, internal NDA, autonomy with accountability.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> â€œcelebrated failure policyâ€ (vs. tolerated), IP ownership framework, simplified expense policy, internal NDA, autonomy with accountability.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-9-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">👥 Governance Roles and Responsibilities</span>
+<span class="font-medium text-sm text-left">ðŸ‘¥ Governance Roles and Responsibilities</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-9-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Mapping innovation governance roles: Innovation Lead, Portfolio Manager, Project Sponsor, Committee, and how each relates to the others.</p>
@@ -1214,10 +1214,10 @@
 <div class="topic-item">
 <button aria-controls="t3-9-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">🔎 Portfolio Transparency and Communication</span>
+<span class="font-medium text-sm text-left">ðŸ”Ž Portfolio Transparency and Communication</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-9-exp-6">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to create transparency around the innovation portfolio for different audiences—teams, middle management, C-level, and the board—without exposing sensitive information prematurely.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to create transparency around the innovation portfolio for different audiencesâ€”teams, middle management, C-level, and the boardâ€”without exposing sensitive information prematurely.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Transparency drives engagement. Opacity creates distrust. The right level of openness differs for each audience.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> portfolio page (one page with the status of everything), monthly innovation update, narrative of completed projects, show-and-tell of learnings.</p>
 </div>
@@ -1236,14 +1236,14 @@
 <span class="text-purple-400 font-bold">3.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">👥 Community of Practice</h3>
+<h3 class="text-2xl font-bold mb-2">ðŸ‘¥ Community of Practice</h3>
 <p class="text-neutral-400 text-sm">How to create internal networks that organically spread and sustain an innovation culture, without relying only on the formal program.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-10-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🍣 What Is a Community of Practice (Wenger)</span>
+<span class="font-medium text-sm text-left">ðŸ£ What Is a Community of Practice (Wenger)</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-10-exp-1">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Etienne Wenger's concept of a community of practice: a group of people who share an interest in an area and deepen their knowledge through ongoing interaction.</p>
@@ -1254,18 +1254,18 @@
 <div class="topic-item">
 <button aria-controls="t3-10-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🏛 How to Launch and Nurture an Internal CoP</span>
+<span class="font-medium text-sm text-left">ðŸ› How to Launch and Nurture an Internal CoP</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-10-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Step by step, here's how to create an internal innovation community of practice: identify the initial core group, define the domain, create meeting rituals, and generate value for members.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> CoPs that don’t deliver value to members die within 3 months. Well-nurtured CoPs last for years and become the backbone of the culture.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> CoPs that donâ€™t deliver value to members die within 3 months. Well-nurtured CoPs last for years and become the backbone of the culture.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> core vs. periphery, regular meetings (the right cadence), value for members vs. value for the company, content curation, distributed leadership.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-10-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">📊 Rituals That Strengthen the Community</span>
+<span class="font-medium text-sm text-left">ðŸ“Š Rituals That Strengthen the Community</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-10-exp-3">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> Catalog of proven rituals for innovation communities: demo days, lightning talks, kill-a-project workshops, failure friday, innovation newsletter.</p>
@@ -1276,33 +1276,33 @@
 <div class="topic-item">
 <button aria-controls="t3-10-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">💡 Knowledge Management in the Community</span>
+<span class="font-medium text-sm text-left">ðŸ’¡ Knowledge Management in the Community</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-10-exp-4">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to capture and share the knowledge generated by the community: an internal wiki, case library, newsletter, messaging channel, and onboarding system for new members.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Knowledge stored in people’s heads disappears when they leave. Active management turns human capital into lasting organizational capital.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Knowledge stored in peopleâ€™s heads disappears when they leave. Active management turns human capital into lasting organizational capital.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> tacit vs. explicit knowledge, internal knowledge base, onboarding new members, knowledge curator, "bus factor" of a CoP.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-10-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">🌟 Innovation ambassadors as multipliers</span>
+<span class="font-medium text-sm text-left">ðŸŒŸ Innovation ambassadors as multipliers</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-10-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to identify, train, and support innovation ambassadors across different areas of the company who spread the culture and serve as local points of contact for the central program.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> A central program cannot reach the entire company. Ambassadors are innovation’s “last mile”—they take the message where the program cannot reach.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> A central program cannot reach the entire company. Ambassadors are innovationâ€™s â€œlast mileâ€â€”they take the message where the program cannot reach.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> selection criteria (informal influence, not job title), ambassador kit, ambassador network, recognition and support, rotation to refresh the group.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-10-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">📈 Measuring the Community’s Impact</span>
+<span class="font-medium text-sm text-left">ðŸ“ˆ Measuring the Communityâ€™s Impact</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-10-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How to measure the real impact of a community of practice: engagement, spread of practices, time to adopt new concepts, member NPS, and influence on the portfolio.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Communities are diffuse by nature. Without measurement, it’s impossible to defend the investment and identify what’s working.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Communities are diffuse by nature. Without measurement, itâ€™s impossible to defend the investment and identify whatâ€™s working.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> community health metrics, social network analysis (who talks to whom), diffusion of practices measured by adoption, quarterly NPS among members.</p>
 </div>
 </div>
@@ -1320,17 +1320,17 @@
 <span class="text-purple-400 font-bold">3.11</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔮 The Future of Innovation</h3>
-<p class="text-neutral-400 text-sm">Emerging trends that are already reshaping what it means to innovate—and how to prepare for them now.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”® The Future of Innovation</h3>
+<p class="text-neutral-400 text-sm">Emerging trends that are already reshaping what it means to innovateâ€”and how to prepare for them now.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t3-11-exp-1" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">1</span>
-<span class="font-medium text-sm text-left">🤖 Generative AI as Innovation Infrastructure</span>
+<span class="font-medium text-sm text-left">ðŸ¤– Generative AI as Innovation Infrastructure</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-11-exp-1">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How generative AI is becoming basic infrastructure for innovation—not a specific tool, but a layer that enables all the other tools and processes.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How generative AI is becoming basic infrastructure for innovationâ€”not a specific tool, but a layer that enables all the other tools and processes.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Companies that treat AI as a productivity tool lose to those that use it to reinvent their business model.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> AI-native company, foundation models as a platform, marginal cost of experimentation tending toward zero, democratized access to the ability to innovate.</p>
 </div>
@@ -1338,21 +1338,21 @@
 <div class="topic-item">
 <button aria-controls="t3-11-exp-2" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">2</span>
-<span class="font-medium text-sm text-left">🌐 Distributed and Decentralized Innovation</span>
+<span class="font-medium text-sm text-left">ðŸŒ Distributed and Decentralized Innovation</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-11-exp-2">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> The trend of moving innovation from centralized hubs to the entire organization, enabled by low-code tools, AI, and methods accessible to non-specialists.</p>
-<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Distributed innovation multiplies the capacity to innovate without growing the core team — anyone with access to the right tools can be an innovator.</p>
-<p><strong class="text-neutral-200">Key concepts:</strong> citizen innovator, low-code innovation, embedded innovation vs. central lab, federation model; the central team’s role shifts from doing to enabling.</p>
+<p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Distributed innovation multiplies the capacity to innovate without growing the core team â€” anyone with access to the right tools can be an innovator.</p>
+<p><strong class="text-neutral-200">Key concepts:</strong> citizen innovator, low-code innovation, embedded innovation vs. central lab, federation model; the central teamâ€™s role shifts from doing to enabling.</p>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-11-exp-3" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">3</span>
-<span class="font-medium text-sm text-left">🌎 Innovation for Sustainability and Impact</span>
+<span class="font-medium text-sm text-left">ðŸŒŽ Innovation for Sustainability and Impact</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-11-exp-3">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How the ESG and positive impact agenda is becoming a driver of innovation—not just a regulatory constraint, but a source of new business models and competitive advantage.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How the ESG and positive impact agenda is becoming a driver of innovationâ€”not just a regulatory constraint, but a source of new business models and competitive advantage.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Companies innovating for sustainability are creating the business models of the next decade. Those that ignore it are creating strategic liabilities.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> innovation for good, circular economy models, corporate social innovation, B impact assessment, sustainability as a product feature vs. compliance.</p>
 </div>
@@ -1360,10 +1360,10 @@
 <div class="topic-item">
 <button aria-controls="t3-11-exp-4" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">4</span>
-<span class="font-medium text-sm text-left">🛠 Speed as a Competitive Advantage</span>
+<span class="font-medium text-sm text-left">ðŸ›  Speed as a Competitive Advantage</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-11-exp-4">
-<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How the innovation cycle is structurally accelerating—and what companies need to change in their structure, processes, and culture to compete at the new speed.</p>
+<p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How the innovation cycle is structurally acceleratingâ€”and what companies need to change in their structure, processes, and culture to compete at the new speed.</p>
 <p class="mb-2"><strong class="text-neutral-200">Why Learn:</strong> Competitive advantage used to last decades. Today it lasts years or months. Those who don't learn how to learn quickly lose to those who do.</p>
 <p><strong class="text-neutral-200">Key concepts:</strong> time-to-learn as a core metric, organizational clock speed, compressing the validation cycle, continuous discovery as an ongoing practice.</p>
 </div>
@@ -1371,7 +1371,7 @@
 <div class="topic-item">
 <button aria-controls="t3-11-exp-5" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">5</span>
-<span class="font-medium text-sm text-left">👥 The Future of the Innovation Professional</span>
+<span class="font-medium text-sm text-left">ðŸ‘¥ The Future of the Innovation Professional</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-11-exp-5">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> How the innovation professional's role is evolving: from workshop facilitator to innovation systems architect, AI integrator, and portfolio manager.</p>
@@ -1382,7 +1382,7 @@
 <div class="topic-item">
 <button aria-controls="t3-11-exp-6" aria-expanded="false" class="w-full p-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors" onclick="toggleTopic(this)">
 <span class="flex items-center justify-center w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xs flex-shrink-0">6</span>
-<span class="font-medium text-sm text-left">💡 Building Your Personal Innovation Agenda</span>
+<span class="font-medium text-sm text-left">ðŸ’¡ Building Your Personal Innovation Agenda</span>
 </button>
 <div class="topic-explanation px-4 pb-4 text-sm text-neutral-400" id="t3-11-exp-6">
 <p class="mb-2"><strong class="text-neutral-200">What it is:</strong> A framework for building a personal innovation agenda: what to learn next, how to stay up to date, how to build your reputation in the ecosystem, and how to plan your next career moves.</p>
@@ -1400,11 +1400,11 @@
 <!-- NAVEGACAO ENTRE TRILHAS -->
 <div class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-dark-600">
 <a class="flex items-center space-x-2 px-5 py-3 bg-dark-800 hover:bg-dark-700 border border-dark-600 rounded-xl transition-colors text-neutral-300 hover:text-white" href="../trilha2/index.html">
-<span>←</span>
+<span>â†</span>
 <span>Track 2: Techniques and Tools</span>
 </a>
 <a class="flex items-center space-x-2 px-5 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-xl transition-colors font-medium" href="../../index.html">
-<span>🏠</span>
+<span>ðŸ </span>
 <span>Return to Course Home</span>
 </a>
 </div>
@@ -1459,8 +1459,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>What Is Innovation Culture | Innovation Culture</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -84,7 +84,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -182,19 +182,19 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -237,7 +237,7 @@
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">
         MODULE 1.1
       </span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">💡 What Is an Innovation Culture?</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ’¡ What Is an Innovation Culture?</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">Innovation culture isn't about having a brilliant idea. It's about having a system that continuously generates ideas and transforms the organization from the inside out.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -260,47 +260,47 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="1-1" data-inema-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
 <!-- TOPICO 1: Definicao de Cultura de Inovacao -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🔬 Definition: What Is a Culture of Innovation</h2>
+<h2 class="text-2xl font-bold">ðŸ”¬ Definition: What Is a Culture of Innovation</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t1-p1">
-        Innovation culture is the <strong class="text-emerald-400">system of values, behaviors, and practices</strong> that makes innovation an ongoing process within an organization. It’s not about waiting for a moment of genius or relying on a single inventor. It’s about building an environment where new ideas emerge naturally, are tested quickly, and are implemented with discipline.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">
+        Innovation culture is the <strong class="text-emerald-400">system of values, behaviors, and practices</strong> that makes innovation an ongoing process within an organization. Itâ€™s not about waiting for a moment of genius or relying on a single inventor. Itâ€™s about building an environment where new ideas emerge naturally, are tested quickly, and are implemented with discipline.
       </p>
 <!-- Conceito Principal -->
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
-<span class="mr-2">💎</span> Core Definition
+<span class="mr-2">ðŸ’Ž</span> Core Definition
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t1-p2">
-          Innovation culture is the set of <strong class="text-emerald-400">unwritten norms, rituals, values, and structures</strong> that lead an organization to seek out, value, and implement new ways to create value. It’s the “how we do things here” applied to innovation.
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t1-p2">
+          Innovation culture is the set of <strong class="text-emerald-400">unwritten norms, rituals, values, and structures</strong> that lead an organization to seek out, value, and implement new ways to create value. Itâ€™s the â€œhow we do things hereâ€ applied to innovation.
         </p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-1">•</span>
+<span class="text-emerald-400 mt-1">â€¢</span>
 <span><strong>It's not a department</strong> - it permeates every level of the organization</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-1">•</span>
-<span><strong>It's not an event</strong> - it’s an ongoing process, not an annual hackathon</span>
+<span class="text-emerald-400 mt-1">â€¢</span>
+<span><strong>It's not an event</strong> - itâ€™s an ongoing process, not an annual hackathon</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-1">•</span>
-<span><strong>It's not technology</strong> - it’s a mindset. Technology is the tool; culture is the engine</span>
+<span class="text-emerald-400 mt-1">â€¢</span>
+<span><strong>It's not technology</strong> - itâ€™s a mindset. Technology is the tool; culture is the engine</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-1">•</span>
-<span><strong>It’s a system</strong> - connects people, processes, and purpose around creating new value</span>
+<span class="text-emerald-400 mt-1">â€¢</span>
+<span><strong>Itâ€™s a system</strong> - connects people, processes, and purpose around creating new value</span>
 </li>
 </ul>
 </div>
 <!-- Dados de Pesquisa -->
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> What the data says
+<span class="mr-2">ðŸ“Š</span> What the data says
         </h3>
 <ul class="space-y-2 text-neutral-300">
 <li><strong>84%</strong> of executives say innovation is important to their growth strategy, but only <strong>6%</strong> are satisfied with their innovation performance (McKinsey, 2023)</li>
@@ -311,24 +311,24 @@
 <!-- Dica Pratica -->
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Rapid test
+<span class="mr-2">ðŸ’¡</span> Rapid test
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t1-p3">At your next team meeting, ask: "When was the last time someone here tested a new idea and failed without negative consequences?" If no one answers within 10 seconds, your innovation culture needs work.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t1-p3">At your next team meeting, ask: "When was the last time someone here tested a new idea and failed without negative consequences?" If no one answers within 10 seconds, your innovation culture needs work.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 2: Inovacao Pontual vs Cultura Sistemica -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🎯 One-Off Innovation vs. Systemic Culture</h2>
+<h2 class="text-2xl font-bold">ðŸŽ¯ One-Off Innovation vs. Systemic Culture</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">
         Most organizations confuse <strong class="text-emerald-400">incremental innovation</strong> (a new product, a hackathon, a one-off initiative) with <strong class="text-emerald-400">systemic culture of innovation</strong> (a system that generates innovation predictably and sustainably). The difference is the same as catching one fish versus building a fishing net.
       </p>
 <!-- Grid Fazer vs Evitar -->
@@ -337,23 +337,23 @@
 <h4 class="font-bold text-emerald-400 mb-4">Systemic Culture</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Innovation as <strong>continuous process</strong> with clear metrics</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Everyone contributes, not just the “innovation department”</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Everyone contributes, not just the â€œinnovation departmentâ€</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Failures are <strong>systematized learning</strong></span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Ideas flow from the bottom up and across teams</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Results compound over time (the compounding effect)</span>
 </li>
 </ul>
@@ -362,24 +362,24 @@
 <h4 class="font-bold text-red-400 mb-4">Point Innovation</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Depends on a "<strong>genius</strong>" or a specific area</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Hackathons and “innovation days” as corporate theater</span>
+<span class="text-red-400">âœ—</span>
+<span>Hackathons and â€œinnovation daysâ€ as corporate theater</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Failures lead to punishment or blame</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Ideas are top-down, with no channel for experimentation</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Results are random and don’t scale</span>
+<span class="text-red-400">âœ—</span>
+<span>Results are random and donâ€™t scale</span>
 </li>
 </ul>
 </div>
@@ -387,13 +387,13 @@
 <!-- Conceito Principal -->
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
-<span class="mr-2">🏗️</span> The System That Generates Ideas
+<span class="mr-2">ðŸ—ï¸</span> The System That Generates Ideas
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t2-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t2-p2">
           Think of a factory. One-off innovation is like a worker inventing a new machine on their own. A systemic culture is having a <strong class="text-emerald-400">idea assembly line</strong>: intake, screening, prototyping, testing, implementation, and scaling. Each stage has owners, criteria, and a cadence.
         </p>
-<p class="text-neutral-300" data-inema-block="m1-1-t2-p3">
-          Organizations like Google, Amazon, and Toyota don’t innovate by chance. They innovate because they built systems where innovation is inevitable. Google’s 20% time, Amazon’s Working Backwards, and Toyota’s Kaizen are mechanisms, not ideologies.
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t2-p3">
+          Organizations like Google, Amazon, and Toyota donâ€™t innovate by chance. They innovate because they built systems where innovation is inevitable. Googleâ€™s 20% time, Amazonâ€™s Working Backwards, and Toyotaâ€™s Kaizen are mechanisms, not ideologies.
         </p>
 </div>
 <!-- Timeline -->
@@ -416,7 +416,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Structured Phase</h4>
 <p class="text-sm text-neutral-400 mb-2">First processes</p>
-<p class="text-neutral-300 text-sm">Ideas programs, innovation labs, and regular hackathons emerge. There’s intent, but they’re still silos.</p>
+<p class="text-neutral-300 text-sm">Ideas programs, innovation labs, and regular hackathons emerge. Thereâ€™s intent, but theyâ€™re still silos.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -430,25 +430,25 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 3: Framework de Schein -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🧊 Schein’s Framework: 3 Levels of Culture</h2>
+<h2 class="text-2xl font-bold">ðŸ§Š Scheinâ€™s Framework: 3 Levels of Culture</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">
         Edgar Schein, professor emeritus at MIT Sloan, created the most influential model for understanding organizational culture. According to Schein, culture exists in <strong class="text-emerald-400">three levels</strong>, like an iceberg: what you see on the surface, what is stated, and what actually drives behavior beneath the surface.
       </p>
 <!-- SVG: Iceberg de Schein -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Schein’s Iceberg diagram: three levels of organizational culture—visible artifacts on the surface, stated values in the middle, and basic assumptions at the submerged base" class="w-full h-auto" role="img" viewbox="0 0 800 500">
+<svg aria-label="Scheinâ€™s Iceberg diagram: three levels of organizational cultureâ€”visible artifacts on the surface, stated values in the middle, and basic assumptions at the submerged base" class="w-full h-auto" role="img" viewbox="0 0 800 500">
 <defs>
 <lineargradient id="m11-grad" x1="0" x2="1" y1="0" y2="1">
 <stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
@@ -486,7 +486,7 @@
 <!-- Nivel 3: Pressupostos Basicos -->
 <rect fill="#1a0e10" height="120" opacity="0.9" rx="14" stroke="#9ca3af" stroke-width="2" width="600" x="100" y="330"></rect>
 <text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="18" font-weight="600" text-anchor="middle" x="400" y="370">BASIC ASSUMPTIONS</text>
-<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="395">Unconscious beliefs, “that’s just how things are,”</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="395">Unconscious beliefs, â€œthatâ€™s just how things are,â€</text>
 <text fill="#d1d5db" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="412">tacit truths, what really guides decisions</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" font-style="italic" text-anchor="middle" x="400" y="435">"No one here questions the boss" / "Mistakes are unacceptable"</text>
 <!-- Labels laterais -->
@@ -510,7 +510,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Artifacts (Surface)</h4>
 <p class="text-sm text-neutral-400 mb-3">What any visitor notices in the first 5 minutes</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t3-p2">Office layout (open vs. closed), dress code, visible rituals (stand-ups, demos), tools used, how meetings are run, whether there are Post-Its on the walls or experiment boards. They’re easy to observe but misleading: a "cool" office doesn’t guarantee an innovation culture.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t3-p2">Office layout (open vs. closed), dress code, visible rituals (stand-ups, demos), tools used, how meetings are run, whether there are Post-Its on the walls or experiment boards. Theyâ€™re easy to observe but misleading: a "cool" office doesnâ€™t guarantee an innovation culture.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -520,7 +520,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Declared Values (Means)</h4>
 <p class="text-sm text-neutral-400 mb-3">What the organization says it values</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t3-p3">Mission and vision on the website, values on the walls, CEO speeches, official policies. The problem: many companies declare “innovation” as a value but punish people who try something new and fail. The gap between stated values and actual behaviors is where culture reveals itself.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t3-p3">Mission and vision on the website, values on the walls, CEO speeches, official policies. The problem: many companies declare â€œinnovationâ€ as a value but punish people who try something new and fail. The gap between stated values and actual behaviors is where culture reveals itself.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -530,109 +530,109 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Basic Assumptions (Depth)</h4>
 <p class="text-sm text-neutral-400 mb-3">What actually guides behavior, often unconsciously</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t3-p4">Beliefs so deeply rooted that no one questions them: “failure is unacceptable,” “the boss is always right,” “if it isn’t broken, don’t fix it,” “anyone who questions things is a troublemaker.” They’re the hardest level to change, but they’re the level that truly determines whether innovation will thrive or die. Schein argues that real cultural transformation only happens when this level is challenged.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t3-p4">Beliefs so deeply rooted that no one questions them: â€œfailure is unacceptable,â€ â€œthe boss is always right,â€ â€œif it isnâ€™t broken, donâ€™t fix it,â€ â€œanyone who questions things is a troublemaker.â€ Theyâ€™re the hardest level to change, but theyâ€™re the level that truly determines whether innovation will thrive or die. Schein argues that real cultural transformation only happens when this level is challenged.</p>
 </div>
 </div>
 </div>
 <!-- Alerta -->
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> Common Trap
+<span class="mr-2">âš ï¸</span> Common Trap
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t3-p5">Many companies invest heavily in artifacts (modern offices, ping-pong tables, slides) without touching the underlying assumptions. The result: "innovation theater"—a facade of innovation that produces no real results. Schein calls this surface-level change.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t3-p5">Many companies invest heavily in artifacts (modern offices, ping-pong tables, slides) without touching the underlying assumptions. The result: "innovation theater"â€”a facade of innovation that produces no real results. Schein calls this surface-level change.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 4: Dimensoes-Chave da Cultura de Inovacao -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">🧭 Key Dimensions of an Innovation Culture</h2>
+<h2 class="text-2xl font-bold">ðŸ§­ Key Dimensions of an Innovation Culture</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">
         Researchers such as Dobni (2008), Rao and Weintraub (2013), and the MIT team itself identified recurring dimensions in organizations that sustain innovation over time. These dimensions serve as <strong class="text-emerald-400">practical levers</strong> that you can measure and develop.
       </p>
 <!-- Grid de dimensoes (mini-cards) -->
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<div class="text-2xl mb-2">🔓</div>
+<div class="text-2xl mb-2">ðŸ”“</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Autonomy</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t4-p2">The degree of freedom people have to explore ideas without asking permission at every step. It's not anarchy — it's trust with clear limits. Google (20% time), 3M (15% time), and Atlassian (ShipIt Days) are examples.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p2">The degree of freedom people have to explore ideas without asking permission at every step. It's not anarchy â€” it's trust with clear limits. Google (20% time), 3M (15% time), and Atlassian (ShipIt Days) are examples.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<div class="text-2xl mb-2">🎲</div>
+<div class="text-2xl mb-2">ðŸŽ²</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Risk Tolerance</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t4-p3">The ability to accept uncertainty and failure as part of the process. Innovative organizations distinguish "intelligent failures" (a hypothesis tested, lessons extracted) from "failures due to negligence." Amazon calls this "one-way doors vs. two-way doors."</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p3">The ability to accept uncertainty and failure as part of the process. Innovative organizations distinguish "intelligent failures" (a hypothesis tested, lessons extracted) from "failures due to negligence." Amazon calls this "one-way doors vs. two-way doors."</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<div class="text-2xl mb-2">🤝</div>
+<div class="text-2xl mb-2">ðŸ¤</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Collaboration</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t4-p4">Rich and frequent cross-functional interaction. Innovation rarely comes from silos. Pixar designs its offices to maximize unplanned encounters. Toyota uses "obeya rooms" to bring different functions together.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p4">Rich and frequent cross-functional interaction. Innovation rarely comes from silos. Pixar designs its offices to maximize unplanned encounters. Toyota uses "obeya rooms" to bring different functions together.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<div class="text-2xl mb-2">👤</div>
+<div class="text-2xl mb-2">ðŸ‘¤</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Customer Orientation</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t4-p5">Innovation starts with the user's problem, not with the available technology. Amazon places an "empty chair" at the table to represent the customer. Design Thinking starts with empathy as step zero.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p5">Innovation starts with the user's problem, not with the available technology. Amazon places an "empty chair" at the table to represent the customer. Design Thinking starts with empathy as step zero.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<div class="text-2xl mb-2">🧪</div>
+<div class="text-2xl mb-2">ðŸ§ª</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Experimentation</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t4-p6">A culture of testing hypotheses quickly and at low cost. MVPs, prototypes, and A/B tests as daily practice, not exceptions. Netflix runs thousands of simultaneous experiments. Booking.com tests everything.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p6">A culture of testing hypotheses quickly and at low cost. MVPs, prototypes, and A/B tests as daily practice, not exceptions. Netflix runs thousands of simultaneous experiments. Booking.com tests everything.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<div class="text-2xl mb-2">📚</div>
+<div class="text-2xl mb-2">ðŸ“š</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Continuous Learning</h4>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t4-p7">Organization that systematizes learning: retrospectives, post-mortems, knowledge sharing. Testing isn’t enough — you also need to capture and share what you learn. Amazon conducts “correction of errors” (COE) for every incident.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p7">Organization that systematizes learning: retrospectives, post-mortems, knowledge sharing. Testing isnâ€™t enough â€” you also need to capture and share what you learn. Amazon conducts â€œcorrection of errorsâ€ (COE) for every incident.</p>
 </div>
 </div>
 <!-- Dica Pratica -->
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">🛠️</span> Quick Diagnosis
+<span class="mr-2">ðŸ› ï¸</span> Quick Diagnosis
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t4-p8">For each dimension, ask: "On a scale of 1 to 5, how are we doing?" Wherever you score a 1 or 2, there's an opportunity for direct intervention. Tools like Rao &amp; Weintraub's "Innovation Culture Assessment" (MIT Sloan, 2013) formalize this diagnosis with 54 indicators across 6 areas.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t4-p8">For each dimension, ask: "On a scale of 1 to 5, how are we doing?" Wherever you score a 1 or 2, there's an opportunity for direct intervention. Tools like Rao &amp; Weintraub's "Innovation Culture Assessment" (MIT Sloan, 2013) formalize this diagnosis with 54 indicators across 6 areas.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 5: Por que Cultura Come Estrategia no Cafe da Manha -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🍽️ Why Culture Eats Strategy for Breakfast</h2>
+<h2 class="text-2xl font-bold">ðŸ½ï¸ Why Culture Eats Strategy for Breakfast</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t5-p1">
-        The quote attributed to Peter Drucker is the most cited in management: <strong class="text-emerald-400">"Culture eats strategy for breakfast."</strong> No matter how brilliant your innovation plan is, it won't work if the organization's culture rejects it like a body rejecting a transplanted organ. Culture is the organization's immune system — and it can kill innovation before it is born.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">
+        The quote attributed to Peter Drucker is the most cited in management: <strong class="text-emerald-400">"Culture eats strategy for breakfast."</strong> No matter how brilliant your innovation plan is, it won't work if the organization's culture rejects it like a body rejecting a transplanted organ. Culture is the organization's immune system â€” and it can kill innovation before it is born.
       </p>
 <!-- Dados de Pesquisa -->
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Evidence: Culture &gt; Strategy
+<span class="mr-2">ðŸ“Š</span> Evidence: Culture &gt; Strategy
         </h3>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
+<span class="text-blue-400 mt-1">â€¢</span>
 <span><strong>70%</strong> of organizational transformations fail, and the #1 cause is cultural resistance (McKinsey, Kotter)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
+<span class="text-blue-400 mt-1">â€¢</span>
 <span>Companies with a strong culture had returns <strong>756%</strong> higher over 11 years vs. companies with weak cultures (Kotter &amp; Heskett, "Corporate Culture and Performance")</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
+<span class="text-blue-400 mt-1">â€¢</span>
 <span>Culture is the <strong>#1 predictor</strong> of employee satisfaction, above compensation and benefits (Glassdoor Economic Research, 2019)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
+<span class="text-blue-400 mt-1">â€¢</span>
 <span>Teams with high psychological safety (a cultural pillar) are <strong>2,7x</strong> more innovative (Google Project Aristotle)</span>
 </li>
 </ul>
@@ -640,75 +640,75 @@
 <!-- Conceito Principal -->
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
-<span class="mr-2">🔑</span> The Logic of the Immune System
+<span class="mr-2">ðŸ”‘</span> The Logic of the Immune System
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t5-p2">
-          When an organization tries to implement innovation without changing its culture, the following happens: the new process or tool is introduced with fanfare, meets passive resistance (“we do this just to check the box”), loses momentum, and quietly dies. Cultural antibodies—fear of making mistakes, rigid hierarchy, “we’ve always done it this way”—destroy the initiative.
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t5-p2">
+          When an organization tries to implement innovation without changing its culture, the following happens: the new process or tool is introduced with fanfare, meets passive resistance (â€œwe do this just to check the boxâ€), loses momentum, and quietly dies. Cultural antibodiesâ€”fear of making mistakes, rigid hierarchy, â€œweâ€™ve always done it this wayâ€â€”destroy the initiative.
         </p>
-<p class="text-neutral-300" data-inema-block="m1-1-t5-p3">
-          That’s why this course starts with culture, not tools. Without fertile ground, no seed of innovation can grow. Cultural work is slower, harder to measure, and less “sexy” than new software. But it’s the work that makes everything else work.
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t5-p3">
+          Thatâ€™s why this course starts with culture, not tools. Without fertile ground, no seed of innovation can grow. Cultural work is slower, harder to measure, and less â€œsexyâ€ than new software. But itâ€™s the work that makes everything else work.
         </p>
 </div>
 <!-- Grid Fazer vs Evitar -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Signs of a Pro-Innovation Culture</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ Signs of a Pro-Innovation Culture</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>People openly share failures in retrospectives</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Experimentation doesn’t need 5 approval levels</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Experimentation doesnâ€™t need 5 approval levels</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Ideas are evaluated on merit, not on the proposer’s place in the hierarchy</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Ideas are evaluated on merit, not on the proposerâ€™s place in the hierarchy</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>"What did we learn?" is a frequent question after projects</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Signs of an Anti-Innovation Culture</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Signs of an Anti-Innovation Culture</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>"Who told you to do that?" as a response to initiatives</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Decisions only flow down from the top, never up</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Mistakes lead to blame games, not root cause analysis</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>"We've always done it this way" is an accepted argument in meetings</span>
 </li>
 </ul>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 6: Como Comecar a Construir sua Cultura de Inovacao -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🛠️ How to Start Building Your Innovation Culture</h2>
+<h2 class="text-2xl font-bold">ðŸ› ï¸ How to Start Building Your Innovation Culture</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t6-p1">
-        Understanding what a culture of innovation is differs from knowing where to start. The most common trap is trying to change everything at once — redesigning the org chart, creating an innovation lab, hiring a Chief Innovation Officer. Culture doesn’t change by decree. It changes through <strong class="text-emerald-400">small, consistent, visible actions</strong> that gradually change basic assumptions. The path starts with an honest diagnosis and a simple first ritual.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">
+        Understanding what a culture of innovation is differs from knowing where to start. The most common trap is trying to change everything at once â€” redesigning the org chart, creating an innovation lab, hiring a Chief Innovation Officer. Culture doesnâ€™t change by decree. It changes through <strong class="text-emerald-400">small, consistent, visible actions</strong> that gradually change basic assumptions. The path starts with an honest diagnosis and a simple first ritual.
       </p>
 <!-- Passo a Passo -->
 <div class="space-y-6 mb-6">
@@ -720,7 +720,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Make an Honest Assessment</h4>
 <p class="text-sm text-neutral-400 mb-2">Before you act, understand where you are</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t6-p2">Use the 6 dimensions from Topic 4 as a checklist. For each one, gather concrete evidence: ask 5 people on the team, observe meetings, and see what gets rewarded. Avoid optimistic self-assessment—most companies rate themselves better than they are. Look for the real points of friction where ideas die.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p2">Use the 6 dimensions from Topic 4 as a checklist. For each one, gather concrete evidence: ask 5 people on the team, observe meetings, and see what gets rewarded. Avoid optimistic self-assessmentâ€”most companies rate themselves better than they are. Look for the real points of friction where ideas die.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -730,7 +730,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Look for Visible Quick Wins</h4>
 <p class="text-sm text-neutral-400 mb-2">Credibility is built through actions, not speeches</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t6-p3">Choose an employee’s idea that was previously ignored and implement it in less than 2 weeks. Publish the result. This sends a much more powerful signal than any announcement about “innovation culture.” Quick wins create social proof that the environment has changed.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p3">Choose an employeeâ€™s idea that was previously ignored and implement it in less than 2 weeks. Publish the result. This sends a much more powerful signal than any announcement about â€œinnovation culture.â€ Quick wins create social proof that the environment has changed.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -740,7 +740,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Choose and Keep a Ritual</h4>
 <p class="text-sm text-neutral-400 mb-2">One consistent ritual is worth more than ten sporadic initiatives</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t6-p4">It could be a 30-minute meeting every two weeks to share experiments, a monthly session on “what we learned from this week’s mistakes,” or a channel dedicated to ideas. The format matters less than consistency. Repeated rituals change what is considered normal.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p4">It could be a 30-minute meeting every two weeks to share experiments, a monthly session on â€œwhat we learned from this weekâ€™s mistakes,â€ or a channel dedicated to ideas. The format matters less than consistency. Repeated rituals change what is considered normal.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -750,7 +750,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Protect the First Experiments</h4>
 <p class="text-sm text-neutral-400 mb-2">Fragile experiments die without air cover</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t6-p5">The first experiments in a changing culture are fragile. Any negative result can be used to “prove” that innovation doesn’t work here. Be explicit: “We’re testing this process for 60 days. The goal is to learn, not to get it right on the first try.” Define the scope, timeline, and success criteria before you begin.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p5">The first experiments in a changing culture are fragile. Any negative result can be used to â€œproveâ€ that innovation doesnâ€™t work here. Be explicit: â€œWeâ€™re testing this process for 60 days. The goal is to learn, not to get it right on the first try.â€ Define the scope, timeline, and success criteria before you begin.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -759,23 +759,23 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Measure What Matters</h4>
-<p class="text-sm text-neutral-400 mb-2">What isn’t measured isn’t managed—and isn’t taken seriously</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m1-1-t6-p6">Define 2-3 simple metrics: number of experiments run per month, rate of ideas implemented versus received, speed of the idea-test cycle. Don’t seek the perfect dashboard. Seek a number you review every week that changes your behavior. Measurement creates accountability and legitimacy for the process.</p>
+<p class="text-sm text-neutral-400 mb-2">What isnâ€™t measured isnâ€™t managedâ€”and isnâ€™t taken seriously</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p6">Define 2-3 simple metrics: number of experiments run per month, rate of ideas implemented versus received, speed of the idea-test cycle. Donâ€™t seek the perfect dashboard. Seek a number you review every week that changes your behavior. Measurement creates accountability and legitimacy for the process.</p>
 </div>
 </div>
 </div>
 <!-- Caixa de destaque -->
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
-<span class="mr-2">🎯</span> The Principle of the Smallest Denominator
+<span class="mr-2">ðŸŽ¯</span> The Principle of the Smallest Denominator
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t6-p7">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t6-p7">
           Culture doesn't change through the most ambitious initiative. It changes through behavior <strong class="text-emerald-400">the simplest you can sustain</strong>. One extra question at the end of each meeting ("what could be done differently?") practiced for 6 months transforms more than a 6-week innovation program with no continuity.
         </p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <div class="text-emerald-400 font-bold text-sm mb-1">Week 1-4</div>
-<p class="text-neutral-300 text-xs">Diagnosis + choosing a ritual. Don’t change anything yet; just observe and listen.</p>
+<p class="text-neutral-300 text-xs">Diagnosis + choosing a ritual. Donâ€™t change anything yet; just observe and listen.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <div class="text-emerald-400 font-bold text-sm mb-1">Month 2-3</div>
@@ -790,54 +790,54 @@
 <!-- Dica Pratica -->
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Immediate Action (Under 10 Minutes)
+<span class="mr-2">ðŸ’¡</span> Immediate Action (Under 10 Minutes)
         </h3>
-<p class="text-neutral-300" data-inema-block="m1-1-t6-p8">List 3 ideas you or someone on your team had in the last 3 months that didn’t move forward. For each one, write: “Why wasn’t it implemented?” If the answer is “lack of time,” “it wasn’t approved,” or “I didn’t know how to get started,” you’ve just mapped the first cultural obstacles to remove.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t6-p8">List 3 ideas you or someone on your team had in the last 3 months that didnâ€™t move forward. For each one, write: â€œWhy wasnâ€™t it implemented?â€ If the answer is â€œlack of time,â€ â€œit wasnâ€™t approved,â€ or â€œI didnâ€™t know how to get started,â€ youâ€™ve just mapped the first cultural obstacles to remove.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Module Summary
+<span class="mr-3">ðŸ“‹</span> Module Summary
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-emerald-400 mt-1">✓</span>
+<span class="text-emerald-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Innovation culture is a system</strong>
-<span class="text-neutral-400"> - It’s not individual genius, but a set of values, behaviors, and processes that generates continuous innovation</span>
+<span class="text-neutral-400"> - Itâ€™s not individual genius, but a set of values, behaviors, and processes that generates continuous innovation</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-emerald-400 mt-1">✓</span>
+<span class="text-emerald-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Systemic &gt; One-Off</strong>
 <span class="text-neutral-400"> - Building a fishing net is better than catching one fish. The focus is on the process, not the event</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-emerald-400 mt-1">✓</span>
+<span class="text-emerald-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Schein: 3 levels</strong>
 <span class="text-neutral-400"> - Artifacts (surface), stated values (middle), basic assumptions (depth). Real change requires reaching the deepest level</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-emerald-400 mt-1">✓</span>
+<span class="text-emerald-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">6 practical dimensions</strong>
 <span class="text-neutral-400"> - Autonomy, risk tolerance, collaboration, customer orientation, experimentation, and continuous learning</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-emerald-400 mt-1">✓</span>
+<span class="text-emerald-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Culture as Strategy</strong>
 <span class="text-neutral-400"> - 70% of transformations fail due to cultural resistance. Without culture, no tool or methodology works</span>
@@ -850,10 +850,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Back to Track
+            â† Back to Track
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-2.html">
-            Next Module →
+            Next Module â†’
           </a>
 </div>
 </div>
@@ -910,8 +910,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

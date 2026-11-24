@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Design Thinking | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -141,7 +141,7 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -182,19 +182,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -235,7 +235,7 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULO 2.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🎯 Design Thinking</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¯ Design Thinking</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">Uma abordagem centrada no ser humano para resolver problemas complexos. De Stanford e IDEO para o mundo corporativo: como pensar como designer transforma a maneira como organizacoes inovam.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -258,29 +258,29 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-1" data-inema-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: O que e Design Thinking -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🧠 O que e Design Thinking</h2>
+<h2 class="text-2xl font-bold">ðŸ§  O que e Design Thinking</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p1">
         Design Thinking nao e uma metodologia rigida. E uma <strong class="text-blue-400">abordagem para resolver problemas</strong> que coloca o ser humano no centro de todas as decisoes. Nasceu do trabalho da IDEO, consultoria de design fundada por David Kelley, e foi formalizada por <strong class="text-blue-400">Tim Brown</strong> como uma disciplina que usa a sensibilidade e os metodos do designer para atender necessidades das pessoas com o que e tecnologicamente viavel e comercialmente sustentavel.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📖</span> Definicao de Tim Brown
+<span class="mr-2">ðŸ“–</span> Definicao de Tim Brown
         </h3>
 <p class="text-neutral-300 mb-4">"Design thinking is a human-centered approach to innovation that draws from the designer's toolkit to integrate the needs of people, the possibilities of technology, and the requirements for business success."</p>
 <p class="text-neutral-400 text-sm">Tim Brown, CEO da IDEO, em "Change by Design" (2009)</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t1-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p2">
         A Stanford d.school (Hasso Plattner Institute of Design) transformou o Design Thinking em disciplina academica nos anos 2000, criando o modelo de 5 etapas que se tornou referencia global. O ponto-chave: diferente de processos lineares de engenharia, o DT e <strong class="text-blue-400">iterativo e nao-linear</strong>. Voce pode (e deve) voltar a etapas anteriores quando descobre algo novo.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Dados de Adocao
+<span class="mr-2">ðŸ“Š</span> Dados de Adocao
         </h3>
 <ul class="space-y-2 text-neutral-300">
 <li><strong>85%</strong> das empresas Fortune 500 utilizam alguma forma de Design Thinking (Forrester, 2023)</li>
@@ -291,43 +291,43 @@
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">🎨</div>
+<div class="text-2xl mb-2">ðŸŽ¨</div>
 <h4 class="font-semibold text-blue-400 text-sm mb-1">Desejabilidade</h4>
 <p class="text-xs text-neutral-400">O que as pessoas querem?</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">⚙️</div>
+<div class="text-2xl mb-2">âš™ï¸</div>
 <h4 class="font-semibold text-blue-400 text-sm mb-1">Viabilidade</h4>
 <p class="text-xs text-neutral-400">E tecnicamente possivel?</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">💰</div>
+<div class="text-2xl mb-2">ðŸ’°</div>
 <h4 class="font-semibold text-blue-400 text-sm mb-1">Sustentabilidade</h4>
 <p class="text-xs text-neutral-400">E financeiramente viavel?</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">✨</div>
+<div class="text-2xl mb-2">âœ¨</div>
 <h4 class="font-semibold text-blue-400 text-sm mb-1">Inovacao</h4>
 <p class="text-xs text-neutral-400">A interseccao dos 3</p>
 </div>
 </div>
 <!-- Botao marcar como lido -->
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: As 5 Etapas -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🔄 As 5 Etapas do Design Thinking</h2>
+<h2 class="text-2xl font-bold">ðŸ”„ As 5 Etapas do Design Thinking</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p1">
         O modelo da Stanford d.school organiza o Design Thinking em <strong class="text-blue-400">5 etapas</strong> que formam um processo iterativo. O formato de "duplo diamante" (divergir-convergir duas vezes) captura a essencia: primeiro expandir o entendimento do problema, depois focar na definicao certa; depois expandir as solucoes possiveis, e finalmente convergir para a melhor.
       </p>
 <!-- SVG: Duplo Diamante / 5 Etapas -->
@@ -398,7 +398,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Empatizar</h4>
 <p class="text-sm text-neutral-400 mb-3">Mergulhar no universo do usuario</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t2-emp">Observar, entrevistar e vivenciar a experiencia do usuario. Nao e sobre perguntar "o que voce quer?", mas sobre entender comportamentos, dores e motivacoes reais. Ferramentas: entrevistas em profundidade, shadowing, diarios de uso, mapa de empatia.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t2-emp">Observar, entrevistar e vivenciar a experiencia do usuario. Nao e sobre perguntar "o que voce quer?", mas sobre entender comportamentos, dores e motivacoes reais. Ferramentas: entrevistas em profundidade, shadowing, diarios de uso, mapa de empatia.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -408,7 +408,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Definir</h4>
 <p class="text-sm text-neutral-400 mb-3">Sintetizar insights em um ponto de vista claro</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t2-def">Transformar dados de empatia em um "Point of View" (POV) e declaracoes "How Might We" (Como poderiamos...). A qualidade da definicao do problema determina a qualidade das solucoes. Ferramentas: personas, jornada do usuario, POV statement, HMW questions.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t2-def">Transformar dados de empatia em um "Point of View" (POV) e declaracoes "How Might We" (Como poderiamos...). A qualidade da definicao do problema determina a qualidade das solucoes. Ferramentas: personas, jornada do usuario, POV statement, HMW questions.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -418,7 +418,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Idear</h4>
 <p class="text-sm text-neutral-400 mb-3">Gerar volume antes de filtrar</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t2-ide">Divergir radicalmente: quantidade acima de qualidade. Adiar o julgamento, buscar ideias selvagens, construir sobre ideias dos outros. Ferramentas: brainstorm estruturado, Crazy 8s, SCAMPER, analogias forcadas, brainwriting 6-3-5.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t2-ide">Divergir radicalmente: quantidade acima de qualidade. Adiar o julgamento, buscar ideias selvagens, construir sobre ideias dos outros. Ferramentas: brainstorm estruturado, Crazy 8s, SCAMPER, analogias forcadas, brainwriting 6-3-5.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -428,7 +428,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Prototipar</h4>
 <p class="text-sm text-neutral-400 mb-3">Tornar tangivel para testar</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t2-pro">Construir rapido, barato e imperfeito. O prototipo nao e o produto: e uma pergunta materializada. Quanto mais cedo e barato voce falha, mais aprende. Ferramentas: prototipo de papel, storyboard, roleplay, wireframe, maquete fisica, prototipo digital de baixa fidelidade.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t2-pro">Construir rapido, barato e imperfeito. O prototipo nao e o produto: e uma pergunta materializada. Quanto mais cedo e barato voce falha, mais aprende. Ferramentas: prototipo de papel, storyboard, roleplay, wireframe, maquete fisica, prototipo digital de baixa fidelidade.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -438,32 +438,32 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Testar</h4>
 <p class="text-sm text-neutral-400 mb-3">Validar com usuarios reais</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t2-tes">Colocar o prototipo na mao do usuario e observar. Nao defender a ideia: ouvir. O objetivo nao e "aprovar" o prototipo, mas aprender o que funciona e o que precisa mudar. Cada teste pode levar voce de volta a qualquer etapa anterior.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t2-tes">Colocar o prototipo na mao do usuario e observar. Nao defender a ideia: ouvir. O objetivo nao e "aprovar" o prototipo, mas aprender o que funciona e o que precisa mudar. Cada teste pode levar voce de volta a qualquer etapa anterior.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Ferramentas Praticas -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🛠️ Ferramentas Praticas por Etapa</h2>
+<h2 class="text-2xl font-bold">ðŸ› ï¸ Ferramentas Praticas por Etapa</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p1">
         Cada etapa do Design Thinking tem ferramentas especificas. Nao precisa usar todas em todo projeto. O importante e <strong class="text-blue-400">escolher a ferramenta certa para o momento certo</strong>. Aqui vao as mais usadas e comprovadas em ambiente corporativo.
       </p>
 <!-- Mapa de Empatia -->
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">👁️</span> Mapa de Empatia
+<span class="mr-2">ðŸ‘ï¸</span> Mapa de Empatia
         </h3>
 <p class="text-neutral-300 mb-4">Quadro dividido em 4 quadrantes que organiza o que voce aprendeu sobre o usuario:</p>
 <div class="grid grid-cols-2 gap-3">
@@ -488,20 +488,20 @@
 <!-- Persona -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">👤</span> Persona
+<span class="mr-2">ðŸ‘¤</span> Persona
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m2-1-t3-per">Representacao semi-ficticia do usuario ideal baseada em dados reais de pesquisa. Uma persona tem nome, foto, dados demograficos, objetivos, frustracao, e uma "frase que resume" tudo. A chave: persona nao e fantasia. Ela e a sintese das entrevistas e observacoes.</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-1-t3-per">Representacao semi-ficticia do usuario ideal baseada em dados reais de pesquisa. Uma persona tem nome, foto, dados demograficos, objetivos, frustracao, e uma "frase que resume" tudo. A chave: persona nao e fantasia. Ela e a sintese das entrevistas e observacoes.</p>
 <div class="bg-primary/10 rounded-lg border border-primary/30 p-4">
-<p class="text-sm text-primary font-semibold mb-1">💡 Dica Pratica</p>
+<p class="text-sm text-primary font-semibold mb-1">ðŸ’¡ Dica Pratica</p>
 <p class="text-sm text-neutral-300">Limite-se a 2-3 personas por projeto. Mais do que isso dilui o foco. Se todas as decisoes servem a todas as personas, nenhuma persona esta realmente guiando o design.</p>
 </div>
 </div>
 <!-- HMW -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">❓</span> How Might We (HMW)
+<span class="mr-2">â“</span> How Might We (HMW)
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m2-1-t3-hmw">Perguntas "Como poderiamos...?" que reescrevem o problema como oportunidade. A formulacao importa: ampla demais ("Como poderiamos melhorar a vida das pessoas?") gera respostas vagas. Estreita demais ("Como poderiamos adicionar um botao azul?") limita a criatividade.</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-1-t3-hmw">Perguntas "Como poderiamos...?" que reescrevem o problema como oportunidade. A formulacao importa: ampla demais ("Como poderiamos melhorar a vida das pessoas?") gera respostas vagas. Estreita demais ("Como poderiamos adicionar um botao azul?") limita a criatividade.</p>
 <div class="bg-dark-700/50 rounded-lg p-4 font-mono text-sm">
 <p class="text-blue-400 mb-1">// Muito ampla:</p>
 <p class="text-neutral-300 mb-3">"Como poderiamos melhorar a experiencia do cliente?"</p>
@@ -514,75 +514,75 @@
 <!-- Crazy 8s -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">⚡</span> Crazy 8s
+<span class="mr-2">âš¡</span> Crazy 8s
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-1-t3-cr8">Dobre uma folha A4 em 8 quadrantes. Cronometre 8 minutos. Desenhe 8 solucoes diferentes (1 por minuto). A pressao do tempo forca o cerebro a abandonar a zona de conforto e explorar alternativas radicais. Funciona melhor em grupo: cada participante gera 8 ideias, depois o time vota nas melhores.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-1-t3-cr8">Dobre uma folha A4 em 8 quadrantes. Cronometre 8 minutos. Desenhe 8 solucoes diferentes (1 por minuto). A pressao do tempo forca o cerebro a abandonar a zona de conforto e explorar alternativas radicais. Funciona melhor em grupo: cada participante gera 8 ideias, depois o time vota nas melhores.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Quando Usar e Quando Nao Usar -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">⚖️ Quando Usar e Quando Nao Usar</h2>
+<h2 class="text-2xl font-bold">âš–ï¸ Quando Usar e Quando Nao Usar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p1">
         Design Thinking nao e bala de prata. Funciona extremamente bem para certos tipos de problemas e pode ser um desperdicio de tempo em outros. Saber <strong class="text-blue-400">quando aplicar</strong> e tao importante quanto saber como.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Usar Design Thinking quando</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ Usar Design Thinking quando</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>O problema e <strong>ambiguo ou mal definido</strong></span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Voce nao sabe quem e o usuario real ou o que ele precisa</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Solucoes existentes nao funcionam e ninguem sabe por que</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Precisa de <strong>inovacao radical</strong>, nao incremental</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Times multidisciplinares precisam de linguagem comum</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Nao usar Design Thinking quando</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Nao usar Design Thinking quando</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>O problema e <strong>tecnico e bem definido</strong> (bug, falha de sistema)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Ha urgencia extrema (horas, nao dias)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>A solucao ja e conhecida e validada (otimizar, nao reinventar)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Restricoes regulatorias eliminam espacos de solucao</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Lideranca quer "teatro de inovacao" sem intencion de mudar</span>
 </li>
 </ul>
@@ -590,26 +590,26 @@
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> Armadilha Comum
+<span class="mr-2">âš ï¸</span> Armadilha Comum
         </h3>
 <p class="text-neutral-300">"Design Thinking Theatre": workshops com post-its coloridos que geram empolgacao mas zero implementacao. Se nao ha compromisso de testar e iterar apos a sessao de ideacao, voce esta fazendo teatro, nao Design Thinking. O valor esta na iteracao, nao no post-it.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Case IDEO Shopping Cart -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🛒 Case: IDEO e o Shopping Cart Challenge</h2>
+<h2 class="text-2xl font-bold">ðŸ›’ Case: IDEO e o Shopping Cart Challenge</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p1">
         Em 1999, a ABC Nightline desafiou a IDEO a redesenhar o <strong class="text-blue-400">carrinho de supermercado</strong> em apenas 5 dias. O episodio se tornou o case mais famoso de Design Thinking na historia e e estudado ate hoje em escolas de negocios no mundo inteiro.
       </p>
 <!-- Timeline do case -->
@@ -621,7 +621,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Dia 1: Empatia em campo</h4>
 <p class="text-sm text-neutral-400 mb-3">Observacao e imersao</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t5-d1">A equipe de designers, engenheiros e especialistas vai a supermercados. Observam compradores, funcionarios, criancas. Descobrem: 22.000 criancas se machucam por ano em carrinhos; ninguem sabe onde deixou o carrinho no estacionamento; as rodinhas emperram; furtos de carrinho custam milhoes.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t5-d1">A equipe de designers, engenheiros e especialistas vai a supermercados. Observam compradores, funcionarios, criancas. Descobrem: 22.000 criancas se machucam por ano em carrinhos; ninguem sabe onde deixou o carrinho no estacionamento; as rodinhas emperram; furtos de carrinho custam milhoes.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -631,7 +631,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Dia 2: Divergencia total</h4>
 <p class="text-sm text-neutral-400 mb-3">Ideacao em grupos multidisciplinares</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t5-d2">Brainstorm com regras claras: construir sobre ideias dos outros, adiar julgamento, buscar volume. Regra "uma conversa por vez". Times focados em temas: seguranca infantil, armazenamento, checkout, navegacao. Centenas de ideias geradas.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t5-d2">Brainstorm com regras claras: construir sobre ideias dos outros, adiar julgamento, buscar volume. Regra "uma conversa por vez". Times focados em temas: seguranca infantil, armazenamento, checkout, navegacao. Centenas de ideias geradas.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -641,7 +641,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Dia 3-4: Prototipagem rapida</h4>
 <p class="text-sm text-neutral-400 mb-3">Do desenho ao objeto fisico</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t5-d3">Votacao democratica nas melhores ideias. Construcao de prototipos funcionais com materiais simples. Iteracao constante: "se nao da pra construir em uma hora, simplifique". Prototipo fisico real de carrinho com cestas removiveis, scanner embutido e design anti-tombamento.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t5-d3">Votacao democratica nas melhores ideias. Construcao de prototipos funcionais com materiais simples. Iteracao constante: "se nao da pra construir em uma hora, simplifique". Prototipo fisico real de carrinho com cestas removiveis, scanner embutido e design anti-tombamento.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -651,57 +651,57 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Dia 5: Apresentacao e teste</h4>
 <p class="text-sm text-neutral-400 mb-3">Prototipo funcional em 5 dias</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t5-d5">Carrinho final: estrutura modular com cestas removiveis (cada pessoa pega a sua, faz compras, e devolve ao frame), scanner para autoconsulta de precos, design sem cesto fixo (impossivel carregar crianca em posicao perigosa). Nao era perfeito. Era um veiculo de aprendizado.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t5-d5">Carrinho final: estrutura modular com cestas removiveis (cada pessoa pega a sua, faz compras, e devolve ao frame), scanner para autoconsulta de precos, design sem cesto fixo (impossivel carregar crianca em posicao perigosa). Nao era perfeito. Era um veiculo de aprendizado.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Licao Principal
+<span class="mr-2">ðŸ’¡</span> Licao Principal
         </h3>
 <p class="text-neutral-300">O resultado final nao era o ponto. A IDEO demonstrou que um time multidisciplinar, usando Design Thinking, pode chegar a solucoes radicalmente diferentes em dias, nao meses. A metodologia e o produto. O carrinho e o efeito colateral.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: DT na Pratica Corporativa -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🏢 Design Thinking na Pratica Corporativa</h2>
+<h2 class="text-2xl font-bold">ðŸ¢ Design Thinking na Pratica Corporativa</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p1">
         Aplicar DT em empresas e diferente de um workshop academico. Em ambiente corporativo, voce lida com <strong class="text-blue-400">politica interna, orcamentos, hierarquia e inercial</strong>. Aqui esta como adaptar sem perder a essencia.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🏗️</span> IBM Enterprise Design Thinking
+<span class="mr-2">ðŸ—ï¸</span> IBM Enterprise Design Thinking
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-1-t6-ibm">A IBM adaptou o Design Thinking para escala corporativa com 3 adicoes ao modelo classico:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-1-t6-ibm">A IBM adaptou o Design Thinking para escala corporativa com 3 adicoes ao modelo classico:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
+<span class="text-blue-400 mt-1">â€¢</span>
 <span><strong class="text-blue-400">Hills:</strong> Declaracoes de intencao focadas no usuario ("Quem + O que + Wow"). Alinham times grandes em torno de um resultado mensuravel.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong class="text-blue-400">Playbacks:</strong> Alinhamentos regulares com stakeholders. Nao e "aprovacao de gerente" — e sincronizacao de entendimento. Evita surpresas.</span>
+<span class="text-blue-400 mt-1">â€¢</span>
+<span><strong class="text-blue-400">Playbacks:</strong> Alinhamentos regulares com stakeholders. Nao e "aprovacao de gerente" â€” e sincronizacao de entendimento. Evita surpresas.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong class="text-blue-400">Sponsor Users:</strong> Usuarios reais que participam ativamente do desenvolvimento. Nao e "entrevistado passivo" — e co-criador com voz no processo.</span>
+<span class="text-blue-400 mt-1">â€¢</span>
+<span><strong class="text-blue-400">Sponsor Users:</strong> Usuarios reais que participam ativamente do desenvolvimento. Nao e "entrevistado passivo" â€” e co-criador com voz no processo.</span>
 </li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">📋</span> Sprint de Design Thinking para Corporativo
+<span class="mr-2">ðŸ“‹</span> Sprint de Design Thinking para Corporativo
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4">
@@ -720,54 +720,54 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Fatores de sucesso</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ Fatores de sucesso</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Patrocinio executivo (alguem com poder de implementar)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Time multidisciplinar (nao so designers)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Espaco fisico/virtual dedicado</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Acesso direto a usuarios reais</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Erros frequentes</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Erros frequentes</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Workshop de 1 dia sem follow-up (teatro)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Pular empatia e ir direto pra ideacao</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Prototipo "perfeito" que ninguem ousa criticar</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Usar DT para validar decisao ja tomada</span>
 </li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
@@ -775,39 +775,39 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumo do Modulo
+<span class="mr-3">ðŸ“‹</span> Resumo do Modulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Design Thinking e centrado no humano</strong>
 <span class="text-neutral-400"> - Nao e sobre tecnologia ou negocios em primeiro lugar, mas sobre entender pessoas</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">5 etapas iterativas, nao lineares</strong>
 <span class="text-neutral-400"> - Empatizar, Definir, Idear, Prototipar, Testar. Voltar e normal</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Ferramentas certas para momentos certos</strong>
 <span class="text-neutral-400"> - Mapa de empatia, persona, HMW, Crazy 8s, prototipo de papel</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Nao e bala de prata</strong>
 <span class="text-neutral-400"> - Funciona para problemas ambiguos e humanos, nao para bugs ou decisoes ja tomadas</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">O valor esta na iteracao</strong>
 <span class="text-neutral-400"> - Workshop sem follow-up e teatro de inovacao</span>
@@ -820,10 +820,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Voltar para Trilha
+            â† Voltar para Trilha
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html">
-            Proximo Modulo →
+            Proximo Modulo â†’
           </a>
 </div>
 </div>
@@ -878,8 +878,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

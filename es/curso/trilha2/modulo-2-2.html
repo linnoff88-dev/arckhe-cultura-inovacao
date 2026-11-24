@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
-<title>Lean Startup | Cultura de innovación</title>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
+<title>Lean Startup | Cultura de innovaciÃ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -141,7 +141,7 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -182,19 +182,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+<span class="text-2xl">ðŸ’¡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciÃ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -203,7 +203,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Técnicas</span>
+<span class="hidden sm:inline">TÃ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span>
@@ -228,15 +228,15 @@
 <span>/</span>
 <a class="hover:text-blue-400" href="index.html">Ruta 2</a>
 <span>/</span>
-<span class="text-blue-400">Módulo 2.2</span>
+<span class="text-blue-400">MÃ³dulo 2.2</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🚀 Lean Startup</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">De Eric Ries y la IMVU al método que cambió la forma en que las startups y las corporaciones validan ideas. Build-Measure-Learn, MVPs y el arte de pivotar antes de quebrar.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸš€ Lean Startup</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">De Eric Ries y la IMVU al mÃ©todo que cambiÃ³ la forma en que las startups y las corporaciones validan ideas. Build-Measure-Learn, MVPs y el arte de pivotar antes de quebrar.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">6</div>
@@ -251,67 +251,67 @@
 <div class="text-xs text-neutral-400">Nivel</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">Práctica</div>
+<div class="text-xl font-bold text-blue-400">PrÃ¡ctica</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-2" data-inema-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: Eric Ries e a Origem -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">📖 Eric Ries y el origen de Lean Startup</h2>
+<h2 class="text-2xl font-bold">ðŸ“– Eric Ries y el origen de Lean Startup</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t1-p1">
-        En 2004, <strong class="text-blue-400">Eric Ries</strong> era CTO de IMVU, una startup de avatares 3D para chat. El equipo pasó 6 meses construyendo un producto que nadie quería. Meses de código, diseño y planificación desperdiciados. Esta experiencia traumática se convirtió en el momento fundacional de Lean Startup: ¿y si existiera un método para descubrir <strong class="text-blue-400">lo que no construir</strong> ¿antes de invertir tiempo y dinero?
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">
+        En 2004, <strong class="text-blue-400">Eric Ries</strong> era CTO de IMVU, una startup de avatares 3D para chat. El equipo pasÃ³ 6 meses construyendo un producto que nadie querÃ­a. Meses de cÃ³digo, diseÃ±o y planificaciÃ³n desperdiciados. Esta experiencia traumÃ¡tica se convirtiÃ³ en el momento fundacional de Lean Startup: Â¿y si existiera un mÃ©todo para descubrir <strong class="text-blue-400">lo que no construir</strong> Â¿antes de invertir tiempo y dinero?
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🎯</span> La tesis central
+<span class="mr-2">ðŸŽ¯</span> La tesis central
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-2-t1-tese">Las startups no fracasan por falta de producto. Fracasan por falta de clientes. El mayor riesgo no es técnico, sino de mercado. Por lo tanto, el trabajo más importante de una startup no es construir, sino <strong class="text-blue-400">aprender</strong>. Y toda actividad que no produce aprendizaje validado es un desperdicio.</p>
-<p class="text-neutral-400 text-sm">Eric Ries, «The Lean Startup» (2011)</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-2-t1-tese">Las startups no fracasan por falta de producto. Fracasan por falta de clientes. El mayor riesgo no es tÃ©cnico, sino de mercado. Por lo tanto, el trabajo mÃ¡s importante de una startup no es construir, sino <strong class="text-blue-400">aprender</strong>. Y toda actividad que no produce aprendizaje validado es un desperdicio.</p>
+<p class="text-neutral-400 text-sm">Eric Ries, Â«The Lean StartupÂ» (2011)</p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🧬</span> ADN de Lean Startup
+<span class="mr-2">ðŸ§¬</span> ADN de Lean Startup
         </h3>
 <p class="text-neutral-300 mb-3">Lean Startup combina 3 influencias:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong class="text-blue-400">Customer Development</strong> (Steve Blank): salir de la oficina y hablar con los clientes antes de escribir código</span>
+<span class="text-blue-400 mt-1">â€¢</span>
+<span><strong class="text-blue-400">Customer Development</strong> (Steve Blank): salir de la oficina y hablar con los clientes antes de escribir cÃ³digo</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
+<span class="text-blue-400 mt-1">â€¢</span>
 <span><strong class="text-blue-400">Lean Manufacturing</strong> (Toyota): eliminar desperdicios, flujo continuo, mejora iterativa</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong class="text-blue-400">Agile Development</strong>: ciclos cortos, entregas frecuentes, adaptación rápida</span>
+<span class="text-blue-400 mt-1">â€¢</span>
+<span><strong class="text-blue-400">Agile Development</strong>: ciclos cortos, entregas frecuentes, adaptaciÃ³n rÃ¡pida</span>
 </li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: O Ciclo Build-Measure-Learn -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🔄 El ciclo Build-Measure-Learn</h2>
+<h2 class="text-2xl font-bold">ðŸ”„ El ciclo Build-Measure-Learn</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t2-p1">
-        El motor de Lean Startup es un ciclo de retroalimentación: <strong class="text-blue-400">Construir → Medir → Aprender</strong>. El objetivo no es construir el producto más rápido. Es <strong class="text-blue-400">recorrer el ciclo completo lo más rápido posible</strong>. Cada vuelta del ciclo prueba una hipótesis específica y produce aprendizaje validado.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">
+        El motor de Lean Startup es un ciclo de retroalimentaciÃ³n: <strong class="text-blue-400">Construir â†’ Medir â†’ Aprender</strong>. El objetivo no es construir el producto mÃ¡s rÃ¡pido. Es <strong class="text-blue-400">recorrer el ciclo completo lo mÃ¡s rÃ¡pido posible</strong>. Cada vuelta del ciclo prueba una hipÃ³tesis especÃ­fica y produce aprendizaje validado.
       </p>
 <!-- SVG: Ciclo Build-Measure-Learn -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -354,12 +354,12 @@
 <!-- IDEAS (esquerda) -->
 <rect fill="#0e1b26" height="60" rx="14" stroke="#38bdf8" stroke-width="2" width="160" x="40" y="175"></rect>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="18" font-weight="600" text-anchor="middle" x="120" y="201">IDEAS</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="120" y="221">Hipótesis</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="120" y="221">HipÃ³tesis</text>
 <!-- Labels nas curvas -->
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="560" y="120">Producto/MVP</text>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="580" y="320">Datos</text>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="240" y="340">Aprendizaje</text>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="220" y="110">Hipótesis</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="220" y="110">HipÃ³tesis</text>
 <!-- Centro: "Minimizar tempo total do ciclo" -->
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="12" font-weight="600" opacity="0.8" text-anchor="middle" x="400" y="205">Minimizar</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" opacity="0.6" text-anchor="middle" x="400" y="220">tiempo total del ciclo</text>
@@ -367,148 +367,148 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">⚠️</span> El truco contraintuitivo
+<span class="mr-2">âš ï¸</span> El truco contraintuitivo
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m2-2-t2-trick">Tú <strong class="text-blue-400">planifica de atrás hacia adelante</strong>. Primero decides qué quieres aprender (hipótesis). Después defines cómo medirlo (métrica). Solo entonces decides qué construir (MVP). La mayoría de los equipos hace lo contrario: primero construye, luego intenta medir algo y rara vez aprende algo útil.</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-2-t2-trick">TÃº <strong class="text-blue-400">planifica de atrÃ¡s hacia adelante</strong>. Primero decides quÃ© quieres aprender (hipÃ³tesis). DespuÃ©s defines cÃ³mo medirlo (mÃ©trica). Solo entonces decides quÃ© construir (MVP). La mayorÃ­a de los equipos hace lo contrario: primero construye, luego intenta medir algo y rara vez aprende algo Ãºtil.</p>
 <div class="bg-dark-700/50 rounded-lg p-4 font-mono text-sm">
 <p class="text-red-400 mb-1">// Orden incorrecto (90% de los equipos):</p>
-<p class="text-neutral-300 mb-3">Build → «¿qué pasó?» → «hm, no sé» → volver a Build</p>
+<p class="text-neutral-300 mb-3">Build â†’ Â«Â¿quÃ© pasÃ³?Â» â†’ Â«hm, no sÃ©Â» â†’ volver a Build</p>
 <p class="text-blue-400 mb-1">// Orden correcto (Lean):</p>
-<p class="text-neutral-300">Aprender (hipótesis) → Medir (métrica) → Construir (MVP mínimo)</p>
+<p class="text-neutral-300">Aprender (hipÃ³tesis) â†’ Medir (mÃ©trica) â†’ Construir (MVP mÃ­nimo)</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: MVP - Tipos e Estrategias -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🧪 MVP: tipos y estrategias</h2>
+<h2 class="text-2xl font-bold">ðŸ§ª MVP: tipos y estrategias</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t3-p1">
-        MVP (Minimum Viable Product) es el producto más sencillo que permite <strong class="text-blue-400">probar una hipótesis con clientes reales</strong>. No es una versión «a medias» del producto final. Es un experimento. El MVP responde UNA pregunta: ¿vale la pena construir esto?
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">
+        MVP (Minimum Viable Product) es el producto mÃ¡s sencillo que permite <strong class="text-blue-400">probar una hipÃ³tesis con clientes reales</strong>. No es una versiÃ³n Â«a mediasÂ» del producto final. Es un experimento. El MVP responde UNA pregunta: Â¿vale la pena construir esto?
       </p>
 <!-- Tipos de MVP em cards -->
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
-<span class="text-2xl">🎭</span>
+<span class="text-2xl">ðŸŽ­</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Wizard of Oz MVP</h4>
-<p class="text-sm text-neutral-400 mb-3">Parece automático, pero hay personas detrás</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-2-t3-wiz">El usuario ve un producto funcional, pero detrás una persona hace el trabajo manualmente. Prueba si la gente quiere la funcionalidad ANTES de pasar meses automatizándola. Ej.: chatbot que en realidad tiene a una persona respondiendo; app de recomendaciones donde las sugerencias se seleccionan manualmente.</p>
+<p class="text-sm text-neutral-400 mb-3">Parece automÃ¡tico, pero hay personas detrÃ¡s</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-2-t3-wiz">El usuario ve un producto funcional, pero detrÃ¡s una persona hace el trabajo manualmente. Prueba si la gente quiere la funcionalidad ANTES de pasar meses automatizÃ¡ndola. Ej.: chatbot que en realidad tiene a una persona respondiendo; app de recomendaciones donde las sugerencias se seleccionan manualmente.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
-<span class="text-2xl">🤵</span>
+<span class="text-2xl">ðŸ¤µ</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">MVP Concierge</h4>
 <p class="text-sm text-neutral-400 mb-3">Servicio manual y personalizado para unos pocos</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-2-t3-con">A diferencia del Wizard of Oz, el cliente SABE que es manual. Tú prestas el servicio uno a uno para aprender qué funciona antes de escalar. Ej.: Zappos (el fundador compraba zapatos en tiendas locales y los enviaba manualmente); asesoría de dieta personalizada antes de crear una app.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-2-t3-con">A diferencia del Wizard of Oz, el cliente SABE que es manual. TÃº prestas el servicio uno a uno para aprender quÃ© funciona antes de escalar. Ej.: Zappos (el fundador compraba zapatos en tiendas locales y los enviaba manualmente); asesorÃ­a de dieta personalizada antes de crear una app.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
-<span class="text-2xl">💨</span>
+<span class="text-2xl">ðŸ’¨</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Smoke Test / página de destino MVP</h4>
+<h4 class="font-semibold text-white mb-2">Smoke Test / pÃ¡gina de destino MVP</h4>
 <p class="text-sm text-neutral-400 mb-3">Prueba la demanda antes de construir cualquier cosa</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-2-t3-smo">Una página que describe el producto y tiene un botón «¡Lo quiero!» o un formulario de correo electrónico. Mide si a las personas les interesa lo suficiente como para hacer clic o registrarse. Cero código de producto. Ej.: Buffer lanzó una landing page que describía el servicio y recopiló correos electrónicos antes de escribir la primera línea de código.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-2-t3-smo">Una pÃ¡gina que describe el producto y tiene un botÃ³n Â«Â¡Lo quiero!Â» o un formulario de correo electrÃ³nico. Mide si a las personas les interesa lo suficiente como para hacer clic o registrarse. Cero cÃ³digo de producto. Ej.: Buffer lanzÃ³ una landing page que describÃ­a el servicio y recopilÃ³ correos electrÃ³nicos antes de escribir la primera lÃ­nea de cÃ³digo.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
-<span class="text-2xl">🎬</span>
+<span class="text-2xl">ðŸŽ¬</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Video MVP</h4>
-<p class="text-sm text-neutral-400 mb-3">Mostrar el concepto en video y medir la reacción</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-2-t3-vid">Un video de 3 minutos que explica qué hace el producto (sin que el producto exista). Mide la participación, los compartidos y los registros. El caso clásico: Dropbox creó un video de demostración que generó 70.000 suscriptores en la lista de espera en una noche. La validación perfecta.</p>
+<p class="text-sm text-neutral-400 mb-3">Mostrar el concepto en video y medir la reacciÃ³n</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-2-t3-vid">Un video de 3 minutos que explica quÃ© hace el producto (sin que el producto exista). Mide la participaciÃ³n, los compartidos y los registros. El caso clÃ¡sico: Dropbox creÃ³ un video de demostraciÃ³n que generÃ³ 70.000 suscriptores en la lista de espera en una noche. La validaciÃ³n perfecta.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Regla de Oro del MVP
+<span class="mr-2">ðŸ’¡</span> Regla de Oro del MVP
         </h3>
-<p class="text-neutral-300">Si no te avergüenzas de tu MVP, lo lanzaste demasiado tarde. El MVP no se trata del producto. Se trata de la velocidad del aprendizaje. Cada día adicional «puliéndolo» es un día sin comentarios reales.</p>
+<p class="text-neutral-300">Si no te avergÃ¼enzas de tu MVP, lo lanzaste demasiado tarde. El MVP no se trata del producto. Se trata de la velocidad del aprendizaje. Cada dÃ­a adicional Â«puliÃ©ndoloÂ» es un dÃ­a sin comentarios reales.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Metricas de Vaidade vs Acionaveis -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">📊 Métricas de vanidad vs. métricas accionables</h2>
+<h2 class="text-2xl font-bold">ðŸ“Š MÃ©tricas de vanidad vs. mÃ©tricas accionables</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t4-p1">
-        La mayor trampa de Lean Startup no es construir el MVP equivocado. Es <strong class="text-blue-400">medir lo que no corresponde</strong>. Las métricas vanidosas te hacen sentir bien. Las métricas accionables te ayudan a tomar mejores decisiones. Esa diferencia marca la diferencia entre el éxito y el autoengaño.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">
+        La mayor trampa de Lean Startup no es construir el MVP equivocado. Es <strong class="text-blue-400">medir lo que no corresponde</strong>. Las mÃ©tricas vanidosas te hacen sentir bien. Las mÃ©tricas accionables te ayudan a tomar mejores decisiones. Esa diferencia marca la diferencia entre el Ã©xito y el autoengaÃ±o.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Métricas de vanidad</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— MÃ©tricas de vanidad</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span><strong>Total de usuarios registrados</strong> (incluye abandonos)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span><strong>Total de visualizaciones de página</strong> (un usuario en el ciclo = muchas visualizaciones)</span>
+<span class="text-red-400">âœ—</span>
+<span><strong>Total de visualizaciones de pÃ¡gina</strong> (un usuario en el ciclo = muchas visualizaciones)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span><strong>Descargas</strong> (descargó != usó != pagó)</span>
+<span class="text-red-400">âœ—</span>
+<span><strong>Descargas</strong> (descargÃ³ != usÃ³ != pagÃ³)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span><strong>"Seguidores"</strong> (no necesariamente clientes)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span><strong>Ingresos acumulados</strong> (solo sube, nunca muestra una tendencia)</span>
 </li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Métricas accionables</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ MÃ©tricas accionables</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span><strong>Tasa de activación</strong> (% que completa la acción clave)</span>
+<span class="text-emerald-400">âœ“</span>
+<span><strong>Tasa de activaciÃ³n</strong> (% que completa la acciÃ³n clave)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span><strong>Retención por cohorte</strong> (¿los usuarios de la semana X vuelven en la Y?)</span>
+<span class="text-emerald-400">âœ“</span>
+<span><strong>RetenciÃ³n por cohorte</strong> (Â¿los usuarios de la semana X vuelven en la Y?)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span><strong>NPS (Net Promoter Score)</strong> (¿lo recomendaría?)</span>
+<span class="text-emerald-400">âœ“</span>
+<span><strong>NPS (Net Promoter Score)</strong> (Â¿lo recomendarÃ­a?)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span><strong>LTV/CAC</strong> (ingresos por cliente / costo de adquisición)</span>
+<span class="text-emerald-400">âœ“</span>
+<span><strong>LTV/CAC</strong> (ingresos por cliente / costo de adquisiciÃ³n)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span><strong>Ingresos por cohorte</strong> (tendencia real semana a semana)</span>
 </li>
 </ul>
@@ -516,124 +516,124 @@
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🧮</span> Contabilidad de la innovación
+<span class="mr-2">ðŸ§®</span> Contabilidad de la innovaciÃ³n
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-2-t4-ia">Ries llama Innovation Accounting al marco de 3 pasos para medir el progreso en entornos de incertidumbre:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-2-t4-ia">Ries llama Innovation Accounting al marco de 3 pasos para medir el progreso en entornos de incertidumbre:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2">
 <span class="text-blue-400 mt-1">1.</span>
-<span><strong class="text-blue-400">Línea de base:</strong> Lanza el MVP y mide dónde estás hoy (tasa de conversión real, no la deseada)</span>
+<span><strong class="text-blue-400">LÃ­nea de base:</strong> Lanza el MVP y mide dÃ³nde estÃ¡s hoy (tasa de conversiÃ³n real, no la deseada)</span>
 </li>
 <li class="flex items-start space-x-2">
 <span class="text-blue-400 mt-1">2.</span>
-<span><strong class="text-blue-400">Ajuste:</strong> Ejecuta experimentos para mover la métrica desde el valor de referencia hacia el ideal</span>
+<span><strong class="text-blue-400">Ajuste:</strong> Ejecuta experimentos para mover la mÃ©trica desde el valor de referencia hacia el ideal</span>
 </li>
 <li class="flex items-start space-x-2">
 <span class="text-blue-400 mt-1">3.</span>
-<span><strong class="text-blue-400">Decisión:</strong> Si los experimentos no mueven la métrica, es hora de pivotar. Si la mueven, persevera</span>
+<span><strong class="text-blue-400">DecisiÃ³n:</strong> Si los experimentos no mueven la mÃ©trica, es hora de pivotar. Si la mueven, persevera</span>
 </li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Pivot vs Persevere -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🔀 Pivotar vs perseverar</h2>
+<h2 class="text-2xl font-bold">ðŸ”€ Pivotar vs perseverar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t5-p1">
-        El pivot es la decisión más difícil de Lean Startup. Significa <strong class="text-blue-400">cambiar de estrategia sin cambiar de visión</strong>. No es rendirse. Es redirigir el rumbo según la evidencia. La mayoría de las startups exitosas pivotaron al menos una vez: Instagram empezó como Burbn (una app de registro de visitas), Twitter era Odeo (podcasts) y Slack era un juego llamado Glitch.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">
+        El pivot es la decisiÃ³n mÃ¡s difÃ­cil de Lean Startup. Significa <strong class="text-blue-400">cambiar de estrategia sin cambiar de visiÃ³n</strong>. No es rendirse. Es redirigir el rumbo segÃºn la evidencia. La mayorÃ­a de las startups exitosas pivotaron al menos una vez: Instagram empezÃ³ como Burbn (una app de registro de visitas), Twitter era Odeo (podcasts) y Slack era un juego llamado Glitch.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🔄</span> Tipos de pivote
+<span class="mr-2">ðŸ”„</span> Tipos de pivote
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Zoom-in Pivot</h4>
-<p class="text-xs text-neutral-300">Una función única se convierte en todo el producto. Ej.: Instagram eliminó todo de Burbn excepto las fotos y los filtros.</p>
+<p class="text-xs text-neutral-300">Una funciÃ³n Ãºnica se convierte en todo el producto. Ej.: Instagram eliminÃ³ todo de Burbn excepto las fotos y los filtros.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Zoom-out Pivot</h4>
-<p class="text-xs text-neutral-300">El producto entero se convierte en una función de algo más grande. Ej.: Yelp comenzó como un servicio de recomendaciones por correo electrónico entre amigos.</p>
+<p class="text-xs text-neutral-300">El producto entero se convierte en una funciÃ³n de algo mÃ¡s grande. Ej.: Yelp comenzÃ³ como un servicio de recomendaciones por correo electrÃ³nico entre amigos.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Customer Segment Pivot</h4>
-<p class="text-xs text-neutral-300">El mismo producto, un público diferente. Ej.: Slack de gamers a empresas.</p>
+<p class="text-xs text-neutral-300">El mismo producto, un pÃºblico diferente. Ej.: Slack de gamers a empresas.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Channel Pivot</h4>
-<p class="text-xs text-neutral-300">El mismo producto, un canal de distribución diferente. Ej.: de venta directa a marketplace.</p>
+<p class="text-xs text-neutral-300">El mismo producto, un canal de distribuciÃ³n diferente. Ej.: de venta directa a marketplace.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Value Capture Pivot</h4>
-<p class="text-xs text-neutral-300">Cambiar la forma de monetizar. Ej.: pasar de una venta única a una suscripción (Adobe Creative Cloud).</p>
+<p class="text-xs text-neutral-300">Cambiar la forma de monetizar. Ej.: pasar de una venta Ãºnica a una suscripciÃ³n (Adobe Creative Cloud).</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Pivote de plataforma</h4>
-<p class="text-xs text-neutral-300">De aplicación a plataforma (o viceversa). Ej.: Amazon pasó de tienda a AWS+marketplace.</p>
+<p class="text-xs text-neutral-300">De aplicaciÃ³n a plataforma (o viceversa). Ej.: Amazon pasÃ³ de tienda a AWS+marketplace.</p>
 </div>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> Señales de que es hora de cambiar de rumbo
+<span class="mr-2">âš ï¸</span> SeÃ±ales de que es hora de cambiar de rumbo
         </h3>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">•</span>
-<span>Los experimentos no mueven las métricas durante 3+ ciclos</span>
+<span class="text-red-400">â€¢</span>
+<span>Los experimentos no mueven las mÃ©tricas durante 3+ ciclos</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">•</span>
-<span>Los clientes usan el producto de forma inesperada (pista de un giro estratégico)</span>
+<span class="text-red-400">â€¢</span>
+<span>Los clientes usan el producto de forma inesperada (pista de un giro estratÃ©gico)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">•</span>
-<span>El equipo está «optimizando» sin afectar el comportamiento del usuario</span>
+<span class="text-red-400">â€¢</span>
+<span>El equipo estÃ¡ Â«optimizandoÂ» sin afectar el comportamiento del usuario</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">•</span>
+<span class="text-red-400">â€¢</span>
 <span>Las conversaciones con clientes revelan que el problema real es otro</span>
 </li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Cases Classicos -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">📚 Casos clásicos de Lean Startup</h2>
+<h2 class="text-2xl font-bold">ðŸ“š Casos clÃ¡sicos de Lean Startup</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t6-p1">
-        La teoría cobra vida en los ejemplos. Estos son los dos casos más estudiados de Lean Startup, y cada uno enseña algo diferente sobre validación.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">
+        La teorÃ­a cobra vida en los ejemplos. Estos son los dos casos mÃ¡s estudiados de Lean Startup, y cada uno enseÃ±a algo diferente sobre validaciÃ³n.
       </p>
 <!-- Case Dropbox -->
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📦</span> Dropbox: el MVP en video perfecto
+<span class="mr-2">ðŸ“¦</span> Dropbox: el MVP en video perfecto
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-2-t6-drop">Drew Houston tenía un problema: olvidaba el pendrive. La solución técnica (sincronización de archivos en la nube) era compleja. Los inversionistas dudaban: "ya hay 20 empresas haciendo esto". Houston no construyó el producto. Hizo un video de 3 minutos que mostraba cómo funcionaría.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-2-t6-drop">Drew Houston tenÃ­a un problema: olvidaba el pendrive. La soluciÃ³n tÃ©cnica (sincronizaciÃ³n de archivos en la nube) era compleja. Los inversionistas dudaban: "ya hay 20 empresas haciendo esto". Houston no construyÃ³ el producto. Hizo un video de 3 minutos que mostraba cÃ³mo funcionarÃ­a.</p>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <span class="text-blue-400 font-bold">1.</span>
-<p class="text-neutral-300 text-sm"><strong>Hipótesis:</strong> Las personas quieren sincronizar archivos si es transparente (sin pensarlo).</p>
+<p class="text-neutral-300 text-sm"><strong>HipÃ³tesis:</strong> Las personas quieren sincronizar archivos si es transparente (sin pensarlo).</p>
 </div>
 <div class="flex items-start space-x-3">
 <span class="text-blue-400 font-bold">2.</span>
@@ -641,53 +641,53 @@
 </div>
 <div class="flex items-start space-x-3">
 <span class="text-blue-400 font-bold">3.</span>
-<p class="text-neutral-300 text-sm"><strong>Métrica:</strong> Registros en la lista de espera.</p>
+<p class="text-neutral-300 text-sm"><strong>MÃ©trica:</strong> Registros en la lista de espera.</p>
 </div>
 <div class="flex items-start space-x-3">
 <span class="text-blue-400 font-bold">4.</span>
-<p class="text-neutral-300 text-sm"><strong>Resultado:</strong> De 5.000 a 75.000 suscriptores en 24h. Hipótesis validada.</p>
+<p class="text-neutral-300 text-sm"><strong>Resultado:</strong> De 5.000 a 75.000 suscriptores en 24h. HipÃ³tesis validada.</p>
 </div>
 </div>
 </div>
 <!-- Case Zappos -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">👟</span> Zappos: el Concierge MVP original
+<span class="mr-2">ðŸ‘Ÿ</span> Zappos: el Concierge MVP original
         </h3>
-<p class="text-neutral-300 mb-4" data-inema-block="m2-2-t6-zap">Nick Swinmurn quería vender zapatos en línea en 1999. Nadie creía que la gente compraría zapatos sin probárselos. En vez de crear inventario y logística, fue a tiendas de zapatos locales, tomó fotos, las publicó en línea y, cuando alguien compraba, iba a la tienda, compraba el par y lo enviaba por correo.</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-2-t6-zap">Nick Swinmurn querÃ­a vender zapatos en lÃ­nea en 1999. Nadie creÃ­a que la gente comprarÃ­a zapatos sin probÃ¡rselos. En vez de crear inventario y logÃ­stica, fue a tiendas de zapatos locales, tomÃ³ fotos, las publicÃ³ en lÃ­nea y, cuando alguien compraba, iba a la tienda, compraba el par y lo enviaba por correo.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-4">
-<h4 class="font-bold text-emerald-400 mb-3 text-sm">✓ Qué validó el MVP</h4>
+<h4 class="font-bold text-emerald-400 mb-3 text-sm">âœ“ QuÃ© validÃ³ el MVP</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>• Las personas compran zapatos en línea (demanda)</li>
-<li>• Disposición a esperar la entrega</li>
-<li>• Las fotos bastan (sin probar)</li>
-<li>• La política de devoluciones resuelve la objeción</li>
+<li>â€¢ Las personas compran zapatos en lÃ­nea (demanda)</li>
+<li>â€¢ DisposiciÃ³n a esperar la entrega</li>
+<li>â€¢ Las fotos bastan (sin probar)</li>
+<li>â€¢ La polÃ­tica de devoluciones resuelve la objeciÃ³n</li>
 </ul>
 </div>
 <div class="bg-dark-700/50 rounded-xl border border-dark-600 p-4">
-<h4 class="font-bold text-blue-400 mb-3 text-sm">📊 Inversión del MVP</h4>
+<h4 class="font-bold text-blue-400 mb-3 text-sm">ðŸ“Š InversiÃ³n del MVP</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>• Costo: casi cero (cámara + sitio básico)</li>
-<li>• Tiempo: días, no meses</li>
-<li>• Riesgo: solo compraba cuando vendía</li>
-<li>• Resultado: Amazon la adquirió por $1.2B</li>
+<li>â€¢ Costo: casi cero (cÃ¡mara + sitio bÃ¡sico)</li>
+<li>â€¢ Tiempo: dÃ­as, no meses</li>
+<li>â€¢ Riesgo: solo compraba cuando vendÃ­a</li>
+<li>â€¢ Resultado: Amazon la adquiriÃ³ por $1.2B</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Lean Startup en las grandes empresas
+<span class="mr-2">ðŸ’¡</span> Lean Startup en las grandes empresas
         </h3>
-<p class="text-neutral-300">Lean Startup no es solo para startups. GE, Intuit, Toyota y Bosch usan internamente el ciclo BML. La diferencia: en las grandes empresas, el "pivot" es más político que técnico. La contabilidad de la innovación es esencial para justificar el aprendizaje (no solo los ingresos) ante la junta directiva.</p>
+<p class="text-neutral-300">Lean Startup no es solo para startups. GE, Intuit, Toyota y Bosch usan internamente el ciclo BML. La diferencia: en las grandes empresas, el "pivot" es mÃ¡s polÃ­tico que tÃ©cnico. La contabilidad de la innovaciÃ³n es esencial para justificar el aprendizaje (no solo los ingresos) ante la junta directiva.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
@@ -695,55 +695,55 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumen del módulo
+<span class="mr-3">ðŸ“‹</span> Resumen del mÃ³dulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Las startups fracasan por falta de clientes, no de producto</strong>
-<span class="text-neutral-400"> - El trabajo más importante es aprender, no construir</span>
+<span class="text-neutral-400"> - El trabajo mÃ¡s importante es aprender, no construir</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Build-Measure-Learn en el orden correcto</strong>
-<span class="text-neutral-400"> - Planifica hacia atrás: Learn → Measure → Build</span>
+<span class="text-neutral-400"> - Planifica hacia atrÃ¡s: Learn â†’ Measure â†’ Build</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">MVP es un experimento, no un producto</strong>
 <span class="text-neutral-400"> - Wizard of Oz, Concierge, Smoke Test, Video: cada uno prueba algo distinto</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">Métricas de vanidad frente a accionables</strong>
-<span class="text-neutral-400"> - El total de descargas no cuenta. La retención por cohorte sí</span>
+<strong class="text-white">MÃ©tricas de vanidad frente a accionables</strong>
+<span class="text-neutral-400"> - El total de descargas no cuenta. La retenciÃ³n por cohorte sÃ­</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Pivotar y redirigir con base en evidencias</strong>
-<span class="text-neutral-400"> - Instagram, Slack, Twitter: todos hicieron un pivot para alcanzar el éxito</span>
+<span class="text-neutral-400"> - Instagram, Slack, Twitter: todos hicieron un pivot para alcanzar el Ã©xito</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-blue-400 mb-2">Siguiente ruta:</h3>
-<p class="text-neutral-300">Ruta 3 - Implementación: cómo crear programas de innovación corporativa</p>
+<p class="text-neutral-300">Ruta 3 - ImplementaciÃ³n: cÃ³mo crear programas de innovaciÃ³n corporativa</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-2-1.html">
-            ← Módulo anterior
+            â† MÃ³dulo anterior
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="index.html">
-            Volver a la Ruta →
+            Volver a la Ruta â†’
           </a>
 </div>
 </div>
@@ -752,7 +752,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovación - 2026</p>
+<p>Cultura de innovaciÃ³n - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -798,8 +798,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

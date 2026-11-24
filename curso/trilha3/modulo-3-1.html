@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Programa de Inovacao Corporativa | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -141,7 +141,7 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -182,19 +182,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -235,7 +235,7 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULO 3.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🏗️ Programa de Inovacao Corporativa</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ—ï¸ Programa de Inovacao Corporativa</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">Como construir um programa de inovacao do zero que sobreviva a troca de CEO. Os 5 componentes, os 3 horizontes de McKinsey, a alocacao 70/20/10 e os quick wins que garantem credibilidade.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -258,19 +258,19 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-1" data-inema-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Criando do Zero -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🎯 Como Criar um Programa de Inovacao do Zero</h2>
+<h2 class="text-2xl font-bold">ðŸŽ¯ Como Criar um Programa de Inovacao do Zero</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">
         A maioria dos programas de inovacao corporativa morre em 18 meses. Nao por falta de ideias, mas por falta de <strong class="text-purple-400">arquitetura organizacional</strong>. Um programa de inovacao nao e um hackathon anual. E uma estrutura permanente que canaliza energia criativa em resultados mensuraveis, resistindo a mudancas de lideranca e ciclos economicos.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Realidade dos Programas de Inovacao
+<span class="mr-2">ðŸ“Š</span> Realidade dos Programas de Inovacao
         </h3>
 <ul class="space-y-2 text-neutral-300">
 <li><strong>94%</strong> dos executivos estao insatisfeitos com o desempenho de inovacao da sua empresa (McKinsey, 2023)</li>
@@ -281,9 +281,9 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🚦</span> Antes de Comecar: Pre-Requisitos
+<span class="mr-2">ðŸš¦</span> Antes de Comecar: Pre-Requisitos
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m3-1-t1-pre">Sem estes 3 pre-requisitos, nenhum programa sobrevive:</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m3-1-t1-pre">Sem estes 3 pre-requisitos, nenhum programa sobrevive:</p>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
 <span class="text-purple-400 mt-1">1.</span>
@@ -300,21 +300,21 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Os 5 Componentes -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🧩 Os 5 Componentes Essenciais</h2>
+<h2 class="text-2xl font-bold">ðŸ§© Os 5 Componentes Essenciais</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">
         Todo programa de inovacao robusto se sustenta sobre <strong class="text-purple-400">5 pilares</strong>. Nenhum e opcional. Se faltar um, o programa e fragil. Se faltar dois, e teatro.
       </p>
 <div class="space-y-6 mb-6">
@@ -325,7 +325,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Visao de Inovacao</h4>
 <p class="text-sm text-neutral-400 mb-3">O "para que" que alinha todos</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-1-t2-vis">Declaracao clara de ONDE a empresa quer chegar com inovacao e POR QUE. Nao e "ser a empresa mais inovadora do Brasil" (vago). E: "Em 3 anos, 20% da receita vira de produtos que nao existem hoje, focados em sustentabilidade." Especifico, mensuravel, conectado a estrategia.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-vis">Declaracao clara de ONDE a empresa quer chegar com inovacao e POR QUE. Nao e "ser a empresa mais inovadora do Brasil" (vago). E: "Em 3 anos, 20% da receita vira de produtos que nao existem hoje, focados em sustentabilidade." Especifico, mensuravel, conectado a estrategia.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -335,7 +335,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Governanca</h4>
 <p class="text-sm text-neutral-400 mb-3">Quem decide o que, com qual orcamento</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-1-t2-gov">Comite de inovacao com mandato claro. Quem aprova projetos? Quem aloca recursos? Quem mata projetos que nao funcionam? Sem governanca, tudo depende de "quem conhece quem" e morre na politica. O comite deve ter representantes de negocio, tecnologia, financas e operacoes.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-gov">Comite de inovacao com mandato claro. Quem aprova projetos? Quem aloca recursos? Quem mata projetos que nao funcionam? Sem governanca, tudo depende de "quem conhece quem" e morre na politica. O comite deve ter representantes de negocio, tecnologia, financas e operacoes.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -345,7 +345,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Processo</h4>
 <p class="text-sm text-neutral-400 mb-3">Da ideia ao mercado, de forma reproduzivel</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-1-t2-pro">Funil estruturado: captacao de ideias → triagem → validacao (MVP/experimento) → incubacao → escala. Cada stage com criterios claros de avanca/para/pivota. Nao e burocracia: e previsibilidade. Sem processo, inovacao e sorte.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-pro">Funil estruturado: captacao de ideias â†’ triagem â†’ validacao (MVP/experimento) â†’ incubacao â†’ escala. Cada stage com criterios claros de avanca/para/pivota. Nao e burocracia: e previsibilidade. Sem processo, inovacao e sorte.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -355,7 +355,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Metricas</h4>
 <p class="text-sm text-neutral-400 mb-3">O que medir para saber se funciona</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-1-t2-met">Input metrics (ideias submetidas, experimentos rodados), throughput metrics (projetos em cada stage), output metrics (receita de novos produtos, time-to-market). Innovation Accounting (Modulo 2.2) aplicado ao portfolio inteiro. Sem metricas, o programa e invisivel ao board.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-met">Input metrics (ideias submetidas, experimentos rodados), throughput metrics (projetos em cada stage), output metrics (receita de novos produtos, time-to-market). Innovation Accounting (Modulo 2.2) aplicado ao portfolio inteiro. Sem metricas, o programa e invisivel ao board.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -365,26 +365,26 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Cultura</h4>
 <p class="text-sm text-neutral-400 mb-3">O combustivel invisivel</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-1-t2-cul">Seguranca psicologica, celebracao de aprendizado (nao so de sucesso), tempo protegido para exploracao, reconhecimento de contribuidores. A cultura e o que faz as pessoas QUEREREM participar. Sem ela, o processo e governanca sao cascas vazias.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-cul">Seguranca psicologica, celebracao de aprendizado (nao so de sucesso), tempo protegido para exploracao, reconhecimento de contribuidores. A cultura e o que faz as pessoas QUEREREM participar. Sem ela, o processo e governanca sao cascas vazias.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Os 3 Horizontes de Inovacao (McKinsey) -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">📐 Os 3 Horizontes de Inovacao (McKinsey)</h2>
+<h2 class="text-2xl font-bold">ðŸ“ Os 3 Horizontes de Inovacao (McKinsey)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">
         O modelo dos 3 Horizontes, criado por Mehrdad Baghai, Steve Coley e David White da McKinsey em "The Alchemy of Growth" (1999), organiza o <strong class="text-purple-400">portfolio de inovacao em 3 faixas temporais</strong>. Nenhuma empresa sobrevive investindo so em um horizonte.
       </p>
 <!-- SVG: 3 Horizontes em escada -->
@@ -404,7 +404,7 @@
 <rect fill="url(#m31-grid)" height="350" width="900" x="0" y="0"></rect>
 <!-- Eixo X: Tempo -->
 <line opacity="0.3" stroke="#c084fc" stroke-width="1.5" x1="80" x2="850" y1="300" y2="300"></line>
-<text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" opacity="0.6" text-anchor="middle" x="465" y="340">Horizonte temporal →</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" opacity="0.6" text-anchor="middle" x="465" y="340">Horizonte temporal â†’</text>
 <!-- Eixo Y: Retorno -->
 <line opacity="0.3" stroke="#c084fc" stroke-width="1.5" x1="80" x2="80" y1="300" y2="40"></line>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" opacity="0.6" text-anchor="middle" transform="rotate(-90, 40, 170)" x="40" y="170">Potencial de retorno</text>
@@ -448,62 +448,62 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Alocacao 70/20/10 -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">💰 Alocacao 70/20/10 (Google)</h2>
+<h2 class="text-2xl font-bold">ðŸ’° Alocacao 70/20/10 (Google)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1">
         O Google popularizou uma regra simples: <strong class="text-purple-400">70% no core, 20% em adjacente, 10% em transformacional</strong>. Nao e lei. E um ponto de partida que forca a conversa sobre balanceamento. A maioria das empresas coloca 95% no H1 e se pergunta por que nao inova.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Como aplicar</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ Como aplicar</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Mapear o portfolio atual nos 3 horizontes</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Calcular % de orcamento e % de pessoas em cada H</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Ajustar gradualmente (nao de uma vez)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Revisar trimestralmente e rebalancear</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Erros comuns</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Erros comuns</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Tratar 70/20/10 como dogma rigido</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Colocar 10% em H3 mas medir com metricas de H1</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Nao proteger o orcamento de H2/H3 em crises</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
+<span class="text-red-400">âœ—</span>
 <span>Pedir ROI de 12 meses para apostas de 5 anos</span>
 </li>
 </ul>
@@ -511,31 +511,31 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Dica de Implementacao
+<span class="mr-2">ðŸ’¡</span> Dica de Implementacao
         </h3>
 <p class="text-neutral-300">Comece medindo onde voce esta hoje. A maioria das empresas descobre que esta em 95/4/1. Nao tente pular para 70/20/10 de uma vez. Um primeiro passo realista: ir de 95/4/1 para 85/10/5 em 12 meses. O importante nao e o numero exato, e ter a disciplina de investir nos 3 horizontes.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Stage-Gate Orientado a Aprendizado -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🚪 Stage-Gate Orientado a Aprendizado</h2>
+<h2 class="text-2xl font-bold">ðŸšª Stage-Gate Orientado a Aprendizado</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">
         O Stage-Gate classico (Robert Cooper) pode matar inovacao quando aplicado literalmente. Ele foi desenhado para <strong class="text-purple-400">desenvolvimento de produto, nao para inovacao exploratoria</strong>. A versao moderna adapta os gates para avaliar APRENDIZADO, nao so deliverables.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🔄</span> Stage-Gate Adaptado para Inovacao
+<span class="mr-2">ðŸ”„</span> Stage-Gate Adaptado para Inovacao
         </h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-4">
@@ -578,62 +578,62 @@
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> O Erro Fatal do Stage-Gate Rigido
+<span class="mr-2">âš ï¸</span> O Erro Fatal do Stage-Gate Rigido
         </h3>
 <p class="text-neutral-300">Exigir business case completo no Gate 0 mata 90% das inovacoes H3. No H3, o business case e uma ficcao. Em vez disso, exija: "Qual a hipotese? Como vamos testa-la? Quanto custa o teste?" O investment ticket e pequeno. Se a hipotese for validada, o proximo gate libera mais.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Quick Wins para Ganhar Credibilidade -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">⚡ Quick Wins para Ganhar Credibilidade</h2>
+<h2 class="text-2xl font-bold">âš¡ Quick Wins para Ganhar Credibilidade</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">
         Nenhum programa de inovacao sobrevive sem mostrar resultado rapido. Os primeiros 90 dias definem se o programa ganha credibilidade ou e rotulado como "mais uma iniciativa de RH". <strong class="text-purple-400">Quick wins nao sao o objetivo final, sao o combustivel politico</strong> que compra tempo para inovacoes maiores.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">🗓️</span> Os Primeiros 90 Dias
+<span class="mr-2">ðŸ—“ï¸</span> Os Primeiros 90 Dias
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Dias 1-30</h4>
 <ul class="text-xs text-neutral-300 space-y-1">
-<li>• Entrevistar 15-20 lideres sobre dores</li>
-<li>• Mapear iniciativas de inovacao existentes</li>
-<li>• Identificar 3-5 problemas de alto impacto e baixa complexidade</li>
+<li>â€¢ Entrevistar 15-20 lideres sobre dores</li>
+<li>â€¢ Mapear iniciativas de inovacao existentes</li>
+<li>â€¢ Identificar 3-5 problemas de alto impacto e baixa complexidade</li>
 </ul>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Dias 30-60</h4>
 <ul class="text-xs text-neutral-300 space-y-1">
-<li>• Lancar 2-3 sprints de inovacao focados</li>
-<li>• Entregar MVPs dos quick wins</li>
-<li>• Comunicar resultados amplamente</li>
+<li>â€¢ Lancar 2-3 sprints de inovacao focados</li>
+<li>â€¢ Entregar MVPs dos quick wins</li>
+<li>â€¢ Comunicar resultados amplamente</li>
 </ul>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Dias 60-90</h4>
 <ul class="text-xs text-neutral-300 space-y-1">
-<li>• Apresentar resultados ao C-level</li>
-<li>• Formalizar governanca e processo</li>
-<li>• Abrir chamada para o 2o ciclo</li>
+<li>â€¢ Apresentar resultados ao C-level</li>
+<li>â€¢ Formalizar governanca e processo</li>
+<li>â€¢ Abrir chamada para o 2o ciclo</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🎯</span> Criterios para Escolher Quick Wins
+<span class="mr-2">ðŸŽ¯</span> Criterios para Escolher Quick Wins
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4">
@@ -656,16 +656,16 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> A Estrategia do Cavalo de Troia
+<span class="mr-2">ðŸ’¡</span> A Estrategia do Cavalo de Troia
         </h3>
 <p class="text-neutral-300">Use os quick wins para plantar as sementes da cultura. Cada sprint de inovacao e uma oportunidade de ensinar Design Thinking (Modulo 2.1), Lean Startup (Modulo 2.2) e trabalho colaborativo. Os participantes viram evangelistas. Em 12 meses, voce tem uma rede de 50-100 pessoas treinadas espalhadas pela organizacao.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
@@ -673,39 +673,39 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumo do Modulo
+<span class="mr-3">ðŸ“‹</span> Resumo do Modulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">5 componentes: visao, governanca, processo, metricas, cultura</strong>
 <span class="text-neutral-400"> - Se faltam dois, e teatro de inovacao</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">3 horizontes balanceados</strong>
 <span class="text-neutral-400"> - H1 core, H2 adjacente, H3 transformacional. Investir em todos</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">70/20/10 como ponto de partida</strong>
 <span class="text-neutral-400"> - Nao dogma. O importante e ter disciplina de H2+H3</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Stage-Gate por aprendizado, nao por deliverable</strong>
 <span class="text-neutral-400"> - Em H3, business case e ficcao. Exija hipotese + teste</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Quick wins compram tempo politico</strong>
 <span class="text-neutral-400"> - 90 dias para mostrar resultado ou o programa morre</span>
@@ -718,10 +718,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Voltar para Trilha
+            â† Voltar para Trilha
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-5.html">
-            Proximo Modulo →
+            Proximo Modulo â†’
           </a>
 </div>
 </div>
@@ -776,8 +776,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

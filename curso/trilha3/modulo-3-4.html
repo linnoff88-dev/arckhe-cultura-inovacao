@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Ambidestria Organizacional | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,8 +236,8 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULO 3.4</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">⚖️ Ambidestria Organizacional</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Explorar o novo sem largar o que paga as contas. A ciencia por tras de como empresas sobrevivem a disrupcao mantendo o core intacto — e os erros que matam programas de inovacao por descuido com essa balanca.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">âš–ï¸ Ambidestria Organizacional</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Explorar o novo sem largar o que paga as contas. A ciencia por tras de como empresas sobrevivem a disrupcao mantendo o core intacto â€” e os erros que matam programas de inovacao por descuido com essa balanca.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">6</div>
@@ -259,15 +259,15 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-4" data-inema-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Explorar vs Explotar -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🔭 Explorar vs Explotar</h2>
+<h2 class="text-2xl font-bold">ðŸ”­ Explorar vs Explotar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t1-p1">
-        Em 1991, James March publicou um artigo que mudou a teoria organizacional. O titulo era simples: <em>"Exploration and Exploitation in Organizational Learning"</em>. A tese era perturbadora: as mesmas capacidades que tornam uma empresa excelente no presente a tornam cega para o futuro. <strong class="text-purple-400">Exploitation</strong> e otimizar o que ja funciona — reducao de custo, melhoria continua, eficiencia. <strong class="text-purple-400">Exploration</strong> e buscar o que ainda nao existe — novos modelos, tecnologias, mercados. O problema: as duas atividades competem pelos mesmos recursos escassos, e a exploitacao quase sempre vence no curto prazo.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1">
+        Em 1991, James March publicou um artigo que mudou a teoria organizacional. O titulo era simples: <em>"Exploration and Exploitation in Organizational Learning"</em>. A tese era perturbadora: as mesmas capacidades que tornam uma empresa excelente no presente a tornam cega para o futuro. <strong class="text-purple-400">Exploitation</strong> e otimizar o que ja funciona â€” reducao de custo, melhoria continua, eficiencia. <strong class="text-purple-400">Exploration</strong> e buscar o que ainda nao existe â€” novos modelos, tecnologias, mercados. O problema: as duas atividades competem pelos mesmos recursos escassos, e a exploitacao quase sempre vence no curto prazo.
       </p>
 <!-- SVG: Tensao Explorar x Explotar -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-4 mb-6">
@@ -325,88 +325,88 @@
 </marker>
 </defs>
 <!-- rotulo James March -->
-<text fill="#6b7280" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="350" y="230">James March, 1991 — "Exploration and Exploitation in Organizational Learning"</text>
+<text fill="#6b7280" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="350" y="230">James March, 1991 â€” "Exploration and Exploitation in Organizational Learning"</text>
 </svg>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> O que a pesquisa diz
+<span class="mr-2">ðŸ“Š</span> O que a pesquisa diz
         </h3>
 <ul class="space-y-2 text-neutral-300">
-<li><strong class="text-white">Armadilha da exploitacao:</strong> empresas que so otimizam ficam cegas para disrupcoes. Kodak dominava o mercado de filmes — otimizou cada cent — e nao viu o digital.</li>
+<li><strong class="text-white">Armadilha da exploitacao:</strong> empresas que so otimizam ficam cegas para disrupcoes. Kodak dominava o mercado de filmes â€” otimizou cada cent â€” e nao viu o digital.</li>
 <li><strong class="text-white">Armadilha da exploracao:</strong> empresas que so exploram ficam sem caixa antes de monetizar. Centenas de startups de 2000 morreram assim.</li>
-<li><strong class="text-white">A solucao:</strong> March defende que as organizacoes precisam <em>ambas</em> — e que a tensao entre elas e produtiva, nao patologica.</li>
+<li><strong class="text-white">A solucao:</strong> March defende que as organizacoes precisam <em>ambas</em> â€” e que a tensao entre elas e produtiva, nao patologica.</li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Ambidestria Estrutural vs Contextual -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🏛️ Ambidestria Estrutural vs Contextual</h2>
+<h2 class="text-2xl font-bold">ðŸ›ï¸ Ambidestria Estrutural vs Contextual</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t2-p1">
-        O'Reilly e Tushman — os autores que popularizaram o conceito de <em>ambidextrous organization</em> — identificaram duas formas de uma empresa gerenciar a tensao entre explorar e explotar. A escolha entre elas nao e estetica: define quem toma decisoes, como o orcamento e alocado e quais comportamentos sao recompensados.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">
+        O'Reilly e Tushman â€” os autores que popularizaram o conceito de <em>ambidextrous organization</em> â€” identificaram duas formas de uma empresa gerenciar a tensao entre explorar e explotar. A escolha entre elas nao e estetica: define quem toma decisoes, como o orcamento e alocado e quais comportamentos sao recompensados.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
 <!-- Estrutural -->
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6">
 <h4 class="font-semibold text-purple-400 mb-3 flex items-center">
-<span class="mr-2">🏗️</span> Ambidestria Estrutural
+<span class="mr-2">ðŸ—ï¸</span> Ambidestria Estrutural
           </h4>
-<p class="text-sm text-neutral-300 mb-4" data-inema-block="m3-4-t2-estrutural">Unidades de exploracao fisicamente separadas do core. Time autonomo, orcamento proprio, metricas distintas. Conectam-se ao core apenas via lideranca senior.</p>
+<p class="text-sm text-neutral-300 mb-4" data-ARCKHÉ-block="m3-4-t2-estrutural">Unidades de exploracao fisicamente separadas do core. Time autonomo, orcamento proprio, metricas distintas. Conectam-se ao core apenas via lideranca senior.</p>
 <ul class="space-y-2 text-sm text-neutral-400">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Protecao contra a cultura do core que sufoca o novo</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Velocidade e agilidade sem burocracia</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Custo alto de manutencao de duas estruturas</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Risco de o novo nunca re-integrar ao core</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Protecao contra a cultura do core que sufoca o novo</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Velocidade e agilidade sem burocracia</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Custo alto de manutencao de duas estruturas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Risco de o novo nunca re-integrar ao core</span></li>
 </ul>
 <p class="text-xs text-neutral-500 mt-3">Exemplo: Amazon criando AWS em unidade separada (2002)</p>
 </div>
 <!-- Contextual -->
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6">
 <h4 class="font-semibold text-sky-400 mb-3 flex items-center">
-<span class="mr-2">🔄</span> Ambidestria Contextual
+<span class="mr-2">ðŸ”„</span> Ambidestria Contextual
           </h4>
-<p class="text-sm text-neutral-300 mb-4" data-inema-block="m3-4-t2-contextual">Cada individuo e cada equipe alterna entre explorar e explotar conforme a demanda. A ambidestria vive no nivel da pessoa, nao da estrutura. Exige cultura muito madura.</p>
+<p class="text-sm text-neutral-300 mb-4" data-ARCKHÉ-block="m3-4-t2-contextual">Cada individuo e cada equipe alterna entre explorar e explotar conforme a demanda. A ambidestria vive no nivel da pessoa, nao da estrutura. Exige cultura muito madura.</p>
 <ul class="space-y-2 text-sm text-neutral-400">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Sem custos de estrutura dupla</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Aprendizado circula mais rapido entre novo e core</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Cultura precisa ser robustissima — o core normalmente vence</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Dificulta avaliacao de desempenho individual</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Sem custos de estrutura dupla</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Aprendizado circula mais rapido entre novo e core</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Cultura precisa ser robustissima â€” o core normalmente vence</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Dificulta avaliacao de desempenho individual</span></li>
 </ul>
 <p class="text-xs text-neutral-500 mt-3">Exemplo: Google com 20% do tempo para projetos pessoais</p>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h4 class="font-semibold text-primary mb-2">💡 Dica Pratica — O'Reilly &amp; Tushman</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t2-dica">A escolha entre estrutural e contextual depende do grau de distancia tecnologica e cultural entre o novo e o core. Quanto mais distante, mais estrutural precisa ser. Quanto mais proximo, mais contextual funciona. Empresas que escolhem o modelo errado desperdicam anos tentando fazer funcionar algo que nao funciona por design.</p>
+<h4 class="font-semibold text-primary mb-2">ðŸ’¡ Dica Pratica â€” O'Reilly &amp; Tushman</h4>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t2-dica">A escolha entre estrutural e contextual depende do grau de distancia tecnologica e cultural entre o novo e o core. Quanto mais distante, mais estrutural precisa ser. Quanto mais proximo, mais contextual funciona. Empresas que escolhem o modelo errado desperdicam anos tentando fazer funcionar algo que nao funciona por design.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Os 3 Horizontes -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">📈 Os 3 Horizontes de Crescimento</h2>
+<h2 class="text-2xl font-bold">ðŸ“ˆ Os 3 Horizontes de Crescimento</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t3-p1">
-        A McKinsey formalizou em 2000 o modelo dos 3 Horizontes — provavelmente o framework de portfolio de inovacao mais citado do mundo. Ele resolve uma pergunta pratica: como alocar orcamento e atencao gerencial entre iniciativas de diferentes maturidades sem sacrificar nem o presente nem o futuro?
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">
+        A McKinsey formalizou em 2000 o modelo dos 3 Horizontes â€” provavelmente o framework de portfolio de inovacao mais citado do mundo. Ele resolve uma pergunta pratica: como alocar orcamento e atencao gerencial entre iniciativas de diferentes maturidades sem sacrificar nem o presente nem o futuro?
       </p>
 <!-- Timeline dos 3 Horizontes -->
 <div class="space-y-4 mb-6">
@@ -416,10 +416,10 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <div class="flex items-center justify-between mb-2">
-<h4 class="font-semibold text-white">Horizonte 1 — Defender e Estender</h4>
-<span class="text-xs bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded-full">0–2 anos</span>
+<h4 class="font-semibold text-white">Horizonte 1 â€” Defender e Estender</h4>
+<span class="text-xs bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded-full">0â€“2 anos</span>
 </div>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t3-h1">O negocio atual que paga as contas. Melhoria incremental de produtos existentes, reducao de custos, expansao de mercados adjacentes. Representa ~70% do orcamento e da atencao gerencial. Fluxo de caixa positivo, baixo risco.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-h1">O negocio atual que paga as contas. Melhoria incremental de produtos existentes, reducao de custos, expansao de mercados adjacentes. Representa ~70% do orcamento e da atencao gerencial. Fluxo de caixa positivo, baixo risco.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -428,10 +428,10 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <div class="flex items-center justify-between mb-2">
-<h4 class="font-semibold text-white">Horizonte 2 — Construir Negocio Emergente</h4>
-<span class="text-xs bg-blue-500/20 text-blue-400 px-2 py-0.5 rounded-full">2–5 anos</span>
+<h4 class="font-semibold text-white">Horizonte 2 â€” Construir Negocio Emergente</h4>
+<span class="text-xs bg-blue-500/20 text-blue-400 px-2 py-0.5 rounded-full">2â€“5 anos</span>
 </div>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t3-h2">Apostas em crescimento que estao comecando a provar tracacao mas ainda nao sao o core. Expansao para novos segmentos, novas plataformas, novos modelos de receita. ~20% do orcamento. Risco medio, retorno potencial alto.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-h2">Apostas em crescimento que estao comecando a provar tracacao mas ainda nao sao o core. Expansao para novos segmentos, novas plataformas, novos modelos de receita. ~20% do orcamento. Risco medio, retorno potencial alto.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -440,156 +440,156 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <div class="flex items-center justify-between mb-2">
-<h4 class="font-semibold text-white">Horizonte 3 — Criar Opcoes de Futuro</h4>
+<h4 class="font-semibold text-white">Horizonte 3 â€” Criar Opcoes de Futuro</h4>
 <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-0.5 rounded-full">5+ anos</span>
 </div>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t3-h3">Exploracao de ideias radicalmente novas — podem ou nao virar negocio. Pesquisa, experimentos, apostas em tecnologias emergentes. ~10% do orcamento. Risco alto, a maioria falha, mas os que funcionam podem reescrever o setor.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-h3">Exploracao de ideias radicalmente novas â€” podem ou nao virar negocio. Pesquisa, experimentos, apostas em tecnologias emergentes. ~10% do orcamento. Risco alto, a maioria falha, mas os que funcionam podem reescrever o setor.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-<h4 class="font-semibold text-white mb-3">⚠️ O equivoco mais comum com os 3 Horizontes</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t3-equivoco">A McKinsey revisitou o modelo em 2019 e alertou: com a aceleracao tecnologica, os horizontes nao sao mais sequenciais. Um startup pode escalar do H3 ao H1 em 18 meses (veja o ChatGPT). O modelo deve ser usado como <strong class="text-white">bussola de alocacao</strong>, nao como linha do tempo rigida.</p>
+<h4 class="font-semibold text-white mb-3">âš ï¸ O equivoco mais comum com os 3 Horizontes</h4>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-equivoco">A McKinsey revisitou o modelo em 2019 e alertou: com a aceleracao tecnologica, os horizontes nao sao mais sequenciais. Um startup pode escalar do H3 ao H1 em 18 meses (veja o ChatGPT). O modelo deve ser usado como <strong class="text-white">bussola de alocacao</strong>, nao como linha do tempo rigida.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Como Separar o Novo e Reconectar ao Core -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">🔗 Separar o Novo e Reconectar ao Core</h2>
+<h2 class="text-2xl font-bold">ðŸ”— Separar o Novo e Reconectar ao Core</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t4-p1">
-        O maior desafio pratico da ambidestria nao e criar a unidade de exploracao — e reconectar o que ela aprende ao negocio principal no momento certo. Separar sem plano de reconexao e apenas criar um projeto-vitrine caro. Reconectar cedo demais mata a inovacao com a cultura do core. A arte esta no timing e no mecanismo de transferencia.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">
+        O maior desafio pratico da ambidestria nao e criar a unidade de exploracao â€” e reconectar o que ela aprende ao negocio principal no momento certo. Separar sem plano de reconexao e apenas criar um projeto-vitrine caro. Reconectar cedo demais mata a inovacao com a cultura do core. A arte esta no timing e no mecanismo de transferencia.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-emerald-900/20 border border-emerald-500/30 rounded-xl p-5">
-<h4 class="font-semibold text-emerald-400 mb-3">✅ Fazer</h4>
+<h4 class="font-semibold text-emerald-400 mb-3">âœ… Fazer</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Definir criterios de graduacao antes de comecar (quando o novo vira mainstream)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Criar "pontes" — pessoas que transitam entre os dois mundos</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Transferir aprendizados cedo, mesmo antes de escalar o negocio</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Proteger a unidade nova de KPIs do core durante a fase de exploracao</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Definir criterios de graduacao antes de comecar (quando o novo vira mainstream)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Criar "pontes" â€” pessoas que transitam entre os dois mundos</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Transferir aprendizados cedo, mesmo antes de escalar o negocio</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Proteger a unidade nova de KPIs do core durante a fase de exploracao</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-5">
-<h4 class="font-semibold text-red-400 mb-3">❌ Evitar</h4>
+<h4 class="font-semibold text-red-400 mb-3">âŒ Evitar</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Reconectar antes da validacao de produto-mercado</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Manter separado apos escala — o core precisa absorver</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Separar fisicamente mas manter dependencia de recursos do core (budget, TI, juridico)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Nao documentar o que foi aprendido — o conhecimento vai embora com as pessoas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Reconectar antes da validacao de produto-mercado</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Manter separado apos escala â€” o core precisa absorver</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Separar fisicamente mas manter dependencia de recursos do core (budget, TI, juridico)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Nao documentar o que foi aprendido â€” o conhecimento vai embora com as pessoas</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h4 class="font-semibold text-primary mb-2">💡 O mecanismo de reconexao</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t4-mecanismo">O'Reilly e Tushman identificaram que as empresas mais ambidestras usam um mecanismo especifico: <strong class="text-white">reunioes de portfolio em nivel de C-suite</strong> onde os lideres de H1 e H3 discutem o mesmo roadmap. Isso cria pressao estrutural para que a reconexao aconteca quando o negocio novo prova viabilidade. Sem esse mecanismo, a separacao vira permanente por inercializacao — nenhum dos dois lados tem incentivo para fazer a transferencia.</p>
+<h4 class="font-semibold text-primary mb-2">ðŸ’¡ O mecanismo de reconexao</h4>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t4-mecanismo">O'Reilly e Tushman identificaram que as empresas mais ambidestras usam um mecanismo especifico: <strong class="text-white">reunioes de portfolio em nivel de C-suite</strong> onde os lideres de H1 e H3 discutem o mesmo roadmap. Isso cria pressao estrutural para que a reconexao aconteca quando o negocio novo prova viabilidade. Sem esse mecanismo, a separacao vira permanente por inercializacao â€” nenhum dos dois lados tem incentivo para fazer a transferencia.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Lideranca Ambidestra -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🧭 Lideranca Ambidestra</h2>
+<h2 class="text-2xl font-bold">ðŸ§­ Lideranca Ambidestra</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t5-p1">
-        A ambidestria organizacional falha mais por deficit de lideranca do que por deficit de estrutura. O'Reilly e Tushman dedicaram um livro inteiro a esse ponto: <em>"Lead and Disrupt"</em> (2016). O lider ambidestro precisa de um conjunto de comportamentos que sao contraintuitivos para gestores bem-sucedidos no core — porque o que fez o lider ter sucesso no H1 e exatamente o que prejudica o H3.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">
+        A ambidestria organizacional falha mais por deficit de lideranca do que por deficit de estrutura. O'Reilly e Tushman dedicaram um livro inteiro a esse ponto: <em>"Lead and Disrupt"</em> (2016). O lider ambidestro precisa de um conjunto de comportamentos que sao contraintuitivos para gestores bem-sucedidos no core â€” porque o que fez o lider ter sucesso no H1 e exatamente o que prejudica o H3.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl p-5 border border-dark-600 text-center">
-<div class="text-3xl mb-3">🎯</div>
+<div class="text-3xl mb-3">ðŸŽ¯</div>
 <h4 class="font-semibold text-purple-400 mb-2">Clareza de Contexto</h4>
-<p class="text-xs text-neutral-400">Saber quando esta gerenciando H1 vs H3 — e mudar o estilo de lideranca de acordo. Nao aplicar metricas de eficiencia a projetos de exploracao.</p>
+<p class="text-xs text-neutral-400">Saber quando esta gerenciando H1 vs H3 â€” e mudar o estilo de lideranca de acordo. Nao aplicar metricas de eficiencia a projetos de exploracao.</p>
 </div>
 <div class="bg-dark-800 rounded-xl p-5 border border-dark-600 text-center">
-<div class="text-3xl mb-3">🤝</div>
+<div class="text-3xl mb-3">ðŸ¤</div>
 <h4 class="font-semibold text-purple-400 mb-2">Gestao de Conflito</h4>
-<p class="text-xs text-neutral-400">O core e o novo vao competir por recursos. O lider ambidestro nao escolhe um lado — arbitra com transparencia e criterios claros pre-definidos.</p>
+<p class="text-xs text-neutral-400">O core e o novo vao competir por recursos. O lider ambidestro nao escolhe um lado â€” arbitra com transparencia e criterios claros pre-definidos.</p>
 </div>
 <div class="bg-dark-800 rounded-xl p-5 border border-dark-600 text-center">
-<div class="text-3xl mb-3">🛡️</div>
+<div class="text-3xl mb-3">ðŸ›¡ï¸</div>
 <h4 class="font-semibold text-purple-400 mb-2">Protecao Ativa</h4>
 <p class="text-xs text-neutral-400">O lider senior usa seu capital politico para proteger unidades de exploracao de serem absorvidas ou sabotadas pelo core em momentos de crise.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h4 class="font-semibold text-white mb-4">🔄 Os dois modos do lider ambidestro</h4>
+<h4 class="font-semibold text-white mb-4">ðŸ”„ Os dois modos do lider ambidestro</h4>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4">
 <p class="text-xs font-semibold text-purple-400 mb-2 uppercase tracking-wide">Modo Gestor (H1)</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li>• Foco em execucao e predicao</li>
-<li>• Metricas de eficiencia e margem</li>
-<li>• Processos e compliance</li>
-<li>• Hierarquia e accountability clara</li>
+<li>â€¢ Foco em execucao e predicao</li>
+<li>â€¢ Metricas de eficiencia e margem</li>
+<li>â€¢ Processos e compliance</li>
+<li>â€¢ Hierarquia e accountability clara</li>
 </ul>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <p class="text-xs font-semibold text-sky-400 mb-2 uppercase tracking-wide">Modo Empreendedor (H3)</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li>• Foco em aprendizado e adaptacao</li>
-<li>• Metricas de progresso em incerteza</li>
-<li>• Experimentos rapidos e pivos</li>
-<li>• Times pequenos e autonomos</li>
+<li>â€¢ Foco em aprendizado e adaptacao</li>
+<li>â€¢ Metricas de progresso em incerteza</li>
+<li>â€¢ Experimentos rapidos e pivos</li>
+<li>â€¢ Times pequenos e autonomos</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h4 class="font-semibold text-primary mb-2">💡 Dica Pratica</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t5-dica">Pesquisa de O'Reilly com 90 empresas mostrou que o principal preditor de sucesso em ambidestria nao e o modelo estrutural escolhido — e a qualidade do time de lideranca senior. Empresas com times de lideranca coesos e que aceitam tensao produtiva performam 3x melhor em inovacao do que aquelas com CEO forte mas time homogeneo.</p>
+<h4 class="font-semibold text-primary mb-2">ðŸ’¡ Dica Pratica</h4>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t5-dica">Pesquisa de O'Reilly com 90 empresas mostrou que o principal preditor de sucesso em ambidestria nao e o modelo estrutural escolhido â€” e a qualidade do time de lideranca senior. Empresas com times de lideranca coesos e que aceitam tensao produtiva performam 3x melhor em inovacao do que aquelas com CEO forte mas time homogeneo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Erros Criticos -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">💀 Erros que Matam a Ambidestria</h2>
+<h2 class="text-2xl font-bold">ðŸ’€ Erros que Matam a Ambidestria</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t6-p1">
-        A maioria das empresas que tenta ambidestria falha nao por falta de visao estrategica, mas por um de dois erros opostos: <strong class="text-red-400">canibalizacao</strong> (o novo devora o core antes de estar pronto) ou <strong class="text-red-400">morte por inanicao</strong> (o novo nao recebe recursos suficientes para sobreviver). Ambos parecem inevitaveis, mas sao altamente previsveis — e evitaveis com mecanismos certos.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">
+        A maioria das empresas que tenta ambidestria falha nao por falta de visao estrategica, mas por um de dois erros opostos: <strong class="text-red-400">canibalizacao</strong> (o novo devora o core antes de estar pronto) ou <strong class="text-red-400">morte por inanicao</strong> (o novo nao recebe recursos suficientes para sobreviver). Ambos parecem inevitaveis, mas sao altamente previsveis â€” e evitaveis com mecanismos certos.
       </p>
 <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-6 mb-6">
 <h4 class="font-semibold text-red-400 mb-4 flex items-center">
-<span class="mr-2">⚠️</span> Armadilha 1: Canibalizacao Prematura
+<span class="mr-2">âš ï¸</span> Armadilha 1: Canibalizacao Prematura
         </h4>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t6-canibal">Acontece quando a unidade de exploracao comeca a competir diretamente com o core antes de estar pronta. A lideranca, pressionada por ROI, forca uma escala prematura. O resultado: o novo estraga a margem do core sem ter validacao suficiente para sobreviver sozinho. Foi o que aconteceu com a Borders quando lancou seu e-commerce competindo com as lojas fisicas sem ter a base tecnologica da Amazon.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t6-canibal">Acontece quando a unidade de exploracao comeca a competir diretamente com o core antes de estar pronta. A lideranca, pressionada por ROI, forca uma escala prematura. O resultado: o novo estraga a margem do core sem ter validacao suficiente para sobreviver sozinho. Foi o que aconteceu com a Borders quando lancou seu e-commerce competindo com as lojas fisicas sem ter a base tecnologica da Amazon.</p>
 <p class="text-xs text-neutral-400 bg-dark-800/50 rounded-lg p-3 mt-3"><strong class="text-red-400">Sinal de alerta:</strong> O time de inovacao comeca a ser avaliado pelos mesmos KPIs de margem do core antes dos 18 meses de exploracao.</p>
 </div>
 <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-6 mb-6">
 <h4 class="font-semibold text-red-400 mb-4 flex items-center">
-<span class="mr-2">⚠️</span> Armadilha 2: Deixar o Novo Morrer de Fome
+<span class="mr-2">âš ï¸</span> Armadilha 2: Deixar o Novo Morrer de Fome
         </h4>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t6-fome">E o oposto: a unidade de exploracao existe no papel, tem um nome bonito, ganha press releases — mas nao tem orcamento real nem autonomia de decisao. Em momento de corte de budget, e a primeira a ser sacrificada. Sobrevive em modo "teatro de inovacao": apresenta slides em conferencias, nao muda nada no negocio.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t6-fome">E o oposto: a unidade de exploracao existe no papel, tem um nome bonito, ganha press releases â€” mas nao tem orcamento real nem autonomia de decisao. Em momento de corte de budget, e a primeira a ser sacrificada. Sobrevive em modo "teatro de inovacao": apresenta slides em conferencias, nao muda nada no negocio.</p>
 <p class="text-xs text-neutral-400 bg-dark-800/50 rounded-lg p-3 mt-3"><strong class="text-red-400">Sinal de alerta:</strong> A unidade de inovacao precisa pedir aprovacao do CFO para gastos acima de R$5.000.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-white mb-3">🔍 Como diagnosticar onde voce esta</h4>
+<h4 class="font-semibold text-white mb-3">ðŸ” Como diagnosticar onde voce esta</h4>
 <div class="space-y-3 text-sm text-neutral-300">
 <div class="flex items-start space-x-2">
 <span class="text-purple-400 mt-0.5 font-bold">1</span>
@@ -610,33 +610,33 @@
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-white mb-3">✅ Mecanismos de protecao</h4>
+<h4 class="font-semibold text-white mb-3">âœ… Mecanismos de protecao</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Orcamento de exploracao blindado — nao pode ser cortado sem aprovacao do board</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Orcamento de exploracao blindado â€” nao pode ser cortado sem aprovacao do board</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Metricas de aprendizado (experimentos rodados, hipoteses validadas) — nao de receita</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Metricas de aprendizado (experimentos rodados, hipoteses validadas) â€” nao de receita</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Criterio de "morte" pre-definido — saber quando encerrar sem drama politico</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Criterio de "morte" pre-definido â€” saber quando encerrar sem drama politico</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Revisao de portfolio trimestral com presenca do CEO</span>
 </li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
@@ -644,46 +644,46 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumo do Modulo
+<span class="mr-3">ðŸ“‹</span> Resumo do Modulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Exploration vs Exploitation (March, 1991)</strong>
 <span class="text-neutral-400"> - as duas atividades competem pelos mesmos recursos e a exploitacao vence no curto prazo sem estrutura deliberada</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Ambidestria Estrutural vs Contextual</strong>
 <span class="text-neutral-400"> - a escolha depende da distancia tecnologica e cultural entre o novo e o core</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">3 Horizontes McKinsey — 70/20/10</strong>
+<strong class="text-white">3 Horizontes McKinsey â€” 70/20/10</strong>
 <span class="text-neutral-400"> - bussola de alocacao, nao linha do tempo rigida; horizontes se comprimem com aceleracao tecnologica</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Reconexao requer mecanismo deliberado</strong>
 <span class="text-neutral-400"> - reunioes de portfolio em C-suite com criterios de graduacao pre-definidos</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Lideranca ambidestra alterna dois modos</strong>
-<span class="text-neutral-400"> - gestor (H1) e empreendedor (H3) — aplicar o modo errado e o maior preditor de falha</span>
+<span class="text-neutral-400"> - gestor (H1) e empreendedor (H3) â€” aplicar o modo errado e o maior preditor de falha</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Dois erros opostos matam a ambidestria</strong>
 <span class="text-neutral-400"> - canibalizacao prematura e morte por inanicao; ambos sao previsveis e evitaveis</span>
@@ -696,10 +696,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Voltar para Trilha
+            â† Voltar para Trilha
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-5.html">
-            3.5 - IA como Acelerador →
+            3.5 - IA como Acelerador â†’
           </a>
 </div>
 </div>
@@ -755,8 +755,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

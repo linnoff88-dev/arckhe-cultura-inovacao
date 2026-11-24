@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Sprint Design | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,7 +236,7 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULO 2.3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">⚡ Sprint Design</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">âš¡ Sprint Design</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">O metodo criado por Jake Knapp no Google Ventures: como levar uma ideia ao teste validado com usuarios reais em apenas 5 dias. Menos reunioes, menos debate, mais prototipo na frente do cliente.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -259,14 +259,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-3" data-inema-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-3" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: O que e o Design Sprint e quando usar -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">💡 O que e o Design Sprint e quando usar</h2>
+<h2 class="text-2xl font-bold">ðŸ’¡ O que e o Design Sprint e quando usar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p1">
         O Design Sprint e um processo estruturado de <strong class="text-blue-400">5 dias</strong> criado por Jake Knapp enquanto trabalhava como Design Partner no <strong class="text-blue-400">Google Ventures (GV)</strong>. Descrito no livro <em>Sprint</em> (2016, com John Zeratsky e Braden Kowitz), o metodo foi testado em mais de 150 startups do portfolio do GV antes de se tornar publico. A premissa e radical: em vez de meses de desenvolvimento, voce responde uma pergunta critica de negocio com um prototipo testado por usuarios reais em uma semana.
       </p>
 <!-- Diagrama SVG: fluxo dos 5 dias -->
@@ -296,35 +296,35 @@
 <text fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" x="80" y="80">Mapear</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="80" y="98">Desafio</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="80" y="112">e alvo</text>
-<text fill="#facc15" font-size="19" text-anchor="middle" x="80" y="150">🗺</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="80" y="150">ðŸ—º</text>
 <!-- Dia 2 -->
 <rect class="wf-a" fill="#1e3a8a" fill-opacity="0.65" height="130" rx="10" stroke="#3b82f6" stroke-width="2" width="120" x="155" y="38"></rect>
 <text fill="#93c5fd" font-size="10" font-weight="600" text-anchor="middle" x="215" y="62">DIA 2</text>
 <text fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" x="215" y="80">Esbocar</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="215" y="98">Solucoes</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="215" y="112">divergentes</text>
-<text fill="#facc15" font-size="19" text-anchor="middle" x="215" y="150">✏</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="215" y="150">âœ</text>
 <!-- Dia 3 -->
 <rect fill="#1e3a8a" fill-opacity="0.60" filter="url(#m2-3-glow)" height="130" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="290" y="38"></rect>
 <text fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle" x="350" y="62">DIA 3</text>
 <text fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle" x="350" y="80">Decidir</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="350" y="98">Storyboard</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="350" y="112">da solucao</text>
-<text fill="#facc15" font-size="19" text-anchor="middle" x="350" y="150">✅</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="350" y="150">âœ…</text>
 <!-- Dia 4 -->
 <rect class="wf-a" fill="#1e3a8a" fill-opacity="0.55" height="130" rx="10" stroke="#3b82f6" stroke-width="2" width="120" x="425" y="38"></rect>
 <text fill="#93c5fd" font-size="10" font-weight="600" text-anchor="middle" x="485" y="62">DIA 4</text>
 <text fill="#60a5fa" font-size="13" font-weight="700" text-anchor="middle" x="485" y="80">Prototipar</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="485" y="98">Fachada</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="485" y="112">realista</text>
-<text fill="#facc15" font-size="19" text-anchor="middle" x="485" y="150">🔧</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="485" y="150">ðŸ”§</text>
 <!-- Dia 5 -->
 <rect class="wf-a" fill="#0e7490" fill-opacity="0.55" filter="url(#m2-3-glow)" height="130" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="560" y="38"></rect>
 <text fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle" x="620" y="62">DIA 5</text>
 <text fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle" x="620" y="80">Testar</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="620" y="98">5 usuarios</text>
 <text fill="#94a3b8" font-size="9" text-anchor="middle" x="620" y="112">reais</text>
-<text fill="#facc15" font-size="19" text-anchor="middle" x="620" y="150">👥</text>
+<text fill="#facc15" font-size="19" text-anchor="middle" x="620" y="150">ðŸ‘¥</text>
 <!-- setas -->
 <path d="M140 103 L155 103" marker-end="url(#m2-3-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
 <path d="M275 103 L290 103" marker-end="url(#m2-3-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
@@ -337,46 +337,46 @@
 </defs>
 </svg>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t1-p2">
-        Knapp projetou o Sprint para empresas que precisam <strong class="text-blue-400">cortar o ciclo de feedback</strong> entre ideia e validacao. Em vez de agendar reunioes por semanas, montar um squad dedicado por 5 dias full-time e suficiente para ir de pergunta aberta a dado real de usuario. O livro descreve casos na Slack, Flatiron Health e Nest — todos com decisoes criticas respondidas antes de uma linha de codigo ser escrita.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p2">
+        Knapp projetou o Sprint para empresas que precisam <strong class="text-blue-400">cortar o ciclo de feedback</strong> entre ideia e validacao. Em vez de agendar reunioes por semanas, montar um squad dedicado por 5 dias full-time e suficiente para ir de pergunta aberta a dado real de usuario. O livro descreve casos na Slack, Flatiron Health e Nest â€” todos com decisoes criticas respondidas antes de uma linha de codigo ser escrita.
       </p>
 <!-- Quando usar vs nao usar -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
-<h3 class="text-sm font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">✓</span> Quando USAR o Sprint</h3>
+<h3 class="text-sm font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> Quando USAR o Sprint</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Problema grande, complexo ou de alto risco</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Time travado em debate sem consenso</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Lancamento de produto novo ou feature critica</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Necessidade de validar hipotese antes de investir</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">✓</span><span>Stakeholders com visoes conflitantes</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Problema grande, complexo ou de alto risco</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Time travado em debate sem consenso</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Lancamento de produto novo ou feature critica</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Necessidade de validar hipotese antes de investir</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Stakeholders com visoes conflitantes</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h3 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">×</span> Quando NAO usar</h3>
+<h3 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">Ã—</span> Quando NAO usar</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Problema ja bem definido, solucao conhecida</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Time nao consegue 5 dias dedicados inteiros</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Decisao ja tomada (Sprint viraria teatro)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Bug ou problema operacional de rotina</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">×</span><span>Sem acesso a usuarios reais para o dia 5</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">Ã—</span><span>Problema ja bem definido, solucao conhecida</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">Ã—</span><span>Time nao consegue 5 dias dedicados inteiros</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">Ã—</span><span>Decisao ja tomada (Sprint viraria teatro)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">Ã—</span><span>Bug ou problema operacional de rotina</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">Ã—</span><span>Sem acesso a usuarios reais para o dia 5</span></li>
 </ul>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 2: Dia 1 - Mapear -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🗺 Dia 1 — Mapear o desafio e escolher o alvo</h2>
+<h2 class="text-2xl font-bold">ðŸ—º Dia 1 â€” Mapear o desafio e escolher o alvo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t2-p1">
         A segunda-feira do Sprint e dedicada a <strong class="text-blue-400">alinhar o time</strong> sobre o problema a ser resolvido e a escolher um alvo especifico. Jake Knapp chama esse processo de "start at the end" (comecar pelo fim): antes de pensar em solucoes, o time define o que seria o sucesso em 2-5 anos e quais sao os riscos que podem impedir isso. Sem esse alinhamento, o Sprint gera esbocos que partem de premissas diferentes.
       </p>
 <!-- Timeline das atividades do Dia 1 -->
@@ -396,7 +396,7 @@
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">11h</div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
 <h4 class="font-semibold text-white mb-1">Mapa do jornada (fluxo do usuario)</h4>
-<p class="text-neutral-400 text-sm">O time cria um mapa simples (ator + passos + meta final) da jornada do usuario. Nao e um diagrama detalhado — apenas os passos principais. Tipicamente 5-15 etapas. Construido em conjunto no quadro branco.</p>
+<p class="text-neutral-400 text-sm">O time cria um mapa simples (ator + passos + meta final) da jornada do usuario. Nao e um diagrama detalhado â€” apenas os passos principais. Tipicamente 5-15 etapas. Construido em conjunto no quadro branco.</p>
 </div>
 </div>
 <!-- item 3 -->
@@ -418,70 +418,70 @@
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h3 class="text-sm font-semibold text-primary mb-2">💡 Dica de Knapp</h3>
-<p class="text-neutral-300 text-sm">O papel do "Decider" e critico. Em sprints sem um decisor claro, o time volta ao debate democratico e perde o ritmo. O Decider nao precisa ser o CEO — pode ser qualquer pessoa com autoridade real sobre a decisao em questao. Knapp recomenda que o Decider participe pelo menos na hora de escolher o alvo no fim do Dia 1.</p>
+<h3 class="text-sm font-semibold text-primary mb-2">ðŸ’¡ Dica de Knapp</h3>
+<p class="text-neutral-300 text-sm">O papel do "Decider" e critico. Em sprints sem um decisor claro, o time volta ao debate democratico e perde o ritmo. O Decider nao precisa ser o CEO â€” pode ser qualquer pessoa com autoridade real sobre a decisao em questao. Knapp recomenda que o Decider participe pelo menos na hora de escolher o alvo no fim do Dia 1.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 3: Dia 2 - Esbocar solucoes -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">✏ Dia 2 — Esbocar solucoes (divergir)</h2>
+<h2 class="text-2xl font-bold">âœ Dia 2 â€” Esbocar solucoes (divergir)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p1">
         A terca-feira e o dia da <strong class="text-blue-400">divergencia individual</strong>. Em vez de brainstorming coletivo (que tende a ser dominado por vozes mais altas), o Sprint usa um processo chamado <strong class="text-blue-400">4-Step Sketch</strong>: cada participante trabalha sozinho para gerar e refinar ideias. O resultado e um conjunto rico de solucoes independentes, sem que uma ideia sufoque outra.
       </p>
 <!-- 4 passos do sketch -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
-<div class="text-2xl mb-2">1️⃣</div>
+<div class="text-2xl mb-2">1ï¸âƒ£</div>
 <h3 class="font-semibold text-blue-400 mb-2">Notas (20 min)</h3>
-<p class="text-neutral-400 text-sm">Cada pessoa caminha pelo espaco, revisa o mapa do Dia 1, anotacoes das entrevistas e qualquer material de referencia. Escreve notas livres — sem estrutura obrigatoria.</p>
+<p class="text-neutral-400 text-sm">Cada pessoa caminha pelo espaco, revisa o mapa do Dia 1, anotacoes das entrevistas e qualquer material de referencia. Escreve notas livres â€” sem estrutura obrigatoria.</p>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
-<div class="text-2xl mb-2">2️⃣</div>
+<div class="text-2xl mb-2">2ï¸âƒ£</div>
 <h3 class="font-semibold text-blue-400 mb-2">Ideias (20 min)</h3>
-<p class="text-neutral-400 text-sm">Transforma as notas em diagramas, listas ou rabiscos grosseiros. Nada precisa ser bonito — o objetivo e externalizar o pensamento, nao criar arte.</p>
+<p class="text-neutral-400 text-sm">Transforma as notas em diagramas, listas ou rabiscos grosseiros. Nada precisa ser bonito â€” o objetivo e externalizar o pensamento, nao criar arte.</p>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
-<div class="text-2xl mb-2">3️⃣</div>
+<div class="text-2xl mb-2">3ï¸âƒ£</div>
 <h3 class="font-semibold text-blue-400 mb-2">Crazy 8s (8 min)</h3>
 <p class="text-neutral-400 text-sm">Dobre uma folha A4 em 8 partes e desenhe 8 variacoes da sua ideia mais promissora em 8 minutos. Forca a geracao rapida de alternativas e quebra o perfeccionismo.</p>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-5">
-<div class="text-2xl mb-2">4️⃣</div>
+<div class="text-2xl mb-2">4ï¸âƒ£</div>
 <h3 class="font-semibold text-blue-400 mb-2">Esboco de solucao (30-90 min)</h3>
-<p class="text-neutral-400 text-sm">Cada pessoa cria um esboco detalhado em 3 paineis (tipo storyboard basico). Deve ser autoexplicativo — sem apresentacao verbal. Inclui titulo e anotacoes para o juri do Dia 3.</p>
+<p class="text-neutral-400 text-sm">Cada pessoa cria um esboco detalhado em 3 paineis (tipo storyboard basico). Deve ser autoexplicativo â€” sem apresentacao verbal. Inclui titulo e anotacoes para o juri do Dia 3.</p>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t3-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p2">
         O principio fundamental do Dia 2 e <strong class="text-blue-400">trabalho silencioso e individual</strong>. Knapp e explicito: o brainstorming em grupo favorece quem fala mais alto, nao quem tem a melhor ideia. O processo individual garante que ate o membro mais introvertido do time contribua com solucoes proprias. Os esbocos sao anonimos durante a votacao do Dia 3.
       </p>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h3 class="text-sm font-semibold text-primary mb-2">💡 Lightning Demos</h3>
-<p class="text-neutral-300 text-sm">Antes do 4-Step Sketch, o time faz "Lightning Demos": cada pessoa apresenta em 3 minutos um produto, app ou servico (pode ser de area completamente diferente) que tem uma solucao inspiradora para o problema. Nao e plagio — e coleta de materia-prima criativa. Knapp chama de "remixar ideias existentes em algo novo".</p>
+<h3 class="text-sm font-semibold text-primary mb-2">ðŸ’¡ Lightning Demos</h3>
+<p class="text-neutral-300 text-sm">Antes do 4-Step Sketch, o time faz "Lightning Demos": cada pessoa apresenta em 3 minutos um produto, app ou servico (pode ser de area completamente diferente) que tem uma solucao inspiradora para o problema. Nao e plagio â€” e coleta de materia-prima criativa. Knapp chama de "remixar ideias existentes em algo novo".</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 4: Dia 3 - Decidir e montar o storyboard -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">✅ Dia 3 — Decidir e montar o storyboard</h2>
+<h2 class="text-2xl font-bold">âœ… Dia 3 â€” Decidir e montar o storyboard</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t4-p1">
-        A quarta-feira e o dia mais critico do Sprint: o time precisa <strong class="text-blue-400">convergir</strong> de multiplos esbocos para uma unica solucao a prototipar. Knapp desenvolveu um processo de votacao estruturado que evita o problema classico de decisao por comite — onde a solucao media (agrada a todos, nao encanta ninguem) vence.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t4-p1">
+        A quarta-feira e o dia mais critico do Sprint: o time precisa <strong class="text-blue-400">convergir</strong> de multiplos esbocos para uma unica solucao a prototipar. Knapp desenvolveu um processo de votacao estruturado que evita o problema classico de decisao por comite â€” onde a solucao media (agrada a todos, nao encanta ninguem) vence.
       </p>
 <!-- Processo de decisao -->
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
@@ -491,14 +491,14 @@
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">A</span>
 <div>
 <strong class="text-white text-sm">Museo de Arte (silencioso)</strong>
-<p class="text-neutral-400 text-sm mt-0.5">Os esbocos sao colados na parede. Todos caminham em silencio, leem e colocam pontos adesivos (stickers) nas partes que acham mais interessantes. Sem discussao — apenas marcacao.</p>
+<p class="text-neutral-400 text-sm mt-0.5">Os esbocos sao colados na parede. Todos caminham em silencio, leem e colocam pontos adesivos (stickers) nas partes que acham mais interessantes. Sem discussao â€” apenas marcacao.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">B</span>
 <div>
 <strong class="text-white text-sm">Mapa de calor + discussao rapida</strong>
-<p class="text-neutral-400 text-sm mt-0.5">O Facilitador identifica areas com muitos stickers (o "mapa de calor"). Para cada area interessante, uma discussao de 3 minutos — o criador do esboco permanece anonimo nesse momento.</p>
+<p class="text-neutral-400 text-sm mt-0.5">O Facilitador identifica areas com muitos stickers (o "mapa de calor"). Para cada area interessante, uma discussao de 3 minutos â€” o criador do esboco permanece anonimo nesse momento.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
@@ -512,91 +512,91 @@
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-500/30 flex items-center justify-center text-blue-400 text-xs font-bold">D</span>
 <div>
 <strong class="text-white text-sm">Storyboard (15 paineis)</strong>
-<p class="text-neutral-400 text-sm mt-0.5">Com a decisao feita, o time monta um storyboard de ~15 paineis no quadro branco. E o script do prototipo — cada painel representa uma tela ou interacao. O Dia 4 segue esse script.</p>
+<p class="text-neutral-400 text-sm mt-0.5">Com a decisao feita, o time monta um storyboard de ~15 paineis no quadro branco. E o script do prototipo â€” cada painel representa uma tela ou interacao. O Dia 4 segue esse script.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
 <h3 class="text-sm font-semibold text-blue-400 mb-3">Rumble: quando duas ideias empatam</h3>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-3-t4-p2">Quando dois esbocos sao igualmente fortes e o time nao consegue descartar nenhum, Knapp recomenda o <strong class="text-blue-400">"Rumble"</strong>: prototipar os dois e testar ambos no Dia 5 com usuarios diferentes. E mais trabalho, mas elimina semanas de debate. A condicao e que os dois prototipos caibam no tempo disponivel do Dia 4.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-3-t4-p2">Quando dois esbocos sao igualmente fortes e o time nao consegue descartar nenhum, Knapp recomenda o <strong class="text-blue-400">"Rumble"</strong>: prototipar os dois e testar ambos no Dia 5 com usuarios diferentes. E mais trabalho, mas elimina semanas de debate. A condicao e que os dois prototipos caibam no tempo disponivel do Dia 4.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 5: Dia 4 - Prototipo de fachada -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🔧 Dia 4 — Prototipo de fachada</h2>
+<h2 class="text-2xl font-bold">ðŸ”§ Dia 4 â€” Prototipo de fachada</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t5-p1">
-        A quinta-feira e dedicada a construir um <strong class="text-blue-400">prototipo de fachada</strong> (facade prototype): algo realista o suficiente para provocar reacoes genuinas nos usuarios, mas descartavel o suficiente para ser feito em um dia. Knapp usa a metafora do cenario de cinema — parece real na frente, mas e apenas madeira atras. O objetivo nao e um MVP funcional, e uma <strong class="text-blue-400">simulacao convincente</strong>.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p1">
+        A quinta-feira e dedicada a construir um <strong class="text-blue-400">prototipo de fachada</strong> (facade prototype): algo realista o suficiente para provocar reacoes genuinas nos usuarios, mas descartavel o suficiente para ser feito em um dia. Knapp usa a metafora do cenario de cARCKHÉ â€” parece real na frente, mas e apenas madeira atras. O objetivo nao e um MVP funcional, e uma <strong class="text-blue-400">simulacao convincente</strong>.
       </p>
 <!-- Ferramentas por tipo de prototipo -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4">
-<div class="text-2xl mb-2">📱</div>
+<div class="text-2xl mb-2">ðŸ“±</div>
 <h3 class="font-semibold text-white mb-2 text-sm">App / Software</h3>
 <p class="text-neutral-400 text-xs mb-3">Figma, Keynote, Marvel. Telas clicaveis sem codigo. Navegacao funciona, dados sao simulados (screenshots ou textos fixos).</p>
 <div class="text-xs text-blue-400 font-medium">Tempo medio: 6-7h</div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4">
-<div class="text-2xl mb-2">🌐</div>
+<div class="text-2xl mb-2">ðŸŒ</div>
 <h3 class="font-semibold text-white mb-2 text-sm">Site / Landing Page</h3>
 <p class="text-neutral-400 text-xs mb-3">Squarespace, Webflow, Carrd. Pagina real com conteudo simulado. Pode ter formulario funcional para capturar interesse.</p>
 <div class="text-xs text-blue-400 font-medium">Tempo medio: 5-6h</div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4">
-<div class="text-2xl mb-2">📷</div>
+<div class="text-2xl mb-2">ðŸ“·</div>
 <h3 class="font-semibold text-white mb-2 text-sm">Produto Fisico / Servico</h3>
-<p class="text-neutral-400 text-xs mb-3">Impressao 3D basica, papel, encenacao ("Wizard of Oz" — humano simulando sistema automatico por tras da tela).</p>
+<p class="text-neutral-400 text-xs mb-3">Impressao 3D basica, papel, encenacao ("Wizard of Oz" â€” humano simulando sistema automatico por tras da tela).</p>
 <div class="text-xs text-blue-400 font-medium">Tempo medio: 6-8h</div>
 </div>
 </div>
 <!-- Fazer vs Evitar -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
-<h3 class="text-sm font-semibold text-blue-400 mb-3">✓ Fazer no Dia 4</h3>
+<h3 class="text-sm font-semibold text-blue-400 mb-3">âœ“ Fazer no Dia 4</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Dividir o time: 2 makers, 1 escritor, 1 stitcher (monta tudo) + 1 responsavel por testar internamente</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Usar templates e bibliotecas prontas (UI kits do Figma)</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Simular dados reais: nomes, valores, datas plausiveis</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Testar o prototipo internamente ao final do dia</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Dividir o time: 2 makers, 1 escritor, 1 stitcher (monta tudo) + 1 responsavel por testar internamente</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Usar templates e bibliotecas prontas (UI kits do Figma)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Simular dados reais: nomes, valores, datas plausiveis</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>Testar o prototipo internamente ao final do dia</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h3 class="text-sm font-semibold text-red-400 mb-3">× Evitar no Dia 4</h3>
+<h3 class="text-sm font-semibold text-red-400 mb-3">Ã— Evitar no Dia 4</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Escrever codigo — qualquer codigo e desperdicio neste momento</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Perfeccionismo visual: o usuario testa o conceito, nao o design final</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Adicionar funcionalidades alem do storyboard aprovado</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">×</span><span>Trabalhar isolado — o stitcher precisa de atualizacoes constantes</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">Ã—</span><span>Escrever codigo â€” qualquer codigo e desperdicio neste momento</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">Ã—</span><span>Perfeccionismo visual: o usuario testa o conceito, nao o design final</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">Ã—</span><span>Adicionar funcionalidades alem do storyboard aprovado</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">Ã—</span><span>Trabalhar isolado â€” o stitcher precisa de atualizacoes constantes</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
-<h3 class="text-sm font-semibold text-primary mb-2">💡 A mentalidade "Goldilocks"</h3>
+<h3 class="text-sm font-semibold text-primary mb-2">ðŸ’¡ A mentalidade "Goldilocks"</h3>
 <p class="text-neutral-300 text-sm">Knapp descreve o nivel certo de prototipo como "Goldilocks quality": nao tao ruim que os usuarios nao levem a serio, nao tao polido que eles nao sejam honestos com criticas. O prototipo perfeito do Sprint faz o usuario dizer "isso parece real" mas ainda assim apontar problemas livremente.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- TOPICO 6: Dia 5 - Testar com 5 usuarios + erros comuns -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">👥 Dia 5 — Testar com 5 usuarios + erros comuns</h2>
+<h2 class="text-2xl font-bold">ðŸ‘¥ Dia 5 â€” Testar com 5 usuarios + erros comuns</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p1">
         A sexta-feira e o dia da verdade. O time testa o prototipo com <strong class="text-blue-400">5 usuarios reais</strong> em entrevistas individuais de 60 minutos. Por que 5? Knapp e Zeratsky citam pesquisa de Jakob Nielsen (Nielsen Norman Group): com 5 usuarios voce identifica aproximadamente <strong class="text-blue-400">85% dos problemas de usabilidade</strong>. A partir do 6o usuario, os padroes se repetem e o retorno marginal cai drasticamente. Cinco entrevistas cabem em um dia e dao dados suficientes para decidir.
       </p>
 <!-- Estrutura da entrevista -->
@@ -604,11 +604,11 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4">Estrutura da Entrevista (60 min)</h3>
 <div class="space-y-3 text-sm text-neutral-300">
 <div class="flex justify-between items-center border-b border-dark-600 pb-2">
-<span><strong class="text-white">Introducao amigavel</strong> — contexto, permissao para gravar</span>
+<span><strong class="text-white">Introducao amigavel</strong> â€” contexto, permissao para gravar</span>
 <span class="text-blue-400 font-mono text-xs">5 min</span>
 </div>
 <div class="flex justify-between items-center border-b border-dark-600 pb-2">
-<span><strong class="text-white">Perguntas de contexto</strong> — habitos, rotina, relacao com o problema</span>
+<span><strong class="text-white">Perguntas de contexto</strong> â€” habitos, rotina, relacao com o problema</span>
 <span class="text-blue-400 font-mono text-xs">10 min</span>
 </div>
 <div class="flex justify-between items-center border-b border-dark-600 pb-2">
@@ -616,40 +616,40 @@
 <span class="text-blue-400 font-mono text-xs">15 min</span>
 </div>
 <div class="flex justify-between items-center border-b border-dark-600 pb-2">
-<span><strong class="text-white">Tarefa 2 (se houver)</strong> — exploracao livre</span>
+<span><strong class="text-white">Tarefa 2 (se houver)</strong> â€” exploracao livre</span>
 <span class="text-blue-400 font-mono text-xs">15 min</span>
 </div>
 <div class="flex justify-between items-center">
-<span><strong class="text-white">Debrief</strong> — perguntas abertas, impressoes gerais</span>
+<span><strong class="text-white">Debrief</strong> â€” perguntas abertas, impressoes gerais</span>
 <span class="text-blue-400 font-mono text-xs">15 min</span>
 </div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p2">
         O time (exceto o entrevistador) assiste as entrevistas em sala separada, ao vivo. Cada membro anota observacoes em post-its usando 4 categorias: <strong class="text-blue-400">cita positiva, cita negativa, pergunta, ideia</strong>. No final do dia, o time mapeia os padroes no quadro branco e chega a um veredicto: continuar, pivotar ou descartar.
       </p>
 <!-- Erros comuns no Sprint (alerta) -->
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">⚠</span> Erros Comuns que Destroem o Sprint</h3>
+<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">âš </span> Erros Comuns que Destroem o Sprint</h3>
 <div class="space-y-3 text-sm">
 <div class="flex items-start space-x-3">
-<span class="text-red-400 font-bold flex-shrink-0">✕</span>
-<div><strong class="text-white">Time sem autoridade de decisao.</strong> <span class="text-neutral-400">Se o Decisor nao pode estar presente, o Sprint vira consulta — ninguem implementa o resultado.</span></div>
+<span class="text-red-400 font-bold flex-shrink-0">âœ•</span>
+<div><strong class="text-white">Time sem autoridade de decisao.</strong> <span class="text-neutral-400">Se o Decisor nao pode estar presente, o Sprint vira consulta â€” ninguem implementa o resultado.</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<span class="text-red-400 font-bold flex-shrink-0">âœ•</span>
 <div><strong class="text-white">Usuarios recrutados na hora.</strong> <span class="text-neutral-400">Recrutar participantes adequados e o maior risco de logistica. Knapp recomenda comecar o recrutamento antes do Sprint, na semana anterior.</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<span class="text-red-400 font-bold flex-shrink-0">âœ•</span>
 <div><strong class="text-white">Sprint como teatro de inovacao.</strong> <span class="text-neutral-400">Fazer o Sprint para "mostrar que inovamos" sem intencao real de agir sobre os resultados. O Dia 5 precisa ter um responsavel por decisao pos-Sprint.</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<span class="text-red-400 font-bold flex-shrink-0">âœ•</span>
 <div><strong class="text-white">Celulares e laptops na sala.</strong> <span class="text-neutral-400">Knapp e dogmatico: sem dispositivos nas sessoes do Sprint (exceto para pesquisa rapida). A presenca parcial mata o momentum coletivo.</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-red-400 font-bold flex-shrink-0">✕</span>
+<span class="text-red-400 font-bold flex-shrink-0">âœ•</span>
 <div><strong class="text-white">Prototipo funcional no Dia 4.</strong> <span class="text-neutral-400">Times de engenharia tendem a querer "fazer certo". Um prototipo com logica de backend consome o dia inteiro e nao agrega informacao de teste.</span></div>
 </div>
 </div>
@@ -658,31 +658,31 @@
 <h2 class="text-2xl font-bold mb-6">Conteudo detalhado</h2>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">5🗓</div>
+<div class="text-2xl mb-2">5ðŸ—“</div>
 <div class="text-sm font-semibold text-blue-400">5 dias</div>
 <div class="text-xs text-neutral-500 mt-1">Full-time, time dedicado, sem interrupcoes</div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">👥</div>
+<div class="text-2xl mb-2">ðŸ‘¥</div>
 <div class="text-sm font-semibold text-blue-400">5 usuarios</div>
 <div class="text-xs text-neutral-500 mt-1">Nielsen: 85% dos problemas revelados</div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">🍇</div>
+<div class="text-2xl mb-2">ðŸ‡</div>
 <div class="text-sm font-semibold text-blue-400">7 pessoas</div>
 <div class="text-xs text-neutral-500 mt-1">Time ideal: multidisciplinar, maximo 7</div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 text-center">
-<div class="text-2xl mb-2">💡</div>
+<div class="text-2xl mb-2">ðŸ’¡</div>
 <div class="text-sm font-semibold text-blue-400">1 Decider</div>
-<div class="text-xs text-neutral-500 mt-1">Sem Decider nao ha Sprint — ha workshop</div>
+<div class="text-xs text-neutral-500 mt-1">Sem Decider nao ha Sprint â€” ha workshop</div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -690,28 +690,28 @@
 <h2 class="text-2xl font-bold mb-6 text-blue-400">Resumo do Modulo 2.3</h2>
 <div class="space-y-3 mb-8 text-neutral-300 text-sm">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div><strong class="text-white">Design Sprint</strong><span class="text-neutral-400"> — 5 dias para ir de pergunta critica a prototipo testado. Criado por Jake Knapp no Google Ventures</span></div>
+<span class="text-blue-400 mt-1">âœ“</span>
+<div><strong class="text-white">Design Sprint</strong><span class="text-neutral-400"> â€” 5 dias para ir de pergunta critica a prototipo testado. Criado por Jake Knapp no Google Ventures</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div><strong class="text-white">Dia 1: Mapear</strong><span class="text-neutral-400"> — meta de longo prazo, mapa da jornada, entrevistas com especialistas, escolha do alvo</span></div>
+<span class="text-blue-400 mt-1">âœ“</span>
+<div><strong class="text-white">Dia 1: Mapear</strong><span class="text-neutral-400"> â€” meta de longo prazo, mapa da jornada, entrevistas com especialistas, escolha do alvo</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div><strong class="text-white">Dia 2: Esbocar</strong><span class="text-neutral-400"> — 4-Step Sketch individual, Lightning Demos, Crazy 8s. Sem brainstorming coletivo</span></div>
+<span class="text-blue-400 mt-1">âœ“</span>
+<div><strong class="text-white">Dia 2: Esbocar</strong><span class="text-neutral-400"> â€” 4-Step Sketch individual, Lightning Demos, Crazy 8s. Sem brainstorming coletivo</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div><strong class="text-white">Dia 3: Decidir</strong><span class="text-neutral-400"> — Museo de Arte, votacao por stickers, super vote do Decider, storyboard de 15 paineis</span></div>
+<span class="text-blue-400 mt-1">âœ“</span>
+<div><strong class="text-white">Dia 3: Decidir</strong><span class="text-neutral-400"> â€” Museo de Arte, votacao por stickers, super vote do Decider, storyboard de 15 paineis</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div><strong class="text-white">Dia 4: Prototipar</strong><span class="text-neutral-400"> — fachada realista sem codigo. Qualidade Goldilocks: real o suficiente, descartavel o suficiente</span></div>
+<span class="text-blue-400 mt-1">âœ“</span>
+<div><strong class="text-white">Dia 4: Prototipar</strong><span class="text-neutral-400"> â€” fachada realista sem codigo. Qualidade Goldilocks: real o suficiente, descartavel o suficiente</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div><strong class="text-white">Dia 5: Testar</strong><span class="text-neutral-400"> — 5 usuarios, 60 min cada, 85% dos problemas revelados. Veredicto: continuar, pivotar ou descartar</span></div>
+<span class="text-blue-400 mt-1">âœ“</span>
+<div><strong class="text-white">Dia 5: Testar</strong><span class="text-neutral-400"> â€” 5 usuarios, 60 min cada, 85% dos problemas revelados. Veredicto: continuar, pivotar ou descartar</span></div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
@@ -720,10 +720,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-          ← Voltar para Trilha
+          â† Voltar para Trilha
         </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-4.html">
-          2.4 - SCAMPER e Brainstorming →
+          2.4 - SCAMPER e Brainstorming â†’
         </a>
 </div>
 </section>
@@ -777,8 +777,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

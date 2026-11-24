@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>IA como Acelerador | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,7 +236,7 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULO 3.5</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🤖 IA como Acelerador</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ¤– IA como Acelerador</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">Onde a inteligencia artificial multiplica o sistema de inovacao sem virar hype. Mapa de oportunidades, aplicacoes por fase, riscos reais e como adotar com maturidade.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -259,15 +259,15 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-5" data-inema-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-5" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Mapa de oportunidades -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🔐 Onde a IA Multiplica a Inovacao</h2>
+<h2 class="text-2xl font-bold">ðŸ” Onde a IA Multiplica a Inovacao</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t1-p1">
-        Inteligencia artificial nao substitui o sistema de inovacao — ela <strong class="text-purple-400">multiplica a capacidade de cada componente</strong>. Um time com cultura fraca e IA continua inovando mal, so que mais rapido. Um time com cultura forte e IA consegue explorar mais hipoteses, aprender mais rapido e escalar descobertas com menos atrito. O ponto de entrada e entender em QUAIS nos do sistema a IA gera mais alavancagem.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t1-p1">
+        Inteligencia artificial nao substitui o sistema de inovacao â€” ela <strong class="text-purple-400">multiplica a capacidade de cada componente</strong>. Um time com cultura fraca e IA continua inovando mal, so que mais rapido. Um time com cultura forte e IA consegue explorar mais hipoteses, aprender mais rapido e escalar descobertas com menos atrito. O ponto de entrada e entender em QUAIS nos do sistema a IA gera mais alavancagem.
       </p>
 <!-- SVG: Mapa de alavancagem IA x fases da inovacao -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -339,45 +339,45 @@
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-2">🔎 Alta alavancagem</h4>
+<h4 class="font-semibold text-purple-400 mb-2">ðŸ”Ž Alta alavancagem</h4>
 <p class="text-sm text-neutral-300">Descoberta de tendencias, sintese de sinais, geracao e iteracao de ideias, analise de dados de experimentos. A IA comprime semanas em horas.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-2">⚙️ Media alavancagem</h4>
+<h4 class="font-semibold text-purple-400 mb-2">âš™ï¸ Media alavancagem</h4>
 <p class="text-sm text-neutral-300">Prototipagem visual e de codigo, automacao de tarefas operacionais, documentacao de aprendizados. Ganhos reais, mas menos dramaticos.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-2">🚫 Baixa (ou contra) alavancagem</h4>
+<h4 class="font-semibold text-purple-400 mb-2">ðŸš« Baixa (ou contra) alavancagem</h4>
 <p class="text-sm text-neutral-300">Definir a visao estrategica, construir confianca com clientes, fazer escolhas eticas, liderar mudanca cultural. Estas sao profundamente humanas.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-4">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Principio do Multiplicador
+<span class="mr-2">ðŸ’¡</span> Principio do Multiplicador
         </h3>
 <p class="text-neutral-300">A IA multiplica o que ja existe. Times com boa cultura de experimentacao tornam-se muito mais produtivos. Times sem cultura de experimentacao podem usar IA para gerar mais hipoteses ruins mais rapido. O investimento em cultura (Trilha 1) e o pre-requisito para extrair valor real da IA.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: IA na descoberta -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🔍 IA na Descoberta: Pesquisa, Sintese e Tendencias</h2>
+<h2 class="text-2xl font-bold">ðŸ” IA na Descoberta: Pesquisa, Sintese e Tendencias</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t2-p1">
-        A fase de descoberta — entender o usuario, mapear o mercado, identificar sinais fracos de mudanca — historicamente consumia semanas de pesquisa. Assistentes de linguagem como Claude, GPT-4 e Gemini transformaram esse processo: <strong class="text-purple-400">um analista bem treinado com acesso a IA processa hoje o volume de informacao que antes exigia uma equipe de 5 em um trimestre</strong>. O risco e igual: velocidade amplifica tanto insights reais quanto preconceitos do pesquisador.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t2-p1">
+        A fase de descoberta â€” entender o usuario, mapear o mercado, identificar sinais fracos de mudanca â€” historicamente consumia semanas de pesquisa. Assistentes de linguagem como Claude, GPT-4 e Gemini transformaram esse processo: <strong class="text-purple-400">um analista bem treinado com acesso a IA processa hoje o volume de informacao que antes exigia uma equipe de 5 em um trimestre</strong>. O risco e igual: velocidade amplifica tanto insights reais quanto preconceitos do pesquisador.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-5 flex items-center">
-<span class="mr-2">📋</span> Aplicacoes de IA na Fase de Descoberta
+<span class="mr-2">ðŸ“‹</span> Aplicacoes de IA na Fase de Descoberta
         </h3>
 <div class="space-y-5">
 <div class="flex items-start space-x-4">
@@ -386,7 +386,7 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Sintese de entrevistas e feedbacks</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-5-t2-a">Transcrever e analisar 50 entrevistas com usuarios levava dias. Hoje um assistente de linguagem extrai temas recorrentes, contradicoes e citacoes-chave em minutos. Empresas como Dovetail e Notion AI embarcaram isso direto no fluxo de pesquisa de produto. O pesquisador ganha tempo para o que realmente importa: formular as perguntas certas e interpretar nuances.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-5-t2-a">Transcrever e analisar 50 entrevistas com usuarios levava dias. Hoje um assistente de linguagem extrai temas recorrentes, contradicoes e citacoes-chave em minutos. Empresas como Dovetail e Notion AI embarcaram isso direto no fluxo de pesquisa de produto. O pesquisador ganha tempo para o que realmente importa: formular as perguntas certas e interpretar nuances.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -395,7 +395,7 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Mapeamento de tendencias e sinais fracos</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-5-t2-b">Ferramentas de IA vasculham publicacoes academicas, patentes, discussoes em comunidades e relatorios setoriais para identificar temas emergentes antes que virem mainstream. O MIT Media Lab e o Stanford d.school usam IA para monitorar sinais de disrupcao em seus setores de pesquisa. Para equipes de inovacao corporativa, isso significa antecipar ameacas e oportunidades com 12-18 meses de antecedencia.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-5-t2-b">Ferramentas de IA vasculham publicacoes academicas, patentes, discussoes em comunidades e relatorios setoriais para identificar temas emergentes antes que virem mainstream. O MIT Media Lab e o Stanford d.school usam IA para monitorar sinais de disrupcao em seus setores de pesquisa. Para equipes de inovacao corporativa, isso significa antecipar ameacas e oportunidades com 12-18 meses de antecedencia.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -404,39 +404,39 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Analise competitiva acelerada</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-5-t2-c">Mapear posicionamento, estrategia de produto e movimentos recentes de 20 concorrentes costumava ser um projeto de consultoria. Hoje um analista com acesso a IA faz uma versao inicial em 2 horas. O BCG reportou reducao de 40-60% no tempo de analise competitiva em times que adotaram IA como co-piloto de pesquisa (BCG, "AI-Powered Innovation", 2024).</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-5-t2-c">Mapear posicionamento, estrategia de produto e movimentos recentes de 20 concorrentes costumava ser um projeto de consultoria. Hoje um analista com acesso a IA faz uma versao inicial em 2 horas. O BCG reportou reducao de 40-60% no tempo de analise competitiva em times que adotaram IA como co-piloto de pesquisa (BCG, "AI-Powered Innovation", 2024).</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> Armadilha: Pesquisa de Echo Chamber
+<span class="mr-2">âš ï¸</span> Armadilha: Pesquisa de Echo Chamber
         </h3>
-<p class="text-neutral-300">Se voce pede a um assistente de IA para "confirmar que sua hipotese faz sentido", ele vai encontrar evidencias para isso — mesmo que a hipotese seja errada. IA e extremamente boa em confirmar o que voce ja acredita. A disciplina de pesquisa exige formular perguntas abertas: "Quais evidencias contradizem nossa hipotese?" e "O que poderiamos estar ignorando?" O ceticismo metodico e uma habilidade humana insubstituivel.</p>
+<p class="text-neutral-300">Se voce pede a um assistente de IA para "confirmar que sua hipotese faz sentido", ele vai encontrar evidencias para isso â€” mesmo que a hipotese seja errada. IA e extremamente boa em confirmar o que voce ja acredita. A disciplina de pesquisa exige formular perguntas abertas: "Quais evidencias contradizem nossa hipotese?" e "O que poderiamos estar ignorando?" O ceticismo metodico e uma habilidade humana insubstituivel.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: IA na ideacao e prototipagem -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">💡 IA na Ideacao e Prototipagem: Gerar e Iterar Rapido</h2>
+<h2 class="text-2xl font-bold">ðŸ’¡ IA na Ideacao e Prototipagem: Gerar e Iterar Rapido</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t3-p1">
-        A ideacao classica sofre de dois problemas: <strong class="text-purple-400">vieses de disponibilidade</strong> (pensamos em solucoes que ja vimos) e <strong class="text-purple-400">inibicao social</strong> (nao falamos as ideias mais loucas em grupo). IA resolve os dois. Assistentes de linguagem geram dezenas de variacoes de uma ideia sem julgamento, cruzam dominios distantes e propoe analogias inusitadas — exatamente o que os melhores facilitadores de brainstorming tentam provocar manualmente.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t3-p1">
+        A ideacao classica sofre de dois problemas: <strong class="text-purple-400">vieses de disponibilidade</strong> (pensamos em solucoes que ja vimos) e <strong class="text-purple-400">inibicao social</strong> (nao falamos as ideias mais loucas em grupo). IA resolve os dois. Assistentes de linguagem geram dezenas de variacoes de uma ideia sem julgamento, cruzam dominios distantes e propoe analogias inusitadas â€” exatamente o que os melhores facilitadores de brainstorming tentam provocar manualmente.
       </p>
 <!-- Timeline de maturidade da prototipagem com IA -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-5 flex items-center">
-<span class="mr-2">▶️</span> Da Ideia ao Prototipo Testavel em Horas
+<span class="mr-2">â–¶ï¸</span> Da Ideia ao Prototipo Testavel em Horas
         </h3>
 <div class="space-y-5">
 <div class="flex items-start space-x-4">
@@ -450,7 +450,7 @@
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold text-sm">2</div>
 <div class="flex-1 pb-5 border-b border-dark-600">
 <h4 class="font-semibold text-purple-400 mb-1">Prototipo de texto (1-2h)</h4>
-<p class="text-sm text-neutral-300">Roteiro de onboarding, copy de landing page, fluxo de conversa de chatbot — tudo pode virar um rascunho testavel em horas. O "prototipo de papel" do Design Thinking ganha uma camada de realismo sem custo de desenvolvimento.</p>
+<p class="text-sm text-neutral-300">Roteiro de onboarding, copy de landing page, fluxo de conversa de chatbot â€” tudo pode virar um rascunho testavel em horas. O "prototipo de papel" do Design Thinking ganha uma camada de realismo sem custo de desenvolvimento.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -471,69 +471,69 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Usar IA para ideacao quando</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ Usar IA para ideacao quando</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>O problema esta bem definido (JTBD, HMW)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>Precisa de volume de opcoes para filtrar</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>Quer cruzar solucoes de outros setores</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>Prototipar texto, UI, fluxos rapido</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Nao delegar a IA</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Nao delegar a IA</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Definir o problema (isso e descoberta humana)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Escolher qual ideia perseguir (julgamento estrategico)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Validar com usuario real (empatia nao se delega)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Tomar decisao de investimento</span>
 </li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: IA na experimentacao e analise de dados -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">📈 IA na Experimentacao e Analise de Dados</h2>
+<h2 class="text-2xl font-bold">ðŸ“ˆ IA na Experimentacao e Analise de Dados</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t4-p1">
         Experimentar rapido nao basta se voce nao consegue aprender rapido com os resultados. A fase de experimentacao tem dois gargalos classicos: <strong class="text-purple-400">planejar experimentos rigoros</strong> (exige conhecimento de estatistica que a maioria dos times nao tem) e <strong class="text-purple-400">analisar e interpretar dados</strong> (exige tempo e expertise analitica). IA resolve os dois. Com um bom prompt, qualquer gerente de produto consegue planejar um teste A/B estatisticamente valido e interpretar os resultados sem ser cientista de dados.
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Dados: IA no Ciclo de Experimentacao
+<span class="mr-2">ðŸ“Š</span> Dados: IA no Ciclo de Experimentacao
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
@@ -546,7 +546,7 @@
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Deteccao de anomalias</h4>
-<p class="text-xs text-neutral-300">Modelos de ML identificam padroes inusitados nos dados de experimento — usuarios que se comportam diferente, efeitos colaterais inesperados, metricas que pioram enquanto outras melhoram. Amazon e Netflix usam isso em escala industrial.</p>
+<p class="text-xs text-neutral-300">Modelos de ML identificam padroes inusitados nos dados de experimento â€” usuarios que se comportam diferente, efeitos colaterais inesperados, metricas que pioram enquanto outras melhoram. Amazon e Netflix usam isso em escala industrial.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Democratizacao da analise</h4>
@@ -556,198 +556,198 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-4">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Regra dos 10x Experimentos
+<span class="mr-2">ðŸ’¡</span> Regra dos 10x Experimentos
         </h3>
 <p class="text-neutral-300">Uma das metricas mais poderosas para avaliar o impacto da IA no sistema de inovacao e o numero de experimentos rodados por trimestre. Empresas que adotam IA no ciclo de experimentacao tipicamente chegam a <strong class="text-white">10x mais experimentos com o mesmo time</strong> (McKinsey, "The State of AI", 2024). Nao porque ficam mais lentas, mas porque o custo de cada experimento cai drasticamente. Se voce esta rodando 10 experimentos por trimestre, a meta com IA e 100. O aprendizado acumulado e exponencial.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Riscos -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">⚠️ Riscos Reais: Vies, Alucinacao, Etica e Governanca</h2>
+<h2 class="text-2xl font-bold">âš ï¸ Riscos Reais: Vies, Alucinacao, Etica e Governanca</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t5-p1">
-        O otimismo com IA e real, mas o hype frequentemente esconde riscos sistemicos que podem corroer a credibilidade do programa de inovacao. <strong class="text-purple-400">Adotar IA sem governanca e como contratar 100 consultores junior ao mesmo tempo sem processo de revisao</strong> — velocidade alta, qualidade inconsistente, e os erros sao magnificados. Conhecer os riscos nao e razao para nao adotar; e razao para adotar com maturidade.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t5-p1">
+        O otimismo com IA e real, mas o hype frequentemente esconde riscos sistemicos que podem corroer a credibilidade do programa de inovacao. <strong class="text-purple-400">Adotar IA sem governanca e como contratar 100 consultores junior ao mesmo tempo sem processo de revisao</strong> â€” velocidade alta, qualidade inconsistente, e os erros sao magnificados. Conhecer os riscos nao e razao para nao adotar; e razao para adotar com maturidade.
       </p>
 <div class="space-y-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-red-400 text-2xl mt-0.5">⚠️</span>
+<span class="text-red-400 text-2xl mt-0.5">âš ï¸</span>
 <div>
 <h4 class="font-semibold text-red-400 mb-2">Vies e discriminacao</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-vies">Modelos de linguagem sao treinados em dados historicos que refletem preconceitos humanos. Em inovacao, isso significa que ao pedir "exemplos de empreendedores de sucesso", o modelo vai super-representar homens brancos do Vale do Silicio. Insights sobre usuarios podem estar enviesados para determinados demograficos. Auditoria regularar de outputs e diversidade de pessoas que usam e revisam a IA sao contra-medidas essenciais.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-5-t5-vies">Modelos de linguagem sao treinados em dados historicos que refletem preconceitos humanos. Em inovacao, isso significa que ao pedir "exemplos de empreendedores de sucesso", o modelo vai super-representar homens brancos do Vale do Silicio. Insights sobre usuarios podem estar enviesados para determinados demograficos. Auditoria regularar de outputs e diversidade de pessoas que usam e revisam a IA sao contra-medidas essenciais.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-red-400 text-2xl mt-0.5">🔴</span>
+<span class="text-red-400 text-2xl mt-0.5">ðŸ”´</span>
 <div>
 <h4 class="font-semibold text-red-400 mb-2">Alucinacao e conteudo incorreto</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-aluc">Modelos de linguagem inventam fatos com confianca. Um relatorio de tendencias gerado por IA pode citar estatisticas que nao existem, atribuir citacoes a pessoas erradas ou descrever estudos ficticios. Em 2023, um advogado americano submeteu peticao com casos juridicos inventados pelo ChatGPT e foi multado. Em inovacao, decisoes estrategicas baseadas em dados alucinados podem custar milhoes. Regra obrigatoria: toda claim factual gerada por IA precisa de verificacao em fonte primaria.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-5-t5-aluc">Modelos de linguagem inventam fatos com confianca. Um relatorio de tendencias gerado por IA pode citar estatisticas que nao existem, atribuir citacoes a pessoas erradas ou descrever estudos ficticios. Em 2023, um advogado americano submeteu peticao com casos juridicos inventados pelo ChatGPT e foi multado. Em inovacao, decisoes estrategicas baseadas em dados alucinados podem custar milhoes. Regra obrigatoria: toda claim factual gerada por IA precisa de verificacao em fonte primaria.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-red-400 text-2xl mt-0.5">🔒</span>
+<span class="text-red-400 text-2xl mt-0.5">ðŸ”’</span>
 <div>
 <h4 class="font-semibold text-red-400 mb-2">Privacidade e governanca de dados</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-priv">Ao usar ferramentas de IA na nuvem com dados de clientes, entrevistas de usuarios ou informacoes estrategicas confidenciais, voce pode estar violando LGPD, GDPR ou contratos de confidencialidade. Samsung proibiu o uso do ChatGPT apos funcionarios enviarem codigo-fonte proprietario para o servico. Toda empresa precisa de uma politica clara: quais dados podem entrar em qual ferramenta de IA. Isso nao e opcional — e pre-requisito juridico.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-5-t5-priv">Ao usar ferramentas de IA na nuvem com dados de clientes, entrevistas de usuarios ou informacoes estrategicas confidenciais, voce pode estar violando LGPD, GDPR ou contratos de confidencialidade. Samsung proibiu o uso do ChatGPT apos funcionarios enviarem codigo-fonte proprietario para o servico. Toda empresa precisa de uma politica clara: quais dados podem entrar em qual ferramenta de IA. Isso nao e opcional â€” e pre-requisito juridico.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-red-500/30 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-red-400 text-2xl mt-0.5">🤖</span>
+<span class="text-red-400 text-2xl mt-0.5">ðŸ¤–</span>
 <div>
 <h4 class="font-semibold text-red-400 mb-2">Dependencia e atrofia de capacidades</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m3-5-t5-dep">Times que delegam todo o pensamento critico para IA perdem a capacidade de pensar sem ela. Em inovacao, isso e especialmente perigoso: a intuicao sobre o usuario, o senso critico sobre dados e a capacidade de fazer perguntas disruptivas sao musculos que atrofiam sem uso. Use IA para amplificar o pensamento, nao para substitui-lo. O melhor indicador: voce consegue defender cada decisao com seu proprio raciocinio?</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-5-t5-dep">Times que delegam todo o pensamento critico para IA perdem a capacidade de pensar sem ela. Em inovacao, isso e especialmente perigoso: a intuicao sobre o usuario, o senso critico sobre dados e a capacidade de fazer perguntas disruptivas sao musculos que atrofiam sem uso. Use IA para amplificar o pensamento, nao para substitui-lo. O melhor indicador: voce consegue defender cada decisao com seu proprio raciocinio?</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5">
-<h3 class="text-base font-semibold text-primary mb-2">💡 A Regra do Copiloto</h3>
+<h3 class="text-base font-semibold text-primary mb-2">ðŸ’¡ A Regra do Copiloto</h3>
 <p class="text-neutral-300 text-sm">Um piloto de aviao usa o autopiloto, mas nunca delega a decisao de pousar em condicoes adversas. Trate a IA como copiloto: ela mantem altitude, voce decide as curvas criticas. Em inovacao, as curvas criticas sao: definir o problema, julgar insights sobre o usuario, tomar decisoes de portfolio e defender a etica das solucoes.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Como adotar bem -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🚀 Como Adotar Bem: Casos de Uso, Pilotos e Upskilling</h2>
+<h2 class="text-2xl font-bold">ðŸš€ Como Adotar Bem: Casos de Uso, Pilotos e Upskilling</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-5-t6-p1">
-        A maioria das empresas falha na adocao de IA por dois motivos opostos: ou vai amplo demais ("todos vao usar IA em tudo") sem profundidade, ou vai profundo demais em um caso isolado sem escalar o aprendizado. O caminho certo e <strong class="text-purple-400">pilotos focados em casos de uso especificos, com metricas claras, conectados a upskilling progressivo do time</strong>. Nao e sobre a ferramenta — e sobre o novo fluxo de trabalho.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t6-p1">
+        A maioria das empresas falha na adocao de IA por dois motivos opostos: ou vai amplo demais ("todos vao usar IA em tudo") sem profundidade, ou vai profundo demais em um caso isolado sem escalar o aprendizado. O caminho certo e <strong class="text-purple-400">pilotos focados em casos de uso especificos, com metricas claras, conectados a upskilling progressivo do time</strong>. Nao e sobre a ferramenta â€” e sobre o novo fluxo de trabalho.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-5 flex items-center">
-<span class="mr-2">📄</span> Framework de Adocao em 3 Fases
+<span class="mr-2">ðŸ“„</span> Framework de Adocao em 3 Fases
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 1: Piloto (0-3 meses)</h4>
 <ul class="text-xs text-neutral-300 space-y-1">
-<li>• Escolher 1-2 casos de uso de alto impacto</li>
-<li>• Time pequeno (5-8 pessoas)</li>
-<li>• Medir antes e depois (tempo, qualidade)</li>
-<li>• Documentar o novo fluxo de trabalho</li>
-<li>• Identificar riscos e criar guardrails</li>
+<li>â€¢ Escolher 1-2 casos de uso de alto impacto</li>
+<li>â€¢ Time pequeno (5-8 pessoas)</li>
+<li>â€¢ Medir antes e depois (tempo, qualidade)</li>
+<li>â€¢ Documentar o novo fluxo de trabalho</li>
+<li>â€¢ Identificar riscos e criar guardrails</li>
 </ul>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 2: Expansao (3-9 meses)</h4>
 <ul class="text-xs text-neutral-300 space-y-1">
-<li>• Publicar o playbook do piloto</li>
-<li>• Treinar 3-4 times adicionais</li>
-<li>• Adicionar 2-3 novos casos de uso</li>
-<li>• Criar comunidade interna de pratica</li>
-<li>• Refinar politica de dados e uso</li>
+<li>â€¢ Publicar o playbook do piloto</li>
+<li>â€¢ Treinar 3-4 times adicionais</li>
+<li>â€¢ Adicionar 2-3 novos casos de uso</li>
+<li>â€¢ Criar comunidade interna de pratica</li>
+<li>â€¢ Refinar politica de dados e uso</li>
 </ul>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Fase 3: Institucional (9-18 meses)</h4>
 <ul class="text-xs text-neutral-300 space-y-1">
-<li>• IA embutida nos processos core</li>
-<li>• Upskilling continuo e onboarding</li>
-<li>• Governanca formal de IA (AI council)</li>
-<li>• KPIs de adocao e impacto</li>
-<li>• Revisao de ferramentas anualmente</li>
+<li>â€¢ IA embutida nos processos core</li>
+<li>â€¢ Upskilling continuo e onboarding</li>
+<li>â€¢ Governanca formal de IA (AI council)</li>
+<li>â€¢ KPIs de adocao e impacto</li>
+<li>â€¢ Revisao de ferramentas anualmente</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-5 flex items-center">
-<span class="mr-2">🎯</span> Casos de Uso de Alta Alavancagem para Comecar
+<span class="mr-2">ðŸŽ¯</span> Casos de Uso de Alta Alavancagem para Comecar
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">🔍 Pesquisa e sintese</h4>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">ðŸ” Pesquisa e sintese</h4>
 <p class="text-xs text-neutral-300">Sintetizar entrevistas de usuario, mapear mercado, analisar feedback de produto. Impacto imediato, risco baixo, facil de medir (tempo antes vs. depois).</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">✍️ Geracao de conteudo interno</h4>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">âœï¸ Geracao de conteudo interno</h4>
 <p class="text-xs text-neutral-300">Rascunho de documentos de estrategia, apresentacoes, emails de comunicacao de projetos. Time gasta tempo em decisao, nao em digitacao.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">📊 Analise de dados</h4>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">ðŸ“Š Analise de dados</h4>
 <p class="text-xs text-neutral-300">Interpretar resultados de experimentos, identificar padroes em feedback de clientes, monitorar KPIs. Democratiza acesso a insights sem bottleneck de dados.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">🔨 Prototipagem tecnica</h4>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">ðŸ”¨ Prototipagem tecnica</h4>
 <p class="text-xs text-neutral-300">Codigo de MVPs, automacoes de fluxo, scripts de analise. Times de produto sem desenvolvedor dedicado ganham autonomia para testar hipoteses tecnicas.</p>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Upskilling que funciona</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ Upskilling que funciona</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>Aprender fazendo: missoes praticas em casos reais do time</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>Comunidade interna: Slack de "prompts que funcionaram"</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>Horas protegidas para experimentar (ex.: 2h/semana)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400 mt-0.5">✓</span>
+<span class="text-emerald-400 mt-0.5">âœ“</span>
 <span>Reconhecer quem compartilha descobertas publicamente</span>
 </li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Erros de adocao comuns</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Erros de adocao comuns</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Treinamento teorico sem aplicacao imediata</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Comprar licencas sem definir casos de uso</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Nao medir o impacto (impossivel justificar o investimento)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400 mt-0.5">✗</span>
+<span class="text-red-400 mt-0.5">âœ—</span>
 <span>Tratar IA como projeto de TI, nao de negocio</span>
 </li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
@@ -755,39 +755,39 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumo do Modulo
+<span class="mr-3">ðŸ“‹</span> Resumo do Modulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">IA como multiplicador, nao substituto</strong>
 <span class="text-neutral-400"> - Amplifica o que ja existe; cultura forte + IA = resultado exponencial</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Alta alavancagem nas fases de descoberta, ideacao e experimentacao</strong>
 <span class="text-neutral-400"> - Pesquisa 3x mais rapida, 5x mais ideias, 10x mais experimentos</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Riscos reais exigem governanca real</strong>
 <span class="text-neutral-400"> - Vies, alucinacao, privacidade e dependencia sao riscos sistemicos, nao teoricos</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Adotar em fases com casos de uso claros</strong>
 <span class="text-neutral-400"> - Piloto, expansao, institucional; medir impacto em cada etapa</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Upskilling e cultura de compartilhamento</strong>
 <span class="text-neutral-400"> - Times aprendem fazendo, nao em aulas; comunidade interna acelera a curva</span>
@@ -800,10 +800,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Voltar para Trilha
+            â† Voltar para Trilha
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-6.html">
-            3.6 - Casos Reais →
+            3.6 - Casos Reais â†’
           </a>
 </div>
 </div>
@@ -858,8 +858,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

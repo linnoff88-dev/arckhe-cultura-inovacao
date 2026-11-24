@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
-<title>Intraemprendimiento | Cultura de Innovación</title>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
+<title>Intraemprendimiento | Cultura de InnovaciÃ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+<span class="text-2xl">ðŸ’¡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciÃ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -204,7 +204,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Técnicas</span>
+<span class="hidden sm:inline">TÃ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
 <span class="sm:hidden">T3</span>
@@ -229,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-purple-400" href="index.html">Ruta 3</a>
 <span>/</span>
-<span class="text-purple-400">Módulo 3.2</span>
+<span class="text-purple-400">MÃ³dulo 3.2</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🦾 Intraemprendimiento</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Emprende desde dentro de la empresa — con autonomía real y límites de protección que resguardan el negocio. De Gifford Pinchot al Skunk Works de Lockheed, aprende a estructurar, sostener y escalar iniciativas internas sin perder a las personas talentosas que las impulsan.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ¦¾ Intraemprendimiento</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Emprende desde dentro de la empresa â€” con autonomÃ­a real y lÃ­mites de protecciÃ³n que resguardan el negocio. De Gifford Pinchot al Skunk Works de Lockheed, aprende a estructurar, sostener y escalar iniciativas internas sin perder a las personas talentosas que las impulsan.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">6</div>
@@ -252,17 +252,17 @@
 <div class="text-xs text-neutral-400">Nivel</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-purple-400">Práctico</div>
+<div class="text-xl font-bold text-purple-400">PrÃ¡ctico</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-2" data-inema-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3">
 <!-- SVG ILUSTRATIVO: diagrama de intraempreendedorismo (aninhamento: empresa > unidade autonoma > projeto) -->
 <div class="mb-14">
-<svg aria-label="Diagrama: empresa que contiene una unidad autónoma de intraemprendimiento con proyectos internos, que muestra autonomía con límites de seguridad" class="w-full h-auto rounded-xl" role="img" viewbox="0 0 720 260" xmlns="http://www.w3.org/2000/svg">
+<svg aria-label="Diagrama: empresa que contiene una unidad autÃ³noma de intraemprendimiento con proyectos internos, que muestra autonomÃ­a con lÃ­mites de seguridad" class="w-full h-auto rounded-xl" role="img" viewbox="0 0 720 260" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <lineargradient id="m3-2-grad-corp" x1="0%" x2="100%" y1="0%" y2="100%">
 <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.18"></stop>
@@ -303,7 +303,7 @@
 <line stroke="#a855f7" stroke-dasharray="4 2" stroke-width="1.2" x1="392" x2="436" y1="148" y2="148"></line>
 <!-- sponsor label -->
 <rect fill="#1e1b4b" height="24" rx="4" stroke="#6d28d9" stroke-width="1" width="140" x="290" y="82"></rect>
-<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="360" y="98">★ Sponsor ejecutivo</text>
+<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="360" y="98">â˜… Sponsor ejecutivo</text>
 <!-- guarda-corpos (label externo direita) -->
 <text fill="#6b7280" font-family="Inter,sans-serif" font-size="9" text-anchor="end" transform="rotate(-90,672,118)" x="672" y="118">barandillas</text>
 <!-- seta sponsor -> unit -->
@@ -315,7 +315,7 @@
 </marker>
 </defs>
 <!-- label autonomia -->
-<text fill="#6b7280" font-family="Inter,sans-serif" font-size="9" x="36" y="180">autonomía</text>
+<text fill="#6b7280" font-family="Inter,sans-serif" font-size="9" x="36" y="180">autonomÃ­a</text>
 <text fill="#6b7280" font-family="Inter,sans-serif" font-size="9" x="36" y="193">+ recursos</text>
 <line stroke="#374151" stroke-dasharray="3 2" stroke-width="1" x1="88" x2="158" y1="185" y2="148"></line>
 <!-- label escala -->
@@ -324,66 +324,66 @@
 </svg>
 </div>
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🏢 Qué es el intraemprendimiento</h2>
+<h2 class="text-2xl font-bold">ðŸ¢ QuÃ© es el intraemprendimiento</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t1-p1">
-        El intraemprendimiento es la práctica de actuar como emprendedor dentro de una organización existente — creando nuevos productos, procesos o modelos de negocio con los recursos y la estructura de la empresa matriz. El término fue acuñado por <strong class="text-purple-400">Gifford Pinchot III</strong> en 1978 y popularizado en el libro <em>Intrapreneuring</em> (1985). La intuición central de Pinchot era simple: el espíritu emprendedor no tiene que surgir solo fuera de las empresas; puede (y debe) florecer dentro de ellas.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">
+        El intraemprendimiento es la prÃ¡ctica de actuar como emprendedor dentro de una organizaciÃ³n existente â€” creando nuevos productos, procesos o modelos de negocio con los recursos y la estructura de la empresa matriz. El tÃ©rmino fue acuÃ±ado por <strong class="text-purple-400">Gifford Pinchot III</strong> en 1978 y popularizado en el libro <em>Intrapreneuring</em> (1985). La intuiciÃ³n central de Pinchot era simple: el espÃ­ritu emprendedor no tiene que surgir solo fuera de las empresas; puede (y debe) florecer dentro de ellas.
       </p>
 <!-- box conceito principal -->
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center">
-<span class="mr-2">💡</span> Definición de Gifford Pinchot
+<span class="mr-2">ðŸ’¡</span> DefiniciÃ³n de Gifford Pinchot
         </h3>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t1-def">
-          "Intrapreneur: cualquiera de los soñadores que hacen. Aquellos que asumen la responsabilidad personal de crear innovación de cualquier tipo dentro de una organización." — Gifford Pinchot III, 1985. La diferencia clave frente al emprendedor externo: el intraemprendedor usa el capital, la marca y los clientes que ya existen, y cambia la velocidad de arranque por la navegación política y la burocracia.
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t1-def">
+          "Intrapreneur: cualquiera de los soÃ±adores que hacen. Aquellos que asumen la responsabilidad personal de crear innovaciÃ³n de cualquier tipo dentro de una organizaciÃ³n." â€” Gifford Pinchot III, 1985. La diferencia clave frente al emprendedor externo: el intraemprendedor usa el capital, la marca y los clientes que ya existen, y cambia la velocidad de arranque por la navegaciÃ³n polÃ­tica y la burocracia.
         </p>
 </div>
 <!-- grid fazer vs evitar -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-emerald-500/20 p-5">
-<h4 class="font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">✓</span> El intraemprendimiento es</h4>
+<h4 class="font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> El intraemprendimiento es</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Creación de nuevo valor dentro de la estructura existente</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Asunción de riesgos calculados con recursos de la empresa</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Autonomía con rendición de cuentas clara</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">•</span><span>Iteración rápida con validación en el mercado real</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">â€¢</span><span>CreaciÃ³n de nuevo valor dentro de la estructura existente</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">â€¢</span><span>AsunciÃ³n de riesgos calculados con recursos de la empresa</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">â€¢</span><span>AutonomÃ­a con rendiciÃ³n de cuentas clara</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">â€¢</span><span>IteraciÃ³n rÃ¡pida con validaciÃ³n en el mercado real</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-red-500/20 p-5">
-<h4 class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">✗</span> No lo confundas con</h4>
+<h4 class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âœ—</span> No lo confundas con</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Simplemente "ser creativo" en el trabajo cotidiano</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Proyectos de mejora incremental sin riesgo real</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Startup interna sin presupuesto ni patrocinador dedicado</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Hackathon aislado sin continuidad estructural</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Simplemente "ser creativo" en el trabajo cotidiano</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Proyectos de mejora incremental sin riesgo real</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Startup interna sin presupuesto ni patrocinador dedicado</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Hackathon aislado sin continuidad estructural</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t1-hist">
-          La historia del intraemprendimiento está marcada por casos emblemáticos: el <strong class="text-purple-400">Post-it</strong> (3M, 1974) nació de un adhesivo «fallido» que Spencer Silver no lograba tirar; el <strong class="text-purple-400">PlayStation</strong> surgió de un proyecto paralelo de Ken Kutaragi, ignorado por Sony Electronics hasta convertirse en una división multimillonaria; y el <strong class="text-purple-400">Gmail</strong> surgió directamente de la política del 20% de Google. El patrón se repite: una persona con tolerancia a la ambigüedad, acceso informal a recursos y al menos un patrocinador ejecutivo que cree en ella antes de que existan los números.
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t1-hist">
+          La historia del intraemprendimiento estÃ¡ marcada por casos emblemÃ¡ticos: el <strong class="text-purple-400">Post-it</strong> (3M, 1974) naciÃ³ de un adhesivo Â«fallidoÂ» que Spencer Silver no lograba tirar; el <strong class="text-purple-400">PlayStation</strong> surgiÃ³ de un proyecto paralelo de Ken Kutaragi, ignorado por Sony Electronics hasta convertirse en una divisiÃ³n multimillonaria; y el <strong class="text-purple-400">Gmail</strong> surgiÃ³ directamente de la polÃ­tica del 20% de Google. El patrÃ³n se repite: una persona con tolerancia a la ambigÃ¼edad, acceso informal a recursos y al menos un patrocinador ejecutivo que cree en ella antes de que existan los nÃºmeros.
         </p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🧠 Perfil y motivaciones del intraemprendedor</h2>
+<h2 class="text-2xl font-bold">ðŸ§  Perfil y motivaciones del intraemprendedor</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t2-p1">
-        No toda persona colaboradora comprometida es intraemprendedora. El perfil es específico y, muchas veces, incómodo para los gestores tradicionales: alta tolerancia a la ambigüedad, orientación por la misión más que por la jerarquía y disposición a cuestionar el statu quo incluso corriendo riesgos políticos. Identificar y nutrir este perfil es tan importante como cualquier proceso o estructura.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">
+        No toda persona colaboradora comprometida es intraemprendedora. El perfil es especÃ­fico y, muchas veces, incÃ³modo para los gestores tradicionales: alta tolerancia a la ambigÃ¼edad, orientaciÃ³n por la misiÃ³n mÃ¡s que por la jerarquÃ­a y disposiciÃ³n a cuestionar el statu quo incluso corriendo riesgos polÃ­ticos. Identificar y nutrir este perfil es tan importante como cualquier proceso o estructura.
       </p>
 <!-- caracteristicas em timeline -->
 <div class="space-y-4 mb-6">
@@ -392,9 +392,9 @@
 <span class="text-purple-400 font-bold text-sm">A</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">La autonomía como combustible</h4>
-<p class="text-sm text-neutral-400 mb-2">Motivado por «hacer», no por el título</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-2-t2-a">El intraemprendedor típico se mueve por la posibilidad de construir algo real, no por una trayectoria profesional lineal. Acepta un salario por debajo del máximo del mercado a cambio de libertad para ejecutar. Cuando la empresa le quita esa libertad (demasiados comités, demasiadas revisiones), se va.</p>
+<h4 class="font-semibold text-white mb-1">La autonomÃ­a como combustible</h4>
+<p class="text-sm text-neutral-400 mb-2">Motivado por Â«hacerÂ», no por el tÃ­tulo</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-2-t2-a">El intraemprendedor tÃ­pico se mueve por la posibilidad de construir algo real, no por una trayectoria profesional lineal. Acepta un salario por debajo del mÃ¡ximo del mercado a cambio de libertad para ejecutar. Cuando la empresa le quita esa libertad (demasiados comitÃ©s, demasiadas revisiones), se va.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -402,9 +402,9 @@
 <span class="text-cyan-400 font-bold text-sm">B</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">Tolerancia a la ambigüedad</h4>
-<p class="text-sm text-neutral-400 mb-2">Cómodo sin tener el mapa completo</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-2-t2-b">Mientras el gerente tradicional busca datos suficientes antes de actuar, el intraemprendedor actúa con datos mínimos y aprende sobre la marcha. Esta característica lo hace valioso en contextos de alta incertidumbre, pero frustrante en procesos de planificación anual rígidos.</p>
+<h4 class="font-semibold text-white mb-1">Tolerancia a la ambigÃ¼edad</h4>
+<p class="text-sm text-neutral-400 mb-2">CÃ³modo sin tener el mapa completo</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-2-t2-b">Mientras el gerente tradicional busca datos suficientes antes de actuar, el intraemprendedor actÃºa con datos mÃ­nimos y aprende sobre la marcha. Esta caracterÃ­stica lo hace valioso en contextos de alta incertidumbre, pero frustrante en procesos de planificaciÃ³n anual rÃ­gidos.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -412,9 +412,9 @@
 <span class="text-purple-400 font-bold text-sm">C</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">Pensamiento sistémico + ejecución táctil</h4>
-<p class="text-sm text-neutral-400 mb-2">Ve el panorama completo y aun así impulsa el código</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-2-t2-c">Los intraemprendedores sólidos se mueven entre la estrategia y la ejecución operativa. Entienden el posicionamiento competitivo y, aun así, no temen llamar a un cliente a las 8 de la mañana para validar una hipótesis. Esta fluidez entre niveles es poco común y debe protegerse — no domesticarse en un rol demasiado especializado.</p>
+<h4 class="font-semibold text-white mb-1">Pensamiento sistÃ©mico + ejecuciÃ³n tÃ¡ctil</h4>
+<p class="text-sm text-neutral-400 mb-2">Ve el panorama completo y aun asÃ­ impulsa el cÃ³digo</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-2-t2-c">Los intraemprendedores sÃ³lidos se mueven entre la estrategia y la ejecuciÃ³n operativa. Entienden el posicionamiento competitivo y, aun asÃ­, no temen llamar a un cliente a las 8 de la maÃ±ana para validar una hipÃ³tesis. Esta fluidez entre niveles es poco comÃºn y debe protegerse â€” no domesticarse en un rol demasiado especializado.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -422,95 +422,95 @@
 <span class="text-cyan-400 font-bold text-sm">D</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">Red interna y navegación política</h4>
-<p class="text-sm text-neutral-400 mb-2">Sabe de quién necesita permiso y a quién debe pedirle perdón</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m3-2-t2-d">Al contrario del mito del "lobo solitario", los intraemprendedores exitosos tienen habilidades sociales dentro de la organización. Construyen coaliciones informales, saben navegar la política sin dejarse corromper por ella y eligen estratégicamente cuándo romper las reglas y cuándo pedir autorización.</p>
+<h4 class="font-semibold text-white mb-1">Red interna y navegaciÃ³n polÃ­tica</h4>
+<p class="text-sm text-neutral-400 mb-2">Sabe de quiÃ©n necesita permiso y a quiÃ©n debe pedirle perdÃ³n</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-2-t2-d">Al contrario del mito del "lobo solitario", los intraemprendedores exitosos tienen habilidades sociales dentro de la organizaciÃ³n. Construyen coaliciones informales, saben navegar la polÃ­tica sin dejarse corromper por ella y eligen estratÃ©gicamente cuÃ¡ndo romper las reglas y cuÃ¡ndo pedir autorizaciÃ³n.</p>
 </div>
 </div>
 </div>
 <!-- dica pratica -->
 <div class="bg-primary/10 border border-primary/40 rounded-xl p-5 mb-6">
-<h4 class="font-semibold text-primary mb-2 flex items-center"><span class="mr-2">⚡</span> Cómo identificar intraemprendedores en tu empresa</h4>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t2-dica">Pregunta: "¿Quién de aquí ha hecho algo que técnicamente estaba fuera de su alcance porque creía que era lo correcto?" Quien responda con ejemplos específicos (no genéricos) es quien estás buscando. Otra señal: quien más suele decir "¿por qué no hacemos X?" y luego intenta hacer X sin esperar permiso formal.</p>
+<h4 class="font-semibold text-primary mb-2 flex items-center"><span class="mr-2">âš¡</span> CÃ³mo identificar intraemprendedores en tu empresa</h4>
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t2-dica">Pregunta: "Â¿QuiÃ©n de aquÃ­ ha hecho algo que tÃ©cnicamente estaba fuera de su alcance porque creÃ­a que era lo correcto?" Quien responda con ejemplos especÃ­ficos (no genÃ©ricos) es quien estÃ¡s buscando. Otra seÃ±al: quien mÃ¡s suele decir "Â¿por quÃ© no hacemos X?" y luego intenta hacer X sin esperar permiso formal.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🏗️ Estructuras de apoyo: tiempo, presupuesto y Sponsor</h2>
+<h2 class="text-2xl font-bold">ðŸ—ï¸ Estructuras de apoyo: tiempo, presupuesto y Sponsor</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t3-p1">
-        El intraemprendimiento sin estructura es un pasatiempo corporativo. Los tres recursos críticos — tiempo dedicado, presupuesto propio y patrocinador ejecutivo — deben coexistir. La ausencia de cualquiera de ellos no solo retrasa el proyecto: envía un poderoso mensaje cultural de que la empresa no toma en serio el programa.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">
+        El intraemprendimiento sin estructura es un pasatiempo corporativo. Los tres recursos crÃ­ticos â€” tiempo dedicado, presupuesto propio y patrocinador ejecutivo â€” deben coexistir. La ausencia de cualquiera de ellos no solo retrasa el proyecto: envÃ­a un poderoso mensaje cultural de que la empresa no toma en serio el programa.
       </p>
 <!-- tres colunas -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-5">
-<div class="text-3xl mb-3">⏱️</div>
+<div class="text-3xl mb-3">â±ï¸</div>
 <h4 class="font-semibold text-purple-400 mb-2">Tiempo protegido</h4>
-<p class="text-sm text-neutral-300 leading-relaxed" data-inema-block="m3-2-t3-tempo">No basta con decir "puedes trabajar en proyectos propios". Hay que proteger ese tiempo en el calendario, como hace Google con el 20% formal. Sin protección institucional, el gestor inmediato siempre reasignará al intraemprendedor para "apagar incendios" del negocio principal.</p>
+<p class="text-sm text-neutral-300 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-tempo">No basta con decir "puedes trabajar en proyectos propios". Hay que proteger ese tiempo en el calendario, como hace Google con el 20% formal. Sin protecciÃ³n institucional, el gestor inmediato siempre reasignarÃ¡ al intraemprendedor para "apagar incendios" del negocio principal.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-cyan-500/30 p-5">
-<div class="text-3xl mb-3">💰</div>
+<div class="text-3xl mb-3">ðŸ’°</div>
 <h4 class="font-semibold text-cyan-400 mb-2">Presupuesto propio</h4>
-<p class="text-sm text-neutral-300 leading-relaxed" data-inema-block="m3-2-t3-orc">Un presupuesto pequeño pero real —normalmente de R$50k a R$500k por proyecto en la etapa inicial— es más valioso que un presupuesto ilimitado «sujeto a aprobación». La burocracia de aprobación acaba con el impulso. Contar con presupuesto propio permite contratar entrevistadores, hacer prototipos y probar canales sin depender de un comité.</p>
+<p class="text-sm text-neutral-300 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-orc">Un presupuesto pequeÃ±o pero real â€”normalmente de R$50k a R$500k por proyecto en la etapa inicialâ€” es mÃ¡s valioso que un presupuesto ilimitado Â«sujeto a aprobaciÃ³nÂ». La burocracia de aprobaciÃ³n acaba con el impulso. Contar con presupuesto propio permite contratar entrevistadores, hacer prototipos y probar canales sin depender de un comitÃ©.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-5">
-<div class="text-3xl mb-3">🛡️</div>
+<div class="text-3xl mb-3">ðŸ›¡ï¸</div>
 <h4 class="font-semibold text-purple-400 mb-2">Sponsor ejecutivo</h4>
-<p class="text-sm text-neutral-300 leading-relaxed" data-inema-block="m3-2-t3-spon">El sponsor es quien elimina las barreras cuando el proyecto encuentra resistencia interna, y SIEMPRE la encuentra. No tiene que ser el CEO, pero sí debe tener autoridad real sobre los recursos y acceso directo a quien toma la decisión final. Sin sponsor, el primer «no» de un gerente intermedio acaba con el proyecto.</p>
+<p class="text-sm text-neutral-300 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-spon">El sponsor es quien elimina las barreras cuando el proyecto encuentra resistencia interna, y SIEMPRE la encuentra. No tiene que ser el CEO, pero sÃ­ debe tener autoridad real sobre los recursos y acceso directo a quien toma la decisiÃ³n final. Sin sponsor, el primer Â«noÂ» de un gerente intermedio acaba con el proyecto.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-base font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🚦</span> Señales de que la estructura es real (no es teatro)
+<span class="mr-2">ðŸš¦</span> SeÃ±ales de que la estructura es real (no es teatro)
         </h3>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>El intraemprendedor puede decir «no» a una tarea del negocio principal sin recibir un castigo</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Hay una partida presupuestaria con código de centro de costos propio, no prestado</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>El sponsor participa en las reuniones del proyecto, no solo en la presentación de lanzamiento</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Cuando el proyecto fracasa, no hay castigo público: hay una retrospectiva documentada</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Presupuesto «disponible después de la aprobación del board»: eso no es una estructura, es una promesa</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Patrocinador que «apoya» pero nunca elimina ninguna barrera real; y patrocinador de fachada</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>El intraemprendedor puede decir Â«noÂ» a una tarea del negocio principal sin recibir un castigo</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Hay una partida presupuestaria con cÃ³digo de centro de costos propio, no prestado</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>El sponsor participa en las reuniones del proyecto, no solo en la presentaciÃ³n de lanzamiento</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">âœ“</span><span>Cuando el proyecto fracasa, no hay castigo pÃºblico: hay una retrospectiva documentada</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Presupuesto Â«disponible despuÃ©s de la aprobaciÃ³n del boardÂ»: eso no es una estructura, es una promesa</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Patrocinador que Â«apoyaÂ» pero nunca elimina ninguna barrera real; y patrocinador de fachada</span></li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">🔬 Modelos: Google 20%, Skunk Works y garajes</h2>
+<h2 class="text-2xl font-bold">ðŸ”¬ Modelos: Google 20%, Skunk Works y garajes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t4-p1">
-        Tres arquetipos dominan la literatura y la práctica del intraemprendimiento. Cada uno resuelve el problema de la autonomía de forma diferente, y cada uno tiene trade-offs críticos que rara vez aparecen en los case studies superficiales. Conocer los tres en profundidad evita la trampa de copiar la forma sin entender la sustancia.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">
+        Tres arquetipos dominan la literatura y la prÃ¡ctica del intraemprendimiento. Cada uno resuelve el problema de la autonomÃ­a de forma diferente, y cada uno tiene trade-offs crÃ­ticos que rara vez aparecen en los case studies superficiales. Conocer los tres en profundidad evita la trampa de copiar la forma sin entender la sustancia.
       </p>
 <!-- modelo Skunk Works -->
 <div class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-5">
 <div class="flex items-start space-x-4">
-<div class="text-3xl">✈️</div>
+<div class="text-3xl">âœˆï¸</div>
 <div class="flex-1">
 <h3 class="text-lg font-semibold text-purple-400 mb-1">Lockheed Skunk Works (1943)</h3>
-<p class="text-xs text-neutral-500 mb-3">Origen del modelo de "equipo autónomo aislado"</p>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t4-skunk">
-              Creado por <strong class="text-purple-400">Clarence "Kelly" Johnson</strong> en Lockheed durante la Segunda Guerra Mundial, Skunk Works nació de la necesidad de desarrollar el avión a reacción P-80 Shooting Star en tiempo récord: 143 días, frente al plazo estándar de años. La fórmula: un equipo pequeño (menos de 25 personas), aislamiento físico y burocrático del resto de la empresa, relación directa con el cliente (USAF) y autonomía total sobre las decisiones técnicas. El resultado fue el P-80, el U-2, el SR-71 Blackbird y el F-117 Stealth, todos desarrollados por un equipo que representaba menos del 1% de los empleados de Lockheed.
+<p class="text-xs text-neutral-500 mb-3">Origen del modelo de "equipo autÃ³nomo aislado"</p>
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t4-skunk">
+              Creado por <strong class="text-purple-400">Clarence "Kelly" Johnson</strong> en Lockheed durante la Segunda Guerra Mundial, Skunk Works naciÃ³ de la necesidad de desarrollar el aviÃ³n a reacciÃ³n P-80 Shooting Star en tiempo rÃ©cord: 143 dÃ­as, frente al plazo estÃ¡ndar de aÃ±os. La fÃ³rmula: un equipo pequeÃ±o (menos de 25 personas), aislamiento fÃ­sico y burocrÃ¡tico del resto de la empresa, relaciÃ³n directa con el cliente (USAF) y autonomÃ­a total sobre las decisiones tÃ©cnicas. El resultado fue el P-80, el U-2, el SR-71 Blackbird y el F-117 Stealth, todos desarrollados por un equipo que representaba menos del 1% de los empleados de Lockheed.
               <br/><br/>
-              Las <strong class="text-purple-400">14 reglas de Kelly Johnson</strong> — las «barandas de seguridad» de Skunk Works —definen el modelo: número mínimo de personas, informes mínimos, acceso directo a quien toma las decisiones e inspección limitada por parte de la organización matriz. La paradoja: cuanto más intenta la empresa controlar Skunk Works, más pierde la ventaja que justifica su existencia.
+              Las <strong class="text-purple-400">14 reglas de Kelly Johnson</strong> â€” las Â«barandas de seguridadÂ» de Skunk Works â€”definen el modelo: nÃºmero mÃ­nimo de personas, informes mÃ­nimos, acceso directo a quien toma las decisiones e inspecciÃ³n limitada por parte de la organizaciÃ³n matriz. La paradoja: cuanto mÃ¡s intenta la empresa controlar Skunk Works, mÃ¡s pierde la ventaja que justifica su existencia.
             </p>
 </div>
 </div>
@@ -518,14 +518,14 @@
 <!-- modelo Google 20% -->
 <div class="bg-dark-800 rounded-xl border border-cyan-500/30 p-6 mb-5">
 <div class="flex items-start space-x-4">
-<div class="text-3xl">🔍</div>
+<div class="text-3xl">ðŸ”</div>
 <div class="flex-1">
 <h3 class="text-lg font-semibold text-cyan-400 mb-1">Google 20% Time (2004)</h3>
 <p class="text-xs text-neutral-500 mb-3">El modelo distribuido: cada ingeniero es un posible intraemprendedor</p>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t4-google">
-              Inspirada en la política del 15% de 3M (que dio origen al Post-it), la regla del 20% de Google permitía que los ingenieros dedicaran un día a la semana a proyectos de su elección. Gmail, Google News, Google Maps y AdSense nacieron de este programa. La diferencia con Skunk Works: es distribuido (cualquier ingeniero puede participar), informal (no requiere aprobación previa) y de bajo costo estructural.
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t4-google">
+              Inspirada en la polÃ­tica del 15% de 3M (que dio origen al Post-it), la regla del 20% de Google permitÃ­a que los ingenieros dedicaran un dÃ­a a la semana a proyectos de su elecciÃ³n. Gmail, Google News, Google Maps y AdSense nacieron de este programa. La diferencia con Skunk Works: es distribuido (cualquier ingeniero puede participar), informal (no requiere aprobaciÃ³n previa) y de bajo costo estructural.
               <br/><br/>
-              El punto crítico que pocos mencionan: Google 20% funcionó a gran escala porque la empresa tenía una sólida cultura de ingeniería, métricas claras de impacto y líderes que realmente usaban los productos internos. Las empresas que intentaron copiar el modelo sin estos requisitos previos generaron "20% de navegación en LinkedIn".
+              El punto crÃ­tico que pocos mencionan: Google 20% funcionÃ³ a gran escala porque la empresa tenÃ­a una sÃ³lida cultura de ingenierÃ­a, mÃ©tricas claras de impacto y lÃ­deres que realmente usaban los productos internos. Las empresas que intentaron copiar el modelo sin estos requisitos previos generaron "20% de navegaciÃ³n en LinkedIn".
             </p>
 </div>
 </div>
@@ -533,151 +533,151 @@
 <!-- modelo garagem -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-start space-x-4">
-<div class="text-3xl">🏠</div>
+<div class="text-3xl">ðŸ </div>
 <div class="flex-1">
 <h3 class="text-lg font-semibold text-white mb-1">Modelo Garaje / Studio</h3>
-<p class="text-xs text-neutral-500 mb-3">Espacios físicos dedicados — IBM Garage, Amazon Working Backwards, Studio X</p>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t4-garage">
-              Un espacio físico separado —«garaje»— donde los equipos trabajan con métodos de startup: tableros de lean canvas en la pared, iteraciones semanales, clientes reales desde el día 1. IBM Garage (inaugurado en 2016) es el modelo más replicado: parejas de consultores de IBM y colaboradores del cliente trabajan juntos en sprints de 4-8 semanas. La ventaja frente a Skunk Works es que el modelo se puede repetir y escalar: no depende de un «Kelly Johnson». La desventaja: puede convertirse en consultoría disfrazada de innovación si los resultados se quedan en PowerPoint.
+<p class="text-xs text-neutral-500 mb-3">Espacios fÃ­sicos dedicados â€” IBM Garage, Amazon Working Backwards, Studio X</p>
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t4-garage">
+              Un espacio fÃ­sico separado â€”Â«garajeÂ»â€” donde los equipos trabajan con mÃ©todos de startup: tableros de lean canvas en la pared, iteraciones semanales, clientes reales desde el dÃ­a 1. IBM Garage (inaugurado en 2016) es el modelo mÃ¡s replicado: parejas de consultores de IBM y colaboradores del cliente trabajan juntos en sprints de 4-8 semanas. La ventaja frente a Skunk Works es que el modelo se puede repetir y escalar: no depende de un Â«Kelly JohnsonÂ». La desventaja: puede convertirse en consultorÃ­a disfrazada de innovaciÃ³n si los resultados se quedan en PowerPoint.
             </p>
 </div>
 </div>
 </div>
 <!-- box dados -->
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-5 mb-6">
-<h4 class="font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">📊</span> Datos comparativos</h4>
+<h4 class="font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ðŸ“Š</span> Datos comparativos</h4>
 <div class="grid grid-cols-3 gap-3 text-sm">
 <div class="text-center">
 <div class="text-2xl font-bold text-purple-400">~1%</div>
-<div class="text-neutral-400 text-xs">tamaño de Skunk Works en relación con Lockheed</div>
+<div class="text-neutral-400 text-xs">tamaÃ±o de Skunk Works en relaciÃ³n con Lockheed</div>
 </div>
 <div class="text-center">
 <div class="text-2xl font-bold text-cyan-400">20%</div>
-<div class="text-neutral-400 text-xs">del tiempo de ingeniería de Google — generó ~50% de los nuevos productos de 2004-2012</div>
+<div class="text-neutral-400 text-xs">del tiempo de ingenierÃ­a de Google â€” generÃ³ ~50% de los nuevos productos de 2004-2012</div>
 </div>
 <div class="text-center">
 <div class="text-2xl font-bold text-blue-400">6x</div>
-<div class="text-neutral-400 text-xs">más rápido que los proyectos tradicionales en IBM Garage (dato interno, 2019)</div>
+<div class="text-neutral-400 text-xs">mÃ¡s rÃ¡pido que los proyectos tradicionales en IBM Garage (dato interno, 2019)</div>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">⚖️ Autonomía con límites de seguridad</h2>
+<h2 class="text-2xl font-bold">âš–ï¸ AutonomÃ­a con lÃ­mites de seguridad</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t5-p1">
-        El mayor error de las empresas al crear programas de intraemprendimiento es oscilar entre dos extremos igualmente destructivos: el control excesivo (que sofoca la innovación) o la libertad total (que desvincula el proyecto de la estrategia). La solución es el concepto de <strong class="text-purple-400">barandillas</strong>: límites que protegen sin restringir. Kelly Johnson lo entendió en 1943; la gestión moderna todavía lucha por encontrar el equilibrio.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">
+        El mayor error de las empresas al crear programas de intraemprendimiento es oscilar entre dos extremos igualmente destructivos: el control excesivo (que sofoca la innovaciÃ³n) o la libertad total (que desvincula el proyecto de la estrategia). La soluciÃ³n es el concepto de <strong class="text-purple-400">barandillas</strong>: lÃ­mites que protegen sin restringir. Kelly Johnson lo entendiÃ³ en 1943; la gestiÃ³n moderna todavÃ­a lucha por encontrar el equilibrio.
       </p>
 <!-- conceito guarda-corpos -->
 <div class="bg-gradient-to-br from-purple-900/20 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-purple-400 mb-4">Los 4 límites de seguridad que funcionan</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-4">Los 4 lÃ­mites de seguridad que funcionan</h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold text-xs">1</span>
 <div>
-<strong class="text-white text-sm">Alineación estratégica, no aprobación operativa.</strong>
-<p class="text-neutral-400 text-sm mt-1" data-inema-block="m3-2-t5-g1">La empresa define «en qué ámbitos queremos innovar» (ej.: salud preventiva, logística de última milla, servicios financieros B2B). Dentro de esos ámbitos, el intraemprendedor tiene autonomía total sobre el método, los socios, la tecnología y los plazos. Fuera de ellos, necesita aprobación para continuar, no para empezar.</p>
+<strong class="text-white text-sm">AlineaciÃ³n estratÃ©gica, no aprobaciÃ³n operativa.</strong>
+<p class="text-neutral-400 text-sm mt-1" data-ARCKHÉ-block="m3-2-t5-g1">La empresa define Â«en quÃ© Ã¡mbitos queremos innovarÂ» (ej.: salud preventiva, logÃ­stica de Ãºltima milla, servicios financieros B2B). Dentro de esos Ã¡mbitos, el intraemprendedor tiene autonomÃ­a total sobre el mÃ©todo, los socios, la tecnologÃ­a y los plazos. Fuera de ellos, necesita aprobaciÃ³n para continuar, no para empezar.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-cyan-500/20 flex items-center justify-center text-cyan-400 font-bold text-xs">2</span>
 <div>
-<strong class="text-white text-sm">Revisiones por etapas (stage-gates), no aprobación continua.</strong>
-<p class="text-neutral-400 text-sm mt-1" data-inema-block="m3-2-t5-g2">Cada stage-gate tiene criterios claros de "continúa / detente / pivota". Entre los gates, cero interferencias. Esto es distinto de una "reunión semanal de seguimiento", que es control disfrazado de acompañamiento.</p>
+<strong class="text-white text-sm">Revisiones por etapas (stage-gates), no aprobaciÃ³n continua.</strong>
+<p class="text-neutral-400 text-sm mt-1" data-ARCKHÉ-block="m3-2-t5-g2">Cada stage-gate tiene criterios claros de "continÃºa / detente / pivota". Entre los gates, cero interferencias. Esto es distinto de una "reuniÃ³n semanal de seguimiento", que es control disfrazado de acompaÃ±amiento.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold text-xs">3</span>
 <div>
-<strong class="text-white text-sm">Límites financieros claros (sin escalamiento implícito).</strong>
-<p class="text-neutral-400 text-sm mt-1" data-inema-block="m3-2-t5-g3">El intraemprendedor sabe exactamente cuánto puede gastar sin aprobación adicional. Por lo general: hasta X reales por decisión individual, hasta Y reales por sprint, hasta Z reales en total antes de la etapa de escalamiento. Las cifras claras generan confianza; sin ellas, cada decisión de gasto se vuelve política.</p>
+<strong class="text-white text-sm">LÃ­mites financieros claros (sin escalamiento implÃ­cito).</strong>
+<p class="text-neutral-400 text-sm mt-1" data-ARCKHÉ-block="m3-2-t5-g3">El intraemprendedor sabe exactamente cuÃ¡nto puede gastar sin aprobaciÃ³n adicional. Por lo general: hasta X reales por decisiÃ³n individual, hasta Y reales por sprint, hasta Z reales en total antes de la etapa de escalamiento. Las cifras claras generan confianza; sin ellas, cada decisiÃ³n de gasto se vuelve polÃ­tica.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-cyan-500/20 flex items-center justify-center text-cyan-400 font-bold text-xs">4</span>
 <div>
-<strong class="text-white text-sm">Cumplimiento no negociable (legal, ético, de marca).</strong>
-<p class="text-neutral-400 text-sm mt-1" data-inema-block="m3-2-t5-g4">Autonomía total sobre «cómo». Cero autonomía sobre «qué es éticamente aceptable». El intraemprendedor puede elegir cualquier tecnología y cualquier modelo de negocio, pero no puede infringir la LGPD, perjudicar a los clientes existentes ni comprometer la reputación de la marca. Estos límites son innegociables y deben explicitarse desde el día 1.</p>
+<strong class="text-white text-sm">Cumplimiento no negociable (legal, Ã©tico, de marca).</strong>
+<p class="text-neutral-400 text-sm mt-1" data-ARCKHÉ-block="m3-2-t5-g4">AutonomÃ­a total sobre Â«cÃ³moÂ». Cero autonomÃ­a sobre Â«quÃ© es Ã©ticamente aceptableÂ». El intraemprendedor puede elegir cualquier tecnologÃ­a y cualquier modelo de negocio, pero no puede infringir la LGPD, perjudicar a los clientes existentes ni comprometer la reputaciÃ³n de la marca. Estos lÃ­mites son innegociables y deben explicitarse desde el dÃ­a 1.</p>
 </div>
 </div>
 </div>
 </div>
 <!-- alert box -->
 <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-5 mb-6">
-<h4 class="font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> Trampa clásica: "autonomía" que no lo es</h4>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t5-warn">Muchas empresas anuncian «autonomía total», pero mantienen reuniones de seguimiento semanales, exigen la aprobación de RR. HH. para cualquier contratación temporal y piden una actualización mensual al consejo. Eso no es autonomía: es micromanagement con otro vocabulario. El intraemprendedor percibe la inconsistencia durante los primeros 30 días y, si no se va, adapta su comportamiento para sobrevivir al entorno político, y pierde precisamente lo que lo hacía valioso.</p>
+<h4 class="font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Trampa clÃ¡sica: "autonomÃ­a" que no lo es</h4>
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t5-warn">Muchas empresas anuncian Â«autonomÃ­a totalÂ», pero mantienen reuniones de seguimiento semanales, exigen la aprobaciÃ³n de RR. HH. para cualquier contrataciÃ³n temporal y piden una actualizaciÃ³n mensual al consejo. Eso no es autonomÃ­a: es micromanagement con otro vocabulario. El intraemprendedor percibe la inconsistencia durante los primeros 30 dÃ­as y, si no se va, adapta su comportamiento para sobrevivir al entorno polÃ­tico, y pierde precisamente lo que lo hacÃ­a valioso.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🛡️ Riesgos y cómo retener el talento emprendedor</h2>
+<h2 class="text-2xl font-bold">ðŸ›¡ï¸ Riesgos y cÃ³mo retener el talento emprendedor</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t6-p1">
-        El mayor riesgo del intraemprendimiento no es que el proyecto fracase, sino que el intraemprendedor se vaya después de que el proyecto tenga éxito. Hay un ciclo perverso bien documentado: la empresa invierte en la formación y autonomía de una persona talentosa; esa persona aprende a construir algo desde cero, tiene suficiente éxito para ganar confianza y luego se va para fundar su propia empresa, llevándose conocimientos, contactos y, con frecuencia, una versión mejorada de lo que construyó internamente.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">
+        El mayor riesgo del intraemprendimiento no es que el proyecto fracase, sino que el intraemprendedor se vaya despuÃ©s de que el proyecto tenga Ã©xito. Hay un ciclo perverso bien documentado: la empresa invierte en la formaciÃ³n y autonomÃ­a de una persona talentosa; esa persona aprende a construir algo desde cero, tiene suficiente Ã©xito para ganar confianza y luego se va para fundar su propia empresa, llevÃ¡ndose conocimientos, contactos y, con frecuencia, una versiÃ³n mejorada de lo que construyÃ³ internamente.
       </p>
 <!-- grid riscos -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-red-400 mb-3">Riesgos para la empresa</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">▸</span><span><strong class="text-white">Fuga después del éxito:</strong> El intraemprendedor se va después de validar el modelo y crea una startup competidora</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">▸</span><span><strong class="text-white">Contaminación cultural:</strong> Castigar públicamente el fracaso desalienta futuras iniciativas</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">▸</span><span><strong class="text-white">Dependencia de un héroe:</strong> El programa depende de 1-2 personas; cuando se van, colapsa</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">▸</span><span><strong class="text-white">Canibalización:</strong> La innovación interna amenaza la línea de ingresos existente; la empresa la bloquea</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â–¸</span><span><strong class="text-white">Fuga despuÃ©s del Ã©xito:</strong> El intraemprendedor se va despuÃ©s de validar el modelo y crea una startup competidora</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â–¸</span><span><strong class="text-white">ContaminaciÃ³n cultural:</strong> Castigar pÃºblicamente el fracaso desalienta futuras iniciativas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â–¸</span><span><strong class="text-white">Dependencia de un hÃ©roe:</strong> El programa depende de 1-2 personas; cuando se van, colapsa</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â–¸</span><span><strong class="text-white">CanibalizaciÃ³n:</strong> La innovaciÃ³n interna amenaza la lÃ­nea de ingresos existente; la empresa la bloquea</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-3">Estrategias de retención</h4>
+<h4 class="font-semibold text-purple-400 mb-3">Estrategias de retenciÃ³n</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">▸</span><span><strong class="text-white">Equity sintético:</strong> Participación en los resultados del proyecto que lideró el intraemprendedor</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">▸</span><span><strong class="text-white">Progresión de la misión:</strong> Cada éxito abre un proyecto de mayor alcance; no implica volver al core</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">▸</span><span><strong class="text-white">Reconocimiento público:</strong> Crédito nominal (no solo de la empresa) en lanzamientos y comunicados de prensa</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">▸</span><span><strong class="text-white">Títulos que reflejan el impacto:</strong> "Fundador interno" en vez de "Gerente de proyectos especiales"</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â–¸</span><span><strong class="text-white">Equity sintÃ©tico:</strong> ParticipaciÃ³n en los resultados del proyecto que liderÃ³ el intraemprendedor</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â–¸</span><span><strong class="text-white">ProgresiÃ³n de la misiÃ³n:</strong> Cada Ã©xito abre un proyecto de mayor alcance; no implica volver al core</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â–¸</span><span><strong class="text-white">Reconocimiento pÃºblico:</strong> CrÃ©dito nominal (no solo de la empresa) en lanzamientos y comunicados de prensa</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â–¸</span><span><strong class="text-white">TÃ­tulos que reflejan el impacto:</strong> "Fundador interno" en vez de "Gerente de proyectos especiales"</span></li>
 </ul>
 </div>
 </div>
 <!-- o ciclo de retencao -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-base font-semibold text-white mb-4">Por qué el equity sintético importa más que el salario</h3>
-<p class="text-neutral-300 text-sm leading-relaxed mb-4" data-inema-block="m3-2-t6-eq">
-          Los intraemprendedores no eligen quedarse por dinero — se quedan por la misión y el sentido de pertenencia. El equity sintético (participación en los resultados del proyecto, bono vinculado a métricas que el propio intraemprendedor ayudó a definir) es la única forma de recrear el vínculo emocional que un cofundador externo tiene con su startup. Sin eso, la empresa es solo un «employer of record» para alguien que, psicológicamente, ya se considera fundador de algo.
+<h3 class="text-base font-semibold text-white mb-4">Por quÃ© el equity sintÃ©tico importa mÃ¡s que el salario</h3>
+<p class="text-neutral-300 text-sm leading-relaxed mb-4" data-ARCKHÉ-block="m3-2-t6-eq">
+          Los intraemprendedores no eligen quedarse por dinero â€” se quedan por la misiÃ³n y el sentido de pertenencia. El equity sintÃ©tico (participaciÃ³n en los resultados del proyecto, bono vinculado a mÃ©tricas que el propio intraemprendedor ayudÃ³ a definir) es la Ãºnica forma de recrear el vÃ­nculo emocional que un cofundador externo tiene con su startup. Sin eso, la empresa es solo un Â«employer of recordÂ» para alguien que, psicolÃ³gicamente, ya se considera fundador de algo.
         </p>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t6-eq2">
-          Entre las empresas que implementaron con éxito programas de equity sintético se incluye <strong class="text-purple-400">Intuit</strong> (Design for Delight), la <strong class="text-purple-400">Amazon</strong> (responsabilidad individual de principio a fin, con PLs que actúan como CEOs de miniempresas) y la <strong class="text-purple-400">Haier</strong> (modelo de microempresas internas con P&amp;L propio). El principio común: el intraemprendedor debe sentir que "construyó algo que es parcialmente mío", aunque legalmente sea 100% de la empresa.
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t6-eq2">
+          Entre las empresas que implementaron con Ã©xito programas de equity sintÃ©tico se incluye <strong class="text-purple-400">Intuit</strong> (Design for Delight), la <strong class="text-purple-400">Amazon</strong> (responsabilidad individual de principio a fin, con PLs que actÃºan como CEOs de miniempresas) y la <strong class="text-purple-400">Haier</strong> (modelo de microempresas internas con P&amp;L propio). El principio comÃºn: el intraemprendedor debe sentir que "construyÃ³ algo que es parcialmente mÃ­o", aunque legalmente sea 100% de la empresa.
         </p>
 </div>
 <!-- dica final -->
 <div class="bg-primary/10 border border-primary/40 rounded-xl p-5 mb-6">
-<h4 class="font-semibold text-primary mb-2 flex items-center"><span class="mr-2">⚡</span> La pregunta que todo líder debe hacerse</h4>
-<p class="text-neutral-300 text-sm leading-relaxed" data-inema-block="m3-2-t6-dica">"Si este intraemprendedor se fuera mañana y fundara una startup con lo que aprendió aquí, ¿cuánto tiempo tardaría en competir directamente con nosotros?" Si la respuesta es "menos de 18 meses", tienes un problema crítico de retención — y probablemente no le estás dando a este talento lo que realmente necesita para quedarse.</p>
+<h4 class="font-semibold text-primary mb-2 flex items-center"><span class="mr-2">âš¡</span> La pregunta que todo lÃ­der debe hacerse</h4>
+<p class="text-neutral-300 text-sm leading-relaxed" data-ARCKHÉ-block="m3-2-t6-dica">"Si este intraemprendedor se fuera maÃ±ana y fundara una startup con lo que aprendiÃ³ aquÃ­, Â¿cuÃ¡nto tiempo tardarÃ­a en competir directamente con nosotros?" Si la respuesta es "menos de 18 meses", tienes un problema crÃ­tico de retenciÃ³n â€” y probablemente no le estÃ¡s dando a este talento lo que realmente necesita para quedarse.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
@@ -685,62 +685,62 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">🦾</span> Resumen del módulo
+<span class="mr-3">ðŸ¦¾</span> Resumen del mÃ³dulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">Gifford Pinchot acuñó el concepto en 1978</strong>
-<span class="text-neutral-400"> — emprender desde dentro usando los recursos de la empresa matriz, a cambio de cambiar velocidad de arranque por navegación política</span>
+<strong class="text-white">Gifford Pinchot acuÃ±Ã³ el concepto en 1978</strong>
+<span class="text-neutral-400"> â€” emprender desde dentro usando los recursos de la empresa matriz, a cambio de cambiar velocidad de arranque por navegaciÃ³n polÃ­tica</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">El perfil intraemprendedor es específico</strong>
-<span class="text-neutral-400"> — autonomía como combustible, tolerancia a la ambigüedad, capacidad de transitar entre la estrategia y la ejecución, habilidad política interna</span>
+<strong class="text-white">El perfil intraemprendedor es especÃ­fico</strong>
+<span class="text-neutral-400"> â€” autonomÃ­a como combustible, tolerancia a la ambigÃ¼edad, capacidad de transitar entre la estrategia y la ejecuciÃ³n, habilidad polÃ­tica interna</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">Tres recursos críticos que deben coexistir</strong>
-<span class="text-neutral-400"> — tiempo protegido, presupuesto propio y un patrocinador ejecutivo real (no nominal)</span>
+<strong class="text-white">Tres recursos crÃ­ticos que deben coexistir</strong>
+<span class="text-neutral-400"> â€” tiempo protegido, presupuesto propio y un patrocinador ejecutivo real (no nominal)</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Tres modelos comprobados</strong>
-<span class="text-neutral-400"> — Skunk Works (aislamiento total), Google 20% (distribuido), Garaje/Studio (espacio dedicado). Cada uno tiene sus propios trade-offs</span>
+<span class="text-neutral-400"> â€” Skunk Works (aislamiento total), Google 20% (distribuido), Garaje/Studio (espacio dedicado). Cada uno tiene sus propios trade-offs</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">Salvaguardas: 4 límites que protegen sin restringir</strong>
-<span class="text-neutral-400"> — alineación estratégica, stage-gates, límites financieros claros, cumplimiento innegociable</span>
+<strong class="text-white">Salvaguardas: 4 lÃ­mites que protegen sin restringir</strong>
+<span class="text-neutral-400"> â€” alineaciÃ³n estratÃ©gica, stage-gates, lÃ­mites financieros claros, cumplimiento innegociable</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">La retención y el riesgo ignorado</strong>
-<span class="text-neutral-400"> — el equity sintético, la progresión de misiones y el reconocimiento público son más eficaces que un aumento de salario para retener a los intraemprendedores</span>
+<strong class="text-white">La retenciÃ³n y el riesgo ignorado</strong>
+<span class="text-neutral-400"> â€” el equity sintÃ©tico, la progresiÃ³n de misiones y el reconocimiento pÃºblico son mÃ¡s eficaces que un aumento de salario para retener a los intraemprendedores</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">Siguiente módulo:</h3>
-<p class="text-neutral-300">3.3 - Innovación Abierta: cómo colaborar con startups, universidades y ecosistemas externos sin perder propiedad intelectual ni agilidad</p>
+<h3 class="font-semibold text-purple-400 mb-2">Siguiente mÃ³dulo:</h3>
+<p class="text-neutral-300">3.3 - InnovaciÃ³n Abierta: cÃ³mo colaborar con startups, universidades y ecosistemas externos sin perder propiedad intelectual ni agilidad</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Volver a la Ruta 3
+            â† Volver a la Ruta 3
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-3.html">
-            Siguiente: 3.3 - Innovación abierta →
+            Siguiente: 3.3 - InnovaciÃ³n abierta â†’
           </a>
 </div>
 </div>
@@ -751,11 +751,11 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
 <div class="flex items-center space-x-2 text-yellow-400">
-<span class="text-xl">💡</span>
-<span class="font-bold">Cultura de innovación</span>
+<span class="text-xl">ðŸ’¡</span>
+<span class="font-bold">Cultura de innovaciÃ³n</span>
 </div>
-<p class="text-neutral-500 text-sm">Módulo 3.2 — Intraemprendimiento</p>
-<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<p class="text-neutral-500 text-sm">MÃ³dulo 3.2 â€” Intraemprendimiento</p>
+<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 </div>
 </footer>
@@ -798,8 +798,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>The Future of Innovation | Innovation Culture</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-11.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-11.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-11.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-11.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-11.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-11.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-11.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-11.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-11.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,7 +236,7 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULE 3.11</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔮 The Future of Innovation</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ”® The Future of Innovation</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">Megatrends reshaping the game, the new profile of the innovative professional, ethics as a competitive advantage, Taleb's antifragility, and the practical roadmap for you to take action tomorrow. A conclusion that connects everything you have learned.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -259,14 +259,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-11" data-inema-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-11" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Megatendencias -->
-<section class="mb-16" data-inema-topic="modulo-3-11#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-11#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🌐 Megatrends Reshaping Innovation</h2>
+<h2 class="text-2xl font-bold">ðŸŒ Megatrends Reshaping Innovation</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-11-t1-p1">
         Innovating without seeing the macro forces is like rowing without knowing the current. Four megatrends are redefining the playing field over the next 10-20 years: <strong class="text-purple-400">General-purpose artificial intelligence</strong>, <strong class="text-purple-400">sustainability and ESG as a market imperative</strong>, <strong class="text-purple-400">decentralization of power and infrastructure</strong> e <strong class="text-purple-400">human longevity as a new market</strong>. Ignoring any one of them means building a strategy on sand.
       </p>
 <!-- SVG Futurista: 4 megatendencias fan-out -->
@@ -299,63 +299,63 @@
 <text fill="#9d8ccc" font-size="9" text-anchor="middle" x="360" y="188">convergence</text>
 <!-- no IA -->
 <rect class="wf-a" fill="#1a1230" height="60" rx="10" stroke="#c084fc" stroke-width="1.5" width="140" x="30" y="30"></rect>
-<text fill="#c084fc" font-size="12" font-weight="600" text-anchor="middle" x="100" y="55">🧠 Generalist AI</text>
+<text fill="#c084fc" font-size="12" font-weight="600" text-anchor="middle" x="100" y="55">ðŸ§  Generalist AI</text>
 <text fill="#9d8ccc" font-size="9" text-anchor="middle" x="100" y="72">AGI + multimodal models</text>
 <line opacity="0.7" stroke="#a855f7" stroke-dasharray="5,3" stroke-width="1.5" x1="170" x2="285" y1="60" y2="145"></line>
 <!-- no ESG -->
 <rect class="wf-a" fill="#0e1b26" height="60" rx="10" stroke="#38bdf8" stroke-width="1.5" width="140" x="30" y="230"></rect>
-<text fill="#38bdf8" font-size="12" font-weight="600" text-anchor="middle" x="100" y="255">🌿 ESG</text>
+<text fill="#38bdf8" font-size="12" font-weight="600" text-anchor="middle" x="100" y="255">ðŸŒ¿ ESG</text>
 <text fill="#7cb9d8" font-size="9" text-anchor="middle" x="100" y="272">net zero + biodiversity</text>
 <line opacity="0.7" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="1.5" x1="170" x2="285" y1="260" y2="185"></line>
 <!-- no Descentralizacao -->
 <rect class="wf-a" fill="#1a1230" height="60" rx="10" stroke="#c084fc" stroke-width="1.5" width="140" x="550" y="30"></rect>
-<text fill="#c084fc" font-size="11" font-weight="600" text-anchor="middle" x="620" y="52">🌎 Decentralization</text>
+<text fill="#c084fc" font-size="11" font-weight="600" text-anchor="middle" x="620" y="52">ðŸŒŽ Decentralization</text>
 <text fill="#9d8ccc" font-size="9" text-anchor="middle" x="620" y="69">web3 + distributed AI</text>
 <line opacity="0.7" stroke="#a855f7" stroke-dasharray="5,3" stroke-width="1.5" x1="550" x2="435" y1="60" y2="145"></line>
 <!-- no Longevidade -->
 <rect class="wf-a" fill="#0e1b26" height="60" rx="10" stroke="#38bdf8" stroke-width="1.5" width="140" x="550" y="230"></rect>
-<text fill="#38bdf8" font-size="12" font-weight="600" text-anchor="middle" x="620" y="255">🧑 Longevity</text>
+<text fill="#38bdf8" font-size="12" font-weight="600" text-anchor="middle" x="620" y="255">ðŸ§‘ Longevity</text>
 <text fill="#7cb9d8" font-size="9" text-anchor="middle" x="620" y="272">healthspan + silver economy</text>
 <line opacity="0.7" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="1.5" x1="550" x2="435" y1="260" y2="185"></line>
 <!-- rotulo -->
-<text fill="#6b7280" font-size="9" text-anchor="middle" x="360" y="310">Megatrends 2025-2040 — INEMA.CLUB illustrative</text>
+<text fill="#6b7280" font-size="9" text-anchor="middle" x="360" y="310">Megatrends 2025-2040 â€” ARCKHÉ AI illustrative</text>
 </svg>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🤖</span> Generalist AI</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ¤–</span> Generalist AI</h3>
 <p class="text-neutral-300 text-sm leading-relaxed">The McKinsey Global Institute estimates that AI could add US$ 4.4 trillion per year to the global economy. Multimodal models (text, code, image, audio) are compressing the time from idea to prototype from months to hours. Innovating without fluency in AI in 2027 will be like innovating without the internet in 2005.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🌱</span> Sustainability and ESG</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Regulations such as CSRD (Europe) and ISSB (global) already make ESG reporting mandatory for large companies. According to BCG, companies with strong ESG performance deliver 5-7% higher shareholder returns over the past decade. Sustainability has stopped being PR and become a market constraint—and a source of business model innovation.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸŒ±</span> Sustainability and ESG</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Regulations such as CSRD (Europe) and ISSB (global) already make ESG reporting mandatory for large companies. According to BCG, companies with strong ESG performance deliver 5-7% higher shareholder returns over the past decade. Sustainability has stopped being PR and become a market constraintâ€”and a source of business model innovation.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🌐</span> Decentralization</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸŒ</span> Decentralization</h3>
 <p class="text-neutral-300 text-sm leading-relaxed">AI at the edge (edge AI), distributed computing, and open infrastructure are breaking the monopoly of large data centers. DAOs (Decentralized Autonomous Organizations) are experiments in governance without hierarchy. The power to innovate is shifting from corporate labs to global communities of individuals.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🧬</span> Longevity</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">The population over age 60 will reach 2.1 billion by 2050 (UN). The silver economy is worth US$ 15 trillion globally today. Companies like Longevity Corp and the Altos Labs project (Jeff Bezos) are betting on reversing biological aging. Entire markets — preventive healthcare, mobility, lifelong learning — will be reinvented.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ§¬</span> Longevity</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">The population over age 60 will reach 2.1 billion by 2050 (UN). The silver economy is worth US$ 15 trillion globally today. Companies like Longevity Corp and the Altos Labs project (Jeff Bezos) are betting on reversing biological aging. Entire markets â€” preventive healthcare, mobility, lifelong learning â€” will be reinvented.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Futuro do trabalho e da inovacao -->
-<section class="mb-16" data-inema-topic="modulo-3-11#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-11#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">💼 The Future of Work and Innovation</h2>
+<h2 class="text-2xl font-bold">ðŸ’¼ The Future of Work and Innovation</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t2-p1">
-        The World Economic Forum projects that <strong class="text-purple-400">85 million jobs will be displaced</strong> and 97 million new roles will be created by 2025. What’s changing isn’t just what we do—it’s how we innovate. Smaller, more autonomous teams, global asynchronous collaboration, and human-AI co-creation are redefining what it means to “work in innovation.”
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-11-t2-p1">
+        The World Economic Forum projects that <strong class="text-purple-400">85 million jobs will be displaced</strong> and 97 million new roles will be created by 2025. Whatâ€™s changing isnâ€™t just what we doâ€”itâ€™s how we innovate. Smaller, more autonomous teams, global asynchronous collaboration, and human-AI co-creation are redefining what it means to â€œwork in innovation.â€
       </p>
 <!-- Timeline: evolucao do trabalho de inovacao -->
 <h2 class="text-2xl font-bold mb-6">Detailed content</h2>
@@ -385,7 +385,7 @@
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold text-sm">2025+</div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 flex-1">
 <h4 class="font-semibold text-white mb-1">The Era of Human-AI Co-Creation</h4>
-<p class="text-neutral-300 text-sm">AI agents handle routine discovery and prototyping tasks. Humans focus on judgment, empathy, and strategic direction. The “innovator” is no longer the person who knows the most—it’s the person who asks the best questions.</p>
+<p class="text-neutral-300 text-sm">AI agents handle routine discovery and prototyping tasks. Humans focus on judgment, empathy, and strategic direction. The â€œinnovatorâ€ is no longer the person who knows the mostâ€”itâ€™s the person who asks the best questions.</p>
 </div>
 </div>
 </div>
@@ -402,46 +402,46 @@
 </div>
 <div class="bg-purple-500/10 rounded-lg p-3 border border-purple-500/20">
 <div class="text-purple-400 font-semibold text-sm mb-1">Lifelong learner</div>
-<p class="text-xs text-neutral-300">The half-life of technical knowledge has fallen from 5 years to 18–24 months. If you stop learning, you’re already falling behind before you realize it.</p>
+<p class="text-xs text-neutral-300">The half-life of technical knowledge has fallen from 5 years to 18â€“24 months. If you stop learning, youâ€™re already falling behind before you realize it.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Inovacao responsavel e etica -->
-<section class="mb-16" data-inema-topic="modulo-3-11#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-11#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">⚖️ Responsible and Ethical Innovation</h2>
+<h2 class="text-2xl font-bold">âš–ï¸ Responsible and Ethical Innovation</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t3-p1">
-        "Move fast and break things" helped win markets—and led to Cambridge Analytica, algorithmic bias, dark patterns, and disinformation at scale. The next wave of innovation will require <strong class="text-purple-400">responsibility as a core competency</strong>, not as compliance. Companies that internalize ethics as a competitive advantage earn trust—the scarcest resource in the digital economy.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-11-t3-p1">
+        "Move fast and break things" helped win marketsâ€”and led to Cambridge Analytica, algorithmic bias, dark patterns, and disinformation at scale. The next wave of innovation will require <strong class="text-purple-400">responsibility as a core competency</strong>, not as compliance. Companies that internalize ethics as a competitive advantage earn trustâ€”the scarcest resource in the digital economy.
       </p>
 <!-- Grid Fazer vs Evitar -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">✅</span> Responsible Innovation</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">âœ…</span> Responsible Innovation</h3>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Ethics by design: privacy, inclusion, and environmental impact built in from day one</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Product ethics committees with real veto power (not just an advisory role)</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Algorithmic transparency: users know when they’re interacting with AI and how decisions are made</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Impact tests with vulnerable groups before launch</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Ethics by design: privacy, inclusion, and environmental impact built in from day one</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Product ethics committees with real veto power (not just an advisory role)</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Algorithmic transparency: users know when theyâ€™re interacting with AI and how decisions are made</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Impact tests with vulnerable groups before launch</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h3 class="text-base font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">❌</span> Common Traps</h3>
+<h3 class="text-base font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âŒ</span> Common Traps</h3>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Ethics as a legal checklist at the end of a project — when the cost of change is already high</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Greenwashing and social washing: attractive ESG metrics without real changes in practice</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Bias in AI training datasets perpetuating discrimination at scale</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Performative transparency: lengthy privacy policies no one reads</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Ethics as a legal checklist at the end of a project â€” when the cost of change is already high</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Greenwashing and social washing: attractive ESG metrics without real changes in practice</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Bias in AI training datasets perpetuating discrimination at scale</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Performative transparency: lengthy privacy policies no one reads</span></li>
 </ul>
 </div>
 </div>
@@ -463,26 +463,26 @@
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Ethics as a Moat</h3>
-<p class="text-neutral-300 text-sm">Trust is the new monopoly. The Edelman Trust Barometer 2024: only 46% of the global population trusts companies. Those that build trust systematically — through transparency, accountability, and positive impact — create a moat competitors cannot quickly copy because it is cultural, not technological.</p>
+<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Ethics as a Moat</h3>
+<p class="text-neutral-300 text-sm">Trust is the new monopoly. The Edelman Trust Barometer 2024: only 46% of the global population trusts companies. Those that build trust systematically â€” through transparency, accountability, and positive impact â€” create a moat competitors cannot quickly copy because it is cultural, not technological.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Velocidade, resiliencia e antifragilidade -->
-<section class="mb-16" data-inema-topic="modulo-3-11#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-11#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">⚡ Speed, Resilience, and Antifragility</h2>
+<h2 class="text-2xl font-bold">âš¡ Speed, Resilience, and Antifragility</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t4-p1">
-        In his book, Nassim Nicholas Taleb distinguishes three types of systems <em>Antifragile</em> (2012): fragile (breaks under stress), resilient (withstands it and returns to its original state), and <strong class="text-purple-400">antifragile (improves with shock)</strong>. Innovative organizations in the 21st century need to be antifragile—not merely survive turbulence, but use crises as fuel for growth.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-11-t4-p1">
+        In his book, Nassim Nicholas Taleb distinguishes three types of systems <em>Antifragile</em> (2012): fragile (breaks under stress), resilient (withstands it and returns to its original state), and <strong class="text-purple-400">antifragile (improves with shock)</strong>. Innovative organizations in the 21st century need to be antifragileâ€”not merely survive turbulence, but use crises as fuel for growth.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-base font-semibold text-purple-400 mb-4">Taleb's Trilogy Applied to Innovation</h3>
@@ -496,7 +496,7 @@
 <div class="flex items-start space-x-4">
 <span class="flex-shrink-0 w-20 text-center px-2 py-1 bg-blue-500/20 text-blue-400 rounded text-xs font-bold">RESILIENT</span>
 <div>
-<p class="text-sm text-neutral-300"><strong class="text-white">Company that survives the crisis and returns to normal.</strong> Good risk management, financial buffer, stable teams. But it doesn’t learn from the shock — it returns to the starting point.</p>
+<p class="text-sm text-neutral-300"><strong class="text-white">Company that survives the crisis and returns to normal.</strong> Good risk management, financial buffer, stable teams. But it doesnâ€™t learn from the shock â€” it returns to the starting point.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -512,81 +512,81 @@
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
 <h3 class="text-base font-semibold text-purple-400 mb-3">How to Build Antifragility</h3>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Optionality: maintain several small bets instead of one large bet (innovation portfolio)</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Systemic postmortem: every failure becomes documented and shared learning</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Deliberate stress testing: simulate crises before they happen (e.g., war gaming)</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">✓</span><span>Intentional Slack: Reserve 20% of capacity for unplanned exploration</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Optionality: maintain several small bets instead of one large bet (innovation portfolio)</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Systemic postmortem: every failure becomes documented and shared learning</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Deliberate stress testing: simulate crises before they happen (e.g., war gaming)</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">âœ“</span><span>Intentional Slack: Reserve 20% of capacity for unplanned exploration</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h3 class="text-base font-semibold text-red-400 mb-3">Signs of Fragility</h3>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Innovation depends on one person (key-person risk in the program)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Innovation budget is the first thing cut in a crisis (a sign that it isn’t strategic)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>A culture that punishes mistakes prevents experimentation during periods of high turbulence</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Rigid 5-year plan in a VUCA environment — false security</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Innovation depends on one person (key-person risk in the program)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Innovation budget is the first thing cut in a crisis (a sign that it isnâ€™t strategic)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>A culture that punishes mistakes prevents experimentation during periods of high turbulence</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">âœ—</span><span>Rigid 5-year plan in a VUCA environment â€” false security</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-5 mb-6">
 <h3 class="text-sm font-semibold text-neutral-400 mb-2">Example: Amazon during the 2008 crisis</h3>
-<p class="text-neutral-300 text-sm">While competitors were cutting investment, Amazon accelerated AWS — launched in 2006 and still unprofitable. The crisis forced customers to seek IT cost reductions. AWS went from an experiment to a core business. In 2024, it generates more than 60% of the company’s operating profit. <strong class="text-purple-400">Classic antifragility: used the shock as a springboard.</strong></p>
+<p class="text-neutral-300 text-sm">While competitors were cutting investment, Amazon accelerated AWS â€” launched in 2006 and still unprofitable. The crisis forced customers to seek IT cost reductions. AWS went from an experiment to a core business. In 2024, it generates more than 60% of the companyâ€™s operating profit. <strong class="text-purple-400">Classic antifragility: used the shock as a springboard.</strong></p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Como se preparar -->
-<section class="mb-16" data-inema-topic="modulo-3-11#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-11#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🧭 How to Prepare: Skills, Mindset, and Continuous Learning</h2>
+<h2 class="text-2xl font-bold">ðŸ§­ How to Prepare: Skills, Mindset, and Continuous Learning</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t5-p1">
-        Knowledge is perishable. Mindset is lasting. Preparing for the future of innovation isn’t about collecting certificates—it’s about building <strong class="text-purple-400">personal learning systems</strong> that are continually updated. MIT Sloan Management Review reports that the most critical skills for innovation leaders in 2025 are systems thinking, data and AI fluency, and ambiguity management—none of which comes from a single course.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-11-t5-p1">
+        Knowledge is perishable. Mindset is lasting. Preparing for the future of innovation isnâ€™t about collecting certificatesâ€”itâ€™s about building <strong class="text-purple-400">personal learning systems</strong> that are continually updated. MIT Sloan Management Review reports that the most critical skills for innovation leaders in 2025 are systems thinking, data and AI fluency, and ambiguity managementâ€”none of which comes from a single course.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-base font-semibold text-white mb-4">The Future Innovator’s Skill Stack</h3>
+<h3 class="text-base font-semibold text-white mb-4">The Future Innovatorâ€™s Skill Stack</h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div>
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Hard Skills</h4>
 <ul class="space-y-1 text-xs text-neutral-300">
-<li>• AI fluency (prompt engineering, agents)</li>
-<li>• Basic data analysis (SQL, Python, or no-code tools)</li>
-<li>• Innovation finance (unit economics, ROI, valuation)</li>
-<li>• Design and rapid prototyping</li>
-<li>• Product management (from discovery to delivery)</li>
+<li>â€¢ AI fluency (prompt engineering, agents)</li>
+<li>â€¢ Basic data analysis (SQL, Python, or no-code tools)</li>
+<li>â€¢ Innovation finance (unit economics, ROI, valuation)</li>
+<li>â€¢ Design and rapid prototyping</li>
+<li>â€¢ Product management (from discovery to delivery)</li>
 </ul>
 </div>
 <div>
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Soft Skills</h4>
 <ul class="space-y-1 text-xs text-neutral-300">
-<li>• Tolerance for ambiguity and comfort with uncertainty</li>
-<li>• Facilitation and co-creation</li>
-<li>• Vision communication (strategic storytelling)</li>
-<li>• Systems thinking (users + stakeholders + systems)</li>
-<li>• Cognitive resilience and self-regulation</li>
+<li>â€¢ Tolerance for ambiguity and comfort with uncertainty</li>
+<li>â€¢ Facilitation and co-creation</li>
+<li>â€¢ Vision communication (strategic storytelling)</li>
+<li>â€¢ Systems thinking (users + stakeholders + systems)</li>
+<li>â€¢ Cognitive resilience and self-regulation</li>
 </ul>
 </div>
 <div>
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Meta-Skills</h4>
 <ul class="space-y-1 text-xs text-neutral-300">
-<li>• Learning to learn (learning agility)</li>
-<li>• Think in systems (not silos)</li>
-<li>• Question assumptions (first principles)</li>
-<li>• Connect dots across different domains</li>
-<li>• Manage your own attention and energy</li>
+<li>â€¢ Learning to learn (learning agility)</li>
+<li>â€¢ Think in systems (not silos)</li>
+<li>â€¢ Question assumptions (first principles)</li>
+<li>â€¢ Connect dots across different domains</li>
+<li>â€¢ Manage your own attention and energy</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-base font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Continuous Learning System (SLA)</h3>
+<h3 class="text-base font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> Continuous Learning System (SLA)</h3>
 <p class="text-neutral-300 text-sm mb-3">A personal SLA is a structured routine that ensures continuous updates without relying on a momentary burst of motivation. Suggested components:</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
 <div class="bg-dark-800/60 rounded-lg p-3 text-center">
@@ -613,40 +613,40 @@
 <div>
 <h4 class="text-xs font-semibold text-purple-400 mb-2">Publications</h4>
 <ul class="space-y-1 text-xs">
-<li>• MIT Sloan Management Review</li>
-<li>• HBR (Harvard Business Review)</li>
-<li>• McKinsey Quarterly</li>
-<li>• Nature + Science (for underlying trends)</li>
+<li>â€¢ MIT Sloan Management Review</li>
+<li>â€¢ HBR (Harvard Business Review)</li>
+<li>â€¢ McKinsey Quarterly</li>
+<li>â€¢ Nature + Science (for underlying trends)</li>
 </ul>
 </div>
 <div>
 <h4 class="text-xs font-semibold text-purple-400 mb-2">Essential Books (next phase)</h4>
 <ul class="space-y-1 text-xs">
-<li>• <em>Antifragile</em> — Nassim Taleb</li>
-<li>• <em>The Innovator's Dilemma</em> — Clayton Christensen</li>
-<li>• <em>Thinking in Systems</em> — Donella Meadows</li>
-<li>• <em>The Coming Wave</em> — Mustafa Suleyman</li>
+<li>â€¢ <em>Antifragile</em> â€” Nassim Taleb</li>
+<li>â€¢ <em>The Innovator's Dilemma</em> â€” Clayton Christensen</li>
+<li>â€¢ <em>Thinking in Systems</em> â€” Donella Meadows</li>
+<li>â€¢ <em>The Coming Wave</em> â€” Mustafa Suleyman</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
-<!-- TOPICO 6: Sintese — do conhecimento a acao -->
-<section class="mb-16" data-inema-topic="modulo-3-11#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<!-- TOPICO 6: Sintese â€” do conhecimento a acao -->
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-11#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🚀 Synthesis: From Knowledge to Action</h2>
+<h2 class="text-2xl font-bold">ðŸš€ Synthesis: From Knowledge to Action</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-11-t6-p1">
-        You've completed three tracks, 18 modules, and more than 100 topics. You don't lack concepts — what sets apart those who transform from those who merely know is <strong class="text-purple-400">the decision to act</strong>. Knowledge without execution is just intellectual entertainment. This section is the map to your first concrete step after closing this page.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-11-t6-p1">
+        You've completed three tracks, 18 modules, and more than 100 topics. You don't lack concepts â€” what sets apart those who transform from those who merely know is <strong class="text-purple-400">the decision to act</strong>. Knowledge without execution is just intellectual entertainment. This section is the map to your first concrete step after closing this page.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-base font-semibold text-purple-400 mb-4">The Big Synthesis: 5 Principles That Unite the 3 Tracks</h3>
@@ -669,7 +669,7 @@
 <span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/30 text-purple-400 font-bold text-sm">3</span>
 <div>
 <h4 class="text-sm font-semibold text-white mb-1">Learning speed is the only invariant metric</h4>
-<p class="text-xs text-neutral-300">In VUCA environments, what matters isn’t execution speed — it’s learning speed. Teams that learn faster than their competitors win in the long run, regardless of size.</p>
+<p class="text-xs text-neutral-300">In VUCA environments, what matters isnâ€™t execution speed â€” itâ€™s learning speed. Teams that learn faster than their competitors win in the long run, regardless of size.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
@@ -683,22 +683,22 @@
 <span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/30 text-purple-400 font-bold text-sm">5</span>
 <div>
 <h4 class="text-sm font-semibold text-white mb-1">The future belongs to those who act with curiosity and responsibility</h4>
-<p class="text-xs text-neutral-300">Megatrends are forces too powerful to ignore and too fast-moving to wait for the perfect moment. The right response is active curiosity—explore, test, fail fast—combined with responsibility for the impact you create.</p>
+<p class="text-xs text-neutral-300">Megatrends are forces too powerful to ignore and too fast-moving to wait for the perfect moment. The right response is active curiosityâ€”explore, test, fail fastâ€”combined with responsibility for the impact you create.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-base font-semibold text-white mb-4">Your First Step: 30-Day Plan</h3>
-<p class="text-sm text-neutral-300 mb-4">Choose ONE from each row. Don’t try to do everything. One concrete step is worth more than ten plans:</p>
+<p class="text-sm text-neutral-300 mb-4">Choose ONE from each row. Donâ€™t try to do everything. One concrete step is worth more than ten plans:</p>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 text-xs font-bold text-purple-400 w-20">Week 1</span>
-<div class="text-sm text-neutral-300">Map the real problem you want to solve with innovation in your context. Write a hypothesis in the format "We believe [user] needs [solution] to achieve [outcome]. We’ll know we’re right when [metric]."</div>
+<div class="text-sm text-neutral-300">Map the real problem you want to solve with innovation in your context. Write a hypothesis in the format "We believe [user] needs [solution] to achieve [outcome]. Weâ€™ll know weâ€™re right when [metric]."</div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 text-xs font-bold text-purple-400 w-20">Week 2</span>
-<div class="text-sm text-neutral-300">Talk to 5 people who live with the problem. Don't sell—listen. Use the Jobs to Be Done interview protocol (Module 2.5). Document the surprises.</div>
+<div class="text-sm text-neutral-300">Talk to 5 people who live with the problem. Don't sellâ€”listen. Use the Jobs to Be Done interview protocol (Module 2.5). Document the surprises.</div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 text-xs font-bold text-purple-400 w-20">Week 3</span>
@@ -711,15 +711,15 @@
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> The One Thing That Separates Those Who Know from Those Who Transform</h3>
+<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> The One Thing That Separates Those Who Know from Those Who Transform</h3>
 <p class="text-neutral-300 text-sm">It's not talent. It's not resources. It's not the right time. It's the decision to start before you're ready. Every great innovation began with someone who had less information than you have now and decided to act anyway. The knowledge you've built here is the foundation. The next step is yours.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Mark as read</span>
-<span class="inema-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
@@ -727,39 +727,39 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">🏆</span> You Completed the Track
+<span class="mr-3">ðŸ†</span> You Completed the Track
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">4 megatrends reshaping the game</strong>
-<span class="text-neutral-400"> - AI, ESG, decentralization, and longevity aren’t hype—they’re structural forces</span>
+<span class="text-neutral-400"> - AI, ESG, decentralization, and longevity arenâ€™t hypeâ€”theyâ€™re structural forces</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">The innovator of the future is a systems facilitator and lifelong learner</strong>
 <span class="text-neutral-400"> - Not who knows the most, but who learns fastest</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Ethics Is the New Competitive Moat</strong>
 <span class="text-neutral-400"> - Trust takes decades to build and hours to destroy</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Antifragility (Taleb) is the organizational gold standard</strong>
 <span class="text-neutral-400"> - Optionality, systemic postmortems, and intentional slack build systems that improve through crises</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">The next step is yours: 30 days, one hypothesis, action</strong>
 <span class="text-neutral-400"> - Everything in this course culminates in a decision to get started</span>
@@ -768,14 +768,14 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-purple-400 mb-2">Completing the Course:</h3>
-<p class="text-neutral-300">You completed Track 3 — Advanced. Congratulations on completing 3 tracks and 18 modules on Innovation Culture. Now it's time to act.</p>
+<p class="text-neutral-300">You completed Track 3 â€” Advanced. Congratulations on completing 3 tracks and 18 modules on Innovation Culture. Now it's time to act.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Back to Track
+            â† Back to Track
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../../index.html">
-            Complete the Course ✓
+            Complete the Course âœ“
           </a>
 </div>
 </div>
@@ -830,8 +830,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
-<title>Jobs To Be Done | Cultura de Innovación</title>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
+<title>Jobs To Be Done | Cultura de InnovaciÃ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -141,10 +141,10 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -191,11 +191,11 @@
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
+<span class="text-2xl">ðŸ’¡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciÃ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -204,7 +204,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Técnicas</span>
+<span class="hidden sm:inline">TÃ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span>
@@ -229,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-blue-400" href="index.html">Ruta 2</a>
 <span>/</span>
-<span class="text-blue-400">Módulo 2.5</span>
+<span class="text-blue-400">MÃ³dulo 2.5</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.5</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🎯 Jobs To Be Done</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Las personas no compran productos: «contratan» soluciones para resolver un job específico en su vida. Descubre el job real detrás de la compra y diseña innovaciones que ganen mercado gracias a la lógica de las necesidades humanas.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.5</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¯ Jobs To Be Done</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Las personas no compran productos: Â«contratanÂ» soluciones para resolver un job especÃ­fico en su vida. Descubre el job real detrÃ¡s de la compra y diseÃ±a innovaciones que ganen mercado gracias a la lÃ³gica de las necesidades humanas.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">6</div>
@@ -252,31 +252,31 @@
 <div class="text-xs text-neutral-400">Nivel</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">Práctica</div>
+<div class="text-xl font-bold text-blue-400">PrÃ¡ctica</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-5" data-inema-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-5" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: A teoria do job e o caso do milkshake -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🥤 La teoría del trabajo y el caso del batido</h2>
+<h2 class="text-2xl font-bold">ðŸ¥¤ La teorÃ­a del trabajo y el caso del batido</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t1-p1">
-        A mediados de los años 1990, <strong class="text-blue-400">Clayton Christensen</strong> — profesor de Harvard y autor de "O Dilema da Inovação" — recibió una misión inusual: ayudar a una cadena de comida rápida a vender más milkshakes. La empresa había hecho todo bien: estudios de mercado, grupos focales, ajustes de sabor. Las ventas seguían estancadas. El problema era que la pregunta era incorrecta.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p1">
+        A mediados de los aÃ±os 1990, <strong class="text-blue-400">Clayton Christensen</strong> â€” profesor de Harvard y autor de "O Dilema da InovaÃ§Ã£o" â€” recibiÃ³ una misiÃ³n inusual: ayudar a una cadena de comida rÃ¡pida a vender mÃ¡s milkshakes. La empresa habÃ­a hecho todo bien: estudios de mercado, grupos focales, ajustes de sabor. Las ventas seguÃ­an estancadas. El problema era que la pregunta era incorrecta.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📖</span> El descubrimiento de Christensen
+<span class="mr-2">ðŸ“–</span> El descubrimiento de Christensen
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m2-5-t1-p2">
-          En vez de preguntar "¿Qué opinas del batido?", el equipo de Christensen empezó a preguntar: <strong class="text-blue-400">"¿Para qué trabajo contrataste este milkshake hoy por la mañana?"</strong> El resultado fue revelador: la mayoría de los compradores por la mañana estaba sola, tenía prisa y conducía un largo trayecto hasta el trabajo. No quería un milkshake; quería algo que pudiera sostener con ambas manos, que durara lo suficiente para acompañarla durante todo el trayecto y que la dejara satisfecha sin tener que parar a comer.
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t1-p2">
+          En vez de preguntar "Â¿QuÃ© opinas del batido?", el equipo de Christensen empezÃ³ a preguntar: <strong class="text-blue-400">"Â¿Para quÃ© trabajo contrataste este milkshake hoy por la maÃ±ana?"</strong> El resultado fue revelador: la mayorÃ­a de los compradores por la maÃ±ana estaba sola, tenÃ­a prisa y conducÃ­a un largo trayecto hasta el trabajo. No querÃ­a un milkshake; querÃ­a algo que pudiera sostener con ambas manos, que durara lo suficiente para acompaÃ±arla durante todo el trayecto y que la dejara satisfecha sin tener que parar a comer.
         </p>
-<p class="text-neutral-400 text-sm">Clayton Christensen, "Competing Against Luck" (2016) — con Bob Moesta y otros</p>
+<p class="text-neutral-400 text-sm">Clayton Christensen, "Competing Against Luck" (2016) â€” con Bob Moesta y otros</p>
 </div>
 <!-- SVG: Diagrama do Job vs Produto -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -302,15 +302,15 @@
 <g filter="url(#m2-5-glow)">
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#m2-5-grad)" stroke-width="2" width="160" x="30" y="100"></rect>
 </g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="110" y="133">👤 Cliente</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="110" y="133">ðŸ‘¤ Cliente</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="110" y="153">tiene un job que hacer</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="110" y="168">en su vida</text>
 <!-- Seta contratacao -->
 <path d="M192,140 L298,140" fill="none" marker-end="url(#m2-5-ah)" stroke="#60a5fa" stroke-width="2"></path>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" opacity="0.8" text-anchor="middle" x="245" y="130">«contrata»</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" opacity="0.8" text-anchor="middle" x="245" y="130">Â«contrataÂ»</text>
 <!-- Produto -->
 <rect fill="#0e1b26" height="100" rx="14" stroke="#38bdf8" stroke-width="2" width="160" x="300" y="90"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="380" y="128">📦 Producto</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="380" y="128">ðŸ“¦ Producto</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="380" y="148">o servicio</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="380" y="165">para resolver</text>
 <!-- Seta resolve -->
@@ -327,10 +327,10 @@
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="617" y="148">tarea concreta</text>
 <rect fill="#1a2035" height="38" opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="1.5" width="85" x="672" y="118"></rect>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="714" y="133">Emocional</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="714" y="148">cómo quiere sentirse</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="714" y="148">cÃ³mo quiere sentirse</text>
 <rect fill="#1a2035" height="38" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.5" width="88" x="769" y="118"></rect>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="813" y="133">Social</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="813" y="148">cómo quiere que lo vean</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="813" y="148">cÃ³mo quiere que lo vean</text>
 <!-- Caso milkshake -->
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="110" y="220">p. ej.: conductor</text>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="110" y="234">matutino</text>
@@ -338,61 +338,61 @@
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="715" y="225">ocupar las manos, durar todo el trayecto, satisfacer sin parar</text>
 </svg>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t1-p3">
-        La conclusión de Christensen fue radical: el verdadero competidor del batido matutino no era otro batido, sino el plátano, el bagel, la dona. Cualquier cosa que el cliente pudiera «contratar» para el mismo trabajo. Esto cambió la forma en que la empresa debía innovar: haciendo el batido más espeso (dura más), más conveniente de comprar (autoservicio) y con menos culpa (una versión más pequeña para niños al final del día, para un trabajo completamente distinto).
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p3">
+        La conclusiÃ³n de Christensen fue radical: el verdadero competidor del batido matutino no era otro batido, sino el plÃ¡tano, el bagel, la dona. Cualquier cosa que el cliente pudiera Â«contratarÂ» para el mismo trabajo. Esto cambiÃ³ la forma en que la empresa debÃ­a innovar: haciendo el batido mÃ¡s espeso (dura mÃ¡s), mÃ¡s conveniente de comprar (autoservicio) y con menos culpa (una versiÃ³n mÃ¡s pequeÃ±a para niÃ±os al final del dÃ­a, para un trabajo completamente distinto).
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center">
-<span class="mr-2">📊</span> Por qué JTBD cambia las reglas del juego
+<span class="mr-2">ðŸ“Š</span> Por quÃ© JTBD cambia las reglas del juego
         </h3>
 <ul class="space-y-2 text-neutral-300">
-<li><strong class="text-blue-400">95%</strong> de los nuevos productos fracasan, según un estudio de Harvard (Christensen, 2016) — generalmente porque resuelven el producto equivocado, no el job correcto</li>
-<li><strong class="text-blue-400">Airbnb</strong>: el job no era "alquilar una habitación barata", sino "sentirse como en casa, conectado con la cultura local"</li>
-<li><strong class="text-blue-400">Uber</strong>: el job no era "un taxi más barato", sino "transporte confiable sin incertidumbre sobre la hora de llegada"</li>
+<li><strong class="text-blue-400">95%</strong> de los nuevos productos fracasan, segÃºn un estudio de Harvard (Christensen, 2016) â€” generalmente porque resuelven el producto equivocado, no el job correcto</li>
+<li><strong class="text-blue-400">Airbnb</strong>: el job no era "alquilar una habitaciÃ³n barata", sino "sentirse como en casa, conectado con la cultura local"</li>
+<li><strong class="text-blue-400">Uber</strong>: el job no era "un taxi mÃ¡s barato", sino "transporte confiable sin incertidumbre sobre la hora de llegada"</li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Dimensoes do job -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🔺 Dimensiones del trabajo: funcional, emocional, social</h2>
+<h2 class="text-2xl font-bold">ðŸ”º Dimensiones del trabajo: funcional, emocional, social</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t2-p1">
-        Todo trabajo tiene tres capas superpuestas. La mayoría de las empresas solo ve la dimensión funcional: la tarea concreta que el usuario quiere completar. Pero <strong class="text-blue-400">Bob Moesta</strong>, cocreador del framework JTBD junto con Christensen, demostró que las dimensiones emocional y social suelen ser más determinantes al decidir si "contratar" o "despedir" un producto.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t2-p1">
+        Todo trabajo tiene tres capas superpuestas. La mayorÃ­a de las empresas solo ve la dimensiÃ³n funcional: la tarea concreta que el usuario quiere completar. Pero <strong class="text-blue-400">Bob Moesta</strong>, cocreador del framework JTBD junto con Christensen, demostrÃ³ que las dimensiones emocional y social suelen ser mÃ¡s determinantes al decidir si "contratar" o "despedir" un producto.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6">
-<div class="text-3xl mb-3">⚙️</div>
+<div class="text-3xl mb-3">âš™ï¸</div>
 <h3 class="font-bold text-blue-400 mb-2">Funcional</h3>
 <p class="text-sm text-neutral-400 mb-3">La tarea concreta, objetiva y medible</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t2-func">Lo que el usuario literalmente necesita hacer. «Necesito trasladarme del punto A al punto B». «Necesito almacenar mis archivos». «Necesito comunicarme con mi equipo». Es el job más fácil de identificar y también el más estandarizado: cuando todos resuelven bien lo funcional, las dimensiones emocional y social deciden quién gana.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t2-func">Lo que el usuario literalmente necesita hacer. Â«Necesito trasladarme del punto A al punto BÂ». Â«Necesito almacenar mis archivosÂ». Â«Necesito comunicarme con mi equipoÂ». Es el job mÃ¡s fÃ¡cil de identificar y tambiÃ©n el mÃ¡s estandarizado: cuando todos resuelven bien lo funcional, las dimensiones emocional y social deciden quiÃ©n gana.</p>
 <div class="mt-3 bg-blue-900/20 rounded-lg p-3">
 <p class="text-xs text-blue-400">Ejemplo: "pagar mis cuentas sin salir de casa"</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6">
-<div class="text-3xl mb-3">❤️</div>
+<div class="text-3xl mb-3">â¤ï¸</div>
 <h3 class="font-bold text-blue-400 mb-2">Emocional</h3>
-<p class="text-sm text-neutral-400 mb-3">Cómo quiere sentirse el usuario al usarlo</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t2-emoc">La dimensión interna, personal. «Quiero sentirme organizado». «Quiero sentir que tengo el control». «Quiero no tener miedo a equivocarme». Los trabajos emocionales son poderosos porque crean lealtad. Cuando un producto hace que te sientas bien contigo mismo, lo «vuelves a contratar» aunque existan alternativas más baratas.</p>
+<p class="text-sm text-neutral-400 mb-3">CÃ³mo quiere sentirse el usuario al usarlo</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t2-emoc">La dimensiÃ³n interna, personal. Â«Quiero sentirme organizadoÂ». Â«Quiero sentir que tengo el controlÂ». Â«Quiero no tener miedo a equivocarmeÂ». Los trabajos emocionales son poderosos porque crean lealtad. Cuando un producto hace que te sientas bien contigo mismo, lo Â«vuelves a contratarÂ» aunque existan alternativas mÃ¡s baratas.</p>
 <div class="mt-3 bg-blue-900/20 rounded-lg p-3">
 <p class="text-xs text-blue-400">Ejemplo: "sentir que soy un padre presente"</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6">
-<div class="text-3xl mb-3">👥</div>
+<div class="text-3xl mb-3">ðŸ‘¥</div>
 <h3 class="font-bold text-blue-400 mb-2">Social</h3>
-<p class="text-sm text-neutral-400 mb-3">Cómo quiere que los demás perciban al usuario</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t2-soc">La dimensión externa, de estatus e identidad. «Quiero parecer actualizado ante mis colegas». «Quiero que mis clientes me vean como un profesional». «Quiero que me vean como alguien que se preocupa por el medioambiente». Los trabajos sociales explican por qué las personas pagan más por las marcas: la marca es la señal social que ofrece el producto.</p>
+<p class="text-sm text-neutral-400 mb-3">CÃ³mo quiere que los demÃ¡s perciban al usuario</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t2-soc">La dimensiÃ³n externa, de estatus e identidad. Â«Quiero parecer actualizado ante mis colegasÂ». Â«Quiero que mis clientes me vean como un profesionalÂ». Â«Quiero que me vean como alguien que se preocupa por el medioambienteÂ». Los trabajos sociales explican por quÃ© las personas pagan mÃ¡s por las marcas: la marca es la seÃ±al social que ofrece el producto.</p>
 <div class="mt-3 bg-blue-900/20 rounded-lg p-3">
 <p class="text-xs text-blue-400">Ejemplo: "ser visto como un gerente moderno"</p>
 </div>
@@ -400,46 +400,46 @@
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🎓</span> Insight de Bob Moesta
+<span class="mr-2">ðŸŽ“</span> Insight de Bob Moesta
         </h3>
-<p class="text-neutral-300 mb-3" data-inema-block="m2-5-t2-moesta">"Cuando estudiamos qué lleva a una familia a comprar una casa nueva, la dimensión funcional — más espacio — era el pretexto. La dimensión emocional — 'quiero tener un cuarto solo para mí' (la madre) — era el verdadero detonante. La dimensión social — 'no quiero que mi hija comparta cuarto cuando traiga amigas' — era el bloqueo que impedía la compra hasta que se resolviera."</p>
-<p class="text-neutral-400 text-sm">Bob Moesta, «Demand-Side Sales 101» (2020)</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t2-moesta">"Cuando estudiamos quÃ© lleva a una familia a comprar una casa nueva, la dimensiÃ³n funcional â€” mÃ¡s espacio â€” era el pretexto. La dimensiÃ³n emocional â€” 'quiero tener un cuarto solo para mÃ­' (la madre) â€” era el verdadero detonante. La dimensiÃ³n social â€” 'no quiero que mi hija comparta cuarto cuando traiga amigas' â€” era el bloqueo que impedÃ­a la compra hasta que se resolviera."</p>
+<p class="text-neutral-400 text-sm">Bob Moesta, Â«Demand-Side Sales 101Â» (2020)</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Consejo práctico
+<span class="mr-2">ðŸ’¡</span> Consejo prÃ¡ctico
         </h3>
-<p class="text-neutral-300">Para cada producto que estés desarrollando, escribe explícitamente las tres dimensiones: «El usuario necesita [FUNCIONAL]. Quiere sentir [EMOCIONAL]. Quiere que lo vean como [SOCIAL]». Si no puedes completar los tres campos, todavía no entiendes el trabajo por hacer.</p>
+<p class="text-neutral-300">Para cada producto que estÃ©s desarrollando, escribe explÃ­citamente las tres dimensiones: Â«El usuario necesita [FUNCIONAL]. Quiere sentir [EMOCIONAL]. Quiere que lo vean como [SOCIAL]Â». Si no puedes completar los tres campos, todavÃ­a no entiendes el trabajo por hacer.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Como descobrir jobs -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🔍 Cómo descubrir Jobs: entrevistas, Switch Interview y Timeline</h2>
+<h2 class="text-2xl font-bold">ðŸ” CÃ³mo descubrir Jobs: entrevistas, Switch Interview y Timeline</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t3-p1">
-        Descubrir el trabajo real no es intuición: es método. Bob Moesta desarrolló técnicas específicas de entrevista que funcionan porque exploran el <strong class="text-blue-400">comportamiento pasado</strong>, no intenciones futuras. Las personas mienten (involuntariamente) cuando describen lo que harían. Cuando describen lo que hicieron, revelan la verdad.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t3-p1">
+        Descubrir el trabajo real no es intuiciÃ³n: es mÃ©todo. Bob Moesta desarrollÃ³ tÃ©cnicas especÃ­ficas de entrevista que funcionan porque exploran el <strong class="text-blue-400">comportamiento pasado</strong>, no intenciones futuras. Las personas mienten (involuntariamente) cuando describen lo que harÃ­an. Cuando describen lo que hicieron, revelan la verdad.
       </p>
 <!-- Timeline da switch interview -->
 <div class="space-y-6 mb-8">
-<h3 class="text-lg font-semibold text-white mb-4">La Switch Interview — método de Moesta</h3>
+<h3 class="text-lg font-semibold text-white mb-4">La Switch Interview â€” mÃ©todo de Moesta</h3>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
 <span class="text-blue-400 font-bold text-sm">1</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">Primera idea: el primer pensamiento</h4>
-<p class="text-sm text-neutral-400 mb-2">¿Cuándo pensaste por primera vez en cambiar?</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t3-s1">Identifica el desencadenante inicial — el momento en que el statu quo dejó de ser aceptable. Pudo haber sido semanas o meses antes de la compra. Ese es el «primer empujón» (first push): la insatisfacción que comenzó a acumularse.</p>
+<p class="text-sm text-neutral-400 mb-2">Â¿CuÃ¡ndo pensaste por primera vez en cambiar?</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s1">Identifica el desencadenante inicial â€” el momento en que el statu quo dejÃ³ de ser aceptable. Pudo haber sido semanas o meses antes de la compra. Ese es el Â«primer empujÃ³nÂ» (first push): la insatisfacciÃ³n que comenzÃ³ a acumularse.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -447,9 +447,9 @@
 <span class="text-blue-400 font-bold text-sm">2</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">Momento de la decisión: el evento catalizador</h4>
-<p class="text-sm text-neutral-400 mb-2">¿Qué pasó el día en que decidiste buscar una solución?</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t3-s2">Revela el «evento pasivo»: el momento específico que transformó la insatisfacción latente en acción. Casi siempre existe un evento concreto: la reunión que salió mal, la cuenta que llegó más alta de lo esperado, el amigo que mostró el producto nuevo.</p>
+<h4 class="font-semibold text-white mb-1">Momento de la decisiÃ³n: el evento catalizador</h4>
+<p class="text-sm text-neutral-400 mb-2">Â¿QuÃ© pasÃ³ el dÃ­a en que decidiste buscar una soluciÃ³n?</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s2">Revela el Â«evento pasivoÂ»: el momento especÃ­fico que transformÃ³ la insatisfacciÃ³n latente en acciÃ³n. Casi siempre existe un evento concreto: la reuniÃ³n que saliÃ³ mal, la cuenta que llegÃ³ mÃ¡s alta de lo esperado, el amigo que mostrÃ³ el producto nuevo.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -457,9 +457,9 @@
 <span class="text-blue-400 font-bold text-sm">3</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">La búsqueda: cómo buscaste</h4>
-<p class="text-sm text-neutral-400 mb-2">¿Qué alternativas consideraste?</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t3-s3">Mapea el espacio de soluciones que ve el cliente. Revela a los competidores reales (que con frecuencia sorprenden a la empresa). Incluye las soluciones de "no comprar nada" y las alternativas que el cliente ya usaba.</p>
+<h4 class="font-semibold text-white mb-1">La bÃºsqueda: cÃ³mo buscaste</h4>
+<p class="text-sm text-neutral-400 mb-2">Â¿QuÃ© alternativas consideraste?</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s3">Mapea el espacio de soluciones que ve el cliente. Revela a los competidores reales (que con frecuencia sorprenden a la empresa). Incluye las soluciones de "no comprar nada" y las alternativas que el cliente ya usaba.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -467,259 +467,259 @@
 <span class="text-blue-400 font-bold text-sm">4</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">La compra: el día D</h4>
-<p class="text-sm text-neutral-400 mb-2">Cuéntame el día en que compraste, de principio a fin</p>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t3-s4">Reconstruir la «escena de compra» con detalles narrativos. Dónde estaba, con quién, qué lo llevó a finalizar la compra. Revela fuerzas de atracción (el impulso hacia lo nuevo) y resistencia (ansiedad ante el cambio). El diablo está en los detalles de esta narración.</p>
+<h4 class="font-semibold text-white mb-1">La compra: el dÃ­a D</h4>
+<p class="text-sm text-neutral-400 mb-2">CuÃ©ntame el dÃ­a en que compraste, de principio a fin</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s4">Reconstruir la Â«escena de compraÂ» con detalles narrativos. DÃ³nde estaba, con quiÃ©n, quÃ© lo llevÃ³ a finalizar la compra. Revela fuerzas de atracciÃ³n (el impulso hacia lo nuevo) y resistencia (ansiedad ante el cambio). El diablo estÃ¡ en los detalles de esta narraciÃ³n.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🎙️</span> Reglas de Oro de la Entrevista JTBD
+<span class="mr-2">ðŸŽ™ï¸</span> Reglas de Oro de la Entrevista JTBD
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
 <p class="text-sm font-semibold text-blue-400 mb-1">Preguntas sobre el pasado</p>
-<p class="text-xs text-neutral-300">Nunca «qué harías si...». Siempre «qué hiciste cuando...».</p>
+<p class="text-xs text-neutral-300">Nunca Â«quÃ© harÃ­as si...Â». Siempre Â«quÃ© hiciste cuando...Â».</p>
 </div>
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
 <p class="text-sm font-semibold text-blue-400 mb-1">Narrativa, no lista</p>
-<p class="text-xs text-neutral-300">Pídele a la persona entrevistada que cuente una historia, no que dé calificaciones del 1 al 10.</p>
+<p class="text-xs text-neutral-300">PÃ­dele a la persona entrevistada que cuente una historia, no que dÃ© calificaciones del 1 al 10.</p>
 </div>
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
 <p class="text-sm font-semibold text-blue-400 mb-1">Silencio productivo</p>
-<p class="text-xs text-neutral-300">Después de una respuesta, espera 5 segundos antes de hablar. Las mejores respuestas llegan en el silencio.</p>
+<p class="text-xs text-neutral-300">DespuÃ©s de una respuesta, espera 5 segundos antes de hablar. Las mejores respuestas llegan en el silencio.</p>
 </div>
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
-<p class="text-sm font-semibold text-blue-400 mb-1">Sigue la emoción</p>
-<p class="text-xs text-neutral-300">Cuando cambia el tono, profundiza. "Pareciste dudar ahí; cuéntame más."</p>
+<p class="text-sm font-semibold text-blue-400 mb-1">Sigue la emociÃ³n</p>
+<p class="text-xs text-neutral-300">Cuando cambia el tono, profundiza. "Pareciste dudar ahÃ­; cuÃ©ntame mÃ¡s."</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Job Stories vs User Stories -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">📝 Job Stories vs. User Stories</h2>
+<h2 class="text-2xl font-bold">ðŸ“ Job Stories vs. User Stories</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t4-p1">
-        Alan Klement —uno de los principales divulgadores modernos de JTBD— popularizó el formato <strong class="text-blue-400">Job Story</strong> como alternativa a las User Stories del desarrollo ágil. La diferencia parece sutil, pero cambia por completo el enfoque del equipo de producto.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t4-p1">
+        Alan Klement â€”uno de los principales divulgadores modernos de JTBDâ€” popularizÃ³ el formato <strong class="text-blue-400">Job Story</strong> como alternativa a las User Stories del desarrollo Ã¡gil. La diferencia parece sutil, pero cambia por completo el enfoque del equipo de producto.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
 <h4 class="font-bold text-red-400 mb-4">User Story (tradicional)</h4>
 <p class="text-xs text-neutral-400 mb-3">Formato: "Como [persona], quiero [funcionalidad] para [beneficio]"</p>
 <div class="bg-dark-800/60 rounded-lg p-4 mb-3 font-mono text-sm">
-<p class="text-neutral-300">"Cómo <span class="text-red-400">Maria, gerente de RR. HH.</span>, quiero <span class="text-red-400">ver informes de punto</span> para <span class="text-red-400">controlar la frecuencia</span>"</p>
+<p class="text-neutral-300">"CÃ³mo <span class="text-red-400">Maria, gerente de RR. HH.</span>, quiero <span class="text-red-400">ver informes de punto</span> para <span class="text-red-400">controlar la frecuencia</span>"</p>
 </div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Se centra en quién es la persona (ficticia)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Ya presupone la solución (informe)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Ignora el contexto situacional</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>No captura el trabajo emocional/social</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Se centra en quiÃ©n es la persona (ficticia)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Ya presupone la soluciÃ³n (informe)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Ignora el contexto situacional</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>No captura el trabajo emocional/social</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">Job Story (JTBD)</h4>
-<p class="text-xs text-neutral-400 mb-3">Formato: "Cuando [situación], quiero [motivación] para poder [resultado esperado]"</p>
+<p class="text-xs text-neutral-400 mb-3">Formato: "Cuando [situaciÃ³n], quiero [motivaciÃ³n] para poder [resultado esperado]"</p>
 <div class="bg-dark-800/60 rounded-lg p-4 mb-3 font-mono text-sm">
-<p class="text-neutral-300">"Cuando <span class="text-emerald-400">necesito justificar horas extras ante la dirección</span>, quiero <span class="text-emerald-400">tener los datos consolidados en segundos</span>, para que pueda <span class="text-emerald-400">centrarse en la conversación y no en la hoja de cálculo</span>"</p>
+<p class="text-neutral-300">"Cuando <span class="text-emerald-400">necesito justificar horas extras ante la direcciÃ³n</span>, quiero <span class="text-emerald-400">tener los datos consolidados en segundos</span>, para que pueda <span class="text-emerald-400">centrarse en la conversaciÃ³n y no en la hoja de cÃ¡lculo</span>"</p>
 </div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Se centra en el contexto situacional real</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>No presupone la solución</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Incluye motivación y resultado</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Revela el trabajo emocional ("enfocarse en la conversación")</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Se centra en el contexto situacional real</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>No presupone la soluciÃ³n</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Incluye motivaciÃ³n y resultado</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Revela el trabajo emocional ("enfocarse en la conversaciÃ³n")</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🔑</span> La estructura de Job Story en detalle
+<span class="mr-2">ðŸ”‘</span> La estructura de Job Story en detalle
         </h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-3">
 <div class="flex-shrink-0 px-2 py-1 bg-blue-500/20 rounded text-xs font-bold text-blue-400">CUANDO</div>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t4-q">Describe la situación: el contexto específico que activa el trabajo. Es el sustituto de la persona: en vez de preguntar «quién es el usuario», pregunta «en qué situación está el usuario». Las situaciones son más estables que las personas a lo largo del tiempo.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t4-q">Describe la situaciÃ³n: el contexto especÃ­fico que activa el trabajo. Es el sustituto de la persona: en vez de preguntar Â«quiÃ©n es el usuarioÂ», pregunta Â«en quÃ© situaciÃ³n estÃ¡ el usuarioÂ». Las situaciones son mÃ¡s estables que las personas a lo largo del tiempo.</p>
 </div>
 <div class="flex items-start space-x-3">
 <div class="flex-shrink-0 px-2 py-1 bg-blue-500/20 rounded text-xs font-bold text-blue-400">QUIERO</div>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t4-eq">Describe la motivación: lo que el usuario intenta lograr. Debe ser una acción o un estado, no una funcionalidad. «Tener confianza en que los datos son correctos» es mejor que «ver un informe».</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t4-eq">Describe la motivaciÃ³n: lo que el usuario intenta lograr. Debe ser una acciÃ³n o un estado, no una funcionalidad. Â«Tener confianza en que los datos son correctosÂ» es mejor que Â«ver un informeÂ».</p>
 </div>
 <div class="flex items-start space-x-3">
-<div class="flex-shrink-0 px-2 py-1 bg-blue-500/20 rounded text-xs font-bold text-blue-400">PARA QUÉ</div>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t4-pq">Describe el resultado deseado: el trabajo de nivel más alto. A menudo revela el trabajo emocional o social subyacente. «Para poder enfocarme en lo que importa» casi siempre es el trabajo real.</p>
+<div class="flex-shrink-0 px-2 py-1 bg-blue-500/20 rounded text-xs font-bold text-blue-400">PARA QUÃ‰</div>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t4-pq">Describe el resultado deseado: el trabajo de nivel mÃ¡s alto. A menudo revela el trabajo emocional o social subyacente. Â«Para poder enfocarme en lo que importaÂ» casi siempre es el trabajo real.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Outcome-Driven Innovation (Ulwick) -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">📐 Innovación orientada a resultados (Ulwick)</h2>
+<h2 class="text-2xl font-bold">ðŸ“ InnovaciÃ³n orientada a resultados (Ulwick)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t5-p1">
-<strong class="text-blue-400">Tony Ulwick</strong> llegó a JTBD por un camino diferente al de Christensen. Mientras Christensen venía de la sociología y el comportamiento, Ulwick era ingeniero y quería un proceso repetible y medible. Creó el <strong class="text-blue-400">Outcome-Driven Innovation (ODI)</strong> — una metodología que convierte JTBD en un proceso cuantificable, con un mapeo de "resultados deseados" priorizados según su importancia y satisfacción actual.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t5-p1">
+<strong class="text-blue-400">Tony Ulwick</strong> llegÃ³ a JTBD por un camino diferente al de Christensen. Mientras Christensen venÃ­a de la sociologÃ­a y el comportamiento, Ulwick era ingeniero y querÃ­a un proceso repetible y medible. CreÃ³ el <strong class="text-blue-400">Outcome-Driven Innovation (ODI)</strong> â€” una metodologÃ­a que convierte JTBD en un proceso cuantificable, con un mapeo de "resultados deseados" priorizados segÃºn su importancia y satisfacciÃ³n actual.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📖</span> La fórmula de oportunidad de Ulwick
+<span class="mr-2">ðŸ“–</span> La fÃ³rmula de oportunidad de Ulwick
         </h3>
 <div class="bg-dark-800/60 rounded-2xl p-6 mb-4">
-<p class="text-center text-xl font-bold text-blue-400 mb-2">Oportunidad = Importancia + max(Importancia - Satisfacción, 0)</p>
-<p class="text-center text-sm text-neutral-400">Dónde los clientes miden la importancia y la satisfacción en una escala del 0 al 10</p>
+<p class="text-center text-xl font-bold text-blue-400 mb-2">Oportunidad = Importancia + max(Importancia - SatisfacciÃ³n, 0)</p>
+<p class="text-center text-sm text-neutral-400">DÃ³nde los clientes miden la importancia y la satisfacciÃ³n en una escala del 0 al 10</p>
 </div>
-<p class="text-neutral-300 text-sm" data-inema-block="m2-5-t5-form">Un outcome con importancia 9 y satisfacción 3 tiene una oportunidad = 9 + (9-3) = 15. Un outcome con importancia 5 y satisfacción 8 tiene una oportunidad = 5 + 0 = 5. La fórmula identifica dónde el mercado está cubierto, sobreatendido o tiene brechas, y traza el terreno de innovación de forma objetiva.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t5-form">Un outcome con importancia 9 y satisfacciÃ³n 3 tiene una oportunidad = 9 + (9-3) = 15. Un outcome con importancia 5 y satisfacciÃ³n 8 tiene una oportunidad = 5 + 0 = 5. La fÃ³rmula identifica dÃ³nde el mercado estÃ¡ cubierto, sobreatendido o tiene brechas, y traza el terreno de innovaciÃ³n de forma objetiva.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🗺️</span> Los 4 cuadrantes del Opportunity Landscape
+<span class="mr-2">ðŸ—ºï¸</span> Los 4 cuadrantes del Opportunity Landscape
         </h3>
 <div class="grid grid-cols-2 gap-4">
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
-<h4 class="text-sm font-bold text-blue-400 mb-2">Alta importancia + baja satisfacción</h4>
-<p class="text-xs text-neutral-300">Oportunidad de innovación prioritaria. El mercado no está atendiendo bien algo que importa mucho. Aquí es donde surge la disrupción.</p>
+<h4 class="text-sm font-bold text-blue-400 mb-2">Alta importancia + baja satisfacciÃ³n</h4>
+<p class="text-xs text-neutral-300">Oportunidad de innovaciÃ³n prioritaria. El mercado no estÃ¡ atendiendo bien algo que importa mucho. AquÃ­ es donde surge la disrupciÃ³n.</p>
 </div>
 <div class="bg-dark-700/40 rounded-lg p-4 border border-dark-600">
-<h4 class="text-sm font-bold text-neutral-400 mb-2">Alta importancia + alta satisfacción</h4>
-<p class="text-xs text-neutral-300">Mercado bien atendido. Las mejoras incrementales aquí no crean una ventaja competitiva real.</p>
+<h4 class="text-sm font-bold text-neutral-400 mb-2">Alta importancia + alta satisfacciÃ³n</h4>
+<p class="text-xs text-neutral-300">Mercado bien atendido. Las mejoras incrementales aquÃ­ no crean una ventaja competitiva real.</p>
 </div>
 <div class="bg-dark-700/40 rounded-lg p-4 border border-dark-600">
-<h4 class="text-sm font-bold text-neutral-400 mb-2">Baja importancia + baja satisfacción</h4>
+<h4 class="text-sm font-bold text-neutral-400 mb-2">Baja importancia + baja satisfacciÃ³n</h4>
 <p class="text-xs text-neutral-300">No vale la pena invertir. Aunque lo resuelvas bien, no le importa al cliente.</p>
 </div>
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
-<h4 class="text-sm font-bold text-red-400 mb-2">Baja importancia + alta satisfacción</h4>
-<p class="text-xs text-neutral-300">Atención excesiva. Estás gastando recursos para resolver algo que el cliente no valora. Recorta para simplificar y reducir costos.</p>
+<h4 class="text-sm font-bold text-red-400 mb-2">Baja importancia + alta satisfacciÃ³n</h4>
+<p class="text-xs text-neutral-300">AtenciÃ³n excesiva. EstÃ¡s gastando recursos para resolver algo que el cliente no valora. Recorta para simplificar y reducir costos.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> ODI en la práctica
+<span class="mr-2">ðŸ’¡</span> ODI en la prÃ¡ctica
         </h3>
-<p class="text-neutral-300 mb-2" data-inema-block="m2-5-t5-odi">El proceso ODI de Ulwick tiene 5 pasos: (1) definir el trabajo principal, (2) identificar los resultados deseados (generalmente 50-150 por trabajo), (3) investigar la importancia y la satisfacción con una muestra representativa, (4) calcular las oportunidades, (5) priorizar la hoja de ruta según el panorama. Empresas como Bosch, J&amp;J y Motorola usaron ODI para generar innovaciones de alto crecimiento con una tasa de éxito superior al 80% (frente al promedio del mercado, del 5%).</p>
+<p class="text-neutral-300 mb-2" data-ARCKHÉ-block="m2-5-t5-odi">El proceso ODI de Ulwick tiene 5 pasos: (1) definir el trabajo principal, (2) identificar los resultados deseados (generalmente 50-150 por trabajo), (3) investigar la importancia y la satisfacciÃ³n con una muestra representativa, (4) calcular las oportunidades, (5) priorizar la hoja de ruta segÃºn el panorama. Empresas como Bosch, J&amp;J y Motorola usaron ODI para generar innovaciones de alto crecimiento con una tasa de Ã©xito superior al 80% (frente al promedio del mercado, del 5%).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Armadilhas e exemplos praticos -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">⚠️ Trampas y ejemplos prácticos</h2>
+<h2 class="text-2xl font-bold">âš ï¸ Trampas y ejemplos prÃ¡cticos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t6-p1">
-        JTBD es un framework poderoso, pero se aplica mal con facilidad. Las trampas más comunes no son errores conceptuales — son errores de ejecución que convierten el framework en una herramienta para confirmar lo que el equipo ya creía. Revisa los patrones de fracaso y cómo evitarlos.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t6-p1">
+        JTBD es un framework poderoso, pero se aplica mal con facilidad. Las trampas mÃ¡s comunes no son errores conceptuales â€” son errores de ejecuciÃ³n que convierten el framework en una herramienta para confirmar lo que el equipo ya creÃ­a. Revisa los patrones de fracaso y cÃ³mo evitarlos.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">⚠ Trampas clásicas</h4>
+<h4 class="font-bold text-red-400 mb-4">âš  Trampas clÃ¡sicas</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span><strong>Job demasiado genérico:</strong> "Quiero ser más productivo" no es un job accionable. Los jobs útiles son lo suficientemente específicos como para diferenciar soluciones.</span>
+<span class="text-red-400">âœ—</span>
+<span><strong>Job demasiado genÃ©rico:</strong> "Quiero ser mÃ¡s productivo" no es un job accionable. Los jobs Ãºtiles son lo suficientemente especÃ­ficos como para diferenciar soluciones.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span><strong>Confundir el job con la solución:</strong> "Quiero una app de recordatorios" es una solución, no un job. El job es "quiero no olvidar los compromisos importantes".</span>
+<span class="text-red-400">âœ—</span>
+<span><strong>Confundir el job con la soluciÃ³n:</strong> "Quiero una app de recordatorios" es una soluciÃ³n, no un job. El job es "quiero no olvidar los compromisos importantes".</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span><strong>Entrevistar a los más entusiastas:</strong> tus mayores fans no son los más informativos. Entrevista a quienes casi compraron, pero no lo hicieron, o a quienes dejaron de usarlo.</span>
+<span class="text-red-400">âœ—</span>
+<span><strong>Entrevistar a los mÃ¡s entusiastas:</strong> tus mayores fans no son los mÃ¡s informativos. Entrevista a quienes casi compraron, pero no lo hicieron, o a quienes dejaron de usarlo.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span><strong>Ignorar el trabajo de quienes no consumen:</strong> a veces el competidor es «no hacer nada» o «convivir con el problema». No subestimes la inercia como alternativa.</span>
+<span class="text-red-400">âœ—</span>
+<span><strong>Ignorar el trabajo de quienes no consumen:</strong> a veces el competidor es Â«no hacer nadaÂ» o Â«convivir con el problemaÂ». No subestimes la inercia como alternativa.</span>
 </li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Cómo aplicarlo bien</h4>
+<h4 class="font-bold text-emerald-400 mb-4">âœ“ CÃ³mo aplicarlo bien</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Haz al menos <strong>8-12 switch interviews</strong> antes de concluir cualquier cosa sobre el trabajo</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Graba las entrevistas y transcríbelas. Los patrones surgen de las palabras exactas, no de los resúmenes.</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Graba las entrevistas y transcrÃ­belas. Los patrones surgen de las palabras exactas, no de los resÃºmenes.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
+<span class="text-emerald-400">âœ“</span>
 <span>Separa el trabajo del contexto: el mismo trabajo puede realizarse en varios contextos con soluciones diferentes.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Mapea los <strong>cuatro fuerzas</strong> de Moesta: push (lo que te empuja a salir), pull (lo que te atrae hacia la nueva solución), ansiedad (miedos a lo nuevo), hábito (comodidad de lo actual).</span>
+<span class="text-emerald-400">âœ“</span>
+<span>Mapea los <strong>cuatro fuerzas</strong> de Moesta: push (lo que te empuja a salir), pull (lo que te atrae hacia la nueva soluciÃ³n), ansiedad (miedos a lo nuevo), hÃ¡bito (comodidad de lo actual).</span>
 </li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">🏆</span> Ejemplos reales de JTBD bien aplicado
+<span class="mr-2">ðŸ†</span> Ejemplos reales de JTBD bien aplicado
         </h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">🍎</div>
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ðŸŽ</div>
 <div>
 <h4 class="font-semibold text-white mb-1">iPod (Apple, 2001)</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m2-5-t6-ipod">El job no era «cargar archivos MP3». Era «tener toda mi biblioteca musical en el bolsillo, sin fricciones». «1.000 canciones en el bolsillo» describe el job, no la tecnología. La competencia (Discman, reproductores de MP3 existentes) resolvía mal lo funcional; el iPod resolvió lo emocional (identidad, elegancia) y lo social (que te vieran con auriculares blancos era símbolo de estatus).</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t6-ipod">El job no era Â«cargar archivos MP3Â». Era Â«tener toda mi biblioteca musical en el bolsillo, sin friccionesÂ». Â«1.000 canciones en el bolsilloÂ» describe el job, no la tecnologÃ­a. La competencia (Discman, reproductores de MP3 existentes) resolvÃ­a mal lo funcional; el iPod resolviÃ³ lo emocional (identidad, elegancia) y lo social (que te vieran con auriculares blancos era sÃ­mbolo de estatus).</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">🏠</div>
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ðŸ </div>
 <div>
 <h4 class="font-semibold text-white mb-1">Airbnb (2008)</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m2-5-t6-airbnb">El job que descubrió Bob Moesta al estudiar a los primeros usuarios de Airbnb: «Cuando viajo por placer, quiero sentir que estoy viviendo en ese lugar, no solo de paso, para tener historias auténticas que contar». Un hotel resuelve lo funcional (dormir). Airbnb resolvió lo emocional y lo social: la narrativa del viaje que el huésped se lleva a casa.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t6-airbnb">El job que descubriÃ³ Bob Moesta al estudiar a los primeros usuarios de Airbnb: Â«Cuando viajo por placer, quiero sentir que estoy viviendo en ese lugar, no solo de paso, para tener historias autÃ©nticas que contarÂ». Un hotel resuelve lo funcional (dormir). Airbnb resolviÃ³ lo emocional y lo social: la narrativa del viaje que el huÃ©sped se lleva a casa.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">📱</div>
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ðŸ“±</div>
 <div>
 <h4 class="font-semibold text-white mb-1">LinkedIn (para reclutadores)</h4>
-<p class="text-sm text-neutral-300" data-inema-block="m2-5-t6-li">El job no era «banco de currículums». Era «cuando necesito cubrir una vacante crítica, quiero encontrar candidatos que no sabría cómo buscar, para poder cubrirla sin depender de que buenos candidatos me encuentren». La diferencia es sutil, pero dio lugar a un producto completamente distinto: LinkedIn Premium Recruiter resuelve el job; no es un buscador de currículums.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t6-li">El job no era Â«banco de currÃ­culumsÂ». Era Â«cuando necesito cubrir una vacante crÃ­tica, quiero encontrar candidatos que no sabrÃ­a cÃ³mo buscar, para poder cubrirla sin depender de que buenos candidatos me encuentrenÂ». La diferencia es sutil, pero dio lugar a un producto completamente distinto: LinkedIn Premium Recruiter resuelve el job; no es un buscador de currÃ­culums.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">⚠️</span> La trampa del exceso de teoría
+<span class="mr-2">âš ï¸</span> La trampa del exceso de teorÃ­a
         </h3>
-<p class="text-neutral-300" data-inema-block="m2-5-t6-armt">El mayor error con JTBD es usar el marco para crear documentos bonitos en vez de cambiar las decisiones de producto. Christensen, Moesta y Ulwick coinciden en un punto: JTBD solo tiene valor si descubrir el job cambia lo que decides construir. Si hiciste 15 entrevistas, preparaste un informe de 40 diapositivas y la hoja de ruta siguió igual, usaste JTBD como ritual, no como herramienta para tomar decisiones.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m2-5-t6-armt">El mayor error con JTBD es usar el marco para crear documentos bonitos en vez de cambiar las decisiones de producto. Christensen, Moesta y Ulwick coinciden en un punto: JTBD solo tiene valor si descubrir el job cambia lo que decides construir. Si hiciste 15 entrevistas, preparaste un informe de 40 diapositivas y la hoja de ruta siguiÃ³ igual, usaste JTBD como ritual, no como herramienta para tomar decisiones.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como leído</span>
-<span class="inema-label-done">Leído</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
+<span class="ARCKHÉ-label-done">LeÃ­do</span>
 </button>
 </div>
 </section>
@@ -727,62 +727,62 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumen del módulo
+<span class="mr-3">ðŸ“‹</span> Resumen del mÃ³dulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Las personas contratan productos, no los compran</strong>
-<span class="text-neutral-400"> — Christensen: el job es lo que el producto resuelve en la vida del cliente, no el producto en sí</span>
+<span class="text-neutral-400"> â€” Christensen: el job es lo que el producto resuelve en la vida del cliente, no el producto en sÃ­</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Tres dimensiones: funcional, emocional, social</strong>
-<span class="text-neutral-400"> — Moesta: el job emocional y social suele dominar la decisión de compra</span>
+<span class="text-neutral-400"> â€” Moesta: el job emocional y social suele dominar la decisiÃ³n de compra</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
-<strong class="text-white">Entrevista Switch: pasado, no intención</strong>
-<span class="text-neutral-400"> — Reconstruir la narrativa de compra revela el job real que los cuestionarios no capturan</span>
+<strong class="text-white">Entrevista Switch: pasado, no intenciÃ³n</strong>
+<span class="text-neutral-400"> â€” Reconstruir la narrativa de compra revela el job real que los cuestionarios no capturan</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Job Stories reemplazan las User Stories</strong>
-<span class="text-neutral-400"> — Cuando [situación], quiero [motivación], para poder [resultado]</span>
+<span class="text-neutral-400"> â€” Cuando [situaciÃ³n], quiero [motivaciÃ³n], para poder [resultado]</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">ODI de Ulwick cuantifica las oportunidades</strong>
-<span class="text-neutral-400"> — Importancia vs. Satisfacción permite identificar dónde innovar con datos, no con intuición</span>
+<span class="text-neutral-400"> â€” Importancia vs. SatisfacciÃ³n permite identificar dÃ³nde innovar con datos, no con intuiciÃ³n</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
+<span class="text-blue-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">JTBD solo tiene valor si cambia las decisiones</strong>
-<span class="text-neutral-400"> — Discovery sin cambios en la hoja de ruta es ritualización, no método</span>
+<span class="text-neutral-400"> â€” Discovery sin cambios en la hoja de ruta es ritualizaciÃ³n, no mÃ©todo</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Siguiente módulo:</h3>
-<p class="text-neutral-300">2.6 - OKR para la innovación: alinear la ambición con una ejecución medible</p>
+<h3 class="font-semibold text-blue-400 mb-2">Siguiente mÃ³dulo:</h3>
+<p class="text-neutral-300">2.6 - OKR para la innovaciÃ³n: alinear la ambiciÃ³n con una ejecuciÃ³n medible</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Volver a la Ruta
+            â† Volver a la Ruta
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-6.html">
-            2.6 - OKR para la innovación →
+            2.6 - OKR para la innovaciÃ³n â†’
           </a>
 </div>
 </div>
@@ -791,7 +791,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovación - 2026</p>
+<p>Cultura de innovaciÃ³n - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -837,8 +837,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

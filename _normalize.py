@@ -2,7 +2,7 @@
 """
 Normalizacao em massa do curso cultura-inovacao.
 Transformacoes:
-  1. Manifesto canonico: replica bloco data-inema-manifest do index.html em todos os 31 outros arquivos.
+  1. Manifesto canonico: replica bloco data-ARCKHÉ-manifest do index.html em todos os 31 outros arquivos.
   2. Labels do nav: padroniza Fundamentos/Tecnicas/Avancado nos spans de navegacao.
   3. Remove diacriticos: transliteracao ASCII em todo o conteudo.
 """
@@ -45,14 +45,14 @@ NAV_REPLACEMENTS = [
     ('<span class="hidden sm:inline">Lideranca</span>',   '<span class="hidden sm:inline">Avancado</span>'),
     ('<span class="hidden sm:inline">Implementacao</span>','<span class="hidden sm:inline">Avancado</span>'),
     # versoes acentuadas (antes de remover diacriticos, ou pode ja vir assim)
-    ('<span class="hidden sm:inline">Práticas</span>',      '<span class="hidden sm:inline">Tecnicas</span>'),
-    ('<span class="hidden sm:inline">Liderança</span>',     '<span class="hidden sm:inline">Avancado</span>'),
-    ('<span class="hidden sm:inline">Implementação</span>', '<span class="hidden sm:inline">Avancado</span>'),
+    ('<span class="hidden sm:inline">PrÃ¡ticas</span>',      '<span class="hidden sm:inline">Tecnicas</span>'),
+    ('<span class="hidden sm:inline">LideranÃ§a</span>',     '<span class="hidden sm:inline">Avancado</span>'),
+    ('<span class="hidden sm:inline">ImplementaÃ§Ã£o</span>', '<span class="hidden sm:inline">Avancado</span>'),
 ]
 
 # === TRANSFORMACAO 1: manifesto canonico ===
 MANIFEST_PATTERN = re.compile(
-    r'[ \t]*<script type="application/json" data-inema-manifest>.*?</script>',
+    r'[ \t]*<script type="application/json" data-ARCKHÉ-manifest>.*?</script>',
     re.DOTALL
 )
 
@@ -180,7 +180,7 @@ def main():
     bad_nav = []
     BAD_PATTERNS = [
         '>Praticas<', '>Metodologias<', '>Lideranca<', '>Implementacao<',
-        '>Práticas<', '>Liderança<',
+        '>PrÃ¡ticas<', '>LideranÃ§a<',
     ]
     for fpath in files2:
         with open(fpath, 'r', encoding='utf-8') as f:

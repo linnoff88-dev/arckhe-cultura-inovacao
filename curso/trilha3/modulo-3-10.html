@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Comunidade de Pratica | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,19 +183,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-10.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-10.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-10.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-10.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-10.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-10.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-10.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-10.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-10.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,8 +236,8 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULO 3.10</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">👥 Comunidade de Pratica</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Como redes internas de aprendizado coletivo — as Comunidades de Pratica de Etienne Wenger — sustentam e amplificam a cultura de inovacao muito alem do que qualquer programa formal consegue sozinho.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ‘¥ Comunidade de Pratica</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Como redes internas de aprendizado coletivo â€” as Comunidades de Pratica de Etienne Wenger â€” sustentam e amplificam a cultura de inovacao muito alem do que qualquer programa formal consegue sozinho.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">6</div>
@@ -259,15 +259,15 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-10" data-inema-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-10" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: O que e uma CoP -->
-<section class="mb-16" data-inema-topic="modulo-3-10#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-10#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">📚 O que e uma Comunidade de Pratica</h2>
+<h2 class="text-2xl font-bold">ðŸ“š O que e uma Comunidade de Pratica</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t1-p1">
-        Em 1991, o pesquisador Jean Lave e o teórico social Etienne Wenger cunharam o conceito de <strong class="text-purple-400">Comunidade de Pratica (CoP)</strong> ao estudar como aprendizes aprendem de fato — nao em salas de aula, mas praticando ao lado de mestres. Wenger desenvolveu o conceito ao longo de decadas, formalizando-o em "Communities of Practice: Learning, Meaning, and Identity" (1998). A definicao e precisa: uma CoP e um grupo de pessoas que compartilham um interesse ou profissao e <em>aprendem a fazer melhor enquanto interagem regularmente</em>.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-10-t1-p1">
+        Em 1991, o pesquisador Jean Lave e o teÃ³rico social Etienne Wenger cunharam o conceito de <strong class="text-purple-400">Comunidade de Pratica (CoP)</strong> ao estudar como aprendizes aprendem de fato â€” nao em salas de aula, mas praticando ao lado de mestres. Wenger desenvolveu o conceito ao longo de decadas, formalizando-o em "Communities of Practice: Learning, Meaning, and Identity" (1998). A definicao e precisa: uma CoP e um grupo de pessoas que compartilham um interesse ou profissao e <em>aprendem a fazer melhor enquanto interagem regularmente</em>.
       </p>
 <!-- SVG: Estrutura de uma CoP (malha de nos conectados) -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-4 mb-6">
@@ -336,7 +336,7 @@
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">📝</span> Os 3 Elementos Constitutivos de Wenger
+<span class="mr-2">ðŸ“</span> Os 3 Elementos Constitutivos de Wenger
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
@@ -345,7 +345,7 @@
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Community (Comunidade)</h4>
-<p class="text-xs text-neutral-300">As relacoes entre membros — quem ajuda quem, como se trocam experiencias, como se constroem confianca e reputacao ao longo do tempo.</p>
+<p class="text-xs text-neutral-300">As relacoes entre membros â€” quem ajuda quem, como se trocam experiencias, como se constroem confianca e reputacao ao longo do tempo.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Practice (Pratica)</h4>
@@ -354,7 +354,7 @@
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-3">📊 CoPs em numeros</h3>
+<h3 class="text-lg font-semibold text-white mb-3">ðŸ“Š CoPs em numeros</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li><strong class="text-purple-400">World Bank:</strong> reduziu em 40% o tempo de producao de relatorios apos implantar CoPs de conhecimento setorial (Wenger, McDermott &amp; Snyder, 2002).</li>
 <li><strong class="text-purple-400">Schlumberger:</strong> economizou US$ 200 milhoes em 5 anos por reutilizacao de conhecimento via CoPs de engenharia (McKinsey Quarterly, 2003).</li>
@@ -362,38 +362,38 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Por que CoPs sustentam a cultura -->
-<section class="mb-16" data-inema-topic="modulo-3-10#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-10#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🌎 Por que CoPs Sustentam a Cultura de Inovacao</h2>
+<h2 class="text-2xl font-bold">ðŸŒŽ Por que CoPs Sustentam a Cultura de Inovacao</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t2-p1">
-        Programas formais de inovacao dependem de orcamento, sponsors e prioridade estrategica — tres coisas que mudam a cada ciclo de lideranca. CoPs sao diferentes: elas sobrevivem por <strong class="text-purple-400">legitimidade social, nao por mandato hierarquico</strong>. Quando um engenheiro aprende algo util em uma CoP e resolve um problema real no dia seguinte, a comunidade ganha credibilidade organica que nenhum programa top-down consegue comprar.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-10-t2-p1">
+        Programas formais de inovacao dependem de orcamento, sponsors e prioridade estrategica â€” tres coisas que mudam a cada ciclo de lideranca. CoPs sao diferentes: elas sobrevivem por <strong class="text-purple-400">legitimidade social, nao por mandato hierarquico</strong>. Quando um engenheiro aprende algo util em uma CoP e resolve um problema real no dia seguinte, a comunidade ganha credibilidade organica que nenhum programa top-down consegue comprar.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4">🔗 Os 4 Mecanismos pelos quais CoPs cultivam inovacao</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4">ðŸ”— Os 4 Mecanismos pelos quais CoPs cultivam inovacao</h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-3">
 <span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">1</span>
 <div>
 <strong class="text-white">Transferencia de conhecimento tacito</strong>
-<p class="text-neutral-400 text-sm mt-1">Conhecimento tacito (como se navega a politica, como se consegre aprovacao rapida, quais atalhos funcionam) so se transfere por interacao social — nao por documentacao. CoPs sao o canal natural.</p>
+<p class="text-neutral-400 text-sm mt-1">Conhecimento tacito (como se navega a politica, como se consegre aprovacao rapida, quais atalhos funcionam) so se transfere por interacao social â€” nao por documentacao. CoPs sao o canal natural.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">2</span>
 <div>
 <strong class="text-white">Psicologia de seguranca ampliada</strong>
-<p class="text-neutral-400 text-sm mt-1">Dentro de uma CoP, membros experimentam e erram diante de pares que os respeitam — nao de chefes que os avaliam. Isso reduz o custo percebido do risco e aumenta a frequencia de experimentos.</p>
+<p class="text-neutral-400 text-sm mt-1">Dentro de uma CoP, membros experimentam e erram diante de pares que os respeitam â€” nao de chefes que os avaliam. Isso reduz o custo percebido do risco e aumenta a frequencia de experimentos.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3">
@@ -407,7 +407,7 @@
 <span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">4</span>
 <div>
 <strong class="text-white">Identidade de inovador</strong>
-<p class="text-neutral-400 text-sm mt-1">Wenger argumenta que a participacao em comunidades molda <em>quem nos somos</em>, nao apenas o que sabemos. Ser membro ativo de uma CoP de inovacao faz a pessoa se identificar como inovadora — e isso muda comportamento.</p>
+<p class="text-neutral-400 text-sm mt-1">Wenger argumenta que a participacao em comunidades molda <em>quem nos somos</em>, nao apenas o que sabemos. Ser membro ativo de uma CoP de inovacao faz a pessoa se identificar como inovadora â€” e isso muda comportamento.</p>
 </div>
 </div>
 </div>
@@ -415,51 +415,51 @@
 <!-- Grid Fazer vs Evitar -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
-<h4 class="text-sm font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">✓</span> CoP que sustenta cultura</h4>
+<h4 class="text-sm font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> CoP que sustenta cultura</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Agenda guiada pelos membros, nao pelo RH</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Participacao voluntaria com valor intrinseco</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Repertorio gerado pelos proprios membros</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Sucesso medido por impacto no trabalho real</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Agenda guiada pelos membros, nao pelo RH</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Participacao voluntaria com valor intrinseco</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Repertorio gerado pelos proprios membros</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Sucesso medido por impacto no trabalho real</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">✗</span> CoP que vira burocracia</h4>
+<h4 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âœ—</span> CoP que vira burocracia</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Pauta ditada pelo gestor ou pelo programa</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Presenca obrigatoria e registrada em sistema</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Slides corporativos reciclados a cada reuniao</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>KPI de quantidade (membros, encontros, posts)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Pauta ditada pelo gestor ou pelo programa</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Presenca obrigatoria e registrada em sistema</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Slides corporativos reciclados a cada reuniao</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>KPI de quantidade (membros, encontros, posts)</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Papeis -->
-<section class="mb-16" data-inema-topic="modulo-3-10#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-10#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🌟 Papeis: Champions, Sponsors e Facilitadores</h2>
+<h2 class="text-2xl font-bold">ðŸŒŸ Papeis: Champions, Sponsors e Facilitadores</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t3-p1">
-        Wenger e colegas identificaram que CoPs bem-sucedidas nao sao democraticas no sentido de ausencia de papeis — ao contrario, elas tem papeis claros, porem <strong class="text-purple-400">legitimados pela comunidade, nao pela hierarquia</strong>. A confusao entre papel organizacional e papel na CoP e uma das principais causas de mortalidade precoce.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-10-t3-p1">
+        Wenger e colegas identificaram que CoPs bem-sucedidas nao sao democraticas no sentido de ausencia de papeis â€” ao contrario, elas tem papeis claros, porem <strong class="text-purple-400">legitimados pela comunidade, nao pela hierarquia</strong>. A confusao entre papel organizacional e papel na CoP e uma das principais causas de mortalidade precoce.
       </p>
 <!-- Timeline de papeis -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-5">🏆 Os Tres Papeis Essenciais</h3>
+<h3 class="text-lg font-semibold text-white mb-5">ðŸ† Os Tres Papeis Essenciais</h3>
 <div class="space-y-5">
 <div class="flex items-start space-x-4">
 <div class="flex items-center justify-center w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/40 text-purple-400 font-bold text-sm flex-shrink-0">C</div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">Champion (Lider de Comunidade)</h4>
-<p class="text-sm text-neutral-300 mb-2">O motor da CoP. Conhece profundamente o dominio, cataloga o repertorio e e reconhecido como referencia pelos pares — <em>independente</em> do cargo formal. No modelo de Wenger, o champion e eleito pela pratica, nao pela designacao gerencial.</p>
+<p class="text-sm text-neutral-300 mb-2">O motor da CoP. Conhece profundamente o dominio, cataloga o repertorio e e reconhecido como referencia pelos pares â€” <em>independente</em> do cargo formal. No modelo de Wenger, o champion e eleito pela pratica, nao pela designacao gerencial.</p>
 <div class="text-xs text-neutral-400 bg-dark-700/50 rounded-lg p-2">
 <strong>Dedicacao tipica:</strong> 20-30% do tempo. Exemplos: o engenheiro que todo mundo consulta antes de abrir incidente; o designer que organiza as retrospectivas mensais.
               </div>
@@ -469,7 +469,7 @@
 <div class="flex items-center justify-center w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/40 text-purple-400 font-bold text-sm flex-shrink-0">S</div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">Sponsor (Patrocinador Executivo)</h4>
-<p class="text-sm text-neutral-300 mb-2">Alguem do middle ou senior management que remove barreiras operacionais — libera horas no calendario, garante orcamento para eventos presenciais, defende a CoP em reunioes de portfolio. O sponsor nao participa do dia a dia, mas <strong>protege o espaco</strong>.</p>
+<p class="text-sm text-neutral-300 mb-2">Alguem do middle ou senior management que remove barreiras operacionais â€” libera horas no calendario, garante orcamento para eventos presenciais, defende a CoP em reunioes de portfolio. O sponsor nao participa do dia a dia, mas <strong>protege o espaco</strong>.</p>
 <div class="text-xs text-neutral-400 bg-dark-700/50 rounded-lg p-2">
 <strong>Erro classico:</strong> o sponsor virar o "dono" da CoP e pautar as reunioes. Isso elimina a autonomia que gera engajamento genuino.
               </div>
@@ -488,65 +488,65 @@
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Dica pratica: separar hierarquia de papel</h3>
-<p class="text-neutral-300 text-sm">Nunca designe o champion com base no cargo. Pergunte aos membros: "Quem voce procura quando tem uma duvida dificil sobre X?" A resposta coletiva identifica o champion natural. Formalize esse papel sem mudar a remuneracao — reconhecimento simbolico (visibilidade interna, convites para eventos externos) ja e suficiente na maioria das organizacoes.</p>
+<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica pratica: separar hierarquia de papel</h3>
+<p class="text-neutral-300 text-sm">Nunca designe o champion com base no cargo. Pergunte aos membros: "Quem voce procura quando tem uma duvida dificil sobre X?" A resposta coletiva identifica o champion natural. Formalize esse papel sem mudar a remuneracao â€” reconhecimento simbolico (visibilidade interna, convites para eventos externos) ja e suficiente na maioria das organizacoes.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Rituais, canais e cadencia -->
-<section class="mb-16" data-inema-topic="modulo-3-10#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-10#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">📅 Rituais, Canais e Cadencia</h2>
+<h2 class="text-2xl font-bold">ðŸ“… Rituais, Canais e Cadencia</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t4-p1">
-        Wenger descreve o <strong class="text-purple-400">repertorio compartilhado</strong> como um dos tres pilares da CoP — e boa parte desse repertorio se constroi por meio de rituais. Rituais sao encontros recorrentes com formato reconhecivel que criam o senso de pertencimento e continuidade. Sem rituais, a comunidade e um grupo com boa intencao; com rituais, ela tem identidade e historia.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-10-t4-p1">
+        Wenger descreve o <strong class="text-purple-400">repertorio compartilhado</strong> como um dos tres pilares da CoP â€” e boa parte desse repertorio se constroi por meio de rituais. Rituais sao encontros recorrentes com formato reconhecivel que criam o senso de pertencimento e continuidade. Sem rituais, a comunidade e um grupo com boa intencao; com rituais, ela tem identidade e historia.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4">🆕 Cadencia Recomendada</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4">ðŸ†• Cadencia Recomendada</h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <div class="text-purple-400 font-bold text-sm mb-1">Semanal</div>
 <div class="text-xs text-neutral-300 mb-2">Canal assincrono (Slack/Teams)</div>
 <ul class="text-xs text-neutral-400 space-y-1">
-<li>• Post de insight / artigo da semana</li>
-<li>• "O que aprendi essa semana"</li>
-<li>• Pergunta aberta para a comunidade</li>
+<li>â€¢ Post de insight / artigo da semana</li>
+<li>â€¢ "O que aprendi essa semana"</li>
+<li>â€¢ Pergunta aberta para a comunidade</li>
 </ul>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <div class="text-purple-400 font-bold text-sm mb-1">Quinzenal / Mensal</div>
 <div class="text-xs text-neutral-300 mb-2">Encontro sincrono (60-90 min)</div>
 <ul class="text-xs text-neutral-400 space-y-1">
-<li>• Case sharing: alguem apresenta um problema real</li>
-<li>• Workshop pratico (ferramenta, framework)</li>
-<li>• Convidado externo / pesquisador</li>
+<li>â€¢ Case sharing: alguem apresenta um problema real</li>
+<li>â€¢ Workshop pratico (ferramenta, framework)</li>
+<li>â€¢ Convidado externo / pesquisador</li>
 </ul>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <div class="text-purple-400 font-bold text-sm mb-1">Trimestral / Semestral</div>
 <div class="text-xs text-neutral-300 mb-2">Evento presencial (half-day)</div>
 <ul class="text-xs text-neutral-400 space-y-1">
-<li>• Hackathon interno de dominio</li>
-<li>• Revisao do repertorio compartilhado</li>
-<li>• Cerimonia de reconhecimento</li>
+<li>â€¢ Hackathon interno de dominio</li>
+<li>â€¢ Revisao do repertorio compartilhado</li>
+<li>â€¢ Cerimonia de reconhecimento</li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-4">📱 Stack de Canais</h3>
+<h3 class="text-lg font-semibold text-white mb-4">ðŸ“± Stack de Canais</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div class="bg-dark-700/50 rounded-lg p-3">
 <span class="text-purple-400 font-semibold text-xs block mb-1">Async (texto)</span>
-<span class="text-neutral-300 text-xs">Canal Slack/Teams com topicos fixos: #duvidas, #casos, #recursos. Evite canal unico — a polissemia mata o sinal.</span>
+<span class="text-neutral-300 text-xs">Canal Slack/Teams com topicos fixos: #duvidas, #casos, #recursos. Evite canal unico â€” a polissemia mata o sinal.</span>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-3">
 <span class="text-purple-400 font-semibold text-xs block mb-1">Sync (video)</span>
@@ -561,28 +561,28 @@
 <span class="text-neutral-300 text-xs">Minimo 1x/ano. Microsoft (2022): lacos fracos se degradam 25%/ano em ambientes 100% remotos.</span>
 </div>
 </div>
-<p class="text-neutral-400 text-xs mt-3">⚠ Armadilha: cadencia demais mata espontaneidade. A melhor cadencia e a <strong class="text-white">mais esparsa que ainda mantenha continuidade</strong> — se os membros chegam cansados, reduza a frequencia e aumente a qualidade.</p>
+<p class="text-neutral-400 text-xs mt-3">âš  Armadilha: cadencia demais mata espontaneidade. A melhor cadencia e a <strong class="text-white">mais esparsa que ainda mantenha continuidade</strong> â€” se os membros chegam cansados, reduza a frequencia e aumente a qualidade.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Reconhecimento e gamificacao -->
-<section class="mb-16" data-inema-topic="modulo-3-10#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-10#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🏆 Reconhecimento e Gamificacao</h2>
+<h2 class="text-2xl font-bold">ðŸ† Reconhecimento e Gamificacao</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t5-p1">
-        O paradoxo do reconhecimento em CoPs: dinheiro mata motivacao intrinseca. Edward Deci e Richard Ryan (Teoria da Autodeterminacao, 1985-2000) demonstraram que recompensas extrinsecas reduzem o engajamento em atividades que as pessoas ja fazem por prazer. Isso nao significa ignorar reconhecimento — significa <strong class="text-purple-400">reconhecer de forma que amplifique a motivacao intrinseca</strong>, nao que a substitua.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-10-t5-p1">
+        O paradoxo do reconhecimento em CoPs: dinheiro mata motivacao intrinseca. Edward Deci e Richard Ryan (Teoria da Autodeterminacao, 1985-2000) demonstraram que recompensas extrinsecas reduzem o engajamento em atividades que as pessoas ja fazem por prazer. Isso nao significa ignorar reconhecimento â€” significa <strong class="text-purple-400">reconhecer de forma que amplifique a motivacao intrinseca</strong>, nao que a substitua.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4">🌟 Sistema de Reconhecimento em 3 Camadas</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4">ðŸŒŸ Sistema de Reconhecimento em 3 Camadas</h3>
 <div class="space-y-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <div class="flex items-center justify-between mb-2">
@@ -596,7 +596,7 @@
 <h4 class="text-sm font-semibold text-purple-400">Camada 2: Acesso a Oportunidades</h4>
 <span class="text-xs text-neutral-500">Baixo custo</span>
 </div>
-<p class="text-xs text-neutral-300">Membros ativos ganham prioridade para: representar a empresa em conferencias, participar de pilotos de novos projetos, acessar cursos externos, co-apresentar com o C-level em eventos. O reconhecimento e a porta para mais aprendizado — fecha o loop de motivacao intrinseca.</p>
+<p class="text-xs text-neutral-300">Membros ativos ganham prioridade para: representar a empresa em conferencias, participar de pilotos de novos projetos, acessar cursos externos, co-apresentar com o C-level em eventos. O reconhecimento e a porta para mais aprendizado â€” fecha o loop de motivacao intrinseca.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <div class="flex items-center justify-between mb-2">
@@ -610,59 +610,59 @@
 <!-- Grid Fazer vs Evitar -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
-<h4 class="text-sm font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">✓</span> Reconhecimento que funciona</h4>
+<h4 class="text-sm font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> Reconhecimento que funciona</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Especifico: "Seu caso sobre X ajudou Y pessoas"</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Imediato: publicado logo apos a contribuicao</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Por pares: validado pela comunidade, nao so pelo gestor</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">•</span><span>Vinculado a impacto no negocio</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Especifico: "Seu caso sobre X ajudou Y pessoas"</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Imediato: publicado logo apos a contribuicao</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Por pares: validado pela comunidade, nao so pelo gestor</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Vinculado a impacto no negocio</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">✗</span> Reconhecimento que distorce</h4>
+<h4 class="text-sm font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âœ—</span> Reconhecimento que distorce</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Bonus por participacao — cria presenca passiva</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Ranking individual — gera competicao, nao colaboracao</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Premiacao so em evento anual — ciclo longo demais</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span>Vinculado a avaliacao de performance formal</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Bonus por participacao â€” cria presenca passiva</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Ranking individual â€” gera competicao, nao colaboracao</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Premiacao so em evento anual â€” ciclo longo demais</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Vinculado a avaliacao de performance formal</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Referencia: o modelo da Toyota</h3>
-<p class="text-neutral-300 text-sm">As CoPs de engenharia da Toyota (obeya e jishuken) nao usam pontos nem badges. O reconhecimento e a responsabilidade por um kaizen real que gera resultado visivel na linha de producao. O trabalho e o premio — e e o motivo pelo qual o Toyota Production System sobreviveu a 70 anos de rotatividade gerencial.</p>
+<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Referencia: o modelo da Toyota</h3>
+<p class="text-neutral-300 text-sm">As CoPs de engenharia da Toyota (obeya e jishuken) nao usam pontos nem badges. O reconhecimento e a responsabilidade por um kaizen real que gera resultado visivel na linha de producao. O trabalho e o premio â€” e e o motivo pelo qual o Toyota Production System sobreviveu a 70 anos de rotatividade gerencial.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Como comecar e manter viva -->
-<section class="mb-16" data-inema-topic="modulo-3-10#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-10#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🚀 Como Comecar e Manter a Comunidade Viva</h2>
+<h2 class="text-2xl font-bold">ðŸš€ Como Comecar e Manter a Comunidade Viva</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-10-t6-p1">
-        Wenger alertou: <em>"CoPs nao se criam — elas se cultivam."</em> A metafora do jardim e mais precisa que a da engenharia. Voce nao constroi uma CoP como se constroi um processo; voce prepara o solo, planta sementes, remove obstaculos e espera que organismos vivos se desenvolvam no seu proprio ritmo. O papel do gestor e criar condicoes, nao controlar resultados.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-10-t6-p1">
+        Wenger alertou: <em>"CoPs nao se criam â€” elas se cultivam."</em> A metafora do jardim e mais precisa que a da engenharia. Voce nao constroi uma CoP como se constroi um processo; voce prepara o solo, planta sementes, remove obstaculos e espera que organismos vivos se desenvolvam no seu proprio ritmo. O papel do gestor e criar condicoes, nao controlar resultados.
       </p>
 <!-- Timeline de lancamento -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-5">📅 Roadmap de Lancamento (0-6 meses)</h3>
+<h3 class="text-lg font-semibold text-white mb-5">ðŸ“… Roadmap de Lancamento (0-6 meses)</h3>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M1</div>
 <div><strong class="text-white text-sm">Meses 1-2: Encontrar os entusiastas</strong>
-<p class="text-neutral-400 text-xs mt-1">Identifique 5-8 pessoas que ja praticam informalmente. Entrevistas individuais: "O que voce gostaria de aprender? O que voce poderia ensinar?" Nao anuncie ainda — evite adesao por status.</p></div>
+<p class="text-neutral-400 text-xs mt-1">Identifique 5-8 pessoas que ja praticam informalmente. Entrevistas individuais: "O que voce gostaria de aprender? O que voce poderia ensinar?" Nao anuncie ainda â€” evite adesao por status.</p></div>
 </div>
 <div class="flex items-start space-x-3">
 <div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M2</div>
 <div><strong class="text-white text-sm">Meses 2-3: Encontro fundador</strong>
-<p class="text-neutral-400 text-xs mt-1">Reuniao de 2h para co-criar o dominio, definir o core team e combinar o primeiro ritual. O encontro nao e de apresentacao — e de trabalho real em um problema real.</p></div>
+<p class="text-neutral-400 text-xs mt-1">Reuniao de 2h para co-criar o dominio, definir o core team e combinar o primeiro ritual. O encontro nao e de apresentacao â€” e de trabalho real em um problema real.</p></div>
 </div>
 <div class="flex items-start space-x-3">
 <div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M3</div>
@@ -672,43 +672,43 @@
 <div class="flex items-start space-x-3">
 <div class="w-8 h-8 rounded-full bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-xs flex-shrink-0">M4</div>
 <div><strong class="text-white text-sm">Meses 4-6: Primeiro resultado tangivel</strong>
-<p class="text-neutral-400 text-xs mt-1">A CoP precisa de um "resultado de vitrina" — problema resolvido, framework gerado, economia documentada. Esse resultado legitima a existencia perante sponsors e membros perifericos indecisos.</p></div>
+<p class="text-neutral-400 text-xs mt-1">A CoP precisa de um "resultado de vitrina" â€” problema resolvido, framework gerado, economia documentada. Esse resultado legitima a existencia perante sponsors e membros perifericos indecisos.</p></div>
 </div>
 </div>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4">🌿 Sinais de Saude da CoP</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4">ðŸŒ¿ Sinais de Saude da CoP</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div>
 <h4 class="text-xs font-semibold text-purple-400 mb-2 uppercase tracking-wide">Saudavel</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Novos membros chegam por indicacao de quem ja esta</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Perguntas surgem espontaneamente no canal</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Membros se ajudam sem mediacao do champion</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>O repertorio cresce sem forcas externas</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Novos membros chegam por indicacao de quem ja esta</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Perguntas surgem espontaneamente no canal</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Membros se ajudam sem mediacao do champion</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>O repertorio cresce sem forcas externas</span></li>
 </ul>
 </div>
 <div>
 <h4 class="text-xs font-semibold text-red-400 mb-2 uppercase tracking-wide">Em risco</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Somente o champion publica no canal</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Presenca cai quando o champion esta ausente</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Discussoes ficam superficiais, sem discordancia</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Nenhum membro novo em mais de 3 meses</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Somente o champion publica no canal</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Presenca cai quando o champion esta ausente</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Discussoes ficam superficiais, sem discordancia</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Nenhum membro novo em mais de 3 meses</span></li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> A regra de Wenger para longevidade</h3>
-<p class="text-neutral-300 text-sm">Em entrevista a Harvard Business Review (2000), Wenger disse: <em>"A CoP mais duradoura e aquela que aprende a se reinventar. Quando o dominio original se resolve, a comunidade precisa encontrar o proximo problema relevante — ou se dissolver com dignidade."</em> Uma CoP que cumpriu seu proposito e deve ser encerrada e sinal de sucesso, nao fracasso.</p>
+<h3 class="text-sm font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> A regra de Wenger para longevidade</h3>
+<p class="text-neutral-300 text-sm">Em entrevista a Harvard Business Review (2000), Wenger disse: <em>"A CoP mais duradoura e aquela que aprende a se reinventar. Quando o dominio original se resolve, a comunidade precisa encontrar o proximo problema relevante â€” ou se dissolver com dignidade."</em> Uma CoP que cumpriu seu proposito e deve ser encerrada e sinal de sucesso, nao fracasso.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">☐</span>
-<span aria-hidden="true" class="inema-ico-done">☑</span>
-<span class="inema-label-todo">Marcar como lido</span>
-<span class="inema-label-done">Lido</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span>
+<span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
@@ -716,42 +716,42 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumo do Modulo
+<span class="mr-3">ðŸ“‹</span> Resumo do Modulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">CoP = dominio + comunidade + pratica (Wenger)</strong>
-<span class="text-neutral-400"> — sem os tres elementos, e apenas um grupo de interesse</span>
+<span class="text-neutral-400"> â€” sem os tres elementos, e apenas um grupo de interesse</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">CoPs sobrevivem por legitimidade social, nao por mandato</strong>
-<span class="text-neutral-400"> — por isso resistem a trocas de lideranca que matam programas formais</span>
+<span class="text-neutral-400"> â€” por isso resistem a trocas de lideranca que matam programas formais</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Papeis claros sem hierarquia: champion, sponsor, facilitadores</strong>
-<span class="text-neutral-400"> — o champion e eleito pela pratica, nao pelo cargo</span>
+<span class="text-neutral-400"> â€” o champion e eleito pela pratica, nao pelo cargo</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Rituais criam identidade; cadencia esparsa mantem qualidade</strong>
-<span class="text-neutral-400"> — async semanal + sync mensal + presencial semestral e o padrao testado</span>
+<span class="text-neutral-400"> â€” async semanal + sync mensal + presencial semestral e o padrao testado</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">✓</span>
+<span class="text-purple-400 mt-1">âœ“</span>
 <div>
 <strong class="text-white">Reconhecimento intrinseco supera bonus; gamificacao so no onboarding</strong>
-<span class="text-neutral-400"> — 0-6 meses: cultivar entusiastas reais, nao recrutar por status</span>
+<span class="text-neutral-400"> â€” 0-6 meses: cultivar entusiastas reais, nao recrutar por status</span>
 </div>
 </div>
 </div>
@@ -761,10 +761,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Voltar para Trilha
+            â† Voltar para Trilha
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-11.html">
-            3.11 - Futuro da Inovacao →
+            3.11 - Futuro da Inovacao â†’
           </a>
 </div>
 </div>
@@ -819,8 +819,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

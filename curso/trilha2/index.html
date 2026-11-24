@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="inema-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Trilha 2 - Tecnicas e Ferramentas | Cultura de Inovacao</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -143,7 +143,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,19 +184,19 @@
   ]
 }
   </script>
-<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">💡</span>
+<span class="text-2xl">ðŸ’¡</span>
 <span class="font-bold text-lg hidden sm:inline">Cultura de Inovacao</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -232,11 +232,11 @@
 </div>
 </nav>
 <!-- HERO HEADER -->
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="2">
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">TRILHA 2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔧 Tecnicas e Ferramentas</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Do Design Thinking aos Rituais de Inovacao: o arsenal pratico para quem nao quer apenas falar sobre inovacao — quer executa-la. Cada modulo e um instrumento, voce monta o kit que a sua organizacao precisa.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ”§ Tecnicas e Ferramentas</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Do Design Thinking aos Rituais de Inovacao: o arsenal pratico para quem nao quer apenas falar sobre inovacao â€” quer executa-la. Cada modulo e um instrumento, voce monta o kit que a sua organizacao precisa.</p>
 <!-- Stats -->
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
@@ -260,14 +260,14 @@
 <div class="mt-8 max-w-2xl">
 <div class="flex items-center justify-between mb-2">
 <span class="text-sm text-neutral-400">Progresso da trilha</span>
-<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="inema-meter" data-inema-meter="trilha:2" role="progressbar">
-<span class="text-sm text-blue-400 font-semibold inema-meter-pct">0%</span>
+<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:2" role="progressbar">
+<span class="text-sm text-blue-400 font-semibold ARCKHÉ-meter-pct">0%</span>
 </div>
 </div>
 <div class="w-full bg-dark-700 rounded-full h-2">
 <div class="bg-blue-500 h-2 rounded-full transition-all duration-500" id="trilha2-progress-bar" style="width:0%"></div>
 </div>
-<p class="text-xs text-neutral-500 mt-1"><span class="inema-meter-count">0 de 60</span> topicos concluidos</p>
+<p class="text-xs text-neutral-500 mt-1"><span class="ARCKHÉ-meter-count">0 de 60</span> topicos concluidos</p>
 </div>
 <!-- SVG Hero futurista -->
 <div class="mt-10 rounded-2xl border border-blue-500/30 bg-dark-900/40 p-4 max-w-3xl overflow-hidden">
@@ -317,8 +317,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="70" y="124">Design</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="70" y="139">Thinking</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="70" y="153">🎨</text>
-<!-- Conector 1→2 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="70" y="153">ðŸŽ¨</text>
+<!-- Conector 1â†’2 -->
 <line stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" x1="110" x2="145" y1="130" y2="130"></line>
 <polygon fill="#38bdf8" opacity="0.6" points="143,126 151,130 143,134"></polygon>
 <!-- No 2: Lean + Sprint -->
@@ -327,8 +327,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="192" y="124">Lean &amp;</text>
 <text fill="#e0f2fe" font-size="10" text-anchor="middle" x="192" y="139">Sprint</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="192" y="153">🚀</text>
-<!-- Conector 2→3 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="192" y="153">ðŸš€</text>
+<!-- Conector 2â†’3 -->
 <line stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5" x1="232" x2="267" y1="130" y2="130"></line>
 <polygon fill="#3b82f6" opacity="0.6" points="265,126 273,130 265,134"></polygon>
 <!-- No 3: JTBD + SCAMPER -->
@@ -337,8 +337,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="314" y="124">JTBD &amp;</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="314" y="139">SCAMPER</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="314" y="153">🎯</text>
-<!-- Conector 3→4 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="314" y="153">ðŸŽ¯</text>
+<!-- Conector 3â†’4 -->
 <line stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" x1="354" x2="389" y1="130" y2="130"></line>
 <polygon fill="#38bdf8" opacity="0.6" points="387,126 395,130 387,134"></polygon>
 <!-- No 4: OKRs + Criatividade -->
@@ -347,8 +347,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="436" y="124">OKRs &amp;</text>
 <text fill="#e0f2fe" font-size="10" text-anchor="middle" x="436" y="139">Criatividade</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="436" y="153">🧮</text>
-<!-- Conector 4→5 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="436" y="153">ðŸ§®</text>
+<!-- Conector 4â†’5 -->
 <line stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5" x1="476" x2="511" y1="130" y2="130"></line>
 <polygon fill="#3b82f6" opacity="0.6" points="509,126 517,130 509,134"></polygon>
 <!-- No 5: Rituais + Feedback -->
@@ -357,7 +357,7 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="558" y="124">Rituais &amp;</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="558" y="139">Feedback</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="558" y="153">🔥</text>
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="558" y="153">ðŸ”¥</text>
 <!-- Label de saida: Output -->
 <rect fill="#0f172a" height="34" rx="8" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" width="60" x="624" y="113"></rect>
 <text fill="#38bdf8" font-size="10" font-weight="600" text-anchor="middle" x="654" y="127">Output</text>
@@ -392,7 +392,7 @@
 <span class="text-blue-400 font-bold text-sm">2.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🎨 Design Thinking</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŽ¨ Design Thinking</h3>
 <p class="text-xs text-neutral-400">Empatia antes de solucao</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-2">
@@ -400,7 +400,7 @@
 <span class="text-blue-400 font-bold text-sm">2.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🚀 Lean Startup</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸš€ Lean Startup</h3>
 <p class="text-xs text-neutral-400">Construir menos, aprender mais</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-3">
@@ -408,7 +408,7 @@
 <span class="text-blue-400 font-bold text-sm">2.3</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">⚡ Sprint Design</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">âš¡ Sprint Design</h3>
 <p class="text-xs text-neutral-400">5 dias, 1 decisao validada</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-4">
@@ -416,7 +416,7 @@
 <span class="text-blue-400 font-bold text-sm">2.4</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔀 SCAMPER e Brainstorming</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”€ SCAMPER e Brainstorming</h3>
 <p class="text-xs text-neutral-400">Divergencia com metodo</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-5">
@@ -424,7 +424,7 @@
 <span class="text-blue-400 font-bold text-sm">2.5</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🎯 Jobs To Be Done</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŽ¯ Jobs To Be Done</h3>
 <p class="text-xs text-neutral-400">O usuario contrata, nao compra</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-6">
@@ -432,7 +432,7 @@
 <span class="text-blue-400 font-bold text-sm">2.6</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🧮 OKRs para Inovacao</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ§® OKRs para Inovacao</h3>
 <p class="text-xs text-neutral-400">Ambicao sem engessamento</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-7">
@@ -440,7 +440,7 @@
 <span class="text-blue-400 font-bold text-sm">2.7</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔭 Criatividade Sistematica</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”­ Criatividade Sistematica</h3>
 <p class="text-xs text-neutral-400">TRIZ: inovar sob demanda</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-8">
@@ -448,7 +448,7 @@
 <span class="text-blue-400 font-bold text-sm">2.8</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔨 Prototipagem Rapida</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”¨ Prototipagem Rapida</h3>
 <p class="text-xs text-neutral-400">Fidelidade certa no momento certo</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-9">
@@ -456,7 +456,7 @@
 <span class="text-blue-400 font-bold text-sm">2.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔁 Feedback Loops</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ” Feedback Loops</h3>
 <p class="text-xs text-neutral-400">Ciclo curto, aprendizado rapido</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-10">
@@ -464,7 +464,7 @@
 <span class="text-blue-400 font-bold text-sm">2.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🔥 Rituais de Inovacao</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”¥ Rituais de Inovacao</h3>
 <p class="text-xs text-neutral-400">Habito bate inspiracao sempre</p>
 </a>
 </div>
@@ -478,19 +478,19 @@
 <span class="text-blue-400 font-bold">2.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🎨 Design Thinking</h3>
-<p class="text-neutral-400 text-sm">Empatia, definicao, ideacao, prototipo e teste — o ciclo humano-centrado que Stanford e IDEO tornaram global.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸŽ¨ Design Thinking</h3>
+<p class="text-neutral-400 text-sm">Empatia, definicao, ideacao, prototipo e teste â€” o ciclo humano-centrado que Stanford e IDEO tornaram global.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-1-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🧠</span>
+<span class="text-lg">ðŸ§ </span>
 <div><span class="font-medium">As 5 fases do processo</span><span class="text-neutral-500 text-sm ml-2">- Empatia ate Teste</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">O modelo de 5 fases da d.school: Empatia, Definicao, Ideacao, Prototipo e Teste. Nao linear — voce volta fases quantas vezes precisar.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">O modelo de 5 fases da d.school: Empatia, Definicao, Ideacao, Prototipo e Teste. Nao linear â€” voce volta fases quantas vezes precisar.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ter um framework compartilhado reduz conflito de linguagem entre equipes e acelera o alinhamento sobre o problema antes de discutir solucao.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">How Might We, mapa de empatia, ponto de vista (POV), prototipo de baixa fidelidade, criterios de sucesso do teste.</p></div>
 </div>
@@ -499,7 +499,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">👁</span>
+<span class="text-lg">ðŸ‘</span>
 <div><span class="font-medium">Pesquisa qualitativa e imersao</span><span class="text-neutral-500 text-sm ml-2">- Ouvir antes de projetar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-2">
@@ -513,7 +513,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🌟</span>
+<span class="text-lg">ðŸŒŸ</span>
 <div><span class="font-medium">Ideacao e divergencia criativa</span><span class="text-neutral-500 text-sm ml-2">- Volume antes de qualidade</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-3">
@@ -527,7 +527,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🛠</span>
+<span class="text-lg">ðŸ› </span>
 <div><span class="font-medium">Prototipagem de baixa fidelidade</span><span class="text-neutral-500 text-sm ml-2">- Barato para falhar rapido</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-4">
@@ -541,7 +541,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">Times multidisciplinares e facilitacao</span><span class="text-neutral-500 text-sm ml-2">- Diversidade como ativo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-5">
@@ -555,7 +555,7 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">DT em ambiente corporativo</span><span class="text-neutral-500 text-sm ml-2">- Adaptar sem perder a essencia</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-6">
@@ -578,14 +578,14 @@
 <span class="text-blue-400 font-bold">2.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🚀 Lean Startup</h3>
-<p class="text-neutral-400 text-sm">Construir-medir-aprender com o minimo de desperdicio — o metodo de Eric Ries que redefiniu como startups e grandes empresas testam ideias.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸš€ Lean Startup</h3>
+<p class="text-neutral-400 text-sm">Construir-medir-aprender com o minimo de desperdicio â€” o metodo de Eric Ries que redefiniu como startups e grandes empresas testam ideias.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-2-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🔄</span>
+<span class="text-lg">ðŸ”„</span>
 <div><span class="font-medium">O loop Construir-Medir-Aprender</span><span class="text-neutral-500 text-sm ml-2">- O ciclo fundamental</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-1">
@@ -599,7 +599,7 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📋</span>
+<span class="text-lg">ðŸ“‹</span>
 <div><span class="font-medium">MVP: Produto Minimo Viavel</span><span class="text-neutral-500 text-sm ml-2">- O menor experimento valido</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-2">
@@ -613,12 +613,12 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Metricas de pirata (AARRR)</span><span class="text-neutral-500 text-sm ml-2">- Medir o que importa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Framework AARRR: Aquisicao, Ativacao, Retencao, Receita e Indicacao — as 5 etapas do funil que revelam onde o produto sangra.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Framework AARRR: Aquisicao, Ativacao, Retencao, Receita e Indicacao â€” as 5 etapas do funil que revelam onde o produto sangra.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Metricas de vaidade (pageviews, downloads) escondem problemas reais. AARRR forca a medir o comportamento real do usuario em cada etapa.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">North Star Metric, cohort analysis, churn rate, retention curve, NPS como proxy de indicacao.</p></div>
 </div>
@@ -627,12 +627,12 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🏳</span>
+<span class="text-lg">ðŸ³</span>
 <div><span class="font-medium">Pivotar ou perseverar</span><span class="text-neutral-500 text-sm ml-2">- A decisao mais dificil</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">O momento de decisao estruturada — com base em dados — de mudar uma hipotese fundamental (pivotar) ou continuar o caminho atual (perseverar).</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">O momento de decisao estruturada â€” com base em dados â€” de mudar uma hipotese fundamental (pivotar) ou continuar o caminho atual (perseverar).</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem criterio claro, o time persevera por inercial ou pivota por panico. Dados de aprendizado validado dao base para decisao racional.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Zoom-in pivot, zoom-out pivot, customer segment pivot, plataforma pivot, criterios de pivot predefinidos.</p></div>
 </div>
@@ -641,7 +641,7 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">Lean em grandes empresas</span><span class="text-neutral-500 text-sm ml-2">- Escalar sem engessar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-5">
@@ -655,7 +655,7 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">⚠</span>
+<span class="text-lg">âš </span>
 <div><span class="font-medium">Armadilhas comuns do Lean</span><span class="text-neutral-500 text-sm ml-2">- O que mata o metodo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-6">
@@ -678,14 +678,14 @@
 <span class="text-blue-400 font-bold">2.3</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">⚡ Sprint Design</h3>
-<p class="text-neutral-400 text-sm">Da ideia ao teste validado em 5 dias — o metodo GV Sprint que Jake Knapp criou no Google Ventures.</p>
+<h3 class="text-2xl font-bold mb-2">âš¡ Sprint Design</h3>
+<p class="text-neutral-400 text-sm">Da ideia ao teste validado em 5 dias â€” o metodo GV Sprint que Jake Knapp criou no Google Ventures.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-3-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">📅</span>
+<span class="text-lg">ðŸ“…</span>
 <div><span class="font-medium">Os 5 dias do Sprint</span><span class="text-neutral-500 text-sm ml-2">- Segunda a sexta com ritmo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-1">
@@ -699,12 +699,12 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📊</span>
+<span class="text-lg">ðŸ“Š</span>
 <div><span class="font-medium">Mapa do problema e pergunta Sprint</span><span class="text-neutral-500 text-sm ml-2">- Foco antes de velocidade</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Construir o mapa do problema (atores, fluxo, pontos criticos) e formular a "Sprint Question" — a hipotese mais critica que o sprint vai testar.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Construir o mapa do problema (atores, fluxo, pontos criticos) e formular a "Sprint Question" â€” a hipotese mais critica que o sprint vai testar.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sprint sem foco claro gera prototipo que nao responde nada. A Sprint Question e o norte que garante que o teste da sexta valide o que realmente importa.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Mapa do sprint, How Might We no contexto do Sprint, escolha do alvo no mapa, decider vs. facilitator.</p></div>
 </div>
@@ -713,13 +713,13 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🎨</span>
+<span class="text-lg">ðŸŽ¨</span>
 <div><span class="font-medium">Prototipo realista em 1 dia</span><span class="text-neutral-500 text-sm ml-2">- Fachada que engana (de bom jeito)</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Construir um prototipo que parece real o suficiente para o usuario suspender descredito e reagir como se fosse o produto real — em apenas 1 dia.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O prototipo do Sprint nao precisa funcionar — precisa provocar reacoes autenticas. Saber o limiar entre "realista suficiente" e "finalizado demais" e uma habilidade critica.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Construir um prototipo que parece real o suficiente para o usuario suspender descredito e reagir como se fosse o produto real â€” em apenas 1 dia.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O prototipo do Sprint nao precisa funcionar â€” precisa provocar reacoes autenticas. Saber o limiar entre "realista suficiente" e "finalizado demais" e uma habilidade critica.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Goldilocks quality, Keynote/Figma como ferramenta de prototipo, divisionk de trabalho entre Maker/Writer/Asset, ensaio do prototipo.</p></div>
 </div>
 </div>
@@ -727,7 +727,7 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">👁</span>
+<span class="text-lg">ðŸ‘</span>
 <div><span class="font-medium">Teste com 5 usuarios em 1 dia</span><span class="text-neutral-500 text-sm ml-2">- Cinco e o numero magico</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-4">
@@ -741,7 +741,7 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🔧</span>
+<span class="text-lg">ðŸ”§</span>
 <div><span class="font-medium">Sprint vs. Agile vs. Design Thinking</span><span class="text-neutral-500 text-sm ml-2">- Ferramentas complementares</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-5">
@@ -755,7 +755,7 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏛</span>
+<span class="text-lg">ðŸ›</span>
 <div><span class="font-medium">Sprint remoto e hibrido</span><span class="text-neutral-500 text-sm ml-2">- Distancia nao e desculpa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-6">
@@ -778,14 +778,14 @@
 <span class="text-blue-400 font-bold">2.4</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔀 SCAMPER e Brainstorming</h3>
-<p class="text-neutral-400 text-sm">Tecnicas de geracao divergente de ideias — do brainstorm classico ao SCAMPER estruturado para forcas criativas sob pressao.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”€ SCAMPER e Brainstorming</h3>
+<p class="text-neutral-400 text-sm">Tecnicas de geracao divergente de ideias â€” do brainstorm classico ao SCAMPER estruturado para forcas criativas sob pressao.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-4-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🌟</span>
+<span class="text-lg">ðŸŒŸ</span>
 <div><span class="font-medium">Brainstorming: regras que funcionam</span><span class="text-neutral-500 text-sm ml-2">- Por que a maioria faz errado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-1">
@@ -799,7 +799,7 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🔧</span>
+<span class="text-lg">ðŸ”§</span>
 <div><span class="font-medium">SCAMPER: criatividade com checklist</span><span class="text-neutral-500 text-sm ml-2">- 7 verbos que geram 100 ideias</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-2">
@@ -813,7 +813,7 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🕐</span>
+<span class="text-lg">ðŸ•</span>
 <div><span class="font-medium">Tecnicas de warm-up criativo</span><span class="text-neutral-500 text-sm ml-2">- Aquecer antes de criar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-3">
@@ -827,7 +827,7 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🎯</span>
+<span class="text-lg">ðŸŽ¯</span>
 <div><span class="font-medium">Selecionar ideias sem matar criatividade</span><span class="text-neutral-500 text-sm ml-2">- Convergir com inteligencia</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-4">
@@ -841,7 +841,7 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🎤</span>
+<span class="text-lg">ðŸŽ¤</span>
 <div><span class="font-medium">Facilitacao de sessoes criativas</span><span class="text-neutral-500 text-sm ml-2">- O facilitador como arquiteto</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-5">
@@ -855,12 +855,12 @@
 <div class="topic-item">
 <button aria-controls="t2-4-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">⚖</span>
+<span class="text-lg">âš–</span>
 <div><span class="font-medium">Analogias e pensamento lateral</span><span class="text-neutral-500 text-sm ml-2">- Roubar de outros setores</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Usar analogias de setores distantes (natureza, esportes, exercito, artes) para transferir solucoes para o problema em questao — o metodo Synectics de Gordon.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Usar analogias de setores distantes (natureza, esportes, exercito, artes) para transferir solucoes para o problema em questao â€” o metodo Synectics de Gordon.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Analogias forcam o cerebro a sair do frame usual do problema. Biomimicry, por exemplo, gerou solucoes de engenharia copiando bilhoes de anos de otimizacao da natureza.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Synectics, analogia direta vs. pessoal, biomimicry, pensamento lateral de De Bono, 6 chapeus do pensamento aplicados a ideacao.</p></div>
 </div>
@@ -878,14 +878,14 @@
 <span class="text-blue-400 font-bold">2.5</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🎯 Jobs To Be Done</h3>
-<p class="text-neutral-400 text-sm">As pessoas nao compram produtos — elas contratam solucoes para um job. O framework de Clayton Christensen que reescreveu como pensar sobre competicao.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸŽ¯ Jobs To Be Done</h3>
+<p class="text-neutral-400 text-sm">As pessoas nao compram produtos â€” elas contratam solucoes para um job. O framework de Clayton Christensen que reescreveu como pensar sobre competicao.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-5-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">📜</span>
+<span class="text-lg">ðŸ“œ</span>
 <div><span class="font-medium">O que e um "job"</span><span class="text-neutral-500 text-sm ml-2">- Funcional, social e emocional</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-1">
@@ -899,7 +899,7 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🔍</span>
+<span class="text-lg">ðŸ”</span>
 <div><span class="font-medium">Pesquisa de JTBD: entrevistas de contratacao</span><span class="text-neutral-500 text-sm ml-2">- A compra como unidade de analise</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-2">
@@ -913,12 +913,12 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Outcome-Driven Innovation (ODI)</span><span class="text-neutral-500 text-sm ml-2">- Medir o job em metricas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">O framework de Tony Ulwick que transforma jobs em "desired outcomes" mensuraveis — metricas que o usuario usa para avaliar o sucesso ao executar o job.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">O framework de Tony Ulwick que transforma jobs em "desired outcomes" mensuraveis â€” metricas que o usuario usa para avaliar o sucesso ao executar o job.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">ODI conecta JTBD com quantificacao: quais outcomes estao mais sub-atendidos (alto impacto, baixa satisfacao atual) indicam onde inovar tem mais retorno.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Opportunity score, desired outcome statement, importance x satisfaction matrix, job map de 8 etapas, overserved vs. underserved.</p></div>
 </div>
@@ -927,12 +927,12 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">Segmentar por job, nao por demografico</span><span class="text-neutral-500 text-sm ml-2">- Personas vs. situacoes</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Agrupar clientes por job similar em vez de por faixa etaria ou renda — pessoas com perfis demograficos opostos podem ter o mesmo job e responder ao mesmo produto.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Agrupar clientes por job similar em vez de por faixa etaria ou renda â€” pessoas com perfis demograficos opostos podem ter o mesmo job e responder ao mesmo produto.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Segmentacao demografica tradicional e imprecisa para prever comportamento de compra. Segmentacao por job aumenta a precisao de comunicacao e feature prioritization.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Job-based segmentation, "same job, different persona", context switching, concorrentes nao obvios (o milkshake vs. banana vs. nao comer nada).</p></div>
 </div>
@@ -941,7 +941,7 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🔴</span>
+<span class="text-lg">ðŸ”´</span>
 <div><span class="font-medium">Concorrencia pelo job</span><span class="text-neutral-500 text-sm ml-2">- Seus rivais sao surpreendentes</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-5">
@@ -955,7 +955,7 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">JTBD na estrategia de produto</span><span class="text-neutral-500 text-sm ml-2">- Do insight ao roadmap</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-6">
@@ -978,14 +978,14 @@
 <span class="text-blue-400 font-bold">2.6</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🧮 OKRs para Inovacao</h3>
-<p class="text-neutral-400 text-sm">Alinhar ambicao e foco sem engessar o time — como Google, Intel e Spotify usam Objectives and Key Results para escalar inovacao.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ§® OKRs para Inovacao</h3>
+<p class="text-neutral-400 text-sm">Alinhar ambicao e foco sem engessar o time â€” como Google, Intel e Spotify usam Objectives and Key Results para escalar inovacao.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-6-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🎯</span>
+<span class="text-lg">ðŸŽ¯</span>
 <div><span class="font-medium">Anatomia de um bom OKR</span><span class="text-neutral-500 text-sm ml-2">- O e KR nao sao a mesma coisa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-1">
@@ -999,12 +999,12 @@
 <div class="topic-item">
 <button aria-controls="t2-6-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🌍</span>
+<span class="text-lg">ðŸŒ</span>
 <div><span class="font-medium">OKRs de inovacao vs. operacao</span><span class="text-neutral-500 text-sm ml-2">- Duas velocidades na mesma empresa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">OKRs de inovacao (explorar) e de operacao (explotar) tem cadencias, tolerancias a falha e criterios de sucesso completamente diferentes — e precisam coexistir.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">OKRs de inovacao (explorar) e de operacao (explotar) tem cadencias, tolerancias a falha e criterios de sucesso completamente diferentes â€” e precisam coexistir.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Aplicar o mesmo OKR de operacao em times de inovacao e receita de fracasso: a tolerancia ao risco e as metricas de progresso sao fundamentalmente diferentes.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Ambidestria organizacional via OKR, horizonte 1/2/3 de McKinsey como frame de OKR, cadencia trimestral vs. anual, OKR de aprendizado para inovacao.</p></div>
 </div>
@@ -1013,12 +1013,12 @@
 <div class="topic-item">
 <button aria-controls="t2-6-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Cascata vs. alinhamento bidirecional</span><span class="text-neutral-500 text-sm ml-2">- Hierarquia ou autonomia?</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">OKRs nao devem ser "cascateados" de cima para baixo como metas tradicionais — o ideal e 50-60% definidos de baixo para cima com alinhamento aos objetivos da empresa.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">OKRs nao devem ser "cascateados" de cima para baixo como metas tradicionais â€” o ideal e 50-60% definidos de baixo para cima com alinhamento aos objetivos da empresa.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">OKR cascateado vira burocracia disfarcada. O poder do sistema e no alinhamento autonomo: cada time contribui para o objetivo maior com liberdade de definir o "como".</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">OKR bidirecional (John Doerr), alinhamento vs. cascata, CFR (Conversations, Feedback, Recognition), OKRs como conversa, nao contrato.</p></div>
 </div>
@@ -1027,7 +1027,7 @@
 <div class="topic-item">
 <button aria-controls="t2-6-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🕐</span>
+<span class="text-lg">ðŸ•</span>
 <div><span class="font-medium">Rituais do ciclo OKR</span><span class="text-neutral-500 text-sm ml-2">- O sistema e os rituais juntos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-4">
@@ -1041,7 +1041,7 @@
 <div class="topic-item">
 <button aria-controls="t2-6-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">⚖</span>
+<span class="text-lg">âš–</span>
 <div><span class="font-medium">OKRs e o problema da remuneracao</span><span class="text-neutral-500 text-sm ml-2">- Nao ligue ao bonus</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-5">
@@ -1055,7 +1055,7 @@
 <div class="topic-item">
 <button aria-controls="t2-6-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🚀</span>
+<span class="text-lg">ðŸš€</span>
 <div><span class="font-medium">Implementando OKRs do zero</span><span class="text-neutral-500 text-sm ml-2">- Piloto de 1 trimestre</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-6">
@@ -1078,19 +1078,19 @@
 <span class="text-blue-400 font-bold">2.7</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔭 Criatividade Sistematica</h3>
-<p class="text-neutral-400 text-sm">TRIZ e metodos para criatividade sob demanda — como engenheiros sovieticos descobriram que a inovacao tem padroes repetidos e catalogaveis.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”­ Criatividade Sistematica</h3>
+<p class="text-neutral-400 text-sm">TRIZ e metodos para criatividade sob demanda â€” como engenheiros sovieticos descobriram que a inovacao tem padroes repetidos e catalogaveis.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-7-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🎉</span>
+<span class="text-lg">ðŸŽ‰</span>
 <div><span class="font-medium">TRIZ: origens e principios</span><span class="text-neutral-500 text-sm ml-2">- 400.000 patentes estudadas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Genrich Altshuller analisou 400.000 patentes sovieticas e descobriu que 95% dos problemas de invencao ja tinham sido resolvidos em outro campo — catalogando 40 principios inventivos recorrentes.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Genrich Altshuller analisou 400.000 patentes sovieticas e descobriu que 95% dos problemas de invencao ja tinham sido resolvidos em outro campo â€” catalogando 40 principios inventivos recorrentes.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">TRIZ prova que criatividade tem estrutura. Em vez de esperar insight espontaneo, voce aplica principios catalogados para resolver contradicoes tecnicas e fisicas.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">40 principios inventivos, matriz de contradicao, Ideality (solucao ideal), Contradiction Matrix, niveis de inovacao (1 a 5).</p></div>
 </div>
@@ -1099,7 +1099,7 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🔧</span>
+<span class="text-lg">ðŸ”§</span>
 <div><span class="font-medium">Contradicoes e como resolve-las</span><span class="text-neutral-500 text-sm ml-2">- O nucleo do metodo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-2">
@@ -1113,7 +1113,7 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">⚡</span>
+<span class="text-lg">âš¡</span>
 <div><span class="font-medium">SIT: Pensamento Inventivo Sistematico</span><span class="text-neutral-500 text-sm ml-2">- TRIZ simplificado para negocios</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-3">
@@ -1127,13 +1127,13 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🌐</span>
+<span class="text-lg">ðŸŒ</span>
 <div><span class="font-medium">Criatividade distribuida: crowdsourcing de inovacao</span><span class="text-neutral-500 text-sm ml-2">- A multidao como laboratorio</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Plataformas como InnoCentive, Kaggle e Topcoder provam que problemas tecnicos complexos sao resolvidos mais rapido e barato por comunidades externas do que por PD interno.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Eli Lilly, NASA e P&amp;G demonstraram ROI massivo em crowdsourcing de inovacao. O desafio nao e a plataforma — e formular o problema de forma que externo consiga resolver.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Eli Lilly, NASA e P&amp;G demonstraram ROI massivo em crowdsourcing de inovacao. O desafio nao e a plataforma â€” e formular o problema de forma que externo consiga resolver.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">InnoCentive case studies, premio vs. contrato como motivacao, problem decomposition para crowd, propriedade intelectual no crowdsourcing, filtros de qualidade.</p></div>
 </div>
 </div>
@@ -1141,27 +1141,27 @@
 <div class="topic-item">
 <button aria-controls="t2-7-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🧠</span>
+<span class="text-lg">ðŸ§ </span>
 <div><span class="font-medium">Criatividade individual vs. coletiva</span><span class="text-neutral-500 text-sm ml-2">- Quando voce precisa dos dois</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">A pesquisa de Adam Grant e Charlan Nemeth mostra: criatividade individual produz mais novidade; coletiva produz mais refinamento. O design de sessoes deve refletir o objetivo.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Groupthink e real. Times que sempre ideiam juntos convergem para a media do grupo. Alternar ciclos individual-coletivo maximiza qualidade e quantidade de ideias.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Brainwriting 6-3-5, ciclo solo → grupo → solo, devil's advocate como papel estruturado, dissent produtivo, pesquisa de Charlan Nemeth sobre minoria criativa.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Brainwriting 6-3-5, ciclo solo â†’ grupo â†’ solo, devil's advocate como papel estruturado, dissent produtivo, pesquisa de Charlan Nemeth sobre minoria criativa.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-7-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏝</span>
+<span class="text-lg">ðŸ</span>
 <div><span class="font-medium">Ambiente que amplifica criatividade</span><span class="text-neutral-500 text-sm ml-2">- Espaco como ferramenta</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Csikszentmihalyi, Amabile e pesquisas de neurociencia mostram que o espaco fisico e digital afeta o output criativo: cor, ruido, luz, altura de teto e "distracao acidental" influenciam resultados.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Criatividade nao emerge so do individuo — emerge da interacao individuo + contexto. Projetar o ambiente de inovacao e uma alavanca subutilizada com ROI mensuravel.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Criatividade nao emerge so do individuo â€” emerge da interacao individuo + contexto. Projetar o ambiente de inovacao e uma alavanca subutilizada com ROI mensuravel.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Innovation labs, "messy desk" effect, ruido ambiente a 70dB, luz natural, Pixar campus design, "happy accidents" como design proposital, espaco de transicao.</p></div>
 </div>
 </div>
@@ -1178,14 +1178,14 @@
 <span class="text-blue-400 font-bold">2.8</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔨 Prototipagem Rapida</h3>
-<p class="text-neutral-400 text-sm">Fidelidade certa, no momento certo, pelo menor custo — o spectrum de prototipagem que vai do papel ao codigo em producao.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”¨ Prototipagem Rapida</h3>
+<p class="text-neutral-400 text-sm">Fidelidade certa, no momento certo, pelo menor custo â€” o spectrum de prototipagem que vai do papel ao codigo em producao.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-8-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">📄</span>
+<span class="text-lg">ðŸ“„</span>
 <div><span class="font-medium">Spectrum de fidelidade</span><span class="text-neutral-500 text-sm ml-2">- Do papel ao codigo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-1">
@@ -1199,7 +1199,7 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">🎶</span>
+<span class="text-lg">ðŸŽ¶</span>
 <div><span class="font-medium">Prototipo fisico e digital</span><span class="text-neutral-500 text-sm ml-2">- Hardware, software e servico</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-2">
@@ -1213,7 +1213,7 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">👁</span>
+<span class="text-lg">ðŸ‘</span>
 <div><span class="font-medium">Testar o prototipo certo com a pergunta certa</span><span class="text-neutral-500 text-sm ml-2">- Hipotese antes de construir</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-3">
@@ -1227,7 +1227,7 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">📊</span>
+<span class="text-lg">ðŸ“Š</span>
 <div><span class="font-medium">Iteracao rapida e documentacao minima</span><span class="text-neutral-500 text-sm ml-2">- Versionar sem burocracia</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-4">
@@ -1241,12 +1241,12 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🔥</span>
+<span class="text-lg">ðŸ”¥</span>
 <div><span class="font-medium">Fail fast: cultura do prototipo descartavel</span><span class="text-neutral-500 text-sm ml-2">- Apego zero ao trabalho</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">A capacidade organizacional de descartar um prototipo que nao validou sem drama — tratando o descarte como informacao valiosa, nao como fracasso.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">A capacidade organizacional de descartar um prototipo que nao validou sem drama â€” tratando o descarte como informacao valiosa, nao como fracasso.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O apego ao trabalho investido (sunk cost fallacy) e o maior inimigo da iteracao rapida. Times com cultura de descarte chegam a produto certo muito mais rapido.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sunk cost fallacy, "kill your darlings", prototipo como hipotese (nao produto), celebracao de invalidacao, "what did we learn" como closing ritual.</p></div>
 </div>
@@ -1255,12 +1255,12 @@
 <div class="topic-item">
 <button aria-controls="t2-8-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🏢</span>
+<span class="text-lg">ðŸ¢</span>
 <div><span class="font-medium">Prototipagem em hardware vs. software corporativo</span><span class="text-neutral-500 text-sm ml-2">- Restricoes mudam o jogo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Restricoes corporativas (compliance, integracao de sistemas legados, aprovacao de TI) mudam o que e possivel prototipat e com que velocidade — e como navegar isso sem travar.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Restricoes corporativas (compliance, integracao de sistemas legados, aprovacao de TI) mudam o que e possivel prototipat e com que velocidade â€” e como navegar isso sem travar.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ignorar as restricoes corporativas leva a prototipos que nunca chegam a producao. Entender o "sandbox seguro" para prototipagem dentro de grandes empresas e a diferenca entre teoria e pratica.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Innovation sandbox, shadow IT vs. IT aprovado, compliance-first prototype, "pedir perdon vs. pedir permissao", proxy de usuario interno como primeiro cliente.</p></div>
 </div>
@@ -1278,19 +1278,19 @@
 <span class="text-blue-400 font-bold">2.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔁 Feedback Loops</h3>
-<p class="text-neutral-400 text-sm">Encurtar o ciclo entre fazer e aprender — como sistemas de feedback rapido mudam a velocidade de inovacao de organizacoes.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ” Feedback Loops</h3>
+<p class="text-neutral-400 text-sm">Encurtar o ciclo entre fazer e aprender â€” como sistemas de feedback rapido mudam a velocidade de inovacao de organizacoes.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-9-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🔄</span>
+<span class="text-lg">ðŸ”„</span>
 <div><span class="font-medium">Loops de feedback: anatomia</span><span class="text-neutral-500 text-sm ml-2">- Reforco vs. balanceamento</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Loops de reforco (R) amplificam mudancas — viralidade, crescimento exponencial. Loops de balanceamento (B) estabilizam sistemas — churn controlado, budget constraints.</p></div>
+<div><span class="text-blue-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Loops de reforco (R) amplificam mudancas â€” viralidade, crescimento exponencial. Loops de balanceamento (B) estabilizam sistemas â€” churn controlado, budget constraints.</p></div>
 <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o tipo de loop que governa seu produto ou processo e fundamental para saber onde intervir e prever efeitos nao intencionais de mudancas.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Loop de reforco (R), loop de balanceamento (B), System Dynamics (Forrester), atraso no loop (delay), ponto de alavanca de Donella Meadows.</p></div>
 </div>
@@ -1299,7 +1299,7 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📈</span>
+<span class="text-lg">ðŸ“ˆ</span>
 <div><span class="font-medium">Metricas em tempo real vs. lagging</span><span class="text-neutral-500 text-sm ml-2">- Ver o presente, nao o passado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-2">
@@ -1313,7 +1313,7 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">Feedback de usuarios: sistemas continuos</span><span class="text-neutral-500 text-sm ml-2">- Ouvir sem parar de construir</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-3">
@@ -1327,7 +1327,7 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">📋</span>
+<span class="text-lg">ðŸ“‹</span>
 <div><span class="font-medium">Feedback interno: retrospectivas e post-mortems</span><span class="text-neutral-500 text-sm ml-2">- Aprender com o time</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-4">
@@ -1341,7 +1341,7 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">⚡</span>
+<span class="text-lg">âš¡</span>
 <div><span class="font-medium">Reducao do tempo de ciclo</span><span class="text-neutral-500 text-sm ml-2">- Velocidade como vantagem competitiva</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-5">
@@ -1355,7 +1355,7 @@
 <div class="topic-item">
 <button aria-controls="t2-9-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🌐</span>
+<span class="text-lg">ðŸŒ</span>
 <div><span class="font-medium">Feedback loops na organizacao: sistemas de aprendizado</span><span class="text-neutral-500 text-sm ml-2">- Da equipe para a empresa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-6">
@@ -1378,14 +1378,14 @@
 <span class="text-blue-400 font-bold">2.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🔥 Rituais de Inovacao</h3>
-<p class="text-neutral-400 text-sm">Os ritmos que mantem a inovacao viva no dia a dia — porque sem rituais, as tecnicas aprendidas morrem na segunda semana de volta ao escritorio.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ”¥ Rituais de Inovacao</h3>
+<p class="text-neutral-400 text-sm">Os ritmos que mantem a inovacao viva no dia a dia â€” porque sem rituais, as tecnicas aprendidas morrem na segunda semana de volta ao escritorio.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-10-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🕐</span>
+<span class="text-lg">ðŸ•</span>
 <div><span class="font-medium">Por que rituais vencem tecnicas</span><span class="text-neutral-500 text-sm ml-2">- Habito bate inspiracao</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-1">
@@ -1399,7 +1399,7 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📋</span>
+<span class="text-lg">ðŸ“‹</span>
 <div><span class="font-medium">Rituais diarios e semanais</span><span class="text-neutral-500 text-sm ml-2">- Nano-habitos de inovacao</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-2">
@@ -1413,7 +1413,7 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🏠</span>
+<span class="text-lg">ðŸ </span>
 <div><span class="font-medium">Rituais mensais e trimestrais</span><span class="text-neutral-500 text-sm ml-2">- Ciclos de revisao e aposta</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-3">
@@ -1427,7 +1427,7 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🎉</span>
+<span class="text-lg">ðŸŽ‰</span>
 <div><span class="font-medium">Celebrar fracassos: reencuadrando o erro</span><span class="text-neutral-500 text-sm ml-2">- Trophy rooms de aprendizado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-4">
@@ -1441,7 +1441,7 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">👥</span>
+<span class="text-lg">ðŸ‘¥</span>
 <div><span class="font-medium">Rituais de co-criacao com clientes</span><span class="text-neutral-500 text-sm ml-2">- O cliente dentro da empresa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-5">
@@ -1455,7 +1455,7 @@
 <div class="topic-item">
 <button aria-controls="t2-10-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🔥</span>
+<span class="text-lg">ðŸ”¥</span>
 <div><span class="font-medium">Sustentando rituais a longo prazo</span><span class="text-neutral-500 text-sm ml-2">- O inimigo e a rotina</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-6">
@@ -1474,20 +1474,20 @@
 <!-- NAVEGACAO -->
 <div class="flex justify-between items-center mt-10 pt-8 border-t border-dark-600">
 <a class="flex items-center space-x-2 px-5 py-3 bg-dark-700 hover:bg-dark-600 rounded-lg transition-colors text-sm" href="../trilha1/index.html">
-<span>←</span>
+<span>â†</span>
 <span>Trilha 1: Fundamentos</span>
 </a>
 <a class="flex items-center space-x-2 px-5 py-3 bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors text-sm" href="../trilha3/index.html">
 <span>Trilha 3: Avancado</span>
-<span>→</span>
+<span>â†’</span>
 </a>
 </div>
 </main>
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 mt-16 py-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de Inovacao — Trilha 2: Tecnicas e Ferramentas •
-         <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<p>Cultura de Inovacao â€” Trilha 2: Tecnicas e Ferramentas â€¢
+         <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </p>
 </div>
 </footer>
@@ -1535,8 +1535,8 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>
