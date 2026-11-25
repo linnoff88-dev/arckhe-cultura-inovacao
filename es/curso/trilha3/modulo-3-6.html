@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
-<title>Casos reales | Cultura de innovaciÃ³n</title>
+<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<title>Casos reales | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,18 +184,18 @@
 }
   </script>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ’¡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciÃ³n</span>
+<span class="text-2xl">ê°Å¸âÂ¡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -204,7 +204,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">TÃ©cnicas</span>
+<span class="hidden sm:inline">TêÂ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
 <span class="sm:hidden">T3</span>
@@ -229,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-purple-400" href="index.html">Ruta 3</a>
 <span>/</span>
-<span class="text-purple-400">MÃ³dulo 3.6</span>
+<span class="text-purple-400">MêÂ³dulo 3.6</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.6</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ† Casos reales</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">QuÃ© funcionÃ³ y quÃ© saliÃ³ mal en la prÃ¡ctica. Seis casos en profundidad â€” Amazon, Natura, Nubank, Lego, Kodak, 3M y Toyota â€” con contexto, decisiÃ³n clave, resultado medible y una lecciÃ³n transferible a tu organizaciÃ³n.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.6</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Ââ  Casos reales</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">QuêÂ© funcionêÂ³ y quêÂ© saliêÂ³ mal en la prêÂ¡ctica. Seis casos en profundidad ê¢â¬â Amazon, Natura, Nubank, Lego, Kodak, 3M y Toyota ê¢â¬â con contexto, decisiêÂ³n clave, resultado medible y una lecciêÂ³n transferible a tu organizaciêÂ³n.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">6</div>
@@ -259,15 +259,15 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-6" data-ARCKHÉ-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="3-6" data-ARCKHê-track="3">
 <!-- TOPICO 1: Amazon -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ“œ Amazon â€” Working Backwards y cultura de experimentaciÃ³n</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÅ Amazon ê¢â¬â Working Backwards y cultura de experimentaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t1-p1">
-        Amazon suele citarse como el mejor ejemplo de <strong class="text-purple-400">innovaciÃ³n sistemÃ¡tica a escala</strong> â€” no porque tenga pequeÃ±os genios, sino porque construyÃ³ mecanismos que obligan a cualquier equipo a innovar de forma disciplinada. El mÃ©todo Working Backwards es el indicador mÃ¡s visible de esa arquitectura, pero la verdadera diferencia estÃ¡ en la combinaciÃ³n de una cultura de experimentaciÃ³n con una estructura de equipos autÃ³nomos (los Â«two-pizza teamsÂ»).
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-6-t1-p1">
+        Amazon suele citarse como el mejor ejemplo de <strong class="text-purple-400">innovaciêÂ³n sistemêÂ¡tica a escala</strong> ê¢â¬â no porque tenga pequeêÂ±os genios, sino porque construyêÂ³ mecanismos que obligan a cualquier equipo a innovar de forma disciplinada. El mêÂ©todo Working Backwards es el indicador mêÂ¡s visible de esa arquitectura, pero la verdadera diferencia estêÂ¡ en la combinaciêÂ³n de una cultura de experimentaciêÂ³n con una estructura de equipos autêÂ³nomos (los êÂ«two-pizza teamsêÂ»).
       </p>
 <!-- SVG futurista: fluxo Working Backwards -->
 <svg aria-label="Diagrama del proceso Working Backwards de Amazon: desde el comunicado de prensa hasta el producto" class="w-full h-auto mb-6 rounded-xl" role="img" viewbox="0 0 720 200" xmlns="http://www.w3.org/2000/svg">
@@ -292,7 +292,7 @@
 <rect fill="#7c3aed" fill-opacity="0.25" height="60" rx="8" stroke="#7c3aed" stroke-width="1.2" width="110" x="20" y="70"></rect>
 <text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="75" y="96">PRESS</text>
 <text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="75" y="110">LANZAMIENTO</text>
-<text fill="#a78bfa" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="75" y="124">Â¿QuÃ© problema resuelve?</text>
+<text fill="#a78bfa" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="75" y="124">êÂ¿QuêÂ© problema resuelve?</text>
 </g>
 <path d="M 132 100 L 158 100" marker-end="url(#m3-6-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
 <defs>
@@ -309,143 +309,143 @@
 <path d="M 272 100 L 298 100" marker-end="url(#m3-6-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
 <g class="wf-a">
 <rect fill="#7c3aed" fill-opacity="0.25" height="60" rx="8" stroke="#7c3aed" stroke-width="1.2" width="110" x="300" y="70"></rect>
-<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="355" y="96">DECISIÃ“N</text>
+<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="355" y="96">DECISIêâN</text>
 <text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="355" y="110">BUILD/KILL</text>
-<text fill="#a78bfa" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="355" y="124">Antes de escribir cÃ³digo</text>
+<text fill="#a78bfa" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="355" y="124">Antes de escribir cêÂ³digo</text>
 </g>
 <path d="M 412 100 L 438 100" marker-end="url(#m3-6-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
 <g class="wf-a">
 <rect fill="#38bdf8" fill-opacity="0.12" height="60" rx="8" stroke="#38bdf8" stroke-width="1.2" width="110" x="440" y="70"></rect>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="495" y="96">SPRINT</text>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" font-weight="600" text-anchor="middle" x="495" y="110">two-pizza</text>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="495" y="124">Equipo autÃ³nomo, 6-8 personas</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="495" y="124">Equipo autêÂ³nomo, 6-8 personas</text>
 </g>
 <path d="M 552 100 L 578 100" marker-end="url(#m3-6-arr)" stroke="#38bdf8" stroke-width="1.5"></path>
 <g class="wf-a">
 <rect fill="#7c3aed" fill-opacity="0.35" height="60" rx="8" stroke="#7c3aed" stroke-width="1.5" width="110" x="580" y="70"></rect>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" font-weight="700" text-anchor="middle" x="635" y="96">PRODUCTO</text>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" font-weight="700" text-anchor="middle" x="635" y="110">LANZADO</text>
-<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="635" y="124">MÃ©tricas definidas de antemano</text>
+<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="635" y="124">MêÂ©tricas definidas de antemano</text>
 </g>
-<text fill="#6b7280" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="360" y="185">Amazon Working Backwards â€”de la narrativa del cliente al producto</text>
+<text fill="#6b7280" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="360" y="185">Amazon Working Backwards ê¢â¬âde la narrativa del cliente al producto</text>
 </svg>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">ðŸ“·</span> El contexto
+<span class="mr-2">ê°Å¸âÂ·</span> El contexto
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m3-6-t1-p2">
-          En 2004, Jeff Bezos prohibiÃ³ las presentaciones de PowerPoint en las reuniones de liderazgo de Amazon. La regla pasÃ³ a ser: toda propuesta nueva comienza con un documento narrativo de seis pÃ¡ginas, que se lee en silencio durante los primeros 30 minutos de la reuniÃ³n. El mÃ¡s importante de estos documentos es el <strong class="text-purple-400">comunicado de prensa ficticio</strong> â€” escrito como si el producto ya se hubiera lanzado, desde el punto de vista del cliente final.
+<p class="text-neutral-300 mb-3" data-ARCKHê-block="m3-6-t1-p2">
+          En 2004, Jeff Bezos prohibiêÂ³ las presentaciones de PowerPoint en las reuniones de liderazgo de Amazon. La regla pasêÂ³ a ser: toda propuesta nueva comienza con un documento narrativo de seis pêÂ¡ginas, que se lee en silencio durante los primeros 30 minutos de la reuniêÂ³n. El mêÂ¡s importante de estos documentos es el <strong class="text-purple-400">comunicado de prensa ficticio</strong> ê¢â¬â escrito como si el producto ya se hubiera lanzado, desde el punto de vista del cliente final.
         </p>
-<p class="text-neutral-300" data-ARCKHÉ-block="m3-6-t1-p3">
-          La lÃ³gica es contraintuitiva: empiezas por el final. Antes de escribir una sola lÃ­nea de cÃ³digo o asignar presupuesto, el equipo debe responder: Â«Â¿QuÃ© cliente especÃ­fico se beneficiarÃ¡? Â¿QuÃ© problema estamos resolviendo? Â¿CÃ³mo se medirÃ¡ el Ã©xito?Â». Si el comunicado de prensa no convence, el proyecto no avanza, independientemente de quiÃ©n lo haya propuesto.
+<p class="text-neutral-300" data-ARCKHê-block="m3-6-t1-p3">
+          La lêÂ³gica es contraintuitiva: empiezas por el final. Antes de escribir una sola lêÂ­nea de cêÂ³digo o asignar presupuesto, el equipo debe responder: êÂ«êÂ¿QuêÂ© cliente especêÂ­fico se beneficiarêÂ¡? êÂ¿QuêÂ© problema estamos resolviendo? êÂ¿CêÂ³mo se medirêÂ¡ el êÂ©xito?êÂ». Si el comunicado de prensa no convence, el proyecto no avanza, independientemente de quiêÂ©n lo haya propuesto.
         </p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
-<h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> DecisiÃ³n que funcionÃ³</h4>
+<h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê¢Åâ</span> DecisiêÂ³n que funcionêÂ³</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>AWS naciÃ³ de un comunicado de prensa interno en 2003 â€” aprobado por ser el Â«mejor producto para el desarrollador externoÂ»</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Kindle: el comunicado de prensa se perfeccionÃ³ durante 3 aÃ±os antes del lanzamiento</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">â€¢</span><span>Alexa: equipo de 6 personas con autonomÃ­a total; ningÃºn comitÃ© de aprobaciÃ³n</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">ê¢â¬Â¢</span><span>AWS naciêÂ³ de un comunicado de prensa interno en 2003 ê¢â¬â aprobado por ser el êÂ«mejor producto para el desarrollador externoêÂ»</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">ê¢â¬Â¢</span><span>Kindle: el comunicado de prensa se perfeccionêÂ³ durante 3 aêÂ±os antes del lanzamiento</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">ê¢â¬Â¢</span><span>Alexa: equipo de 6 personas con autonomêÂ­a total; ningêÂºn comitêÂ© de aprobaciêÂ³n</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âœ—</span> Lo que no funcionÃ³</h4>
+<h4 class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Åâ</span> Lo que no funcionêÂ³</h4>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Amazon Fire Phone (2014): el comunicado de prensa se centrÃ³ en las funcionalidades, no en el problema del cliente. Resultado: $170M de pÃ©rdidas</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">â€¢</span><span>Amazon Destinations: expansiÃ³n sin validar la demanda local. CerrÃ³ en 5 meses</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Amazon Fire Phone (2014): el comunicado de prensa se centrêÂ³ en las funcionalidades, no en el problema del cliente. Resultado: $170M de pêÂ©rdidas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span>Amazon Destinations: expansiêÂ³n sin validar la demanda local. CerrêÂ³ en 5 meses</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> LecciÃ³n transferible</h3>
-<p class="text-neutral-300 text-sm">El mÃ©todo Working Backwards no se trata de documentos, sino de <strong class="text-yellow-400">forzar la claridad antes de comprometer recursos</strong>. Cualquier empresa puede adoptar esta prÃ¡ctica: antes de aprobar una iniciativa, exige que el equipo escriba Â«cÃ³mo describirÃ­a el cliente este producto dentro de 2 aÃ±os, en 200 palabrasÂ». Si el equipo no puede escribirlo, el proyecto no estÃ¡ listo para recibir inversiÃ³n. (Fuente: Colin Bryar y Bill Carr, <em>Working Backwards</em>, 2021.)</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> LecciêÂ³n transferible</h3>
+<p class="text-neutral-300 text-sm">El mêÂ©todo Working Backwards no se trata de documentos, sino de <strong class="text-yellow-400">forzar la claridad antes de comprometer recursos</strong>. Cualquier empresa puede adoptar esta prêÂ¡ctica: antes de aprobar una iniciativa, exige que el equipo escriba êÂ«cêÂ³mo describirêÂ­a el cliente este producto dentro de 2 aêÂ±os, en 200 palabrasêÂ». Si el equipo no puede escribirlo, el proyecto no estêÂ¡ listo para recibir inversiêÂ³n. (Fuente: Colin Bryar y Bill Carr, <em>Working Backwards</em>, 2021.)</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Natura e Nubank -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸŒ³ Casos brasileÃ±os â€” Natura y Nubank</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ÅÂ³ Casos brasileêÂ±os ê¢â¬â Natura y Nubank</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t2-p1">
-        La innovaciÃ³n no es exclusiva de Silicon Valley. Dos casos brasileÃ±os muestran caminos distintos: Natura construyÃ³ una innovaciÃ³n incremental sostenida durante 50 aÃ±os, integrando propÃ³sito y cosmÃ©tica sostenible; Nubank destruyÃ³ un oligopolio bancario en 10 aÃ±os, con una obsesiÃ³n por el cliente y un diseÃ±o de producto radical. Ambos llegaron al mismo resultado â€”liderazgo de mercadoâ€” por caminos opuestos.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-6-t2-p1">
+        La innovaciêÂ³n no es exclusiva de Silicon Valley. Dos casos brasileêÂ±os muestran caminos distintos: Natura construyêÂ³ una innovaciêÂ³n incremental sostenida durante 50 aêÂ±os, integrando propêÂ³sito y cosmêÂ©tica sostenible; Nubank destruyêÂ³ un oligopolio bancario en 10 aêÂ±os, con una obsesiêÂ³n por el cliente y un diseêÂ±o de producto radical. Ambos llegaron al mismo resultado ê¢â¬âliderazgo de mercadoê¢â¬â por caminos opuestos.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-5 flex items-center"><span class="mr-2">ðŸŒ³</span> Natura â€” InnovaciÃ³n con propÃ³sito como ventaja competitiva</h3>
+<h3 class="text-lg font-semibold text-white mb-5 flex items-center"><span class="mr-2">ê°Å¸ÅÂ³</span> Natura ê¢â¬â InnovaciêÂ³n con propêÂ³sito como ventaja competitiva</h3>
 <div class="space-y-4">
 <div>
 <h4 class="text-sm font-semibold text-purple-400 mb-1">Contexto</h4>
-<p class="text-sm text-neutral-300">Fundada en 1969, Natura decidiÃ³ en los aÃ±os 1990 convertir su programa de cosmÃ©tica natural en una ventaja competitiva, no solo en marketing. En 2000, lanzÃ³ el programa Ekos â€” una lÃ­nea basada Ã­ntegramente en la biodiversidad brasileÃ±a, con cadenas de suministro rastreadas en la AmazonÃ­a.</p>
+<p class="text-sm text-neutral-300">Fundada en 1969, Natura decidiêÂ³ en los aêÂ±os 1990 convertir su programa de cosmêÂ©tica natural en una ventaja competitiva, no solo en marketing. En 2000, lanzêÂ³ el programa Ekos ê¢â¬â una lêÂ­nea basada êÂ­ntegramente en la biodiversidad brasileêÂ±a, con cadenas de suministro rastreadas en la AmazonêÂ­a.</p>
 </div>
 <div>
-<h4 class="text-sm font-semibold text-purple-400 mb-1">DecisiÃ³n clave</h4>
-<p class="text-sm text-neutral-300">En vez de tercerizar la innovaciÃ³n de ingredientes, Natura creÃ³ NaturaLab â€” un laboratorio propio de bioingredientes con 600 investigadores. InversiÃ³n: R$ 360 millones en I+D entre 2010-2020. Una decisiÃ³n contraintuitiva en una Ã©poca en que la tendencia era la tercerizaciÃ³n total.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-1">DecisiêÂ³n clave</h4>
+<p class="text-sm text-neutral-300">En vez de tercerizar la innovaciêÂ³n de ingredientes, Natura creêÂ³ NaturaLab ê¢â¬â un laboratorio propio de bioingredientes con 600 investigadores. InversiêÂ³n: R$ 360 millones en I+D entre 2010-2020. Una decisiêÂ³n contraintuitiva en una êÂ©poca en que la tendencia era la tercerizaciêÂ³n total.</p>
 </div>
 <div>
 <h4 class="text-sm font-semibold text-purple-400 mb-1">Resultado</h4>
-<p class="text-sm text-neutral-300">MÃ¡s de 3.000 patentes registradas. AdquisiciÃ³n de Avon en 2020 por US$ 2 mil millones â€” transformando al grupo Natura &amp;Co en el 4.Âº grupo de belleza mÃ¡s grande del mundo (Bloomberg, 2021). Tasa de innovaciÃ³n: el 65% de los ingresos proviene de productos lanzados en los Ãºltimos 3 aÃ±os.</p>
+<p class="text-sm text-neutral-300">MêÂ¡s de 3.000 patentes registradas. AdquisiciêÂ³n de Avon en 2020 por US$ 2 mil millones ê¢â¬â transformando al grupo Natura &amp;Co en el 4.êÂº grupo de belleza mêÂ¡s grande del mundo (Bloomberg, 2021). Tasa de innovaciêÂ³n: el 65% de los ingresos proviene de productos lanzados en los êÂºltimos 3 aêÂ±os.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<h3 class="text-lg font-semibold text-white mb-5 flex items-center"><span class="mr-2">ðŸŽ¯</span> Nubank â€” InnovaciÃ³n disruptiva en un mercado oligopolÃ­stico</h3>
+<h3 class="text-lg font-semibold text-white mb-5 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Nubank ê¢â¬â InnovaciêÂ³n disruptiva en un mercado oligopolêÂ­stico</h3>
 <div class="space-y-4">
 <div>
 <h4 class="text-sm font-semibold text-purple-400 mb-1">Contexto</h4>
-<p class="text-sm text-neutral-300">En 2013, los 5 bancos brasileÃ±os mÃ¡s grandes controlaban el 82% de los activos y cobraban las tarifas mÃ¡s altas del mundo. Nubank entrÃ³ sin sucursales, sin cuota anual y con una estrategia app-first en un mercado considerado impenetrable por la regulaciÃ³n y el capital.</p>
+<p class="text-sm text-neutral-300">En 2013, los 5 bancos brasileêÂ±os mêÂ¡s grandes controlaban el 82% de los activos y cobraban las tarifas mêÂ¡s altas del mundo. Nubank entrêÂ³ sin sucursales, sin cuota anual y con una estrategia app-first en un mercado considerado impenetrable por la regulaciêÂ³n y el capital.</p>
 </div>
 <div>
-<h4 class="text-sm font-semibold text-purple-400 mb-1">DecisiÃ³n clave</h4>
-<p class="text-sm text-neutral-300">Nubank no saliÃ³ al mercado con Â«banco digitalÂ». Lo hizo con Â«tarjeta de crÃ©dito sin cuota anual, aprobada desde el celular en 10 minutos, con atenciÃ³n humana por chatÂ». Una propuesta hiperespecÃ­fica. La estrategia de growth se basÃ³ 100% en recomendaciones: una lista de espera que creÃ³ escasez percibida y viralidad orgÃ¡nica.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-1">DecisiêÂ³n clave</h4>
+<p class="text-sm text-neutral-300">Nubank no saliêÂ³ al mercado con êÂ«banco digitalêÂ». Lo hizo con êÂ«tarjeta de crêÂ©dito sin cuota anual, aprobada desde el celular en 10 minutos, con atenciêÂ³n humana por chatêÂ». Una propuesta hiperespecêÂ­fica. La estrategia de growth se basêÂ³ 100% en recomendaciones: una lista de espera que creêÂ³ escasez percibida y viralidad orgêÂ¡nica.</p>
 </div>
 <div>
 <h4 class="text-sm font-semibold text-purple-400 mb-1">Resultado</h4>
-<p class="text-sm text-neutral-300">En 2023, superÃ³ los 85 millones de clientes en Brasil, convirtiÃ©ndose en el banco digital mÃ¡s grande del mundo (Nubank Investor Relations, 2023). IPO en 2021 en la NYSE por US$ 41 mil millones. NPS de 87 â€” el promedio de los bancos tradicionales brasileÃ±os es de 22 (Bain &amp; Company, 2022).</p>
+<p class="text-sm text-neutral-300">En 2023, superêÂ³ los 85 millones de clientes en Brasil, convirtiêÂ©ndose en el banco digital mêÂ¡s grande del mundo (Nubank Investor Relations, 2023). IPO en 2021 en la NYSE por US$ 41 mil millones. NPS de 87 ê¢â¬â el promedio de los bancos tradicionales brasileêÂ±os es de 22 (Bain &amp; Company, 2022).</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> LecciÃ³n transferible</h3>
-<p class="text-neutral-300 text-sm">Natura y Nubank muestran dos trayectorias: <strong class="text-yellow-400">innovaciÃ³n sostenida por un propÃ³sito a largo plazo</strong> (I+D propio, biodiversidad como moat) versus <strong class="text-yellow-400">innovaciÃ³n disruptiva mediante simplicidad radical</strong> (eliminar fricciones, propuesta hiperclara). No hay una receta universal: la elecciÃ³n depende del mercado. Lo que tienen en comÃºn: una decisiÃ³n de innovar explÃ­citamente comprometida con ello, no solo de optimizar.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> LecciêÂ³n transferible</h3>
+<p class="text-neutral-300 text-sm">Natura y Nubank muestran dos trayectorias: <strong class="text-yellow-400">innovaciêÂ³n sostenida por un propêÂ³sito a largo plazo</strong> (I+D propio, biodiversidad como moat) versus <strong class="text-yellow-400">innovaciêÂ³n disruptiva mediante simplicidad radical</strong> (eliminar fricciones, propuesta hiperclara). No hay una receta universal: la elecciêÂ³n depende del mercado. Lo que tienen en comêÂºn: una decisiêÂ³n de innovar explêÂ­citamente comprometida con ello, no solo de optimizar.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Lego -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ§© Lego: casi quebrÃ³ y renaciÃ³ gracias a la innovaciÃ³n</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â© Lego: casi quebrêÂ³ y renaciêÂ³ gracias a la innovaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t3-p1">
-        En 2003, Lego estaba al borde de la quiebra. La empresa que inventÃ³ los bloques de colores â€”fundada en 1932â€” habÃ­a perdido el rumbo al intentar ser todo al mismo tiempo: parques temÃ¡ticos, ropa, joyas, videojuegos y pelÃ­culas. La deuda era de 800 millones de dÃ³lares y la empresa perdÃ­a dinero con cada juguete que vendÃ­a. Lo que ocurriÃ³ en los 10 aÃ±os siguientes es uno de los casos mÃ¡s citados en la historia de la gestiÃ³n sobre recuperaciones impulsadas por la innovaciÃ³n.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-6-t3-p1">
+        En 2003, Lego estaba al borde de la quiebra. La empresa que inventêÂ³ los bloques de colores ê¢â¬âfundada en 1932ê¢â¬â habêÂ­a perdido el rumbo al intentar ser todo al mismo tiempo: parques temêÂ¡ticos, ropa, joyas, videojuegos y pelêÂ­culas. La deuda era de 800 millones de dêÂ³lares y la empresa perdêÂ­a dinero con cada juguete que vendêÂ­a. Lo que ocurriêÂ³ en los 10 aêÂ±os siguientes es uno de los casos mêÂ¡s citados en la historia de la gestiêÂ³n sobre recuperaciones impulsadas por la innovaciêÂ³n.
       </p>
 <!-- Timeline do turnaround Lego -->
 <div class="mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4">ðŸ•‘ CronologÃ­a del turnaround (2004-2014)</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4">ê°Å¸â¢â CronologêÂ­a del turnaround (2004-2014)</h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center">
 <span class="text-purple-400 font-bold text-sm">04</span>
 </div>
 <div class="flex-1 bg-dark-800/60 rounded-lg p-4 border border-dark-600">
-<h4 class="font-semibold text-purple-400 mb-1">2004 â€” Jorgen Vig Knudstorp asume como CEO</h4>
-<p class="text-sm text-neutral-300">Primera acciÃ³n: vender los parques temÃ¡ticos y enfocarse al 100 % en el producto principal. Recorte del 30 % de los SKU. MisiÃ³n redefinida: Â«Inspirar a los constructores del futuroÂ».</p>
+<h4 class="font-semibold text-purple-400 mb-1">2004 ê¢â¬â Jorgen Vig Knudstorp asume como CEO</h4>
+<p class="text-sm text-neutral-300">Primera acciêÂ³n: vender los parques temêÂ¡ticos y enfocarse al 100 % en el producto principal. Recorte del 30 % de los SKU. MisiêÂ³n redefinida: êÂ«Inspirar a los constructores del futuroêÂ».</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -453,8 +453,8 @@
 <span class="text-purple-400 font-bold text-sm">05</span>
 </div>
 <div class="flex-1 bg-dark-800/60 rounded-lg p-4 border border-dark-600">
-<h4 class="font-semibold text-purple-400 mb-1">2005 â€” InnovaciÃ³n abierta con la comunidad de fans</h4>
-<p class="text-sm text-neutral-300">Lanzamiento del Lego Ambassador Program: los fans mÃ¡s comprometidos colaboran en el diseÃ±o de nuevos sets. El costo de desarrollo baja un 30% en las lÃ­neas creadas en conjunto.</p>
+<h4 class="font-semibold text-purple-400 mb-1">2005 ê¢â¬â InnovaciêÂ³n abierta con la comunidad de fans</h4>
+<p class="text-sm text-neutral-300">Lanzamiento del Lego Ambassador Program: los fans mêÂ¡s comprometidos colaboran en el diseêÂ±o de nuevos sets. El costo de desarrollo baja un 30% en las lêÂ­neas creadas en conjunto.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -462,8 +462,8 @@
 <span class="text-purple-400 font-bold text-sm">08</span>
 </div>
 <div class="flex-1 bg-dark-800/60 rounded-lg p-4 border border-dark-600">
-<h4 class="font-semibold text-purple-400 mb-1">2008 â€” Plataforma Lego Ideas (cocreaciÃ³n masiva)</h4>
-<p class="text-sm text-neutral-300">Cualquier persona puede enviar un diseÃ±o. Si alcanza 10.000 votos, Lego lo evalÃºa para producirlo y el creador recibe el 1% de los ingresos. Sets como Ghostbusters y Central Perk nacieron de ahÃ­.</p>
+<h4 class="font-semibold text-purple-400 mb-1">2008 ê¢â¬â Plataforma Lego Ideas (cocreaciêÂ³n masiva)</h4>
+<p class="text-sm text-neutral-300">Cualquier persona puede enviar un diseêÂ±o. Si alcanza 10.000 votos, Lego lo evalêÂºa para producirlo y el creador recibe el 1% de los ingresos. Sets como Ghostbusters y Central Perk nacieron de ahêÂ­.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -471,172 +471,172 @@
 <span class="text-purple-400 font-bold text-sm">14</span>
 </div>
 <div class="flex-1 bg-dark-800/60 rounded-lg p-4 border border-dark-600">
-<h4 class="font-semibold text-purple-400 mb-1">2014 â€” La mayor empresa de juguetes del mundo</h4>
-<p class="text-sm text-neutral-300">Supera a Mattel y Hasbro en ingresos. Ganancias de DKK 6,3 bilhÃµes (USD 1,1 bi). The Lego Movie recauda US$ 468 millones en taquilla; las licencias se disparan.</p>
+<h4 class="font-semibold text-purple-400 mb-1">2014 ê¢â¬â La mayor empresa de juguetes del mundo</h4>
+<p class="text-sm text-neutral-300">Supera a Mattel y Hasbro en ingresos. Ganancias de DKK 6,3 bilhêÂµes (USD 1,1 bi). The Lego Movie recauda US$ 468 millones en taquilla; las licencias se disparan.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš </span> Trampa: La diversificaciÃ³n sin anclaje en el core</h3>
-<p class="text-neutral-300 text-sm">Entre 1998-2003, Lego intentÃ³ innovar ampliando su catÃ¡logo sin entender por quÃ© a la gente le encantaba el producto original. Joyas Lego, ropa, parques temÃ¡ticos: ninguno tenÃ­a la propuesta de valor central (construcciÃ³n, creatividad, progresiÃ³n). El error: innovar en la periferia sin fortalecer el nÃºcleo. <strong class="text-red-400">La expansiÃ³n prematura acaba con mÃ¡s empresas que la competencia.</strong> (Fuente: David Robertson, <em>Brick by Brick</em>, Harvard Business Review Press, 2013.)</p>
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â </span> Trampa: La diversificaciêÂ³n sin anclaje en el core</h3>
+<p class="text-neutral-300 text-sm">Entre 1998-2003, Lego intentêÂ³ innovar ampliando su catêÂ¡logo sin entender por quêÂ© a la gente le encantaba el producto original. Joyas Lego, ropa, parques temêÂ¡ticos: ninguno tenêÂ­a la propuesta de valor central (construcciêÂ³n, creatividad, progresiêÂ³n). El error: innovar en la periferia sin fortalecer el nêÂºcleo. <strong class="text-red-400">La expansiêÂ³n prematura acaba con mêÂ¡s empresas que la competencia.</strong> (Fuente: David Robertson, <em>Brick by Brick</em>, Harvard Business Review Press, 2013.)</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> LecciÃ³n transferible</h3>
-<p class="text-neutral-300 text-sm">El renacimiento de Lego tiene tres ingredientes: <strong class="text-yellow-400">1) retorno al core con disciplina</strong>; <strong class="text-yellow-400">2) cocreaciÃ³n con una comunidad de usuarios apasionados</strong> como fuente de innovaciÃ³n barata y validada; <strong class="text-yellow-400">3) ecosistema de plataforma</strong> (Lego Ideas), que transforma a los fans en codesarrolladores. PregÃºntate: Â¿quiÃ©nes son los fans obsesionados con tu producto? Ya estÃ¡n innovando sin que lo sepas.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> LecciêÂ³n transferible</h3>
+<p class="text-neutral-300 text-sm">El renacimiento de Lego tiene tres ingredientes: <strong class="text-yellow-400">1) retorno al core con disciplina</strong>; <strong class="text-yellow-400">2) cocreaciêÂ³n con una comunidad de usuarios apasionados</strong> como fuente de innovaciêÂ³n barata y validada; <strong class="text-yellow-400">3) ecosistema de plataforma</strong> (Lego Ideas), que transforma a los fans en codesarrolladores. PregêÂºntate: êÂ¿quiêÂ©nes son los fans obsesionados con tu producto? Ya estêÂ¡n innovando sin que lo sepas.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Kodak e Blockbuster -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ“· Kodak y Blockbuster â€” quÃ© NO hacer (dilema del innovador)</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ· Kodak y Blockbuster ê¢â¬â quêÂ© NO hacer (dilema del innovador)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t4-p1">
-        Pocos casos se estudian tanto en las escuelas de negocios como Kodak y Blockbuster. No porque fueran malas empresas: eran excelentes. Kodak inventÃ³ la cÃ¡mara digital en 1975 (Steve Sasson, ingeniero interno). Blockbuster era tan dominante que rechazÃ³ comprar Netflix en 2000 por US$ 50 millones. Lo que las destruyÃ³ no fue la falta de innovaciÃ³n tÃ©cnica, sino la <strong class="text-purple-400">incapacidad para canibalizar tus propios modelos de negocio</strong>, el nÃºcleo de lo que Clayton Christensen llamÃ³ el dilema del innovador.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-6-t4-p1">
+        Pocos casos se estudian tanto en las escuelas de negocios como Kodak y Blockbuster. No porque fueran malas empresas: eran excelentes. Kodak inventêÂ³ la cêÂ¡mara digital en 1975 (Steve Sasson, ingeniero interno). Blockbuster era tan dominante que rechazêÂ³ comprar Netflix en 2000 por US$ 50 millones. Lo que las destruyêÂ³ no fue la falta de innovaciêÂ³n têÂ©cnica, sino la <strong class="text-purple-400">incapacidad para canibalizar tus propios modelos de negocio</strong>, el nêÂºcleo de lo que Clayton Christensen llamêÂ³ el dilema del innovador.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">ðŸ“·</span> Kodak</h3>
+<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÂ·</span> Kodak</h3>
 <div class="space-y-3">
 <div>
 <h4 class="text-xs font-semibold text-neutral-400 uppercase tracking-wide mb-1">Contexto</h4>
-<p class="text-sm text-neutral-300">En 1996, Kodak tenÃ­a 140.000 empleados y el 85% de participaciÃ³n en el mercado de pelÃ­culas fotogrÃ¡ficas en EE. UU. Facturaba US$ 16.000 millones.</p>
+<p class="text-sm text-neutral-300">En 1996, Kodak tenêÂ­a 140.000 empleados y el 85% de participaciêÂ³n en el mercado de pelêÂ­culas fotogrêÂ¡ficas en EE. UU. Facturaba US$ 16.000 millones.</p>
 </div>
 <div>
-<h4 class="text-xs font-semibold text-neutral-400 uppercase tracking-wide mb-1">DecisiÃ³n equivocada</h4>
-<p class="text-sm text-neutral-300">La cÃ¡mara digital se desarrollÃ³ internamente, pero se mantuvo en secreto: amenazaba el margen bruto del 70% de la pelÃ­cula. En 2001, lanzaron cÃ¡maras digitales, pero demasiado tarde y sin una inversiÃ³n proporcional.</p>
+<h4 class="text-xs font-semibold text-neutral-400 uppercase tracking-wide mb-1">DecisiêÂ³n equivocada</h4>
+<p class="text-sm text-neutral-300">La cêÂ¡mara digital se desarrollêÂ³ internamente, pero se mantuvo en secreto: amenazaba el margen bruto del 70% de la pelêÂ­cula. En 2001, lanzaron cêÂ¡maras digitales, pero demasiado tarde y sin una inversiêÂ³n proporcional.</p>
 </div>
 <div>
 <h4 class="text-xs font-semibold text-red-400 uppercase tracking-wide mb-1">Resultado</h4>
-<p class="text-sm text-neutral-300">Quiebra en 2012. De 140.000 empleados a 8.500. PÃ©rdida total de valor de mercado de US$ 30 mil millones.</p>
+<p class="text-sm text-neutral-300">Quiebra en 2012. De 140.000 empleados a 8.500. PêÂ©rdida total de valor de mercado de US$ 30 mil millones.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">ðŸŽ¦</span> Blockbuster</h3>
+<h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸Å½Â¦</span> Blockbuster</h3>
 <div class="space-y-3">
 <div>
 <h4 class="text-xs font-semibold text-neutral-400 uppercase tracking-wide mb-1">Contexto</h4>
-<p class="text-sm text-neutral-300">En 2000, Blockbuster tenÃ­a 60.000 empleados y 9.000 tiendas en EE. UU. Facturaba US$ 6.000 millones. Netflix tenÃ­a 300.000 suscriptores y perdÃ­a dinero.</p>
+<p class="text-sm text-neutral-300">En 2000, Blockbuster tenêÂ­a 60.000 empleados y 9.000 tiendas en EE. UU. Facturaba US$ 6.000 millones. Netflix tenêÂ­a 300.000 suscriptores y perdêÂ­a dinero.</p>
 </div>
 <div>
-<h4 class="text-xs font-semibold text-neutral-400 uppercase tracking-wide mb-1">DecisiÃ³n equivocada</h4>
-<p class="text-sm text-neutral-300">RechazÃ³ comprar Netflix por US$ 50 millones. El CEO John Antioco lanzÃ³ Blockbuster Online en 2004 â€”era competitivoâ€”, pero el consejo recortÃ³ la inversiÃ³n en 2005 por presiÃ³n del mayor accionista (Carl Icahn) para proteger las ganancias de las tiendas fÃ­sicas.</p>
+<h4 class="text-xs font-semibold text-neutral-400 uppercase tracking-wide mb-1">DecisiêÂ³n equivocada</h4>
+<p class="text-sm text-neutral-300">RechazêÂ³ comprar Netflix por US$ 50 millones. El CEO John Antioco lanzêÂ³ Blockbuster Online en 2004 ê¢â¬âera competitivoê¢â¬â, pero el consejo recortêÂ³ la inversiêÂ³n en 2005 por presiêÂ³n del mayor accionista (Carl Icahn) para proteger las ganancias de las tiendas fêÂ­sicas.</p>
 </div>
 <div>
 <h4 class="text-xs font-semibold text-red-400 uppercase tracking-wide mb-1">Resultado</h4>
-<p class="text-sm text-neutral-300">Quiebra en 2010. Netflix vale hoy mÃ¡s de US$ 200 mil millones. La Ãºltima tienda Blockbuster del mundo sigue funcionando en Bend, Oregon, como atracciÃ³n turÃ­stica.</p>
+<p class="text-sm text-neutral-300">Quiebra en 2010. Netflix vale hoy mêÂ¡s de US$ 200 mil millones. La êÂºltima tienda Blockbuster del mundo sigue funcionando en Bend, Oregon, como atracciêÂ³n turêÂ­stica.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“š</span> El dilema del innovador â€” Clayton Christensen (Harvard)</h3>
-<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-6-t4-p2">Christensen identificÃ³ el patrÃ³n en 1997: las empresas excelentes suelen fracasar al lanzar tecnologÃ­as disruptivas porque <strong class="text-blue-300">hacen exactamente lo que recomiendan sus mejores clientes y sus procesos financieros</strong> â€” invertir en lo que es mÃ¡s rentable hoy. Las tecnologÃ­as disruptivas empiezan atendiendo mercados mÃ¡s pequeÃ±os y con peores mÃ¡rgenes. Racionalmente, tiene sentido ignorarlas. Hasta que deja de tenerlo.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ¡</span> El dilema del innovador ê¢â¬â Clayton Christensen (Harvard)</h3>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHê-block="m3-6-t4-p2">Christensen identificêÂ³ el patrêÂ³n en 1997: las empresas excelentes suelen fracasar al lanzar tecnologêÂ­as disruptivas porque <strong class="text-blue-300">hacen exactamente lo que recomiendan sus mejores clientes y sus procesos financieros</strong> ê¢â¬â invertir en lo que es mêÂ¡s rentable hoy. Las tecnologêÂ­as disruptivas empiezan atendiendo mercados mêÂ¡s pequeêÂ±os y con peores mêÂ¡rgenes. Racionalmente, tiene sentido ignorarlas. Hasta que deja de tenerlo.</p>
 <div class="grid grid-cols-3 gap-3">
 <div class="bg-dark-800/50 rounded-lg p-3 text-center">
-<div class="text-sm font-bold text-blue-400">InnovaciÃ³n sostenida</div>
+<div class="text-sm font-bold text-blue-400">InnovaciêÂ³n sostenida</div>
 <div class="text-xs text-neutral-400 mt-1">Mejora un producto existente para los clientes actuales. Seguro, predecible, rentable.</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 text-center">
-<div class="text-sm font-bold text-red-400">InnovaciÃ³n disruptiva</div>
-<div class="text-xs text-neutral-400 mt-1">Atiende un mercado diferente con un producto "peor", pero mÃ¡s barato y accesible. Parece irrelevante â€” hasta que deja de serlo.</div>
+<div class="text-sm font-bold text-red-400">InnovaciêÂ³n disruptiva</div>
+<div class="text-xs text-neutral-400 mt-1">Atiende un mercado diferente con un producto "peor", pero mêÂ¡s barato y accesible. Parece irrelevante ê¢â¬â hasta que deja de serlo.</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 text-center">
 <div class="text-sm font-bold text-purple-400">Respuesta correcta</div>
-<div class="text-xs text-neutral-400 mt-1">Unidad separada con P&amp;L propio, autonomÃ­a e incentivos desconectados del core.</div>
+<div class="text-xs text-neutral-400 mt-1">Unidad separada con P&amp;L propio, autonomêÂ­a e incentivos desconectados del core.</div>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: 3M e Toyota -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">âš™ï¸ 3M y Toyota: sistemas que sostienen la innovaciÃ³n durante dÃ©cadas</h2>
+<h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â 3M y Toyota: sistemas que sostienen la innovaciêÂ³n durante dêÂ©cadas</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t5-p1">
-        Si Kodak y Blockbuster enseÃ±an quÃ© no hacer, 3M y Toyota enseÃ±an cÃ³mo construir <strong class="text-purple-400">sistemas organizacionales que innovan independientemente de un genio</strong>. 3M tiene mÃ¡s de 60.000 productos activos y lanza en promedio 3.000 nuevos al aÃ±o desde hace mÃ¡s de 80 aÃ±os. Toyota transformÃ³ la producciÃ³n industrial global con el TPS (Toyota Production System): no fue un evento de innovaciÃ³n, sino una cultura de mejora continua integrada en cada proceso. Â¿QuÃ© tienen en comÃºn?
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-6-t5-p1">
+        Si Kodak y Blockbuster enseêÂ±an quêÂ© no hacer, 3M y Toyota enseêÂ±an cêÂ³mo construir <strong class="text-purple-400">sistemas organizacionales que innovan independientemente de un genio</strong>. 3M tiene mêÂ¡s de 60.000 productos activos y lanza en promedio 3.000 nuevos al aêÂ±o desde hace mêÂ¡s de 80 aêÂ±os. Toyota transformêÂ³ la producciêÂ³n industrial global con el TPS (Toyota Production System): no fue un evento de innovaciêÂ³n, sino una cultura de mejora continua integrada en cada proceso. êÂ¿QuêÂ© tienen en comêÂºn?
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-5 flex items-center"><span class="mr-2">ðŸ“‹</span> 3M â€” El sistema del 15%</h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-6-t5-p2">Desde 1948, 3M permite que cualquier ingeniero o cientÃ­fico dedique el 15% de su tiempo de trabajo a proyectos personales no relacionados con la descripciÃ³n del puesto. Una regla sencilla, un impacto extraordinario: de ahÃ­ naciÃ³ el Post-it (Art Fry, 1974). TambiÃ©n Scotchgard, los adhesivos mÃ©dicos y 22 de las 30 plataformas de productos mÃ¡s rentables de 3M.</p>
+<h3 class="text-lg font-semibold text-purple-400 mb-5 flex items-center"><span class="mr-2">ê°Å¸ââ¹</span> 3M ê¢â¬â El sistema del 15%</h3>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m3-6-t5-p2">Desde 1948, 3M permite que cualquier ingeniero o cientêÂ­fico dedique el 15% de su tiempo de trabajo a proyectos personales no relacionados con la descripciêÂ³n del puesto. Una regla sencilla, un impacto extraordinario: de ahêÂ­ naciêÂ³ el Post-it (Art Fry, 1974). TambiêÂ©n Scotchgard, los adhesivos mêÂ©dicos y 22 de las 30 plataformas de productos mêÂ¡s rentables de 3M.</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
 <div class="text-2xl font-bold text-purple-400 mb-1">15%</div>
-<div class="text-xs text-neutral-400">del tiempo de cada empleado tÃ©cnico para proyectos libres</div>
+<div class="text-xs text-neutral-400">del tiempo de cada empleado têÂ©cnico para proyectos libres</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
 <div class="text-2xl font-bold text-purple-400 mb-1">30%</div>
-<div class="text-xs text-neutral-400">de los ingresos debe provenir de productos con menos de 5 aÃ±os</div>
+<div class="text-xs text-neutral-400">de los ingresos debe provenir de productos con menos de 5 aêÂ±os</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
 <div class="text-2xl font-bold text-purple-400 mb-1">80+</div>
-<div class="text-xs text-neutral-400">aÃ±os de innovaciÃ³n continua sin interrupciÃ³n</div>
+<div class="text-xs text-neutral-400">aêÂ±os de innovaciêÂ³n continua sin interrupciêÂ³n</div>
 </div>
 </div>
-<p class="text-sm text-neutral-400 mt-4">Mecanismo crÃ­tico: la regla del 30% de ingresos nuevos. Si una unidad de negocio no alcanza la meta, el CEO cuestiona personalmente al lÃ­der. Innovar no es opcional: es una mÃ©trica del rendimiento del negocio. (Fuente: Coyne, Clifford &amp; Dye, <em>Breakthrough Thinking from Inside the Box</em>, HBR, 2007.)</p>
+<p class="text-sm text-neutral-400 mt-4">Mecanismo crêÂ­tico: la regla del 30% de ingresos nuevos. Si una unidad de negocio no alcanza la meta, el CEO cuestiona personalmente al lêÂ­der. Innovar no es opcional: es una mêÂ©trica del rendimiento del negocio. (Fuente: Coyne, Clifford &amp; Dye, <em>Breakthrough Thinking from Inside the Box</em>, HBR, 2007.)</p>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-5 flex items-center"><span class="mr-2">ðŸš˜</span> Toyota â€” Kaizen como infraestructura de innovaciÃ³n</h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-6-t5-p3">El TPS no es un mÃ©todo de producciÃ³n: es una filosofÃ­a segÃºn la cual cualquier problema visible es una oportunidad de mejora, y cualquier empleado no solo tiene el derecho, sino tambiÃ©n el <em>deber</em> de detener la lÃ­nea de producciÃ³n al identificar un defecto (el famoso "Andon cord"). En promedio, cada empleado de Toyota presenta 10 sugerencias de mejora al aÃ±o â€” de las cuales se implementa el 90% (MIT Sloan Management Review, 2014).</p>
+<h3 class="text-lg font-semibold text-purple-400 mb-5 flex items-center"><span class="mr-2">ê°Å¸Å¡Ë</span> Toyota ê¢â¬â Kaizen como infraestructura de innovaciêÂ³n</h3>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m3-6-t5-p3">El TPS no es un mêÂ©todo de producciêÂ³n: es una filosofêÂ­a segêÂºn la cual cualquier problema visible es una oportunidad de mejora, y cualquier empleado no solo tiene el derecho, sino tambiêÂ©n el <em>deber</em> de detener la lêÂ­nea de producciêÂ³n al identificar un defecto (el famoso "Andon cord"). En promedio, cada empleado de Toyota presenta 10 sugerencias de mejora al aêÂ±o ê¢â¬â de las cuales se implementa el 90% (MIT Sloan Management Review, 2014).</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-800/50 rounded-lg p-4">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">Jidoka â€” AutomatizaciÃ³n</h4>
-<p class="text-xs text-neutral-300">Las mÃ¡quinas se detienen automÃ¡ticamente al detectar un problema. Se llama a una persona para resolverlo. No ocultes los defectos: exponlos y resuÃ©lvelos.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Jidoka ê¢â¬â AutomatizaciêÂ³n</h4>
+<p class="text-xs text-neutral-300">Las mêÂ¡quinas se detienen automêÂ¡ticamente al detectar un problema. Se llama a una persona para resolverlo. No ocultes los defectos: exponlos y resuêÂ©lvelos.</p>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Genchi Genbutsu</h4>
-<p class="text-xs text-neutral-300">"Ir a ver con tus propios ojos." Los gerentes toman decisiones en el gemba (planta de producciÃ³n), no en salas de conferencias con datos de segunda mano.</p>
+<p class="text-xs text-neutral-300">"Ir a ver con tus propios ojos." Los gerentes toman decisiones en el gemba (planta de producciêÂ³n), no en salas de conferencias con datos de segunda mano.</p>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">Hansei â€” ReflexiÃ³n</h4>
-<p class="text-xs text-neutral-300">Al final de cada proyecto, una sesiÃ³n estructurada para reflexionar sobre lo que fallÃ³. No para castigar, sino para aprender y codificar lo aprendido.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">Hansei ê¢â¬â ReflexiêÂ³n</h4>
+<p class="text-xs text-neutral-300">Al final de cada proyecto, una sesiêÂ³n estructurada para reflexionar sobre lo que fallêÂ³. No para castigar, sino para aprender y codificar lo aprendido.</p>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">Nemawashi</h4>
-<p class="text-xs text-neutral-300">ConstrucciÃ³n de consenso antes de la decisiÃ³n. Decisiones mÃ¡s lentas, implementaciÃ³n mÃ¡s rÃ¡pida: cero resistencia durante la ejecuciÃ³n.</p>
+<p class="text-xs text-neutral-300">ConstrucciêÂ³n de consenso antes de la decisiêÂ³n. Decisiones mêÂ¡s lentas, implementaciêÂ³n mêÂ¡s rêÂ¡pida: cero resistencia durante la ejecuciêÂ³n.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> LecciÃ³n transferible</h3>
-<p class="text-neutral-300 text-sm">El secreto de 3M y Toyota es el mismo: la innovaciÃ³n codificada como <strong class="text-yellow-400">rutina organizacional, no un evento especial</strong>. En 3M hay una mÃ©trica de nuevos ingresos. En Toyota hay un ritual de reflexiÃ³n posterior al proyecto. Â¿CuÃ¡l es tu Â«mÃ©trica de innovaciÃ³nÂ» que el liderazgo audita mensualmente? Si no existe, la innovaciÃ³n es esperanza, no estrategia.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> LecciêÂ³n transferible</h3>
+<p class="text-neutral-300 text-sm">El secreto de 3M y Toyota es el mismo: la innovaciêÂ³n codificada como <strong class="text-yellow-400">rutina organizacional, no un evento especial</strong>. En 3M hay una mêÂ©trica de nuevos ingresos. En Toyota hay un ritual de reflexiêÂ³n posterior al proyecto. êÂ¿CuêÂ¡l es tu êÂ«mêÂ©trica de innovaciêÂ³nêÂ» que el liderazgo audita mensualmente? Si no existe, la innovaciêÂ³n es esperanza, no estrategia.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Licoes Transversais -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ”Ž Lecciones transversales de los casos</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÅ½ Lecciones transversales de los casos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t6-p1">
-        Al observar en conjunto los seis casos â€”Amazon, Natura, Nubank, Lego, Kodak, Blockbuster, 3M y Toyotaâ€”, surgen patrones que trascienden sectores, tamaÃ±os y geografÃ­as. No son recetas, sino principios que se repiten con suficiente frecuencia como para tenerlos en cuenta al construir cualquier programa de innovaciÃ³n. A continuaciÃ³n, las cinco lecciones transversales con mayor poder predictivo.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-6-t6-p1">
+        Al observar en conjunto los seis casos ê¢â¬âAmazon, Natura, Nubank, Lego, Kodak, Blockbuster, 3M y Toyotaê¢â¬â, surgen patrones que trascienden sectores, tamaêÂ±os y geografêÂ­as. No son recetas, sino principios que se repiten con suficiente frecuencia como para tenerlos en cuenta al construir cualquier programa de innovaciêÂ³n. A continuaciêÂ³n, las cinco lecciones transversales con mayor poder predictivo.
       </p>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4 bg-dark-800/50 rounded-xl border border-dark-600 p-5">
@@ -645,7 +645,7 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">La cultura va antes que el proceso</h4>
-<p class="text-sm text-neutral-300">Amazon, 3M y Toyota no comenzaron con frameworks: comenzaron con creencias. Â«El cliente por encima de todoÂ» (Amazon), Â«cualquiera puede innovarÂ» (3M), Â«cualquier problema es una oportunidadÂ» (Toyota). El proceso llegÃ³ para sostener la creencia, no para reemplazarla. Las empresas que copian el kanban sin copiar el <em>genchi genbutsu</em> no copian a Toyota.</p>
+<p class="text-sm text-neutral-300">Amazon, 3M y Toyota no comenzaron con frameworks: comenzaron con creencias. êÂ«El cliente por encima de todoêÂ» (Amazon), êÂ«cualquiera puede innovarêÂ» (3M), êÂ«cualquier problema es una oportunidadêÂ» (Toyota). El proceso llegêÂ³ para sostener la creencia, no para reemplazarla. Las empresas que copian el kanban sin copiar el <em>genchi genbutsu</em> no copian a Toyota.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4 bg-dark-800/50 rounded-xl border border-dark-600 p-5">
@@ -653,8 +653,8 @@
 <span class="text-purple-400 font-bold">L2</span>
 </div>
 <div>
-<h4 class="font-semibold text-purple-400 mb-1">La innovaciÃ³n disruptiva necesita protecciÃ³n institucional</h4>
-<p class="text-sm text-neutral-300">Kodak y Blockbuster tenÃ­an la tecnologÃ­a disruptiva antes que sus disruptores. Lo que les faltÃ³ fue una unidad organizacional separada con P&amp;L propio, mÃ©tricas propias y protecciÃ³n del CEO frente a la canibalizaciÃ³n. Sin esa estructura, la lÃ³gica financiera del negocio principal siempre gana y mata el futuro para salvar el presente.</p>
+<h4 class="font-semibold text-purple-400 mb-1">La innovaciêÂ³n disruptiva necesita protecciêÂ³n institucional</h4>
+<p class="text-sm text-neutral-300">Kodak y Blockbuster tenêÂ­an la tecnologêÂ­a disruptiva antes que sus disruptores. Lo que les faltêÂ³ fue una unidad organizacional separada con P&amp;L propio, mêÂ©tricas propias y protecciêÂ³n del CEO frente a la canibalizaciêÂ³n. Sin esa estructura, la lêÂ³gica financiera del negocio principal siempre gana y mata el futuro para salvar el presente.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4 bg-dark-800/50 rounded-xl border border-dark-600 p-5">
@@ -663,7 +663,7 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Los usuarios apasionados son el mejor equipo de I+D</h4>
-<p class="text-sm text-neutral-300">Lego redujo los costos de I+D al integrar a sus fans en el proceso. Nubank creciÃ³ gracias a las recomendaciones de clientes que amaban el producto. Natura tiene a sus lÃ­deres de opiniÃ³n (consultoras) como primer laboratorio de feedback. En todos los casos: la cercanÃ­a radical con usuarios entusiasmados genera seÃ±ales de innovaciÃ³n mÃ¡s baratas y vÃ¡lidas que las investigaciones de mercado tradicionales.</p>
+<p class="text-sm text-neutral-300">Lego redujo los costos de I+D al integrar a sus fans en el proceso. Nubank creciêÂ³ gracias a las recomendaciones de clientes que amaban el producto. Natura tiene a sus lêÂ­deres de opiniêÂ³n (consultoras) como primer laboratorio de feedback. En todos los casos: la cercanêÂ­a radical con usuarios entusiasmados genera seêÂ±ales de innovaciêÂ³n mêÂ¡s baratas y vêÂ¡lidas que las investigaciones de mercado tradicionales.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4 bg-dark-800/50 rounded-xl border border-dark-600 p-5">
@@ -671,8 +671,8 @@
 <span class="text-purple-400 font-bold">L4</span>
 </div>
 <div>
-<h4 class="font-semibold text-purple-400 mb-1">La direcciÃ³n debe auditar las mÃ©tricas de innovaciÃ³n</h4>
-<p class="text-sm text-neutral-300">3M mide mensualmente el "% de ingresos de productos nuevos": si baja, se convierte en prioridad del CEO. Amazon mide el NPS y la tasa de experimentaciÃ³n por equipo. Lo que el lÃ­der no mide, la organizaciÃ³n no lo toma en serio. Los programas de innovaciÃ³n sin KPIs propios se convierten en "iniciativas culturales" sin rendiciÃ³n de cuentas.</p>
+<h4 class="font-semibold text-purple-400 mb-1">La direcciêÂ³n debe auditar las mêÂ©tricas de innovaciêÂ³n</h4>
+<p class="text-sm text-neutral-300">3M mide mensualmente el "% de ingresos de productos nuevos": si baja, se convierte en prioridad del CEO. Amazon mide el NPS y la tasa de experimentaciêÂ³n por equipo. Lo que el lêÂ­der no mide, la organizaciêÂ³n no lo toma en serio. Los programas de innovaciêÂ³n sin KPIs propios se convierten en "iniciativas culturales" sin rendiciêÂ³n de cuentas.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4 bg-dark-800/50 rounded-xl border border-dark-600 p-5">
@@ -680,38 +680,38 @@
 <span class="text-purple-400 font-bold">L5</span>
 </div>
 <div>
-<h4 class="font-semibold text-purple-400 mb-1">Una crisis puede ser el catalizador, pero no deberÃ­a ser necesaria</h4>
-<p class="text-sm text-neutral-300">Lego casi tuvo que quebrar para enfocarse. Amazon creÃ³ urgencia de forma artificial con el concepto de "Day 1": actÃºa todos los dÃ­as como una startup en su primer dÃ­a de existencia. Toyota convirtiÃ³ cada defecto en una urgencia de aprendizaje. La pregunta para tu organizaciÃ³n: Â¿puedes crear urgencia sin necesitar una crisis real?</p>
+<h4 class="font-semibold text-purple-400 mb-1">Una crisis puede ser el catalizador, pero no deberêÂ­a ser necesaria</h4>
+<p class="text-sm text-neutral-300">Lego casi tuvo que quebrar para enfocarse. Amazon creêÂ³ urgencia de forma artificial con el concepto de "Day 1": actêÂºa todos los dêÂ­as como una startup en su primer dêÂ­a de existencia. Toyota convirtiêÂ³ cada defecto en una urgencia de aprendizaje. La pregunta para tu organizaciêÂ³n: êÂ¿puedes crear urgencia sin necesitar una crisis real?</p>
 </div>
 </div>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ðŸ“Š</span> Mapa de posicionamiento de los casos</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Mapa de posicionamiento de los casos</h3>
 <div class="grid grid-cols-2 gap-2 text-xs">
 <div class="bg-dark-800/60 rounded-lg p-3 border border-dark-600">
-<div class="text-purple-400 font-semibold mb-1">InnovaciÃ³n sostenida + sistema</div>
-<div class="text-neutral-400">3M, Toyota, Natura â€” dÃ©cadas de resultados consistentes</div>
+<div class="text-purple-400 font-semibold mb-1">InnovaciêÂ³n sostenida + sistema</div>
+<div class="text-neutral-400">3M, Toyota, Natura ê¢â¬â dêÂ©cadas de resultados consistentes</div>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-3 border border-dark-600">
-<div class="text-purple-400 font-semibold mb-1">InnovaciÃ³n disruptiva + startup</div>
-<div class="text-neutral-400">Nubank â€” destruyÃ³ el oligopolio con una propuesta radical y crecimiento viral</div>
+<div class="text-purple-400 font-semibold mb-1">InnovaciêÂ³n disruptiva + startup</div>
+<div class="text-neutral-400">Nubank ê¢â¬â destruyêÂ³ el oligopolio con una propuesta radical y crecimiento viral</div>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-3 border border-dark-600">
-<div class="text-purple-400 font-semibold mb-1">ReestructuraciÃ³n mediante la innovaciÃ³n</div>
-<div class="text-neutral-400">Lego â€” la crisis obligÃ³ a volver al nÃºcleo y abrirse a la cocreaciÃ³n</div>
+<div class="text-purple-400 font-semibold mb-1">ReestructuraciêÂ³n mediante la innovaciêÂ³n</div>
+<div class="text-neutral-400">Lego ê¢â¬â la crisis obligêÂ³ a volver al nêÂºcleo y abrirse a la cocreaciêÂ³n</div>
 </div>
 <div class="bg-red-900/20 rounded-lg p-3 border border-red-500/30">
 <div class="text-red-400 font-semibold mb-1">Falla por rigidez</div>
-<div class="text-neutral-400">Kodak, Blockbuster â€” tenÃ­an tecnologÃ­a, pero no querÃ­an canibalizar su negocio</div>
+<div class="text-neutral-400">Kodak, Blockbuster ê¢â¬â tenêÂ­an tecnologêÂ­a, pero no querêÂ­an canibalizar su negocio</div>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -719,55 +719,55 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">ðŸ“‹</span> Resumen del mÃ³dulo
+<span class="mr-3">ê°Å¸ââ¹</span> Resumen del mêÂ³dulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">âœ“</span>
+<span class="text-purple-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">Amazon: Working Backwards pone al cliente antes que al cÃ³digo</strong>
-<span class="text-neutral-400"> â€” comunicado de prensa ficticio como filtro de inversiÃ³n. Fire Phone demuestra que el mÃ©todo falla cuando ignora al usuario real</span>
+<strong class="text-white">Amazon: Working Backwards pone al cliente antes que al cêÂ³digo</strong>
+<span class="text-neutral-400"> ê¢â¬â comunicado de prensa ficticio como filtro de inversiêÂ³n. Fire Phone demuestra que el mêÂ©todo falla cuando ignora al usuario real</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">âœ“</span>
+<span class="text-purple-400 mt-1">ê¢Åâ</span>
 <div>
 <strong class="text-white">Natura y Nubank: dos caminos hacia el liderazgo</strong>
-<span class="text-neutral-400"> â€” I+D propio a largo plazo vs. propuesta hiper simple con crecimiento viral. Ambos comenzaron con la decisiÃ³n explÃ­cita de innovar el modelo, no solo el producto</span>
+<span class="text-neutral-400"> ê¢â¬â I+D propio a largo plazo vs. propuesta hiper simple con crecimiento viral. Ambos comenzaron con la decisiêÂ³n explêÂ­cita de innovar el modelo, no solo el producto</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">âœ“</span>
+<span class="text-purple-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">Lego: la crisis revelÃ³ la lecciÃ³n â€” enfocarse en el nÃºcleo y abrirse a la cocreaciÃ³n</strong>
-<span class="text-neutral-400"> â€” la diversificaciÃ³n sin anclaje mata; una plataforma con fans genera innovaciÃ³n econÃ³mica y validada</span>
+<strong class="text-white">Lego: la crisis revelêÂ³ la lecciêÂ³n ê¢â¬â enfocarse en el nêÂºcleo y abrirse a la cocreaciêÂ³n</strong>
+<span class="text-neutral-400"> ê¢â¬â la diversificaciêÂ³n sin anclaje mata; una plataforma con fans genera innovaciêÂ³n econêÂ³mica y validada</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">âœ“</span>
+<span class="text-purple-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">Kodak y Blockbuster: tenÃ­an la tecnologÃ­a, les faltÃ³ estructura para canibalizar</strong>
-<span class="text-neutral-400"> â€” el dilema del innovador requiere una unidad separada, con P&amp;L propio, protegida de la lÃ³gica financiera del negocio principal</span>
+<strong class="text-white">Kodak y Blockbuster: tenêÂ­an la tecnologêÂ­a, les faltêÂ³ estructura para canibalizar</strong>
+<span class="text-neutral-400"> ê¢â¬â el dilema del innovador requiere una unidad separada, con P&amp;L propio, protegida de la lêÂ³gica financiera del negocio principal</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">âœ“</span>
+<span class="text-purple-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">3M y Toyota: innovaciÃ³n como rutina, no como evento</strong>
-<span class="text-neutral-400"> â€” 15% de tiempo libre + meta de 30% de ingresos nuevos (3M); kaizen diario + andon cord + hansei (Toyota). Lo que no tiene mÃ©tricas no se toma en serio</span>
+<strong class="text-white">3M y Toyota: innovaciêÂ³n como rutina, no como evento</strong>
+<span class="text-neutral-400"> ê¢â¬â 15% de tiempo libre + meta de 30% de ingresos nuevos (3M); kaizen diario + andon cord + hansei (Toyota). Lo que no tiene mêÂ©tricas no se toma en serio</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">Siguiente mÃ³dulo:</h3>
-<p class="text-neutral-300">3.7 - ROI de la InnovaciÃ³n</p>
+<h3 class="font-semibold text-purple-400 mb-2">Siguiente mêÂ³dulo:</h3>
+<p class="text-neutral-300">3.7 - ROI de la InnovaciêÂ³n</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            â† Volver a la Ruta
+            ê¢â Â Volver a la Ruta
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-7.html">
-            3.7 - ROI de la InnovaciÃ³n â†’
+            3.7 - ROI de la InnovaciêÂ³n ê¢â â
           </a>
 </div>
 </div>
@@ -776,7 +776,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovaciÃ³n - 2026</p>
+<p>Cultura de innovaciêÂ³n - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -822,8 +822,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
+      window.ARCKHê.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
-<title>Prototipado rÃ¡pido | Cultura de innovaciÃ³n</title>
+<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<title>Prototipado rêÂ¡pido | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,18 +184,18 @@
 }
   </script>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ’¡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciÃ³n</span>
+<span class="text-2xl">ê°Å¸âÂ¡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -204,7 +204,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">TÃ©cnicas</span>
+<span class="hidden sm:inline">TêÂ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span>
@@ -229,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-blue-400" href="index.html">Ruta 2</a>
 <span>/</span>
-<span class="text-blue-400">MÃ³dulo 2.8</span>
+<span class="text-blue-400">MêÂ³dulo 2.8</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.8</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ”¨ Prototipado rÃ¡pido</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Pensar con las manos: cÃ³mo construir con la fidelidad adecuada, al menor costo posible, para aprender al mÃ¡ximo antes de invertir. De IDEO a empresas como Airbnb y Dropbox, el prototipo es la herramienta mÃ¡s poderosa contra el desperdicio.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.8</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ¨ Prototipado rêÂ¡pido</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Pensar con las manos: cêÂ³mo construir con la fidelidad adecuada, al menor costo posible, para aprender al mêÂ¡ximo antes de invertir. De IDEO a empresas como Airbnb y Dropbox, el prototipo es la herramienta mêÂ¡s poderosa contra el desperdicio.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">6</div>
@@ -252,36 +252,36 @@
 <div class="text-xs text-neutral-400">Nivel</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">PrÃ¡ctica</div>
+<div class="text-xl font-bold text-blue-400">PrêÂ¡ctica</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-8" data-ARCKHÉ-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-8" data-ARCKHê-track="2">
 <!-- TOPICO 1: Por que prototipar -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ§  Por quÃ© crear prototipos</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â  Por quêÂ© crear prototipos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t1-p1">
-        En IDEO, la empresa de diseÃ±o fundada por David Kelley en 1991, hay una mÃ¡xima que guÃ­a cada proyecto: <strong class="text-blue-400">"Nunca vayas a una reuniÃ³n sin un prototipo."</strong> En Â«The Art of InnovationÂ» (2001), Tom Kelley describe cÃ³mo la cultura de crear prototipos rÃ¡pidamente distingue a los equipos que innovan de los que solo planean innovar. El prototipo no es la soluciÃ³n final â€” es una pregunta fÃ­sica que le haces al mundo real.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t1-p1">
+        En IDEO, la empresa de diseêÂ±o fundada por David Kelley en 1991, hay una mêÂ¡xima que guêÂ­a cada proyecto: <strong class="text-blue-400">"Nunca vayas a una reuniêÂ³n sin un prototipo."</strong> En êÂ«The Art of InnovationêÂ» (2001), Tom Kelley describe cêÂ³mo la cultura de crear prototipos rêÂ¡pidamente distingue a los equipos que innovan de los que solo planean innovar. El prototipo no es la soluciêÂ³n final ê¢â¬â es una pregunta fêÂ­sica que le haces al mundo real.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ðŸ“š</span> Tom Kelley, IDEO
+<span class="mr-2">ê°Å¸âÅ¡</span> Tom Kelley, IDEO
         </h3>
 <p class="text-neutral-300 mb-3">"Prototyping is the shorthand of innovation. The faster you can make your ideas physical, the sooner you can start learning."</p>
-<p class="text-neutral-400 text-sm">Tom Kelley y Jonathan Littman, Â«The Art of InnovationÂ» (2001) â€” IDEO</p>
+<p class="text-neutral-400 text-sm">Tom Kelley y Jonathan Littman, êÂ«The Art of InnovationêÂ» (2001) ê¢â¬â IDEO</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t1-p2">
-        Prototipar es <strong class="text-blue-400">pensar con las manos</strong>. Cuando sacas una idea de tu cabeza y la haces tangible â€”aunque sea una tarjeta de papel o una secuencia de notas adhesivasâ€”, tu cerebro y el de los demÃ¡s empiezan a ver problemas que ninguna presentaciÃ³n revelarÃ­a. Harvard Business School estima que los equipos que hacen prototipos temprano reducen el costo de corregir errores hasta en <strong class="text-blue-400">5x</strong> en comparaciÃ³n con corregir en el producto final. La lÃ³gica es simple: equivocarse en el papel no cuesta nada; equivocarse en el cÃ³digo cuesta un sprint; equivocarse en el lanzamiento cuesta una empresa.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t1-p2">
+        Prototipar es <strong class="text-blue-400">pensar con las manos</strong>. Cuando sacas una idea de tu cabeza y la haces tangible ê¢â¬âaunque sea una tarjeta de papel o una secuencia de notas adhesivasê¢â¬â, tu cerebro y el de los demêÂ¡s empiezan a ver problemas que ninguna presentaciêÂ³n revelarêÂ­a. Harvard Business School estima que los equipos que hacen prototipos temprano reducen el costo de corregir errores hasta en <strong class="text-blue-400">5x</strong> en comparaciêÂ³n con corregir en el producto final. La lêÂ³gica es simple: equivocarse en el papel no cuesta nada; equivocarse en el cêÂ³digo cuesta un sprint; equivocarse en el lanzamiento cuesta una empresa.
       </p>
 <!-- SVG FUTURISTA: Custo do erro por fase -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-4 mb-6">
-<svg aria-label="Diagrama: el costo del error aumenta exponencialmente desde la creaciÃ³n de prototipos hasta el lanzamiento" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 680 220">
+<svg aria-label="Diagrama: el costo del error aumenta exponencialmente desde la creaciêÂ³n de prototipos hasta el lanzamiento" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 680 220">
 <defs>
 <lineargradient id="m2-8-grad-bar" x1="0" x2="0" y1="0" y2="1">
 <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.9"></stop>
@@ -303,7 +303,7 @@
 <rect fill="url(#m2-8-grid)" height="220" rx="12" width="680"></rect>
 <rect fill="#0e1622" fill-opacity="0.6" height="220" rx="12" width="680"></rect>
 <!-- titulo -->
-<text fill="#60a5fa" font-size="13" font-weight="600" text-anchor="middle" x="340" y="26">Costo del error por fase â€” Prototipar temprano ahorra mucho</text>
+<text fill="#60a5fa" font-size="13" font-weight="600" text-anchor="middle" x="340" y="26">Costo del error por fase ê¢â¬â Prototipar temprano ahorra mucho</text>
 <!-- barras -->
 <!-- Prototipo papel -->
 <rect class="wf-a" fill="url(#m2-8-grad-bar)" filter="url(#m2-8-glow)" height="18" rx="4" width="60" x="60" y="155"></rect>
@@ -330,432 +330,432 @@
 <!-- label custo -->
 <text fill="#6b7280" font-size="9" transform="rotate(-90 24 177)" x="24" y="177">Costo</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo â€” basado en estimaciones de la literatura sobre innovaciÃ³n (IDEO, HBR)</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo ê¢â¬â basado en estimaciones de la literatura sobre innovaciêÂ³n (IDEO, HBR)</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800/50 rounded-lg p-4 border border-blue-500/30">
-<div class="text-blue-400 font-bold text-sm mb-1">ðŸ’ª Tangibilidad</div>
+<div class="text-blue-400 font-bold text-sm mb-1">ê°Å¸âÂª Tangibilidad</div>
 <p class="text-neutral-400 text-sm">Las ideas abstractas se convierten en objetos concretos que otras personas pueden ver, tocar y criticar.</p>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-blue-500/30">
-<div class="text-blue-400 font-bold text-sm mb-1">âš¡ Velocidad</div>
-<p class="text-neutral-400 text-sm">Una tarde de creaciÃ³n de prototipos reemplaza semanas de debates en reuniones: aprendes haciendo.</p>
+<div class="text-blue-400 font-bold text-sm mb-1">ê¢Å¡Â¡ Velocidad</div>
+<p class="text-neutral-400 text-sm">Una tarde de creaciêÂ³n de prototipos reemplaza semanas de debates en reuniones: aprendes haciendo.</p>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-blue-500/30">
-<div class="text-blue-400 font-bold text-sm mb-1">ðŸ”Ž Claridad</div>
-<p class="text-neutral-400 text-sm">El prototipo revela suposiciones ocultas que ni siquiera el equipo sabÃ­a que estaba haciendo.</p>
+<div class="text-blue-400 font-bold text-sm mb-1">ê°Å¸âÅ½ Claridad</div>
+<p class="text-neutral-400 text-sm">El prototipo revela suposiciones ocultas que ni siquiera el equipo sabêÂ­a que estaba haciendo.</p>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Niveis de fidelidade -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ“ Niveles de fidelidad: low vs. high</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ Niveles de fidelidad: low vs. high</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t2-p1">
-        La fidelidad es el grado de acabado y realismo de un prototipo. No existe una fidelidad universalmente "mejor": existe <strong class="text-blue-400">fidelidad adecuada para la pregunta que quieres responder</strong>. IDEO usa el principio de construir Â«rough, rapid, rightÂ»: el prototipo debe ser lo bastante tosco para que no se confunda con el producto final, lo bastante rÃ¡pido para no generar apego y lo bastante adecuado para probar la hipÃ³tesis central.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t2-p1">
+        La fidelidad es el grado de acabado y realismo de un prototipo. No existe una fidelidad universalmente "mejor": existe <strong class="text-blue-400">fidelidad adecuada para la pregunta que quieres responder</strong>. IDEO usa el principio de construir êÂ«rough, rapid, rightêÂ»: el prototipo debe ser lo bastante tosco para que no se confunda con el producto final, lo bastante rêÂ¡pido para no generar apego y lo bastante adecuado para probar la hipêÂ³tesis central.
       </p>
 <!-- Timeline de fidelidade -->
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">L1</div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-700 flex-1">
-<div class="font-semibold text-blue-400 mb-1">Papel y lÃ¡piz (minutos)</div>
-<p class="text-neutral-400 text-sm">Esbozos, diagramas de flujo, storyboards. Costo casi cero. Ideal para explorar 10 ideas antes de elegir 1. Tom Kelley lo llama Â«the napkin stageÂ» â€” la etapa de la servilleta.</p>
+<div class="font-semibold text-blue-400 mb-1">Papel y lêÂ¡piz (minutos)</div>
+<p class="text-neutral-400 text-sm">Esbozos, diagramas de flujo, storyboards. Costo casi cero. Ideal para explorar 10 ideas antes de elegir 1. Tom Kelley lo llama êÂ«the napkin stageêÂ» ê¢â¬â la etapa de la servilleta.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">L2</div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-700 flex-1">
-<div class="font-semibold text-blue-400 mb-1">Prototipo fÃ­sico bÃ¡sico (horas)</div>
-<p class="text-neutral-400 text-sm">Cartulina, EVA, impresiÃ³n 3D rÃ¡pida, maqueta de papel de pantalla. Prueba la forma, la ergonomÃ­a y el flujo de interacciÃ³n. IDEO utilizÃ³ este enfoque en el rediseÃ±o del carrito de supermercado (1999, ABC Nightline).</p>
+<div class="font-semibold text-blue-400 mb-1">Prototipo fêÂ­sico bêÂ¡sico (horas)</div>
+<p class="text-neutral-400 text-sm">Cartulina, EVA, impresiêÂ³n 3D rêÂ¡pida, maqueta de papel de pantalla. Prueba la forma, la ergonomêÂ­a y el flujo de interacciêÂ³n. IDEO utilizêÂ³ este enfoque en el rediseêÂ±o del carrito de supermercado (1999, ABC Nightline).</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">L3</div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-700 flex-1">
-<div class="font-semibold text-blue-400 mb-1">Wireframe y mockup digital (dÃ­as)</div>
-<p class="text-neutral-400 text-sm">Figma, Balsamiq, Adobe XD. Prueba el flujo de navegaciÃ³n y la arquitectura de la informaciÃ³n sin escribir cÃ³digo. El feedback de los usuarios ya es vÃ¡lido en este nivel.</p>
+<div class="font-semibold text-blue-400 mb-1">Wireframe y mockup digital (dêÂ­as)</div>
+<p class="text-neutral-400 text-sm">Figma, Balsamiq, Adobe XD. Prueba el flujo de navegaciêÂ³n y la arquitectura de la informaciêÂ³n sin escribir cêÂ³digo. El feedback de los usuarios ya es vêÂ¡lido en este nivel.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">L4</div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-700 flex-1">
 <div class="font-semibold text-blue-400 mb-1">Prototipo de alta fidelidad (semanas)</div>
-<p class="text-neutral-400 text-sm">CÃ³digo funcional, sistema de diseÃ±o aplicado, datos reales o simulados. Ãšsalo solo cuando ya hayas validado hipÃ³tesis de valor y usabilidad en los niveles anteriores.</p>
+<p class="text-neutral-400 text-sm">CêÂ³digo funcional, sistema de diseêÂ±o aplicado, datos reales o simulados. êÅ¡salo solo cuando ya hayas validado hipêÂ³tesis de valor y usabilidad en los niveles anteriores.</p>
 </div>
 </div>
 </div>
 <!-- Grid fazer vs evitar -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-emerald-900/20 rounded-lg p-4 border border-emerald-500/30">
-<div class="font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> La fidelidad es baja cuando...</div>
+<div class="font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê¢Åâ</span> La fidelidad es baja cuando...</div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li>TodavÃ­a estÃ¡s explorando el espacio del problema</li>
-<li>Hay mÃ¡s de 2 direcciones posibles en discusiÃ³n</li>
-<li>El equipo no llegÃ³ a un consenso sobre quÃ© probar</li>
-<li>El plazo se mide en dÃ­as, no en semanas</li>
+<li>TodavêÂ­a estêÂ¡s explorando el espacio del problema</li>
+<li>Hay mêÂ¡s de 2 direcciones posibles en discusiêÂ³n</li>
+<li>El equipo no llegêÂ³ a un consenso sobre quêÂ© probar</li>
+<li>El plazo se mide en dêÂ­as, no en semanas</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
-<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âœ—</span> Fidelidad prematura cuando...</div>
+<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Åâ</span> Fidelidad prematura cuando...</div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li>TodavÃ­a no sabes si el usuario quiere el producto</li>
-<li>La hipÃ³tesis de valor no se probÃ³</li>
-<li>La retroalimentaciÃ³n del usuario serÃ­a sobre la estÃ©tica, no sobre el fondo</li>
-<li>El prototipo quedÃ³ "demasiado bonito para destruirlo"</li>
+<li>TodavêÂ­a no sabes si el usuario quiere el producto</li>
+<li>La hipêÂ³tesis de valor no se probêÂ³</li>
+<li>La retroalimentaciêÂ³n del usuario serêÂ­a sobre la estêÂ©tica, no sobre el fondo</li>
+<li>El prototipo quedêÂ³ "demasiado bonito para destruirlo"</li>
 </ul>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: Tipos de prototipo -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸŽ¨ Tipos de prototipo</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Å½Â¨ Tipos de prototipo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t3-p1">
-        No existe un Ãºnico tipo de prototipo. La elecciÃ³n depende de lo que quieras aprender: comportamiento del usuario, viabilidad tÃ©cnica, modelo de negocio o demanda del mercado. Cada tipo de prototipo abarca un dominio distinto de incertidumbre. IDEO cataloga decenas de tÃ©cnicas; aquÃ­ estÃ¡n las cinco mÃ¡s utilizadas en la innovaciÃ³n corporativa y las startups.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t3-p1">
+        No existe un êÂºnico tipo de prototipo. La elecciêÂ³n depende de lo que quieras aprender: comportamiento del usuario, viabilidad têÂ©cnica, modelo de negocio o demanda del mercado. Cada tipo de prototipo abarca un dominio distinto de incertidumbre. IDEO cataloga decenas de têÂ©cnicas; aquêÂ­ estêÂ¡n las cinco mêÂ¡s utilizadas en la innovaciêÂ³n corporativa y las startups.
       </p>
 <!-- Cards de tipos -->
 <div class="space-y-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-2xl flex-shrink-0">ðŸ“„</span>
+<span class="text-2xl flex-shrink-0">ê°Å¸ââ</span>
 <div>
 <div class="font-bold text-blue-400 mb-1">Prototipo en papel</div>
-<p class="text-neutral-400 text-sm mb-2">Interfaces dibujadas a mano en papel. El evaluador simula la tecnologÃ­a respondiendo a las acciones del usuario. Creado por Rettig (1994) y popularizado por IDEO para las pantallas de software antes de escribir cualquier cÃ³digo.</p>
-<div class="text-xs text-neutral-500">Costo: R$ 0 â€” Tiempo: 1 hora â€” Aprendes: flujo y arquitectura de la informaciÃ³n</div>
+<p class="text-neutral-400 text-sm mb-2">Interfaces dibujadas a mano en papel. El evaluador simula la tecnologêÂ­a respondiendo a las acciones del usuario. Creado por Rettig (1994) y popularizado por IDEO para las pantallas de software antes de escribir cualquier cêÂ³digo.</p>
+<div class="text-xs text-neutral-500">Costo: R$ 0 ê¢â¬â Tiempo: 1 hora ê¢â¬â Aprendes: flujo y arquitectura de la informaciêÂ³n</div>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-2xl flex-shrink-0">ðŸ¤–</span>
+<span class="text-2xl flex-shrink-0">ê°Å¸Â¤â</span>
 <div>
 <div class="font-bold text-blue-400 mb-1">Wizard of Oz</div>
-<p class="text-neutral-400 text-sm mb-2">El usuario cree que interactÃºa con un sistema real, pero una persona ejecuta las respuestas detrÃ¡s de escena. Es un mÃ©todo clÃ¡sico en IA conversacional: IBM lo usÃ³ para validar Watson Assistant antes de construir el NLP. Airbnb probÃ³ la fotografÃ­a profesional de habitaciones pagando a fotÃ³grafos en persona antes de automatizar el proceso.</p>
-<div class="text-xs text-neutral-500">Costo: bajo â€” Tiempo: dÃ­as â€” Aprendes: si el comportamiento del usuario cambia con la soluciÃ³n</div>
+<p class="text-neutral-400 text-sm mb-2">El usuario cree que interactêÂºa con un sistema real, pero una persona ejecuta las respuestas detrêÂ¡s de escena. Es un mêÂ©todo clêÂ¡sico en IA conversacional: IBM lo usêÂ³ para validar Watson Assistant antes de construir el NLP. Airbnb probêÂ³ la fotografêÂ­a profesional de habitaciones pagando a fotêÂ³grafos en persona antes de automatizar el proceso.</p>
+<div class="text-xs text-neutral-500">Costo: bajo ê¢â¬â Tiempo: dêÂ­as ê¢â¬â Aprendes: si el comportamiento del usuario cambia con la soluciêÂ³n</div>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-2xl flex-shrink-0">ðŸš€</span>
+<span class="text-2xl flex-shrink-0">ê°Å¸Å¡â¬</span>
 <div>
 <div class="font-bold text-blue-400 mb-1">MVP (Minimum Viable Product)</div>
-<p class="text-neutral-400 text-sm mb-2">Producto funcional con el mÃ­nimo de funciones para generar aprendizaje. Concepto de Eric Ries en "The Lean Startup" (2011). Dropbox lanzÃ³ un video de 3 minutos antes de escribir una lÃ­nea de cÃ³digo: 75.000 registros en una noche validaron la demanda.</p>
-<div class="text-xs text-neutral-500">Costo: variable â€” Tiempo: semanas â€” Aprendes: si el mercado quiere la soluciÃ³n</div>
+<p class="text-neutral-400 text-sm mb-2">Producto funcional con el mêÂ­nimo de funciones para generar aprendizaje. Concepto de Eric Ries en "The Lean Startup" (2011). Dropbox lanzêÂ³ un video de 3 minutos antes de escribir una lêÂ­nea de cêÂ³digo: 75.000 registros en una noche validaron la demanda.</p>
+<div class="text-xs text-neutral-500">Costo: variable ê¢â¬â Tiempo: semanas ê¢â¬â Aprendes: si el mercado quiere la soluciêÂ³n</div>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-2xl flex-shrink-0">ðŸ‘¥</span>
+<span class="text-2xl flex-shrink-0">ê°Å¸âÂ¥</span>
 <div>
 <div class="font-bold text-blue-400 mb-1">Concierge</div>
-<p class="text-neutral-400 text-sm mb-2">Entregas el servicio manualmente, sin tecnologÃ­a, a un grupo pequeÃ±o de usuarios reales. Food on the Table (startup de recetas) atendiÃ³ personalmente a 1 familia antes de escalar. Manual Insurance (fintech) procesaba pÃ³lizas en una hoja de cÃ¡lculo antes de automatizar. AsÃ­ aprendes todo sobre el flujo real de entrega.</p>
-<div class="text-xs text-neutral-500">Costo: tiempo del equipo â€” Tiempo: dÃ­as a semanas â€” Aprendes: cÃ³mo funciona el servicio en la prÃ¡ctica</div>
+<p class="text-neutral-400 text-sm mb-2">Entregas el servicio manualmente, sin tecnologêÂ­a, a un grupo pequeêÂ±o de usuarios reales. Food on the Table (startup de recetas) atendiêÂ³ personalmente a 1 familia antes de escalar. Manual Insurance (fintech) procesaba pêÂ³lizas en una hoja de cêÂ¡lculo antes de automatizar. AsêÂ­ aprendes todo sobre el flujo real de entrega.</p>
+<div class="text-xs text-neutral-500">Costo: tiempo del equipo ê¢â¬â Tiempo: dêÂ­as a semanas ê¢â¬â Aprendes: cêÂ³mo funciona el servicio en la prêÂ¡ctica</div>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="flex items-start space-x-4">
-<span class="text-2xl flex-shrink-0">ðŸ’¨</span>
+<span class="text-2xl flex-shrink-0">ê°Å¸âÂ¨</span>
 <div>
 <div class="font-bold text-blue-400 mb-1">Smoke Test</div>
-<p class="text-neutral-400 text-sm mb-2">Anuncio o landing page que vende algo que aÃºn no existe para medir la intenciÃ³n real de compra. Buffer (app de programaciÃ³n) vendiÃ³ suscripciones mediante una landing page sencilla antes de escribir cÃ³digo. MÃ©tricas: CTR, registros e incluso compras; si alguien hace clic en "Comprar", la hipÃ³tesis de demanda queda validada.</p>
-<div class="text-xs text-neutral-500">Costo: R$ 100-500 en ads â€” Tiempo: 1 semana â€” Aprendes: intenciÃ³n de pago del mercado</div>
+<p class="text-neutral-400 text-sm mb-2">Anuncio o landing page que vende algo que aêÂºn no existe para medir la intenciêÂ³n real de compra. Buffer (app de programaciêÂ³n) vendiêÂ³ suscripciones mediante una landing page sencilla antes de escribir cêÂ³digo. MêÂ©tricas: CTR, registros e incluso compras; si alguien hace clic en "Comprar", la hipêÂ³tesis de demanda queda validada.</p>
+<div class="text-xs text-neutral-500">Costo: R$ 100-500 en ads ê¢â¬â Tiempo: 1 semana ê¢â¬â Aprendes: intenciêÂ³n de pago del mercado</div>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-lg p-4 mb-6">
-<div class="font-semibold text-primary mb-2">ðŸ’¡ Consejo de IDEO</div>
-<p class="text-neutral-300 text-sm">Tom Kelley recomienda combinar tipos en secuencia: comienza con Paper Prototype para el flujo, avanza a Wizard of Oz cuando el flujo estÃ© bien y usa Concierge o Smoke Test para validar la demanda del mercado. Cada tipo responde una pregunta diferente â€” no los uses en paralelo sin una hipÃ³tesis clara para cada tipo.</p>
+<div class="font-semibold text-primary mb-2">ê°Å¸âÂ¡ Consejo de IDEO</div>
+<p class="text-neutral-300 text-sm">Tom Kelley recomienda combinar tipos en secuencia: comienza con Paper Prototype para el flujo, avanza a Wizard of Oz cuando el flujo estêÂ© bien y usa Concierge o Smoke Test para validar la demanda del mercado. Cada tipo responde una pregunta diferente ê¢â¬â no los uses en paralelo sin una hipêÂ³tesis clara para cada tipo.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: Escolher a fidelidade certa -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸŽ¯ Elegir la fidelidad adecuada para la pregunta</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Elegir la fidelidad adecuada para la pregunta</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t4-p1">
-        La mayor fuente de desperdicio en la creaciÃ³n de prototipos no es construir el prototipo equivocado, sino construir el prototipo correcto con el nivel de fidelidad equivocado. Un equipo que usa Figma interactivo para descubrir si el usuario quiere el producto invirtiÃ³ 3 dÃ­as en vez de 3 horas. Un equipo que usa una tarjeta de papel para probar el rendimiento tÃ©cnico nunca podrÃ¡ obtener los datos que necesita. La fidelidad debe guiarse por la <strong class="text-blue-400">hipÃ³tesis que estÃ¡s poniendo a prueba</strong>, no segÃºn el nivel de comodidad del equipo ni el deseo de impresionar a los stakeholders.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t4-p1">
+        La mayor fuente de desperdicio en la creaciêÂ³n de prototipos no es construir el prototipo equivocado, sino construir el prototipo correcto con el nivel de fidelidad equivocado. Un equipo que usa Figma interactivo para descubrir si el usuario quiere el producto invirtiêÂ³ 3 dêÂ­as en vez de 3 horas. Un equipo que usa una tarjeta de papel para probar el rendimiento têÂ©cnico nunca podrêÂ¡ obtener los datos que necesita. La fidelidad debe guiarse por la <strong class="text-blue-400">hipêÂ³tesis que estêÂ¡s poniendo a prueba</strong>, no segêÂºn el nivel de comodidad del equipo ni el deseo de impresionar a los stakeholders.
       </p>
 <!-- Matriz de decisao -->
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
 <tr class="bg-blue-900/30">
-<th class="text-left p-3 border border-blue-500/20 text-blue-400">Pregunta / HipÃ³tesis</th>
+<th class="text-left p-3 border border-blue-500/20 text-blue-400">Pregunta / HipêÂ³tesis</th>
 <th class="text-left p-3 border border-blue-500/20 text-blue-400">Fidelidad ideal</th>
 <th class="text-left p-3 border border-blue-500/20 text-blue-400">Tipo recomendado</th>
 </tr>
 </thead>
 <tbody class="text-neutral-300">
 <tr class="border-b border-dark-700 hover:bg-dark-800/50">
-<td class="p-3 border border-dark-700">Â¿El usuario entiende el flujo?</td>
+<td class="p-3 border border-dark-700">êÂ¿El usuario entiende el flujo?</td>
 <td class="p-3 border border-dark-700">Baja</td>
 <td class="p-3 border border-dark-700">Prototipo en papel</td>
 </tr>
 <tr class="border-b border-dark-700 hover:bg-dark-800/50">
-<td class="p-3 border border-dark-700">Â¿El usuario puede completar la tarea?</td>
+<td class="p-3 border border-dark-700">êÂ¿El usuario puede completar la tarea?</td>
 <td class="p-3 border border-dark-700">Media</td>
 <td class="p-3 border border-dark-700">Wireframe clicable (Figma)</td>
 </tr>
 <tr class="border-b border-dark-700 hover:bg-dark-800/50">
-<td class="p-3 border border-dark-700">Â¿El mercado quiere pagar por la soluciÃ³n?</td>
-<td class="p-3 border border-dark-700">Baja (comunicaciÃ³n)</td>
-<td class="p-3 border border-dark-700">Smoke Test / pÃ¡gina de destino</td>
+<td class="p-3 border border-dark-700">êÂ¿El mercado quiere pagar por la soluciêÂ³n?</td>
+<td class="p-3 border border-dark-700">Baja (comunicaciêÂ³n)</td>
+<td class="p-3 border border-dark-700">Smoke Test / pêÂ¡gina de destino</td>
 </tr>
 <tr class="border-b border-dark-700 hover:bg-dark-800/50">
-<td class="p-3 border border-dark-700">Â¿El servicio es viable desde el punto de vista operativo?</td>
+<td class="p-3 border border-dark-700">êÂ¿El servicio es viable desde el punto de vista operativo?</td>
 <td class="p-3 border border-dark-700">Funcional manual</td>
 <td class="p-3 border border-dark-700">Concierge</td>
 </tr>
 <tr class="border-b border-dark-700 hover:bg-dark-800/50">
-<td class="p-3 border border-dark-700">Â¿La IA responde de forma Ãºtil?</td>
+<td class="p-3 border border-dark-700">êÂ¿La IA responde de forma êÂºtil?</td>
 <td class="p-3 border border-dark-700">Funcional simulada</td>
 <td class="p-3 border border-dark-700">Wizard of Oz</td>
 </tr>
 <tr class="hover:bg-dark-800/50">
-<td class="p-3 border border-dark-700">Â¿El producto es robusto para escalar?</td>
+<td class="p-3 border border-dark-700">êÂ¿El producto es robusto para escalar?</td>
 <td class="p-3 border border-dark-700">Alta</td>
-<td class="p-3 border border-dark-700">MVP tÃ©cnico</td>
+<td class="p-3 border border-dark-700">MVP têÂ©cnico</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t4-p2">
-        Una regla prÃ¡ctica de IDEO: <strong class="text-blue-400">construye el prototipo con la fidelidad mÃ­nima que aÃºn genere el dato que necesitas para tomar la decisiÃ³n</strong>. Si una nota adhesiva responde la pregunta, no abras Figma. Si Figma responde, no escribas cÃ³digo. Si el cÃ³digo responde, no lo lances. Cada nivel de fidelidad que supera lo necesario tiene un costo de oportunidad: tiempo que podrÃ­as haber usado para probar la siguiente hipÃ³tesis.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t4-p2">
+        Una regla prêÂ¡ctica de IDEO: <strong class="text-blue-400">construye el prototipo con la fidelidad mêÂ­nima que aêÂºn genere el dato que necesitas para tomar la decisiêÂ³n</strong>. Si una nota adhesiva responde la pregunta, no abras Figma. Si Figma responde, no escribas cêÂ³digo. Si el cêÂ³digo responde, no lo lances. Cada nivel de fidelidad que supera lo necesario tiene un costo de oportunidad: tiempo que podrêÂ­as haber usado para probar la siguiente hipêÂ³tesis.
       </p>
 <div class="bg-primary/10 border border-primary/30 rounded-lg p-4 mb-6">
-<div class="font-semibold text-primary mb-2">ðŸ’¡ Framework de 3 preguntas (IDEO)</div>
+<div class="font-semibold text-primary mb-2">ê°Å¸âÂ¡ Framework de 3 preguntas (IDEO)</div>
 <ol class="list-decimal list-inside space-y-2 text-neutral-300 text-sm">
-<li><strong class="text-white">Â¿QuÃ© necesito aprender?</strong> â€” Define la hipÃ³tesis central del prototipo.</li>
-<li><strong class="text-white">Â¿CuÃ¡l es la fidelidad mÃ­nima que genera este aprendizaje?</strong> â€” Evita el exceso.</li>
-<li><strong class="text-white">Â¿CuÃ¡nto tiempo tengo?</strong> â€” Divide el tiempo disponible entre 3; el prototipo debe caber en el primer tercio.</li>
+<li><strong class="text-white">êÂ¿QuêÂ© necesito aprender?</strong> ê¢â¬â Define la hipêÂ³tesis central del prototipo.</li>
+<li><strong class="text-white">êÂ¿CuêÂ¡l es la fidelidad mêÂ­nima que genera este aprendizaje?</strong> ê¢â¬â Evita el exceso.</li>
+<li><strong class="text-white">êÂ¿CuêÂ¡nto tiempo tengo?</strong> ê¢â¬â Divide el tiempo disponible entre 3; el prototipo debe caber en el primer tercio.</li>
 </ol>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: O que testar em cada prototipo -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ“Š QuÃ© probar en cada prototipo</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÅ  QuêÂ© probar en cada prototipo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t5-p1">
-        Probar un prototipo sin saber quÃ© quieres medir es como hacer una investigaciÃ³n sin hipÃ³tesis: recopilas datos, pero no sabes quÃ© hacer con ellos. IDEO capacita a sus equipos para definir <strong class="text-blue-400">mÃ©tricas de aprendizaje</strong> antes de construir â€” no mÃ©tricas vanidosas. Â«Â¿A cuÃ¡ntas personas les gustÃ³?Â» es una mÃ©trica vanidosa. Â«Â¿CuÃ¡ntas personas completaron la tarea sin ayuda?Â» es una mÃ©trica de aprendizaje.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t5-p1">
+        Probar un prototipo sin saber quêÂ© quieres medir es como hacer una investigaciêÂ³n sin hipêÂ³tesis: recopilas datos, pero no sabes quêÂ© hacer con ellos. IDEO capacita a sus equipos para definir <strong class="text-blue-400">mêÂ©tricas de aprendizaje</strong> antes de construir ê¢â¬â no mêÂ©tricas vanidosas. êÂ«êÂ¿A cuêÂ¡ntas personas les gustêÂ³?êÂ» es una mêÂ©trica vanidosa. êÂ«êÂ¿CuêÂ¡ntas personas completaron la tarea sin ayuda?êÂ» es una mêÂ©trica de aprendizaje.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800/50 rounded-lg p-4 border border-blue-500/30">
-<div class="text-blue-400 font-semibold mb-3">Prototipo en papel â€” quÃ© medir</div>
+<div class="text-blue-400 font-semibold mb-3">Prototipo en papel ê¢â¬â quêÂ© medir</div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>NÃºmero de errores de navegaciÃ³n sin asistencia</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Tiempo para completar el flujo principal</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Puntos de confusiÃ³n (donde el usuario se detiene y pregunta)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>NêÂºmero de errores de navegaciêÂ³n sin asistencia</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>Tiempo para completar el flujo principal</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>Puntos de confusiêÂ³n (donde el usuario se detiene y pregunta)</span></li>
 </ul>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-blue-500/30">
-<div class="text-blue-400 font-semibold mb-3">Wizard of Oz â€” quÃ© medir</div>
+<div class="text-blue-400 font-semibold mb-3">Wizard of Oz ê¢â¬â quêÂ© medir</div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Â¿El usuario se da cuenta de que hay una persona detrÃ¡s? (Prueba de Turing bÃ¡sica)</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Â¿La respuesta del "sistema" resuelve el problema del usuario?</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Â¿CuÃ¡ntas interacciones se necesitan para satisfacer la necesidad?</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>êÂ¿El usuario se da cuenta de que hay una persona detrêÂ¡s? (Prueba de Turing bêÂ¡sica)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>êÂ¿La respuesta del "sistema" resuelve el problema del usuario?</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>êÂ¿CuêÂ¡ntas interacciones se necesitan para satisfacer la necesidad?</span></li>
 </ul>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-blue-500/30">
-<div class="text-blue-400 font-semibold mb-3">Smoke Test â€” quÃ© medir</div>
+<div class="text-blue-400 font-semibold mb-3">Smoke Test ê¢â¬â quêÂ© medir</div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Tasa de clics en el CTA (CTR)</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Tasa de registro / preventa</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Costo por lead calificado (referencia: &lt;R$ 30 B2C)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>Tasa de clics en el CTA (CTR)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>Tasa de registro / preventa</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>Costo por lead calificado (referencia: &lt;R$ 30 B2C)</span></li>
 </ul>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-blue-500/30">
-<div class="text-blue-400 font-semibold mb-3">Concierge â€” quÃ© medir</div>
+<div class="text-blue-400 font-semibold mb-3">Concierge ê¢â¬â quêÂ© medir</div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>Horas de trabajo manual por entrega (define el costo de escalar)</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>QuÃ© etapas valoran mÃ¡s los usuarios</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">âœ“</span><span>NPS despuÃ©s de la primera experiencia (meta: superior a +50)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>Horas de trabajo manual por entrega (define el costo de escalar)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>QuêÂ© etapas valoran mêÂ¡s los usuarios</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢Åâ</span><span>NPS despuêÂ©s de la primera experiencia (meta: superior a +50)</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4 mb-6">
-<div class="font-semibold text-blue-400 mb-3">ðŸ“ˆ Datos reales de aprendizaje â€” casos</div>
+<div class="font-semibold text-blue-400 mb-3">ê°Å¸âË Datos reales de aprendizaje ê¢â¬â casos</div>
 <div class="space-y-3 text-sm text-neutral-300">
-<div><strong class="text-white">Airbnb (2008):</strong> Prototipo en papel + Concierge â€” Brian Chesky y Joe Gebbia hospedaron personalmente a los primeros 3 usuarios para entender quÃ© hacÃ­a que la experiencia fuera buena. Aprendizaje: las fotos profesionales eran el principal factor de conversiÃ³n. Resultado: +200% de ingresos tras implementar la fotografÃ­a.</div>
-<div><strong class="text-white">Dropbox (2008):</strong> Smoke Test â€” un video de 3 minutos generÃ³ 75.000 registros en 1 noche. Aprendizaje principal: el problema de sincronizaciÃ³n de archivos era mÃ¡s comÃºn y doloroso de lo que sugerÃ­a cualquier investigaciÃ³n de mercado.</div>
-<div><strong class="text-white">IDEO â€” carrito de compras (1999):</strong> Papel + prototipo fÃ­sico rÃ¡pido en 5 dÃ­as. Aprendizaje: a los padres les molestaba perder de vista a sus hijos; la soluciÃ³n (soporte para la cesta en un costado) surgiÃ³ del prototipo, no del brief.</div>
+<div><strong class="text-white">Airbnb (2008):</strong> Prototipo en papel + Concierge ê¢â¬â Brian Chesky y Joe Gebbia hospedaron personalmente a los primeros 3 usuarios para entender quêÂ© hacêÂ­a que la experiencia fuera buena. Aprendizaje: las fotos profesionales eran el principal factor de conversiêÂ³n. Resultado: +200% de ingresos tras implementar la fotografêÂ­a.</div>
+<div><strong class="text-white">Dropbox (2008):</strong> Smoke Test ê¢â¬â un video de 3 minutos generêÂ³ 75.000 registros en 1 noche. Aprendizaje principal: el problema de sincronizaciêÂ³n de archivos era mêÂ¡s comêÂºn y doloroso de lo que sugerêÂ­a cualquier investigaciêÂ³n de mercado.</div>
+<div><strong class="text-white">IDEO ê¢â¬â carrito de compras (1999):</strong> Papel + prototipo fêÂ­sico rêÂ¡pido en 5 dêÂ­as. Aprendizaje: a los padres les molestaba perder de vista a sus hijos; la soluciêÂ³n (soporte para la cesta en un costado) surgiêÂ³ del prototipo, no del brief.</div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Armadilhas -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">âš ï¸ Trampas de la creaciÃ³n de prototipos</h2>
+<h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Trampas de la creaciêÂ³n de prototipos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t6-p1">
-        Tom Kelley dedica un capÃ­tulo entero de Â«The Ten Faces of InnovationÂ» (2005) a lo que llama <strong class="text-blue-400">Â«the prototyping trapsÂ»</strong>: trampas que convierten una herramienta poderosa en una fuente de desperdicio. La mÃ¡s comÃºn y devastadora es el apego emocional al prototipo, lo que IDEO llama "falling in love with the prototype". Cuando el equipo invierte dÃ­as en un prototipo atractivo, el cerebro deja de tratarlo como una hipÃ³tesis y empieza a tratarlo como un producto.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t6-p1">
+        Tom Kelley dedica un capêÂ­tulo entero de êÂ«The Ten Faces of InnovationêÂ» (2005) a lo que llama <strong class="text-blue-400">êÂ«the prototyping trapsêÂ»</strong>: trampas que convierten una herramienta poderosa en una fuente de desperdicio. La mêÂ¡s comêÂºn y devastadora es el apego emocional al prototipo, lo que IDEO llama "falling in love with the prototype". Cuando el equipo invierte dêÂ­as en un prototipo atractivo, el cerebro deja de tratarlo como una hipêÂ³tesis y empieza a tratarlo como un producto.
       </p>
 <!-- Grid armadilhas -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
-<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ðŸ’”</span> Enamorarse del prototipo</div>
-<p class="text-neutral-300 text-sm mb-2">El equipo invierte demasiado tiempo en el prototipo y empieza a defenderlo durante las pruebas en vez de observar. SÃ­ntomas: Â«el usuario no entendiÃ³ la interfazÂ», Â«la prueba estaba mal configuradaÂ», Â«este usuario no es nuestro pÃºblico objetivoÂ».</p>
-<div class="text-red-400 text-xs font-medium">SoluciÃ³n: lÃ­mite de tiempo estricto + descarte obligatorio despuÃ©s de la prueba</div>
+<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ââ</span> Enamorarse del prototipo</div>
+<p class="text-neutral-300 text-sm mb-2">El equipo invierte demasiado tiempo en el prototipo y empieza a defenderlo durante las pruebas en vez de observar. SêÂ­ntomas: êÂ«el usuario no entendiêÂ³ la interfazêÂ», êÂ«la prueba estaba mal configuradaêÂ», êÂ«este usuario no es nuestro pêÂºblico objetivoêÂ».</p>
+<div class="text-red-400 text-xs font-medium">SoluciêÂ³n: lêÂ­mite de tiempo estricto + descarte obligatorio despuêÂ©s de la prueba</div>
 </div>
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
-<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ðŸ†Ž</span> Alta fidelidad demasiado pronto</div>
-<p class="text-neutral-300 text-sm mb-2">Pasar a Figma hi-fi o al cÃ³digo antes de validar el flujo bÃ¡sico. Resultado: los comentarios del usuario son sobre la estÃ©tica ("este color no es bueno") y no sobre el contenido ("no entiendo para quÃ© sirve esto").</p>
-<div class="text-red-400 text-xs font-medium">SoluciÃ³n: regla de IDEO: siempre empieza en papel, aunque la soluciÃ³n final sea digital</div>
+<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â Å½</span> Alta fidelidad demasiado pronto</div>
+<p class="text-neutral-300 text-sm mb-2">Pasar a Figma hi-fi o al cêÂ³digo antes de validar el flujo bêÂ¡sico. Resultado: los comentarios del usuario son sobre la estêÂ©tica ("este color no es bueno") y no sobre el contenido ("no entiendo para quêÂ© sirve esto").</p>
+<div class="text-red-400 text-xs font-medium">SoluciêÂ³n: regla de IDEO: siempre empieza en papel, aunque la soluciêÂ³n final sea digital</div>
 </div>
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
-<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ðŸ€</span> Prototipo sin hipÃ³tesis</div>
-<p class="text-neutral-300 text-sm mb-2">Construir para "ver quÃ© opinan los usuarios" sin una pregunta especÃ­fica. Genera datos difusos que no fundamentan ninguna decisiÃ³n. El equipo termina la prueba sin saber quÃ© hacer despuÃ©s.</p>
-<div class="text-red-400 text-xs font-medium">SoluciÃ³n: escribe la hipÃ³tesis y el criterio de Ã©xito ANTES de construir</div>
+<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Ââ¬</span> Prototipo sin hipêÂ³tesis</div>
+<p class="text-neutral-300 text-sm mb-2">Construir para "ver quêÂ© opinan los usuarios" sin una pregunta especêÂ­fica. Genera datos difusos que no fundamentan ninguna decisiêÂ³n. El equipo termina la prueba sin saber quêÂ© hacer despuêÂ©s.</p>
+<div class="text-red-400 text-xs font-medium">SoluciêÂ³n: escribe la hipêÂ³tesis y el criterio de êÂ©xito ANTES de construir</div>
 </div>
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
-<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ðŸ”’</span> Prototipo privado</div>
-<p class="text-neutral-300 text-sm mb-2">Ocultar el prototipo a usuarios reales por vergÃ¼enza o miedo a que Â«roben la ideaÂ». Tom Kelley: Â«Si te da vergÃ¼enza mostrar tu prototipo, es porque esperaste demasiado para construirloÂ». Un prototipo feo del que aprendiste algo vale mÃ¡s que uno bonito que se quedÃ³ guardado en un cajÃ³n.</p>
-<div class="text-red-400 text-xs font-medium">SoluciÃ³n: polÃ­tica de "mostrar pronto, mostrar feo, mostrar siempre"</div>
+<div class="font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ââ</span> Prototipo privado</div>
+<p class="text-neutral-300 text-sm mb-2">Ocultar el prototipo a usuarios reales por vergêÂ¼enza o miedo a que êÂ«roben la ideaêÂ». Tom Kelley: êÂ«Si te da vergêÂ¼enza mostrar tu prototipo, es porque esperaste demasiado para construirloêÂ». Un prototipo feo del que aprendiste algo vale mêÂ¡s que uno bonito que se quedêÂ³ guardado en un cajêÂ³n.</p>
+<div class="text-red-400 text-xs font-medium">SoluciêÂ³n: polêÂ­tica de "mostrar pronto, mostrar feo, mostrar siempre"</div>
 </div>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-lg p-4 mb-6">
-<div class="font-semibold text-primary mb-2">ðŸ’¡ La regla de las 3 Â«RÂ» de IDEO</div>
+<div class="font-semibold text-primary mb-2">ê°Å¸âÂ¡ La regla de las 3 êÂ«RêÂ» de IDEO</div>
 <div class="grid grid-cols-3 gap-4 text-sm">
 <div class="text-center">
 <div class="text-blue-400 font-bold text-lg mb-1">Rough</div>
-<div class="text-neutral-400">Burdo: para que no parezca un producto final y permitir crÃ­ticas honestas</div>
+<div class="text-neutral-400">Burdo: para que no parezca un producto final y permitir crêÂ­ticas honestas</div>
 </div>
 <div class="text-center">
-<div class="text-blue-400 font-bold text-lg mb-1">RÃ¡pido</div>
-<div class="text-neutral-400">RÃ¡pido â€” para no crear apego emocional y poder descartarlo sin dolor</div>
+<div class="text-blue-400 font-bold text-lg mb-1">RêÂ¡pido</div>
+<div class="text-neutral-400">RêÂ¡pido ê¢â¬â para no crear apego emocional y poder descartarlo sin dolor</div>
 </div>
 <div class="text-center">
 <div class="text-blue-400 font-bold text-lg mb-1">Right</div>
-<div class="text-neutral-400">Correcto: suficiente para responder la hipÃ³tesis, ni mÃ¡s ni menos</div>
+<div class="text-neutral-400">Correcto: suficiente para responder la hipêÂ³tesis, ni mêÂ¡s ni menos</div>
 </div>
 </div>
 </div>
 <!-- Mini-cards conceitos-chave -->
-<h3 class="text-lg font-semibold mb-4 text-neutral-200">Conceptos clave del mÃ³dulo</h3>
+<h3 class="text-lg font-semibold mb-4 text-neutral-200">Conceptos clave del mêÂ³dulo</h3>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-700 text-center">
-<div class="text-blue-400 text-lg mb-1">ðŸ”¨</div>
+<div class="text-blue-400 text-lg mb-1">ê°Å¸âÂ¨</div>
 <div class="font-semibold text-sm text-white mb-1">Pensar con las manos</div>
-<div class="text-xs text-neutral-500">Hacer tangibles las hipÃ³tesis para aprender mÃ¡s rÃ¡pido</div>
+<div class="text-xs text-neutral-500">Hacer tangibles las hipêÂ³tesis para aprender mêÂ¡s rêÂ¡pido</div>
 </div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-700 text-center">
-<div class="text-blue-400 text-lg mb-1">ðŸŽ¯</div>
-<div class="font-semibold text-sm text-white mb-1">Fidelidad mÃ­nima</div>
-<div class="text-xs text-neutral-500">Menor fidelidad que aÃºn genera el dato necesario</div>
+<div class="text-blue-400 text-lg mb-1">ê°Å¸Å½Â¯</div>
+<div class="font-semibold text-sm text-white mb-1">Fidelidad mêÂ­nima</div>
+<div class="text-xs text-neutral-500">Menor fidelidad que aêÂºn genera el dato necesario</div>
 </div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-700 text-center">
-<div class="text-blue-400 text-lg mb-1">ðŸ“‹</div>
-<div class="font-semibold text-sm text-white mb-1">HipÃ³tesis primero</div>
-<div class="text-xs text-neutral-500">Definir quÃ© probar antes de construir cualquier cosa</div>
+<div class="text-blue-400 text-lg mb-1">ê°Å¸ââ¹</div>
+<div class="font-semibold text-sm text-white mb-1">HipêÂ³tesis primero</div>
+<div class="text-xs text-neutral-500">Definir quêÂ© probar antes de construir cualquier cosa</div>
 </div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-700 text-center">
-<div class="text-blue-400 text-lg mb-1">ðŸ’”</div>
+<div class="text-blue-400 text-lg mb-1">ê°Å¸ââ</div>
 <div class="font-semibold text-sm text-white mb-1">No te enamores</div>
-<div class="text-xs text-neutral-500">El prototipo es una hipÃ³tesis, no un producto: descÃ¡rtalo y aprende</div>
+<div class="text-xs text-neutral-500">El prototipo es una hipêÂ³tesis, no un producto: descêÂ¡rtalo y aprende</div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span>
-<span class="ARCKHÉ-label-done">LeÃ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHê-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">ðŸ“‹</span> Resumen del mÃ³dulo
+<span class="mr-3">ê°Å¸ââ¹</span> Resumen del mêÂ³dulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
 <strong class="text-white">Prototipar es pensar con las manos</strong>
-<span class="text-neutral-400"> â€” hacer tangibles las ideas acelera el aprendizaje y reduce hasta 5 veces el costo del error antes del lanzamiento</span>
+<span class="text-neutral-400"> ê¢â¬â hacer tangibles las ideas acelera el aprendizaje y reduce hasta 5 veces el costo del error antes del lanzamiento</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">La fidelidad debe guiarse por la hipÃ³tesis</strong>
-<span class="text-neutral-400"> â€” no segÃºn la comodidad del equipo; IDEO usa Â«rough, rapid, rightÂ» como criterio</span>
+<strong class="text-white">La fidelidad debe guiarse por la hipêÂ³tesis</strong>
+<span class="text-neutral-400"> ê¢â¬â no segêÂºn la comodidad del equipo; IDEO usa êÂ«rough, rapid, rightêÂ» como criterio</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">Cinco tipos cubren distintos Ã¡mbitos de incertidumbre</strong>
-<span class="text-neutral-400"> â€” Paper (flujo), Wizard of Oz (comportamiento), MVP (mercado), Concierge (operaciÃ³n), Smoke Test (demanda)</span>
+<strong class="text-white">Cinco tipos cubren distintos êÂ¡mbitos de incertidumbre</strong>
+<span class="text-neutral-400"> ê¢â¬â Paper (flujo), Wizard of Oz (comportamiento), MVP (mercado), Concierge (operaciêÂ³n), Smoke Test (demanda)</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">MÃ©tricas de aprendizaje antes de construir</strong>
-<span class="text-neutral-400"> â€” definir el criterio de Ã©xito antes de la prueba evita datos difusos y decisiones sin fundamento</span>
+<strong class="text-white">MêÂ©tricas de aprendizaje antes de construir</strong>
+<span class="text-neutral-400"> ê¢â¬â definir el criterio de êÂ©xito antes de la prueba evita datos difusos y decisiones sin fundamento</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">El apego al prototipo es la trampa mÃ¡s costosa</strong>
-<span class="text-neutral-400"> â€” el prototipo es una hipÃ³tesis, no un producto; una alta fidelidad demasiado pronto bloquea el aprendizaje honesto</span>
+<strong class="text-white">El apego al prototipo es la trampa mêÂ¡s costosa</strong>
+<span class="text-neutral-400"> ê¢â¬â el prototipo es una hipêÂ³tesis, no un producto; una alta fidelidad demasiado pronto bloquea el aprendizaje honesto</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Siguiente mÃ³dulo:</h3>
-<p class="text-neutral-300">2.9 - Ciclos de retroalimentaciÃ³n: cÃ³mo construir ciclos de aprendizaje continuo que alimenten la innovaciÃ³n</p>
+<h3 class="font-semibold text-blue-400 mb-2">Siguiente mêÂ³dulo:</h3>
+<p class="text-neutral-300">2.9 - Ciclos de retroalimentaciêÂ³n: cêÂ³mo construir ciclos de aprendizaje continuo que alimenten la innovaciêÂ³n</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            â† Volver a la Ruta
+            ê¢â Â Volver a la Ruta
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-9.html">
-            Siguiente mÃ³dulo â†’
+            Siguiente mêÂ³dulo ê¢â â
           </a>
 </div>
 </div>
@@ -764,7 +764,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovaciÃ³n - 2026</p>
+<p>Cultura de innovaciêÂ³n - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -810,8 +810,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
+      window.ARCKHê.init();
     }
   </script>
 </body>

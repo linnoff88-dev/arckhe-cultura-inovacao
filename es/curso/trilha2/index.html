@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
-<title>Ruta 2 - TÃ©cnicas y Herramientas | Cultura de InnovaciÃ³n</title>
+<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<title>Ruta 2 - TêÂ©cnicas y Herramientas | Cultura de InnovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -143,7 +143,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,18 +185,18 @@
 }
   </script>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ’¡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciÃ³n</span>
+<span class="text-2xl">ê°Å¸âÂ¡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -205,7 +205,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">TÃ©cnicas</span>
+<span class="hidden sm:inline">TêÂ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span>
@@ -232,16 +232,16 @@
 </div>
 </nav>
 <!-- HERO HEADER -->
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="2">
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">RUTA 2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ”§ TÃ©cnicas y herramientas</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Del Design Thinking a los rituales de innovaciÃ³n: el arsenal prÃ¡ctico para quienes no quieren solo hablar de innovaciÃ³n, sino ejecutarla. Cada mÃ³dulo es un instrumento; tÃº armas el kit que necesita tu organizaciÃ³n.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ§ TêÂ©cnicas y herramientas</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Del Design Thinking a los rituales de innovaciêÂ³n: el arsenal prêÂ¡ctico para quienes no quieren solo hablar de innovaciêÂ³n, sino ejecutarla. Cada mêÂ³dulo es un instrumento; têÂº armas el kit que necesita tu organizaciêÂ³n.</p>
 <!-- Stats -->
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">10</div>
-<div class="text-xs text-neutral-400">MÃ³dulos</div>
+<div class="text-xs text-neutral-400">MêÂ³dulos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">60</div>
@@ -249,7 +249,7 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">~5h</div>
-<div class="text-xs text-neutral-400">DuraciÃ³n</div>
+<div class="text-xs text-neutral-400">DuraciêÂ³n</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">Medio</div>
@@ -260,18 +260,18 @@
 <div class="mt-8 max-w-2xl">
 <div class="flex items-center justify-between mb-2">
 <span class="text-sm text-neutral-400">Progreso de la ruta</span>
-<div aria-label="Progreso de la ruta 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:2" role="progressbar">
-<span class="text-sm text-blue-400 font-semibold ARCKHÉ-meter-pct">0%</span>
+<div aria-label="Progreso de la ruta 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:2" role="progressbar">
+<span class="text-sm text-blue-400 font-semibold ARCKHê-meter-pct">0%</span>
 </div>
 </div>
 <div class="w-full bg-dark-700 rounded-full h-2">
 <div class="bg-blue-500 h-2 rounded-full transition-all duration-500" id="trilha2-progress-bar" style="width:0%"></div>
 </div>
-<p class="text-xs text-neutral-500 mt-1"><span class="ARCKHÉ-meter-count">0 de 60</span> temas completados</p>
+<p class="text-xs text-neutral-500 mt-1"><span class="ARCKHê-meter-count">0 de 60</span> temas completados</p>
 </div>
 <!-- SVG Hero futurista -->
 <div class="mt-10 rounded-2xl border border-blue-500/30 bg-dark-900/40 p-4 max-w-3xl overflow-hidden">
-<svg aria-label="Diagrama futurista que representa el flujo de tÃ©cnicas y herramientas de innovaciÃ³n de la Ruta 2" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
+<svg aria-label="Diagrama futurista que representa el flujo de têÂ©cnicas y herramientas de innovaciêÂ³n de la Ruta 2" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <!-- Gradiente blue primario -->
 <lineargradient id="t2-grad-blue" x1="0%" x2="100%" y1="0%" y2="100%">
@@ -315,10 +315,10 @@
 <g class="wf-a" filter="url(#t2-glow-blue)">
 <rect fill="url(#t2-grad-blue)" height="60" rx="10" stroke="#3b82f6" stroke-width="2" width="80" x="30" y="100"></rect>
 </g>
-<text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="70" y="124">DiseÃ±o</text>
+<text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="70" y="124">DiseêÂ±o</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="70" y="139">Thinking</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="70" y="153">ðŸŽ¨</text>
-<!-- Conector 1â†’2 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="70" y="153">ê°Å¸Å½Â¨</text>
+<!-- Conector 1ê¢â â2 -->
 <line stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" x1="110" x2="145" y1="130" y2="130"></line>
 <polygon fill="#38bdf8" opacity="0.6" points="143,126 151,130 143,134"></polygon>
 <!-- No 2: Lean + Sprint -->
@@ -327,8 +327,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="192" y="124">Lean &amp;</text>
 <text fill="#e0f2fe" font-size="10" text-anchor="middle" x="192" y="139">Sprint</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="192" y="153">ðŸš€</text>
-<!-- Conector 2â†’3 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="192" y="153">ê°Å¸Å¡â¬</text>
+<!-- Conector 2ê¢â â3 -->
 <line stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5" x1="232" x2="267" y1="130" y2="130"></line>
 <polygon fill="#3b82f6" opacity="0.6" points="265,126 273,130 265,134"></polygon>
 <!-- No 3: JTBD + SCAMPER -->
@@ -337,8 +337,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="314" y="124">JTBD &amp;</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="314" y="139">SCAMPER</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="314" y="153">ðŸŽ¯</text>
-<!-- Conector 3â†’4 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="314" y="153">ê°Å¸Å½Â¯</text>
+<!-- Conector 3ê¢â â4 -->
 <line stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" x1="354" x2="389" y1="130" y2="130"></line>
 <polygon fill="#38bdf8" opacity="0.6" points="387,126 395,130 387,134"></polygon>
 <!-- No 4: OKRs + Criatividade -->
@@ -347,8 +347,8 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="436" y="124">OKR y</text>
 <text fill="#e0f2fe" font-size="10" text-anchor="middle" x="436" y="139">Creatividad</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="436" y="153">ðŸ§®</text>
-<!-- Conector 4â†’5 -->
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="436" y="153">ê°Å¸Â§Â®</text>
+<!-- Conector 4ê¢â â5 -->
 <line stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5" x1="476" x2="511" y1="130" y2="130"></line>
 <polygon fill="#3b82f6" opacity="0.6" points="509,126 517,130 509,134"></polygon>
 <!-- No 5: Rituais + Feedback -->
@@ -357,20 +357,20 @@
 </g>
 <text fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" x="558" y="124">Rituales y</text>
 <text fill="#93c5fd" font-size="10" text-anchor="middle" x="558" y="139">Feedback</text>
-<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="558" y="153">ðŸ”¥</text>
+<text fill="#bfdbfe" font-size="18" text-anchor="middle" x="558" y="153">ê°Å¸âÂ¥</text>
 <!-- Label de saida: Output -->
 <rect fill="#0f172a" height="34" rx="8" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" width="60" x="624" y="113"></rect>
 <text fill="#38bdf8" font-size="10" font-weight="600" text-anchor="middle" x="654" y="127">Output</text>
-<text fill="#7dd3fc" font-size="9" text-anchor="middle" x="654" y="140">InnovaciÃ³n</text>
+<text fill="#7dd3fc" font-size="9" text-anchor="middle" x="654" y="140">InnovaciêÂ³n</text>
 <!-- Label titulo topo -->
-<text fill="#93c5fd" font-size="13" font-weight="600" letter-spacing="1" text-anchor="middle" x="350" y="28">PIPELINE DE TÃ‰CNICAS</text>
+<text fill="#93c5fd" font-size="13" font-weight="600" letter-spacing="1" text-anchor="middle" x="350" y="28">PIPELINE DE Têâ°CNICAS</text>
 <line stroke="#3b82f6" stroke-opacity="0.4" stroke-width="0.8" x1="160" x2="540" y1="34" y2="34"></line>
 <!-- Labels inferiores -->
-<text fill="#64748b" font-size="8" text-anchor="middle" x="70" y="182">EmpatÃ­a</text>
+<text fill="#64748b" font-size="8" text-anchor="middle" x="70" y="182">EmpatêÂ­a</text>
 <text fill="#64748b" font-size="8" text-anchor="middle" x="192" y="182">Velocidad</text>
 <text fill="#64748b" font-size="8" text-anchor="middle" x="314" y="182">Enfoque</text>
-<text fill="#64748b" font-size="8" text-anchor="middle" x="436" y="182">AlineaciÃ³n</text>
-<text fill="#64748b" font-size="8" text-anchor="middle" x="558" y="182">SustentaciÃ³n</text>
+<text fill="#64748b" font-size="8" text-anchor="middle" x="436" y="182">AlineaciêÂ³n</text>
+<text fill="#64748b" font-size="8" text-anchor="middle" x="558" y="182">SustentaciêÂ³n</text>
 <!-- Decoracao: pontos de conexao no fundo -->
 <circle cx="70" cy="230" fill="#3b82f6" opacity="0.3" r="3"></circle>
 <circle cx="192" cy="230" fill="#38bdf8" opacity="0.3" r="3"></circle>
@@ -392,39 +392,39 @@
 <span class="text-blue-400 font-bold text-sm">2.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŽ¨ Design Thinking</h3>
-<p class="text-xs text-neutral-400">EmpatÃ­a antes de la soluciÃ³n</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Å½Â¨ Design Thinking</h3>
+<p class="text-xs text-neutral-400">EmpatêÂ­a antes de la soluciêÂ³n</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-2">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸš€ Lean Startup</h3>
-<p class="text-xs text-neutral-400">Construir menos, aprender mÃ¡s</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Å¡â¬ Lean Startup</h3>
+<p class="text-xs text-neutral-400">Construir menos, aprender mêÂ¡s</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-3">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.3</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">âš¡ Design Sprint</h3>
-<p class="text-xs text-neutral-400">5 dÃ­as, 1 decisiÃ³n validada</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê¢Å¡Â¡ Design Sprint</h3>
+<p class="text-xs text-neutral-400">5 dêÂ­as, 1 decisiêÂ³n validada</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-4">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.4</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”€ SCAMPER y lluvia de ideas</h3>
-<p class="text-xs text-neutral-400">Divergencia con mÃ©todo</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸ââ¬ SCAMPER y lluvia de ideas</h3>
+<p class="text-xs text-neutral-400">Divergencia con mêÂ©todo</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-5">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.5</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŽ¯ Jobs To Be Done</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Å½Â¯ Jobs To Be Done</h3>
 <p class="text-xs text-neutral-400">El usuario contrata, no compra</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-6">
@@ -432,15 +432,15 @@
 <span class="text-blue-400 font-bold text-sm">2.6</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ§® OKR para la innovaciÃ³n</h3>
-<p class="text-xs text-neutral-400">AmbiciÃ³n sin rigidez</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Â§Â® OKR para la innovaciêÂ³n</h3>
+<p class="text-xs text-neutral-400">AmbiciêÂ³n sin rigidez</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-7">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.7</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”­ Creatividad sistemÃ¡tica</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âÂ­ Creatividad sistemêÂ¡tica</h3>
 <p class="text-xs text-neutral-400">TRIZ: innovar bajo demanda</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-8">
@@ -448,7 +448,7 @@
 <span class="text-blue-400 font-bold text-sm">2.8</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”¨ Prototipado rÃ¡pido</h3>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âÂ¨ Prototipado rêÂ¡pido</h3>
 <p class="text-xs text-neutral-400">La fidelidad adecuada en el momento adecuado</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-9">
@@ -456,16 +456,16 @@
 <span class="text-blue-400 font-bold text-sm">2.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ” Ciclos de retroalimentaciÃ³n</h3>
-<p class="text-xs text-neutral-400">Ciclo corto, aprendizaje rÃ¡pido</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âÂ Ciclos de retroalimentaciêÂ³n</h3>
+<p class="text-xs text-neutral-400">Ciclo corto, aprendizaje rêÂ¡pido</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-10">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ”¥ Rituales de innovaciÃ³n</h3>
-<p class="text-xs text-neutral-400">El hÃ¡bito siempre vence a la inspiraciÃ³n</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âÂ¥ Rituales de innovaciêÂ³n</h3>
+<p class="text-xs text-neutral-400">El hêÂ¡bito siempre vence a la inspiraciêÂ³n</p>
 </a>
 </div>
 </section>
@@ -478,62 +478,62 @@
 <span class="text-blue-400 font-bold">2.1</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸŽ¨ Design Thinking</h3>
-<p class="text-neutral-400 text-sm">Empatizar, definir, idear, crear prototipos y probar â€” el ciclo centrado en las personas que Stanford e IDEO llevaron al mundo.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Å½Â¨ Design Thinking</h3>
+<p class="text-neutral-400 text-sm">Empatizar, definir, idear, crear prototipos y probar ê¢â¬â el ciclo centrado en las personas que Stanford e IDEO llevaron al mundo.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-1-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§ </span>
-<div><span class="font-medium">Las 5 fases del proceso</span><span class="text-neutral-500 text-sm ml-2">- EmpatÃ­a hasta la prueba</span></div>
+<span class="text-lg">ê°Å¸Â§Â </span>
+<div><span class="font-medium">Las 5 fases del proceso</span><span class="text-neutral-500 text-sm ml-2">- EmpatêÂ­a hasta la prueba</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El modelo de 5 fases de d.school: EmpatÃ­a, DefiniciÃ³n, IdeaciÃ³n, Prototipo y Prueba. No es lineal: vuelves a las fases tantas veces como necesites.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Contar con un marco compartido reduce los conflictos de lenguaje entre equipos y acelera la alineaciÃ³n sobre el problema antes de debatir la soluciÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">How Might We, mapa de empatÃ­a, punto de vista (POV), prototipo de baja fidelidad, criterios de Ã©xito de la prueba.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El modelo de 5 fases de d.school: EmpatêÂ­a, DefiniciêÂ³n, IdeaciêÂ³n, Prototipo y Prueba. No es lineal: vuelves a las fases tantas veces como necesites.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Contar con un marco compartido reduce los conflictos de lenguaje entre equipos y acelera la alineaciêÂ³n sobre el problema antes de debatir la soluciêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">How Might We, mapa de empatêÂ­a, punto de vista (POV), prototipo de baja fidelidad, criterios de êÂ©xito de la prueba.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ‘</span>
-<div><span class="font-medium">InvestigaciÃ³n cualitativa e inmersiÃ³n</span><span class="text-neutral-500 text-sm ml-2">- Escuchar antes de diseÃ±ar</span></div>
+<span class="text-lg">ê°Å¸âÂ</span>
+<div><span class="font-medium">InvestigaciêÂ³n cualitativa e inmersiêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- Escuchar antes de diseêÂ±ar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">TÃ©cnicas de observaciÃ³n, entrevista en profundidad y seguimiento para captar lo que el usuario NO puede expresar en cuestionarios.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La mayorÃ­a de los productos fracasa por resolver el problema equivocado. La empatÃ­a real reduce drÃ¡sticamente el desperdicio en desarrollo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Entrevista de los Â«5 porquÃ©sÂ», observaciÃ³n en contexto, estudio diario, mapa del recorrido del usuario, insight frente a observaciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">TêÂ©cnicas de observaciêÂ³n, entrevista en profundidad y seguimiento para captar lo que el usuario NO puede expresar en cuestionarios.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La mayorêÂ­a de los productos fracasa por resolver el problema equivocado. La empatêÂ­a real reduce drêÂ¡sticamente el desperdicio en desarrollo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Entrevista de los êÂ«5 porquêÂ©sêÂ», observaciêÂ³n en contexto, estudio diario, mapa del recorrido del usuario, insight frente a observaciêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸŒŸ</span>
-<div><span class="font-medium">IdeaciÃ³n y divergencia creativa</span><span class="text-neutral-500 text-sm ml-2">- Volumen antes que calidad</span></div>
+<span class="text-lg">ê°Å¸ÅÅ¸</span>
+<div><span class="font-medium">IdeaciêÂ³n y divergencia creativa</span><span class="text-neutral-500 text-sm ml-2">- Volumen antes que calidad</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Fase de mÃ¡xima generaciÃ³n de ideas sin juzgarlas, usando tÃ©cnicas como Crazy 8s, brainwriting y analogÃ­as forzadas.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos que saltan directamente a una soluciÃ³n generan ideas mediocres. El pensamiento divergente-convergente produce soluciones que nadie habrÃ­a encontrado por su cuenta.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Pensamiento divergente vs. convergente, Crazy 8s, votaciÃ³n por puntos (dot voting), matriz de impacto x esfuerzo.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Fase de mêÂ¡xima generaciêÂ³n de ideas sin juzgarlas, usando têÂ©cnicas como Crazy 8s, brainwriting y analogêÂ­as forzadas.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos que saltan directamente a una soluciêÂ³n generan ideas mediocres. El pensamiento divergente-convergente produce soluciones que nadie habrêÂ­a encontrado por su cuenta.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Pensamiento divergente vs. convergente, Crazy 8s, votaciêÂ³n por puntos (dot voting), matriz de impacto x esfuerzo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ› </span>
-<div><span class="font-medium">Prototipado de baja fidelidad</span><span class="text-neutral-500 text-sm ml-2">- Que sea barato fracasar rÃ¡pido</span></div>
+<span class="text-lg">ê°Å¸âºÂ </span>
+<div><span class="font-medium">Prototipado de baja fidelidad</span><span class="text-neutral-500 text-sm ml-2">- Que sea barato fracasar rêÂ¡pido</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Construir representaciones rÃ¡pidas y baratas (papel, cartÃ³n, wireframe) para probar hipÃ³tesis especÃ­ficas antes de invertir en desarrollo real.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un prototipo de R$20 que revela un problema crÃ­tico ahorra meses de desarrollo equivocado. Una fidelidad demasiado alta genera apego e impide recibir comentarios honestos.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Construir representaciones rêÂ¡pidas y baratas (papel, cartêÂ³n, wireframe) para probar hipêÂ³tesis especêÂ­ficas antes de invertir en desarrollo real.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un prototipo de R$20 que revela un problema crêÂ­tico ahorra meses de desarrollo equivocado. Una fidelidad demasiado alta genera apego e impide recibir comentarios honestos.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Fidelidad vs. enfoque, prototipo en papel, storyboard, wizard of oz, prototipo de papel vs. digital.</p></div>
 </div>
 </div>
@@ -541,28 +541,28 @@
 <div class="topic-item">
 <button aria-controls="t2-1-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ‘¥</span>
-<div><span class="font-medium">Equipos multidisciplinarios y facilitaciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- La diversidad como activo</span></div>
+<span class="text-lg">ê°Å¸âÂ¥</span>
+<div><span class="font-medium">Equipos multidisciplinarios y facilitaciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- La diversidad como activo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Formar y facilitar equipos con perfiles T-shaped (especialistas con visiÃ³n amplia) de diferentes Ã¡reas para abordar el problema desde varios Ã¡ngulos.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La diversidad cognitiva aumenta la calidad de las soluciones. El facilitador crea un entorno seguro donde el conflicto de ideas es productivo, no personal.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Perfil T-shaped, facilitaciÃ³n vs. gestiÃ³n, reglas del brainstorm de IDEO, "one conversation at a time", defer judgment.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Formar y facilitar equipos con perfiles T-shaped (especialistas con visiêÂ³n amplia) de diferentes êÂ¡reas para abordar el problema desde varios êÂ¡ngulos.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La diversidad cognitiva aumenta la calidad de las soluciones. El facilitador crea un entorno seguro donde el conflicto de ideas es productivo, no personal.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Perfil T-shaped, facilitaciêÂ³n vs. gestiêÂ³n, reglas del brainstorm de IDEO, "one conversation at a time", defer judgment.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ¢</span>
+<span class="text-lg">ê°Å¸ÂÂ¢</span>
 <div><span class="font-medium">DT en un entorno corporativo</span><span class="text-neutral-500 text-sm ml-2">- Adaptarse sin perder la esencia</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">CÃ³mo adaptar el proceso de DT a contextos con restricciones de jerarquÃ­a, presupuesto y plazo sin convertirlo en un Â«teatro de post-itsÂ».</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El DT corporativo fracasa cuando se convierte en un ritual sin compromiso con la iteraciÃ³n. Saber navegar la polÃ­tica interna es lo que distingue a los profesionales reales de los consultores de workshops.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">IBM Enterprise Design Thinking, declaraciÃ³n Hills, sponsor user, ciclo de feedback posterior al workshop, criterios de Go/No-Go.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">CêÂ³mo adaptar el proceso de DT a contextos con restricciones de jerarquêÂ­a, presupuesto y plazo sin convertirlo en un êÂ«teatro de post-itsêÂ».</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El DT corporativo fracasa cuando se convierte en un ritual sin compromiso con la iteraciêÂ³n. Saber navegar la polêÂ­tica interna es lo que distingue a los profesionales reales de los consultores de workshops.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">IBM Enterprise Design Thinking, declaraciêÂ³n Hills, sponsor user, ciclo de feedback posterior al workshop, criterios de Go/No-Go.</p></div>
 </div>
 </div>
 </div>
@@ -578,62 +578,62 @@
 <span class="text-blue-400 font-bold">2.2</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸš€ Lean Startup</h3>
-<p class="text-neutral-400 text-sm">Construir-medir-aprender con el mÃ­nimo desperdicio: el mÃ©todo de Eric Ries que redefiniÃ³ cÃ³mo las startups y las grandes empresas prueban ideas.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Å¡â¬ Lean Startup</h3>
+<p class="text-neutral-400 text-sm">Construir-medir-aprender con el mêÂ­nimo desperdicio: el mêÂ©todo de Eric Ries que redefiniêÂ³ cêÂ³mo las startups y las grandes empresas prueban ideas.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-2-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ”„</span>
+<span class="text-lg">ê°Å¸ââ</span>
 <div><span class="font-medium">El ciclo Construir-Medir-Aprender</span><span class="text-neutral-500 text-sm ml-2">- El ciclo fundamental</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El ciclo central de Lean Startup: construir un experimento mÃ­nimo (MVP), medir datos reales, aprender y decidir si pivotar o perseverar.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Reduce el desperdicio de construir un producto completo antes de validar la hipÃ³tesis mÃ¡s crÃ­tica. Cada vuelta del ciclo acelera el aprendizaje validado.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Aprendizaje validado, hipÃ³tesis de valor, hipÃ³tesis de crecimiento, tiempo de ciclo, tamaÃ±o mÃ­nimo del lote.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El ciclo central de Lean Startup: construir un experimento mêÂ­nimo (MVP), medir datos reales, aprender y decidir si pivotar o perseverar.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Reduce el desperdicio de construir un producto completo antes de validar la hipêÂ³tesis mêÂ¡s crêÂ­tica. Cada vuelta del ciclo acelera el aprendizaje validado.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Aprendizaje validado, hipêÂ³tesis de valor, hipêÂ³tesis de crecimiento, tiempo de ciclo, tamaêÂ±o mêÂ­nimo del lote.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ“‹</span>
-<div><span class="font-medium">MVP: Producto MÃ­nimo Viable</span><span class="text-neutral-500 text-sm ml-2">- El experimento vÃ¡lido mÃ¡s pequeÃ±o</span></div>
+<span class="text-lg">ê°Å¸ââ¹</span>
+<div><span class="font-medium">MVP: Producto MêÂ­nimo Viable</span><span class="text-neutral-500 text-sm ml-2">- El experimento vêÂ¡lido mêÂ¡s pequeêÂ±o</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La versiÃ³n de un producto que permite recopilar el mÃ¡ximo de aprendizaje validado sobre los clientes con el mÃ­nimo esfuerzo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">MVP no es un producto malo: es un experimento. Entender esto cambia la mentalidad de "lanzamiento" a "aprendizaje", reduciendo riesgos.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MVP Concierge, MVP Wizard of Oz, prueba de landing page, smoke test, mÃ©tricas de activaciÃ³n frente a mÃ©tricas de vanidad.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La versiêÂ³n de un producto que permite recopilar el mêÂ¡ximo de aprendizaje validado sobre los clientes con el mêÂ­nimo esfuerzo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">MVP no es un producto malo: es un experimento. Entender esto cambia la mentalidad de "lanzamiento" a "aprendizaje", reduciendo riesgos.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MVP Concierge, MVP Wizard of Oz, prueba de landing page, smoke test, mêÂ©tricas de activaciêÂ³n frente a mêÂ©tricas de vanidad.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ“ˆ</span>
-<div><span class="font-medium">MÃ©tricas pirata (AARRR)</span><span class="text-neutral-500 text-sm ml-2">- Medir lo que importa</span></div>
+<span class="text-lg">ê°Å¸âË</span>
+<div><span class="font-medium">MêÂ©tricas pirata (AARRR)</span><span class="text-neutral-500 text-sm ml-2">- Medir lo que importa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Framework AARRR: AdquisiciÃ³n, ActivaciÃ³n, RetenciÃ³n, Ingresos y Referidos â€” las 5 etapas del embudo que revelan dÃ³nde sangra el producto.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Las mÃ©tricas de vanidad (pageviews, descargas) ocultan problemas reales. AARRR obliga a medir el comportamiento real del usuario en cada etapa.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">North Star Metric, anÃ¡lisis de cohortes, churn rate, curva de retenciÃ³n, NPS como indicador indirecto de recomendaciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Framework AARRR: AdquisiciêÂ³n, ActivaciêÂ³n, RetenciêÂ³n, Ingresos y Referidos ê¢â¬â las 5 etapas del embudo que revelan dêÂ³nde sangra el producto.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Las mêÂ©tricas de vanidad (pageviews, descargas) ocultan problemas reales. AARRR obliga a medir el comportamiento real del usuario en cada etapa.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">North Star Metric, anêÂ¡lisis de cohortes, churn rate, curva de retenciêÂ³n, NPS como indicador indirecto de recomendaciêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ³</span>
-<div><span class="font-medium">Pivotar o perseverar</span><span class="text-neutral-500 text-sm ml-2">- La decisiÃ³n mÃ¡s difÃ­cil</span></div>
+<span class="text-lg">ê°Å¸ÂÂ³</span>
+<div><span class="font-medium">Pivotar o perseverar</span><span class="text-neutral-500 text-sm ml-2">- La decisiêÂ³n mêÂ¡s difêÂ­cil</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El momento de tomar una decisiÃ³n estructurada, basada en datos, para cambiar una hipÃ³tesis fundamental (pivotar) o continuar por el camino actual (perseverar).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Sin un criterio claro, el equipo persevera por inercia o pivota por pÃ¡nico. Los datos del aprendizaje validado dan base para tomar decisiones racionales.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El momento de tomar una decisiêÂ³n estructurada, basada en datos, para cambiar una hipêÂ³tesis fundamental (pivotar) o continuar por el camino actual (perseverar).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Sin un criterio claro, el equipo persevera por inercia o pivota por pêÂ¡nico. Los datos del aprendizaje validado dan base para tomar decisiones racionales.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Zoom-in pivot, zoom-out pivot, customer segment pivot, pivot de plataforma, criterios de pivot predefinidos.</p></div>
 </div>
 </div>
@@ -641,28 +641,28 @@
 <div class="topic-item">
 <button aria-controls="t2-2-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ¢</span>
+<span class="text-lg">ê°Å¸ÂÂ¢</span>
 <div><span class="font-medium">Lean en grandes empresas</span><span class="text-neutral-500 text-sm ml-2">- Escalar sin rigidizar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">AdaptaciÃ³n de Lean Startup al contexto corporativo, donde las restricciones de cumplimiento, marca y procesos exigen ajustes en el ritmo de experimentaciÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">GE, Intuit y Toyota aplican variantes de Lean Startup internamente. Saber adaptarlo permite usar el mÃ©todo sin romper la gobernanza.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">FastWorks (GE), Design for Delight (Intuit), innovation accounting, stage-gate vs. iteraciÃ³n continua.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">AdaptaciêÂ³n de Lean Startup al contexto corporativo, donde las restricciones de cumplimiento, marca y procesos exigen ajustes en el ritmo de experimentaciêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">GE, Intuit y Toyota aplican variantes de Lean Startup internamente. Saber adaptarlo permite usar el mêÂ©todo sin romper la gobernanza.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">FastWorks (GE), Design for Delight (Intuit), innovation accounting, stage-gate vs. iteraciêÂ³n continua.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">âš </span>
-<div><span class="font-medium">Trampas comunes del Lean</span><span class="text-neutral-500 text-sm ml-2">- Lo que mata el mÃ©todo</span></div>
+<span class="text-lg">ê¢Å¡Â </span>
+<div><span class="font-medium">Trampas comunes del Lean</span><span class="text-neutral-500 text-sm ml-2">- Lo que mata el mêÂ©todo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los errores mÃ¡s comunes: MVP que no valida una hipÃ³tesis real, pivotar en pÃ¡nico sin datos suficientes, mÃ©tricas de vanidad disfrazadas de KPIs.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una aplicaciÃ³n incorrecta de Lean genera ciclos rÃ¡pidos de aprendizaje equivocado. Reconocer los antipatrones ahorra meses de esfuerzo mal encaminado.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MVP demasiado minimalista (no valida), obsesiÃ³n por pivotar, hipÃ³tesis vaga, cohortes vs. total agregado, parÃ¡lisis por anÃ¡lisis.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los errores mêÂ¡s comunes: MVP que no valida una hipêÂ³tesis real, pivotar en pêÂ¡nico sin datos suficientes, mêÂ©tricas de vanidad disfrazadas de KPIs.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una aplicaciêÂ³n incorrecta de Lean genera ciclos rêÂ¡pidos de aprendizaje equivocado. Reconocer los antipatrones ahorra meses de esfuerzo mal encaminado.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MVP demasiado minimalista (no valida), obsesiêÂ³n por pivotar, hipêÂ³tesis vaga, cohortes vs. total agregado, parêÂ¡lisis por anêÂ¡lisis.</p></div>
 </div>
 </div>
 </div>
@@ -678,20 +678,20 @@
 <span class="text-blue-400 font-bold">2.3</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">âš¡ Design Sprint</h3>
-<p class="text-neutral-400 text-sm">De la idea a la prueba validada en 5 dÃ­as: el mÃ©todo GV Sprint que Jake Knapp creÃ³ en Google Ventures.</p>
+<h3 class="text-2xl font-bold mb-2">ê¢Å¡Â¡ Design Sprint</h3>
+<p class="text-neutral-400 text-sm">De la idea a la prueba validada en 5 dêÂ­as: el mêÂ©todo GV Sprint que Jake Knapp creêÂ³ en Google Ventures.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-3-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ“…</span>
-<div><span class="font-medium">Los 5 dÃ­as del Sprint</span><span class="text-neutral-500 text-sm ml-2">- De lunes a viernes con ritmo</span></div>
+<span class="text-lg">ê°Å¸ââ¦</span>
+<div><span class="font-medium">Los 5 dêÂ­as del Sprint</span><span class="text-neutral-500 text-sm ml-2">- De lunes a viernes con ritmo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Lunes: mapear y elegir el enfoque. Martes: esbozar soluciones. MiÃ©rcoles: decidir y crear el storyboard. Jueves: crear prototipos. Viernes: probar con 5 usuarios reales.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">5 dÃ­as parecen pocos, pero el ritmo acelerado elimina las decisiones tomadas por consenso interminable. El plazo crea una restricciÃ³n creativa que acelera la calidad.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Lunes: mapear y elegir el enfoque. Martes: esbozar soluciones. MiêÂ©rcoles: decidir y crear el storyboard. Jueves: crear prototipos. Viernes: probar con 5 usuarios reales.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">5 dêÂ­as parecen pocos, pero el ritmo acelerado elimina las decisiones tomadas por consenso interminable. El plazo crea una restricciêÂ³n creativa que acelera la calidad.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Objetivo a largo plazo, pregunta del sprint, Lightning Demos, Crazy 8s en el Sprint, storyboard de 8 cuadros, reclutamiento de testers.</p></div>
 </div>
 </div>
@@ -699,70 +699,70 @@
 <div class="topic-item">
 <button aria-controls="t2-3-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ“Š</span>
+<span class="text-lg">ê°Å¸âÅ </span>
 <div><span class="font-medium">Mapa del problema y pregunta del Sprint</span><span class="text-neutral-500 text-sm ml-2">- Foco antes que velocidad</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Construir el mapa del problema (actores, flujo, puntos crÃ­ticos) y formular la "Sprint Question": la hipÃ³tesis mÃ¡s crÃ­tica que probarÃ¡ el sprint.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un Sprint sin un enfoque claro genera un prototipo que no responde nada. La Sprint Question es la brÃºjula que garantiza que la prueba del viernes valide lo que realmente importa.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Mapa del Sprint, How Might We en el contexto del Sprint, elecciÃ³n del objetivo en el mapa, decider vs. facilitator.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Construir el mapa del problema (actores, flujo, puntos crêÂ­ticos) y formular la "Sprint Question": la hipêÂ³tesis mêÂ¡s crêÂ­tica que probarêÂ¡ el sprint.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un Sprint sin un enfoque claro genera un prototipo que no responde nada. La Sprint Question es la brêÂºjula que garantiza que la prueba del viernes valide lo que realmente importa.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Mapa del Sprint, How Might We en el contexto del Sprint, elecciêÂ³n del objetivo en el mapa, decider vs. facilitator.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-3-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸŽ¨</span>
-<div><span class="font-medium">Prototipo realista en 1 dÃ­a</span><span class="text-neutral-500 text-sm ml-2">- Una fachada que engaÃ±a (para bien)</span></div>
+<span class="text-lg">ê°Å¸Å½Â¨</span>
+<div><span class="font-medium">Prototipo realista en 1 dêÂ­a</span><span class="text-neutral-500 text-sm ml-2">- Una fachada que engaêÂ±a (para bien)</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Construir un prototipo que parezca lo bastante real para que el usuario suspenda su incredulidad y reaccione como si fuera el producto real, Â¡en solo 1 dÃ­a!</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El prototipo del Sprint no tiene que funcionar: tiene que provocar reacciones autÃ©nticas. Saber dÃ³nde estÃ¡ el lÃ­mite entre "lo bastante realista" y "demasiado terminado" es una habilidad fundamental.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Calidad Goldilocks, Keynote/Figma como herramienta de prototipado, divisiÃ³n del trabajo entre Maker/Writer/Asset, ensayo del prototipo.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Construir un prototipo que parezca lo bastante real para que el usuario suspenda su incredulidad y reaccione como si fuera el producto real, êÂ¡en solo 1 dêÂ­a!</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El prototipo del Sprint no tiene que funcionar: tiene que provocar reacciones autêÂ©nticas. Saber dêÂ³nde estêÂ¡ el lêÂ­mite entre "lo bastante realista" y "demasiado terminado" es una habilidad fundamental.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Calidad Goldilocks, Keynote/Figma como herramienta de prototipado, divisiêÂ³n del trabajo entre Maker/Writer/Asset, ensayo del prototipo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-3-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ‘</span>
-<div><span class="font-medium">Prueba con 5 usuarios en 1 dÃ­a</span><span class="text-neutral-500 text-sm ml-2">- Cinco es el nÃºmero mÃ¡gico</span></div>
+<span class="text-lg">ê°Å¸âÂ</span>
+<div><span class="font-medium">Prueba con 5 usuarios en 1 dêÂ­a</span><span class="text-neutral-500 text-sm ml-2">- Cinco es el nêÂºmero mêÂ¡gico</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Entrevistas estructuradas de 60 minutos con 5 usuarios representativos, mientras el equipo observa desde otra sala y registra patrones en tiempo real.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Nielsen Norman Group muestra que 5 usuarios revelan el 85% de los problemas de usabilidad. MÃ¡s entrevistas tienen rendimientos decrecientes rÃ¡pidamente.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Guion de entrevista, think-aloud protocol, nota en post-it por sala, sniff test de reclutamiento, anÃ¡lisis de patrones en 1 h.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Entrevistas estructuradas de 60 minutos con 5 usuarios representativos, mientras el equipo observa desde otra sala y registra patrones en tiempo real.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Nielsen Norman Group muestra que 5 usuarios revelan el 85% de los problemas de usabilidad. MêÂ¡s entrevistas tienen rendimientos decrecientes rêÂ¡pidamente.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Guion de entrevista, think-aloud protocol, nota en post-it por sala, sniff test de reclutamiento, anêÂ¡lisis de patrones en 1 h.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-3-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ”§</span>
+<span class="text-lg">ê°Å¸âÂ§</span>
 <div><span class="font-medium">Sprint vs. Agile vs. Design Thinking</span><span class="text-neutral-500 text-sm ml-2">- Herramientas complementarias</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">ComparaciÃ³n de los 3 frameworks: cuÃ¡ndo usar cada uno, cÃ³mo se combinan y cÃ³mo evitar confusiones entre los vocabularios y ritmos de cada metodologÃ­a.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos que mezclan las 3 sin criterio crean hibridaciones disfuncionales. Conocer el propÃ³sito de cada herramienta es un requisito previo para combinarlas bien.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Sprint de descubrimiento vs. sprint de entrega, DT para el problema, Sprint para la validaciÃ³n, Agile para el desarrollo, doble diamante.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">ComparaciêÂ³n de los 3 frameworks: cuêÂ¡ndo usar cada uno, cêÂ³mo se combinan y cêÂ³mo evitar confusiones entre los vocabularios y ritmos de cada metodologêÂ­a.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos que mezclan las 3 sin criterio crean hibridaciones disfuncionales. Conocer el propêÂ³sito de cada herramienta es un requisito previo para combinarlas bien.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Sprint de descubrimiento vs. sprint de entrega, DT para el problema, Sprint para la validaciêÂ³n, Agile para el desarrollo, doble diamante.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-3-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ›</span>
-<div><span class="font-medium">Sprint remoto e hÃ­brido</span><span class="text-neutral-500 text-sm ml-2">- La distancia no es una excusa</span></div>
+<span class="text-lg">ê°Å¸Ââº</span>
+<div><span class="font-medium">Sprint remoto e hêÂ­brido</span><span class="text-neutral-500 text-sm ml-2">- La distancia no es una excusa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Adaptaciones del Sprint para equipos distribuidos: herramientas digitales, ajustes de ritmo, tÃ©cnicas de facilitaciÃ³n remota y cÃ³mo mantener la energÃ­a de 5 dÃ­as en un formato asÃ­ncrono-sÃ­ncrono.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">DespuÃ©s de la pandemia, la mayorÃ­a de los equipos de producto son hÃ­bridos o remotos. Adaptar el Sprint a ese contexto sin perder efectividad es una competencia directa.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MURAL/Miro para votar, Loom para Lightning Demos asÃ­ncronas, Lookback.io para pruebas remotas, fatiga de video, ritmo 4+1 (4 dÃ­as intensos + viernes ligero).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Adaptaciones del Sprint para equipos distribuidos: herramientas digitales, ajustes de ritmo, têÂ©cnicas de facilitaciêÂ³n remota y cêÂ³mo mantener la energêÂ­a de 5 dêÂ­as en un formato asêÂ­ncrono-sêÂ­ncrono.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">DespuêÂ©s de la pandemia, la mayorêÂ­a de los equipos de producto son hêÂ­bridos o remotos. Adaptar el Sprint a ese contexto sin perder efectividad es una competencia directa.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MURAL/Miro para votar, Loom para Lightning Demos asêÂ­ncronas, Lookback.io para pruebas remotas, fatiga de video, ritmo 4+1 (4 dêÂ­as intensos + viernes ligero).</p></div>
 </div>
 </div>
 </div>
@@ -778,91 +778,91 @@
 <span class="text-blue-400 font-bold">2.4</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ”€ SCAMPER y lluvia de ideas</h3>
-<p class="text-neutral-400 text-sm">TÃ©cnicas de generaciÃ³n divergente de ideas: desde la lluvia de ideas clÃ¡sica hasta SCAMPER, estructurado para impulsar la creatividad bajo presiÃ³n.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸ââ¬ SCAMPER y lluvia de ideas</h3>
+<p class="text-neutral-400 text-sm">TêÂ©cnicas de generaciêÂ³n divergente de ideas: desde la lluvia de ideas clêÂ¡sica hasta SCAMPER, estructurado para impulsar la creatividad bajo presiêÂ³n.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-4-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸŒŸ</span>
-<div><span class="font-medium">Lluvia de ideas: reglas que funcionan</span><span class="text-neutral-500 text-sm ml-2">- Por quÃ© la mayorÃ­a lo hace mal</span></div>
+<span class="text-lg">ê°Å¸ÅÅ¸</span>
+<div><span class="font-medium">Lluvia de ideas: reglas que funcionan</span><span class="text-neutral-500 text-sm ml-2">- Por quêÂ© la mayorêÂ­a lo hace mal</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Las 7 reglas de la lluvia de ideas de IDEO: posponer los juicios, fomentar ideas descabelladas, construir sobre las ideas de los demÃ¡s, mantener el foco en el tema, una conversaciÃ³n a la vez, usar elementos visuales y buscar cantidad.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una lluvia de ideas sin reglas produce ideas promedio, dominadas por las personas mÃ¡s extrovertidas. Las reglas crean un espacio seguro para que surjan ideas poco comunes.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Bloqueo de la producciÃ³n, holgazanerÃ­a social, escritura de ideas como alternativa, cantidad por encima de calidad, HMW como calentamiento.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Las 7 reglas de la lluvia de ideas de IDEO: posponer los juicios, fomentar ideas descabelladas, construir sobre las ideas de los demêÂ¡s, mantener el foco en el tema, una conversaciêÂ³n a la vez, usar elementos visuales y buscar cantidad.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una lluvia de ideas sin reglas produce ideas promedio, dominadas por las personas mêÂ¡s extrovertidas. Las reglas crean un espacio seguro para que surjan ideas poco comunes.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Bloqueo de la producciêÂ³n, holgazanerêÂ­a social, escritura de ideas como alternativa, cantidad por encima de calidad, HMW como calentamiento.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ”§</span>
-<div><span class="font-medium">SCAMPER: creatividad con una lista de verificaciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- 7 verbos que generan 100 ideas</span></div>
+<span class="text-lg">ê°Å¸âÂ§</span>
+<div><span class="font-medium">SCAMPER: creatividad con una lista de verificaciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- 7 verbos que generan 100 ideas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">SCAMPER: Sustituir, Combinar, Adaptar, Modificar/Magnificar, Proponer nuevos usos, Eliminar, Reorganizar/Revertir. Cada verbo es un Ã¡ngulo forzado sobre el producto/servicio existente.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Cuando el equipo estÃ¡ estancado en mejoras incrementales, SCAMPER obliga a salir de la zona de confort mental con indicaciones estructuradas que rompen el patrÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Lista de verificaciÃ³n de Osborn, fijaciÃ³n funcional, analogÃ­a forzada, inversiÃ³n de supuestos, ejemplos de cada letra de SCAMPER con productos reales.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">SCAMPER: Sustituir, Combinar, Adaptar, Modificar/Magnificar, Proponer nuevos usos, Eliminar, Reorganizar/Revertir. Cada verbo es un êÂ¡ngulo forzado sobre el producto/servicio existente.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Cuando el equipo estêÂ¡ estancado en mejoras incrementales, SCAMPER obliga a salir de la zona de confort mental con indicaciones estructuradas que rompen el patrêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Lista de verificaciêÂ³n de Osborn, fijaciêÂ³n funcional, analogêÂ­a forzada, inversiêÂ³n de supuestos, ejemplos de cada letra de SCAMPER con productos reales.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ•</span>
-<div><span class="font-medium">TÃ©cnicas de calentamiento creativo</span><span class="text-neutral-500 text-sm ml-2">- Calentar antes de crear</span></div>
+<span class="text-lg">ê°Å¸â¢Â</span>
+<div><span class="font-medium">TêÂ©cnicas de calentamiento creativo</span><span class="text-neutral-500 text-sm ml-2">- Calentar antes de crear</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Ejercicios de 5-10 minutos para poner al equipo en modo creativo: 30 cÃ­rculos, Worst Possible Idea, Yes And! y otros juegos de improvisaciÃ³n adaptados a los negocios.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Pasar directamente a una lluvia de ideas sobre un producto en una reuniÃ³n corporativa trae consigo una mentalidad de juicio. El calentamiento calibra el estado mental para la divergencia en minutos.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">30 cÃ­rculos (IDEO), peor idea posible (inversiÃ³n), Â«SÃ­, y...Â» (improvisaciÃ³n), estado de flujo, inhibiciÃ³n social vs. seguridad psicolÃ³gica.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Ejercicios de 5-10 minutos para poner al equipo en modo creativo: 30 cêÂ­rculos, Worst Possible Idea, Yes And! y otros juegos de improvisaciêÂ³n adaptados a los negocios.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Pasar directamente a una lluvia de ideas sobre un producto en una reuniêÂ³n corporativa trae consigo una mentalidad de juicio. El calentamiento calibra el estado mental para la divergencia en minutos.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">30 cêÂ­rculos (IDEO), peor idea posible (inversiêÂ³n), êÂ«SêÂ­, y...êÂ» (improvisaciêÂ³n), estado de flujo, inhibiciêÂ³n social vs. seguridad psicolêÂ³gica.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸŽ¯</span>
+<span class="text-lg">ê°Å¸Å½Â¯</span>
 <div><span class="font-medium">Seleccionar ideas sin matar la creatividad</span><span class="text-neutral-500 text-sm ml-2">- Converger con inteligencia</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">TÃ©cnicas de convergencia: votaciÃ³n con puntos, matriz de impacto x viabilidad, matriz 2x2 de esfuerzo x novedad, y cÃ³mo presentar criterios de selecciÃ³n SIN matar el ambiente creativo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una selecciÃ³n mal facilitada hace que vuelva el HiPPO (Highest Paid Person's Opinion) y mata las ideas que no tienen Â«padrinoÂ» en la sala.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Efecto HiPPO, votaciÃ³n por puntos, matriz 2x2, Â«quÃ© tan extraÃ±a esÂ» como criterio de novedad, portafolio de ideas frente a apuesta Ãºnica.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">TêÂ©cnicas de convergencia: votaciêÂ³n con puntos, matriz de impacto x viabilidad, matriz 2x2 de esfuerzo x novedad, y cêÂ³mo presentar criterios de selecciêÂ³n SIN matar el ambiente creativo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una selecciêÂ³n mal facilitada hace que vuelva el HiPPO (Highest Paid Person's Opinion) y mata las ideas que no tienen êÂ«padrinoêÂ» en la sala.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Efecto HiPPO, votaciêÂ³n por puntos, matriz 2x2, êÂ«quêÂ© tan extraêÂ±a esêÂ» como criterio de novedad, portafolio de ideas frente a apuesta êÂºnica.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸŽ¤</span>
-<div><span class="font-medium">FacilitaciÃ³n de sesiones creativas</span><span class="text-neutral-500 text-sm ml-2">- El facilitador como arquitecto</span></div>
+<span class="text-lg">ê°Å¸Å½Â¤</span>
+<div><span class="font-medium">FacilitaciêÂ³n de sesiones creativas</span><span class="text-neutral-500 text-sm ml-2">- El facilitador como arquitecto</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Competencias del facilitador de sesiones de ideaciÃ³n: diseÃ±o del espacio, gestiÃ³n del tiempo, manejo de bloqueos, cÃ³mo energizar a grupos cansados y neutralizar a quienes dominan la conversaciÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El mismo ejercicio con distintos facilitadores produce resultados drÃ¡sticamente diferentes. La facilitaciÃ³n es una habilidad que se puede aprender y que multiplica el valor de cualquier tÃ©cnica.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Facilitador vs. participante, diseÃ±o del entorno fÃ­sico/digital, timeboxing, Â«parking lotÂ» para desvÃ­os, tÃ©cnica del silencio productivo.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Competencias del facilitador de sesiones de ideaciêÂ³n: diseêÂ±o del espacio, gestiêÂ³n del tiempo, manejo de bloqueos, cêÂ³mo energizar a grupos cansados y neutralizar a quienes dominan la conversaciêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El mismo ejercicio con distintos facilitadores produce resultados drêÂ¡sticamente diferentes. La facilitaciêÂ³n es una habilidad que se puede aprender y que multiplica el valor de cualquier têÂ©cnica.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Facilitador vs. participante, diseêÂ±o del entorno fêÂ­sico/digital, timeboxing, êÂ«parking lotêÂ» para desvêÂ­os, têÂ©cnica del silencio productivo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">âš–</span>
-<div><span class="font-medium">AnalogÃ­as y pensamiento lateral</span><span class="text-neutral-500 text-sm ml-2">- Robar de otros sectores</span></div>
+<span class="text-lg">ê¢Å¡â</span>
+<div><span class="font-medium">AnalogêÂ­as y pensamiento lateral</span><span class="text-neutral-500 text-sm ml-2">- Robar de otros sectores</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Usar analogÃ­as de sectores distantes (naturaleza, deportes, ejÃ©rcito, artes) para trasladar soluciones al problema en cuestiÃ³n: el mÃ©todo Synectics de Gordon.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Las analogÃ­as obligan al cerebro a salir del marco habitual del problema. La biomÃ­mesis, por ejemplo, generÃ³ soluciones de ingenierÃ­a al copiar miles de millones de aÃ±os de optimizaciÃ³n de la naturaleza.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">SinÃ©ctica, analogÃ­a directa frente a personal, biomÃ­mesis, pensamiento lateral de De Bono, los 6 sombreros para pensar aplicados a la ideaciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Usar analogêÂ­as de sectores distantes (naturaleza, deportes, ejêÂ©rcito, artes) para trasladar soluciones al problema en cuestiêÂ³n: el mêÂ©todo Synectics de Gordon.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Las analogêÂ­as obligan al cerebro a salir del marco habitual del problema. La biomêÂ­mesis, por ejemplo, generêÂ³ soluciones de ingenierêÂ­a al copiar miles de millones de aêÂ±os de optimizaciêÂ³n de la naturaleza.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">SinêÂ©ctica, analogêÂ­a directa frente a personal, biomêÂ­mesis, pensamiento lateral de De Bono, los 6 sombreros para pensar aplicados a la ideaciêÂ³n.</p></div>
 </div>
 </div>
 </div>
@@ -878,48 +878,48 @@
 <span class="text-blue-400 font-bold">2.5</span>
 <span class="text-xs text-neutral-500">~35 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸŽ¯ Jobs To Be Done</h3>
-<p class="text-neutral-400 text-sm">Las personas no compran productos: contratan soluciones para un job. El framework de Clayton Christensen que replanteÃ³ cÃ³mo pensar en la competencia.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Å½Â¯ Jobs To Be Done</h3>
+<p class="text-neutral-400 text-sm">Las personas no compran productos: contratan soluciones para un job. El framework de Clayton Christensen que replanteêÂ³ cêÂ³mo pensar en la competencia.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-5-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ“œ</span>
-<div><span class="font-medium">QuÃ© es un Â«jobÂ»</span><span class="text-neutral-500 text-sm ml-2">- Funcional, social y emocional</span></div>
+<span class="text-lg">ê°Å¸âÅ</span>
+<div><span class="font-medium">QuêÂ© es un êÂ«jobêÂ»</span><span class="text-neutral-500 text-sm ml-2">- Funcional, social y emocional</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los jobs son funcionales (hacer algo), sociales (cÃ³mo nos perciben los demÃ¡s) y emocionales (cÃ³mo nos sentimos). Las 3 dimensiones estÃ¡n presentes en cualquier decisiÃ³n de compra.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Enfocarse solo en el trabajo funcional ignora 2/3 de la motivaciÃ³n real. El milkshake de Christensen revelÃ³ que el trabajo matutino era "mantener la mano ocupada y evitar el hambre hasta el almuerzo".</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">DeclaraciÃ³n canÃ³nica del job (cuando [situaciÃ³n], quiero [motivaciÃ³n], para [resultado]), dimensiones funcional/social/emocional, contexto de contrataciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los jobs son funcionales (hacer algo), sociales (cêÂ³mo nos perciben los demêÂ¡s) y emocionales (cêÂ³mo nos sentimos). Las 3 dimensiones estêÂ¡n presentes en cualquier decisiêÂ³n de compra.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Enfocarse solo en el trabajo funcional ignora 2/3 de la motivaciêÂ³n real. El milkshake de Christensen revelêÂ³ que el trabajo matutino era "mantener la mano ocupada y evitar el hambre hasta el almuerzo".</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">DeclaraciêÂ³n canêÂ³nica del job (cuando [situaciêÂ³n], quiero [motivaciêÂ³n], para [resultado]), dimensiones funcional/social/emocional, contexto de contrataciêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-5-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ”</span>
-<div><span class="font-medium">InvestigaciÃ³n de JTBD: entrevistas de contrataciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- La compra como unidad de anÃ¡lisis</span></div>
+<span class="text-lg">ê°Å¸âÂ</span>
+<div><span class="font-medium">InvestigaciêÂ³n de JTBD: entrevistas de contrataciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- La compra como unidad de anêÂ¡lisis</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Entrevistar a los clientes sobre el momento especÃ­fico de la decisiÃ³n de compra/contrataciÃ³n para revelar el trabajo real, no lo que declaran conscientemente.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La investigaciÃ³n tradicional pregunta "Â¿quÃ© quieres?" JTBD pregunta "cuÃ©ntame cuÃ¡ndo decidiste contratar/despedir el producto X". La narrativa revela el job verdadero.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Entrevista de cambio (Intercom), fuerzas del progreso, presiÃ³n/atracciÃ³n/ansiedades/hÃ¡bitos, lÃ­nea de tiempo de la decisiÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Entrevistar a los clientes sobre el momento especêÂ­fico de la decisiêÂ³n de compra/contrataciêÂ³n para revelar el trabajo real, no lo que declaran conscientemente.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La investigaciêÂ³n tradicional pregunta "êÂ¿quêÂ© quieres?" JTBD pregunta "cuêÂ©ntame cuêÂ¡ndo decidiste contratar/despedir el producto X". La narrativa revela el job verdadero.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Entrevista de cambio (Intercom), fuerzas del progreso, presiêÂ³n/atracciêÂ³n/ansiedades/hêÂ¡bitos, lêÂ­nea de tiempo de la decisiêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-5-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ“ˆ</span>
-<div><span class="font-medium">Outcome-Driven Innovation (ODI)</span><span class="text-neutral-500 text-sm ml-2">- Medir el job con mÃ©tricas</span></div>
+<span class="text-lg">ê°Å¸âË</span>
+<div><span class="font-medium">Outcome-Driven Innovation (ODI)</span><span class="text-neutral-500 text-sm ml-2">- Medir el job con mêÂ©tricas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El marco de Tony Ulwick que transforma los jobs en Â«resultados deseadosÂ» medibles: mÃ©tricas que el usuario utiliza para evaluar el Ã©xito al realizar el job.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">ODI conecta JTBD con la cuantificaciÃ³n: los resultados menos atendidos (alto impacto, baja satisfacciÃ³n actual) indican dÃ³nde innovar ofrece el mayor retorno.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El marco de Tony Ulwick que transforma los jobs en êÂ«resultados deseadosêÂ» medibles: mêÂ©tricas que el usuario utiliza para evaluar el êÂ©xito al realizar el job.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">ODI conecta JTBD con la cuantificaciêÂ³n: los resultados menos atendidos (alto impacto, baja satisfacciêÂ³n actual) indican dêÂ³nde innovar ofrece el mayor retorno.</p></div>
 <div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Opportunity score, desired outcome statement, importance x satisfaction matrix, job map de 8 etapas, overserved vs. underserved.</p></div>
 </div>
 </div>
@@ -927,42 +927,42 @@
 <div class="topic-item">
 <button aria-controls="t2-5-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ‘¥</span>
-<div><span class="font-medium">Segmenta por job, no por demografÃ­a</span><span class="text-neutral-500 text-sm ml-2">- Personas vs. situaciones</span></div>
+<span class="text-lg">ê°Å¸âÂ¥</span>
+<div><span class="font-medium">Segmenta por job, no por demografêÂ­a</span><span class="text-neutral-500 text-sm ml-2">- Personas vs. situaciones</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Agrupar a los clientes segÃºn un job similar en vez de por edad o ingresos: personas con perfiles demogrÃ¡ficos opuestos pueden tener el mismo job y responder al mismo producto.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La segmentaciÃ³n demogrÃ¡fica tradicional es imprecisa para predecir el comportamiento de compra. La segmentaciÃ³n por job aumenta la precisiÃ³n de la comunicaciÃ³n y la priorizaciÃ³n de funcionalidades.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">SegmentaciÃ³n basada en jobs, Â«mismo job, diferente personaÂ», cambio de contexto, competidores no obvios (el batido frente al plÃ¡tano o a no comer nada).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Agrupar a los clientes segêÂºn un job similar en vez de por edad o ingresos: personas con perfiles demogrêÂ¡ficos opuestos pueden tener el mismo job y responder al mismo producto.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La segmentaciêÂ³n demogrêÂ¡fica tradicional es imprecisa para predecir el comportamiento de compra. La segmentaciêÂ³n por job aumenta la precisiêÂ³n de la comunicaciêÂ³n y la priorizaciêÂ³n de funcionalidades.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">SegmentaciêÂ³n basada en jobs, êÂ«mismo job, diferente personaêÂ», cambio de contexto, competidores no obvios (el batido frente al plêÂ¡tano o a no comer nada).</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-5-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ”´</span>
+<span class="text-lg">ê°Å¸âÂ´</span>
 <div><span class="font-medium">Competencia por el job</span><span class="text-neutral-500 text-sm ml-2">- Tus rivales son sorprendentes</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Cuando el enfoque es el trabajo por hacer, la competencia se amplÃ­a: Netflix compite con el sueÃ±o, Spotify con las conversaciones entre amigos, Duolingo con Instagram. "No hacer nada" siempre es un competidor.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Las empresas que solo miran a sus competidores directos sufren disrupciones de alternativas que no tenÃ­an en el radar. JTBD revela el espacio competitivo real.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Mapa de competencia basado en jobs, la no adopciÃ³n como mercado, soluciÃ³n provisional, Â«despedir al productoÂ» (despido del producto), teorÃ­a de la disrupciÃ³n de Christensen.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Cuando el enfoque es el trabajo por hacer, la competencia se amplêÂ­a: Netflix compite con el sueêÂ±o, Spotify con las conversaciones entre amigos, Duolingo con Instagram. "No hacer nada" siempre es un competidor.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Las empresas que solo miran a sus competidores directos sufren disrupciones de alternativas que no tenêÂ­an en el radar. JTBD revela el espacio competitivo real.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Mapa de competencia basado en jobs, la no adopciêÂ³n como mercado, soluciêÂ³n provisional, êÂ«despedir al productoêÂ» (despido del producto), teorêÂ­a de la disrupciêÂ³n de Christensen.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-5-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ¢</span>
+<span class="text-lg">ê°Å¸ÂÂ¢</span>
 <div><span class="font-medium">JTBD en la estrategia de producto</span><span class="text-neutral-500 text-sm ml-2">- Del insight al roadmap</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-5-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">CÃ³mo usar insights de JTBD para priorizar funcionalidades, definir el posicionamiento y crear un roadmap orientado a jobs en lugar de a funcionalidades solicitadas por usuarios vociferantes.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un roadmap de funcionalidades sin JTBD es una lista de deseos. Con JTBD, cada funcionalidad tiene una justificaciÃ³n clara: "Â¿quÃ© tarea ayuda a realizar mejor esta funcionalidad?"</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Hoja de ruta basada en jobs, Ã¡rbol de oportunidades y soluciones (Teresa Torres), Â«resultados por encima de entregablesÂ», jobs como unidad de medida del valor, abandono de funcionalidades por jobs obsoletos.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">CêÂ³mo usar insights de JTBD para priorizar funcionalidades, definir el posicionamiento y crear un roadmap orientado a jobs en lugar de a funcionalidades solicitadas por usuarios vociferantes.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un roadmap de funcionalidades sin JTBD es una lista de deseos. Con JTBD, cada funcionalidad tiene una justificaciêÂ³n clara: "êÂ¿quêÂ© tarea ayuda a realizar mejor esta funcionalidad?"</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Hoja de ruta basada en jobs, êÂ¡rbol de oportunidades y soluciones (Teresa Torres), êÂ«resultados por encima de entregablesêÂ», jobs como unidad de medida del valor, abandono de funcionalidades por jobs obsoletos.</p></div>
 </div>
 </div>
 </div>
@@ -978,91 +978,91 @@
 <span class="text-blue-400 font-bold">2.6</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ§® OKR para la innovaciÃ³n</h3>
-<p class="text-neutral-400 text-sm">Alinear la ambiciÃ³n y el enfoque sin rigidizar al equipo: cÃ³mo Google, Intel y Spotify usan Objectives and Key Results para escalar la innovaciÃ³n.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Â® OKR para la innovaciêÂ³n</h3>
+<p class="text-neutral-400 text-sm">Alinear la ambiciêÂ³n y el enfoque sin rigidizar al equipo: cêÂ³mo Google, Intel y Spotify usan Objectives and Key Results para escalar la innovaciêÂ³n.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-6-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸŽ¯</span>
-<div><span class="font-medium">AnatomÃ­a de un buen OKR</span><span class="text-neutral-500 text-sm ml-2">- El O y el KR no son lo mismo</span></div>
+<span class="text-lg">ê°Å¸Å½Â¯</span>
+<div><span class="font-medium">AnatomêÂ­a de un buen OKR</span><span class="text-neutral-500 text-sm ml-2">- El O y el KR no son lo mismo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Objective = direcciÃ³n cualitativa inspiradora. Key Results = entre 3 y 5 mÃ©tricas cuantitativas que demuestran que se alcanzÃ³ el objetivo. Sin mÃ©tricas, es una misiÃ³n; sin direcciÃ³n, es un KPI aislado.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La mayorÃ­a de los OKR mal redactados son KPI disfrazados ("aumentar las ventas en 10%"). Los OKR de innovaciÃ³n exigen metas ambiciosas que superen el statu quo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Moonshot OKRs (70% es Ã©xito), rooftop OKRs (operativos), leading vs. lagging indicators, OKR de input vs. output, regla de Â«cÃ³mo sabremos que llegamos allÃ­Â».</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Objective = direcciêÂ³n cualitativa inspiradora. Key Results = entre 3 y 5 mêÂ©tricas cuantitativas que demuestran que se alcanzêÂ³ el objetivo. Sin mêÂ©tricas, es una misiêÂ³n; sin direcciêÂ³n, es un KPI aislado.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La mayorêÂ­a de los OKR mal redactados son KPI disfrazados ("aumentar las ventas en 10%"). Los OKR de innovaciêÂ³n exigen metas ambiciosas que superen el statu quo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Moonshot OKRs (70% es êÂ©xito), rooftop OKRs (operativos), leading vs. lagging indicators, OKR de input vs. output, regla de êÂ«cêÂ³mo sabremos que llegamos allêÂ­êÂ».</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸŒ</span>
-<div><span class="font-medium">OKR de innovaciÃ³n vs. operaciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- Dos velocidades en la misma empresa</span></div>
+<span class="text-lg">ê°Å¸ÅÂ</span>
+<div><span class="font-medium">OKR de innovaciêÂ³n vs. operaciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- Dos velocidades en la misma empresa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los OKR de innovaciÃ³n (explorar) y los de operaciÃ³n (explotar) tienen ritmos, tolerancias al fracaso y criterios de Ã©xito completamente diferentes, y deben coexistir.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Aplicar el mismo OKR operativo a los equipos de innovaciÃ³n es una receta para el fracaso: la tolerancia al riesgo y las mÃ©tricas de progreso son fundamentalmente distintas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ambidestreza organizacional mediante OKR, horizonte 1/2/3 de McKinsey como marco de OKR, cadencia trimestral vs. anual, OKR de aprendizaje para la innovaciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los OKR de innovaciêÂ³n (explorar) y los de operaciêÂ³n (explotar) tienen ritmos, tolerancias al fracaso y criterios de êÂ©xito completamente diferentes, y deben coexistir.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Aplicar el mismo OKR operativo a los equipos de innovaciêÂ³n es una receta para el fracaso: la tolerancia al riesgo y las mêÂ©tricas de progreso son fundamentalmente distintas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ambidestreza organizacional mediante OKR, horizonte 1/2/3 de McKinsey como marco de OKR, cadencia trimestral vs. anual, OKR de aprendizaje para la innovaciêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ“ˆ</span>
-<div><span class="font-medium">Cascada vs. alineaciÃ³n bidireccional</span><span class="text-neutral-500 text-sm ml-2">- Â¿JerarquÃ­a o autonomÃ­a?</span></div>
+<span class="text-lg">ê°Å¸âË</span>
+<div><span class="font-medium">Cascada vs. alineaciêÂ³n bidireccional</span><span class="text-neutral-500 text-sm ml-2">- êÂ¿JerarquêÂ­a o autonomêÂ­a?</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los OKR no deben Â«desplegarse en cascadaÂ» de arriba hacia abajo como las metas tradicionales: lo ideal es que el 50-60% se defina de abajo hacia arriba, alineado con los objetivos de la empresa.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un OKR en cascada se convierte en burocracia disfrazada. El poder del sistema estÃ¡ en la alineaciÃ³n autÃ³noma: cada equipo contribuye al objetivo mayor con libertad para definir el Â«cÃ³moÂ».</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">OKR bidireccional (John Doerr), alineaciÃ³n vs. cascada, CFR (Conversations, Feedback, Recognition), OKR como conversaciÃ³n, no contrato.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los OKR no deben êÂ«desplegarse en cascadaêÂ» de arriba hacia abajo como las metas tradicionales: lo ideal es que el 50-60% se defina de abajo hacia arriba, alineado con los objetivos de la empresa.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un OKR en cascada se convierte en burocracia disfrazada. El poder del sistema estêÂ¡ en la alineaciêÂ³n autêÂ³noma: cada equipo contribuye al objetivo mayor con libertad para definir el êÂ«cêÂ³moêÂ».</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">OKR bidireccional (John Doerr), alineaciêÂ³n vs. cascada, CFR (Conversations, Feedback, Recognition), OKR como conversaciêÂ³n, no contrato.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ•</span>
+<span class="text-lg">ê°Å¸â¢Â</span>
 <div><span class="font-medium">Rituales del ciclo OKR</span><span class="text-neutral-500 text-sm ml-2">- El sistema y los rituales juntos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los rituales que hacen funcionar el sistema: planificaciÃ³n trimestral (escribir), check-in semanal (actualizar confidence), retrospectiva (aprender), grading final (puntuar sin castigar).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un OKR sin rituales de seguimiento se convierte en un documento olvidado. Los rituales son lo que transforma el framework en un hÃ¡bito de ejecuciÃ³n y aprendizaje continuo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">PuntuaciÃ³n de confianza (0.0-1.0), calificaciÃ³n de 0.7 como Ã©xito, Â«configurar y olvidarÂ» como antipatrÃ³n, puntuaciÃ³n de OKR sin consecuencias salariales y celebraciÃ³n del aprendizaje.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los rituales que hacen funcionar el sistema: planificaciêÂ³n trimestral (escribir), check-in semanal (actualizar confidence), retrospectiva (aprender), grading final (puntuar sin castigar).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un OKR sin rituales de seguimiento se convierte en un documento olvidado. Los rituales son lo que transforma el framework en un hêÂ¡bito de ejecuciêÂ³n y aprendizaje continuo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">PuntuaciêÂ³n de confianza (0.0-1.0), calificaciêÂ³n de 0.7 como êÂ©xito, êÂ«configurar y olvidarêÂ» como antipatrêÂ³n, puntuaciêÂ³n de OKR sin consecuencias salariales y celebraciêÂ³n del aprendizaje.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">âš–</span>
-<div><span class="font-medium">OKR y el problema de la remuneraciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- No lo vincules al bono</span></div>
+<span class="text-lg">ê¢Å¡â</span>
+<div><span class="font-medium">OKR y el problema de la remuneraciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- No lo vincules al bono</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Por quÃ© los OKR vinculados a bonos destruyen el sistema: los equipos fijan metas fÃ¡ciles (sandbagging), pierden la ambiciÃ³n y los OKR se convierten en un juego polÃ­tico para proteger el salario.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Google, Intel y la mayorÃ­a de los casos de Ã©xito separan explÃ­citamente los OKR de las evaluaciones de desempeÃ±o. Entender por quÃ© es esencial para defender el sistema en tu empresa.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Sandbagging, inflaciÃ³n de calificaciones, OKR vs. MBO (Management by Objectives), separaciÃ³n entre OKR y desempeÃ±o, Â«superpoderes de John DoerrÂ»: enfoque, alineaciÃ³n, seguimiento, aspiraciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Por quêÂ© los OKR vinculados a bonos destruyen el sistema: los equipos fijan metas fêÂ¡ciles (sandbagging), pierden la ambiciêÂ³n y los OKR se convierten en un juego polêÂ­tico para proteger el salario.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Google, Intel y la mayorêÂ­a de los casos de êÂ©xito separan explêÂ­citamente los OKR de las evaluaciones de desempeêÂ±o. Entender por quêÂ© es esencial para defender el sistema en tu empresa.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Sandbagging, inflaciêÂ³n de calificaciones, OKR vs. MBO (Management by Objectives), separaciêÂ³n entre OKR y desempeêÂ±o, êÂ«superpoderes de John DoerrêÂ»: enfoque, alineaciêÂ³n, seguimiento, aspiraciêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-6-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸš€</span>
+<span class="text-lg">ê°Å¸Å¡â¬</span>
 <div><span class="font-medium">Implementar OKR desde cero</span><span class="text-neutral-500 text-sm ml-2">- Piloto de 1 trimestre</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-6-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">CÃ³mo estructurar el piloto de OKR en 1 trimestre: elegir 1-2 equipos, facilitar el proceso de redacciÃ³n, definir rituales mÃ­nimos y recoger aprendizajes antes de escalar.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Implementar OKR en toda la empresa de una sola vez es el camino mÃ¡s rÃ¡pido al rechazo. El piloto controlado genera confianza organizacional y permite hacer ajustes sin riesgo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">CampeÃ³n de OKR, software de seguimiento (Lattice, Perdoo, Google Sheets), resistencias comunes (Â«una metodologÃ­a mÃ¡sÂ»), quick win para generar buy-in, escalamiento en el segundo trimestre.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">CêÂ³mo estructurar el piloto de OKR en 1 trimestre: elegir 1-2 equipos, facilitar el proceso de redacciêÂ³n, definir rituales mêÂ­nimos y recoger aprendizajes antes de escalar.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Implementar OKR en toda la empresa de una sola vez es el camino mêÂ¡s rêÂ¡pido al rechazo. El piloto controlado genera confianza organizacional y permite hacer ajustes sin riesgo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">CampeêÂ³n de OKR, software de seguimiento (Lattice, Perdoo, Google Sheets), resistencias comunes (êÂ«una metodologêÂ­a mêÂ¡sêÂ»), quick win para generar buy-in, escalamiento en el segundo trimestre.</p></div>
 </div>
 </div>
 </div>
@@ -1078,91 +1078,91 @@
 <span class="text-blue-400 font-bold">2.7</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ”­ Creatividad sistemÃ¡tica</h3>
-<p class="text-neutral-400 text-sm">TRIZ y mÃ©todos para la creatividad bajo demanda: cÃ³mo los ingenieros soviÃ©ticos descubrieron que la innovaciÃ³n tiene patrones repetidos y catalogables.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ­ Creatividad sistemêÂ¡tica</h3>
+<p class="text-neutral-400 text-sm">TRIZ y mêÂ©todos para la creatividad bajo demanda: cêÂ³mo los ingenieros soviêÂ©ticos descubrieron que la innovaciêÂ³n tiene patrones repetidos y catalogables.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-7-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸŽ‰</span>
-<div><span class="font-medium">TRIZ: orÃ­genes y principios</span><span class="text-neutral-500 text-sm ml-2">- 400.000 patentes estudiadas</span></div>
+<span class="text-lg">ê°Å¸Å½â°</span>
+<div><span class="font-medium">TRIZ: orêÂ­genes y principios</span><span class="text-neutral-500 text-sm ml-2">- 400.000 patentes estudiadas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Genrich Altshuller analizÃ³ 400.000 patentes soviÃ©ticas y descubriÃ³ que el 95% de los problemas de invenciÃ³n ya se habÃ­an resuelto en otro campo, y catalogÃ³ 40 principios inventivos recurrentes.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">TRIZ demuestra que la creatividad tiene estructura. En lugar de esperar una inspiraciÃ³n espontÃ¡nea, aplicas principios catalogados para resolver contradicciones tÃ©cnicas y fÃ­sicas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">40 principios inventivos, matriz de contradicciones, Ideality (soluciÃ³n ideal), Contradiction Matrix, niveles de innovaciÃ³n (del 1 al 5).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Genrich Altshuller analizêÂ³ 400.000 patentes soviêÂ©ticas y descubriêÂ³ que el 95% de los problemas de invenciêÂ³n ya se habêÂ­an resuelto en otro campo, y catalogêÂ³ 40 principios inventivos recurrentes.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">TRIZ demuestra que la creatividad tiene estructura. En lugar de esperar una inspiraciêÂ³n espontêÂ¡nea, aplicas principios catalogados para resolver contradicciones têÂ©cnicas y fêÂ­sicas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">40 principios inventivos, matriz de contradicciones, Ideality (soluciêÂ³n ideal), Contradiction Matrix, niveles de innovaciêÂ³n (del 1 al 5).</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-7-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ”§</span>
-<div><span class="font-medium">Contradicciones y cÃ³mo resolverlas</span><span class="text-neutral-500 text-sm ml-2">- El nÃºcleo del mÃ©todo</span></div>
+<span class="text-lg">ê°Å¸âÂ§</span>
+<div><span class="font-medium">Contradicciones y cêÂ³mo resolverlas</span><span class="text-neutral-500 text-sm ml-2">- El nêÂºcleo del mêÂ©todo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">TRIZ identifica 2 tipos: contradicciÃ³n tÃ©cnica (mejorar A empeora B) y contradicciÃ³n fÃ­sica (el mismo elemento necesita tener la propiedad X y no-X al mismo tiempo).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La mayorÃ­a de los problemas tÃ©cnicos son trade-offs disfrazados. Nombrar la contradicciÃ³n con precisiÃ³n orienta hacia los principios inventivos adecuados y evita soluciones de compromiso mediocres.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">ContradicciÃ³n tÃ©cnica (matriz 39x39), contradicciÃ³n fÃ­sica (separaciÃ³n espacial/temporal/condicional), IFR (resultado final ideal), principio de segmentaciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">TRIZ identifica 2 tipos: contradicciêÂ³n têÂ©cnica (mejorar A empeora B) y contradicciêÂ³n fêÂ­sica (el mismo elemento necesita tener la propiedad X y no-X al mismo tiempo).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La mayorêÂ­a de los problemas têÂ©cnicos son trade-offs disfrazados. Nombrar la contradicciêÂ³n con precisiêÂ³n orienta hacia los principios inventivos adecuados y evita soluciones de compromiso mediocres.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">ContradicciêÂ³n têÂ©cnica (matriz 39x39), contradicciêÂ³n fêÂ­sica (separaciêÂ³n espacial/temporal/condicional), IFR (resultado final ideal), principio de segmentaciêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-7-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">âš¡</span>
-<div><span class="font-medium">SIT: Pensamiento Inventivo SistemÃ¡tico</span><span class="text-neutral-500 text-sm ml-2">- TRIZ simplificado para negocios</span></div>
+<span class="text-lg">ê¢Å¡Â¡</span>
+<div><span class="font-medium">SIT: Pensamiento Inventivo SistemêÂ¡tico</span><span class="text-neutral-500 text-sm ml-2">- TRIZ simplificado para negocios</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">SIT (Systematic Inventive Thinking), de Jacob Goldenberg y Roni Horowitz, destila TRIZ en 5 plantillas: SustracciÃ³n, MultiplicaciÃ³n, DivisiÃ³n, UnificaciÃ³n de tareas y Dependencia de atributos.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">SIT se puede aplicar a la innovaciÃ³n de productos y servicios sin formaciÃ³n en ingenierÃ­a. Harvard Business Review documentÃ³ que SIT produce mÃ¡s ideas viables que el brainstorming libre.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">5 plantillas SIT, supuesto de Â«closed worldÂ», function follows form (inverso del DT), ejemplos de productos (iPod, bolÃ­grafo Bic, Swiffer).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">SIT (Systematic Inventive Thinking), de Jacob Goldenberg y Roni Horowitz, destila TRIZ en 5 plantillas: SustracciêÂ³n, MultiplicaciêÂ³n, DivisiêÂ³n, UnificaciêÂ³n de tareas y Dependencia de atributos.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">SIT se puede aplicar a la innovaciêÂ³n de productos y servicios sin formaciêÂ³n en ingenierêÂ­a. Harvard Business Review documentêÂ³ que SIT produce mêÂ¡s ideas viables que el brainstorming libre.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">5 plantillas SIT, supuesto de êÂ«closed worldêÂ», function follows form (inverso del DT), ejemplos de productos (iPod, bolêÂ­grafo Bic, Swiffer).</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-7-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸŒ</span>
-<div><span class="font-medium">Creatividad distribuida: crowdsourcing de innovaciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- La multitud como laboratorio</span></div>
+<span class="text-lg">ê°Å¸ÅÂ</span>
+<div><span class="font-medium">Creatividad distribuida: crowdsourcing de innovaciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- La multitud como laboratorio</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Plataformas como InnoCentive, Kaggle y Topcoder demuestran que las comunidades externas resuelven problemas tÃ©cnicos complejos mÃ¡s rÃ¡pido y a menor costo que el Ã¡rea interna de I+D.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Eli Lilly, NASA y P&amp;G demostraron un ROI enorme en la innovaciÃ³n mediante crowdsourcing. El desafÃ­o no es la plataforma, sino formular el problema de forma que alguien externo pueda resolverlo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Estudios de caso de InnoCentive, premio frente a contrato como motivaciÃ³n, descomposiciÃ³n de problemas para la colaboraciÃ³n colectiva, propiedad intelectual en el crowdsourcing, filtros de calidad.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Plataformas como InnoCentive, Kaggle y Topcoder demuestran que las comunidades externas resuelven problemas têÂ©cnicos complejos mêÂ¡s rêÂ¡pido y a menor costo que el êÂ¡rea interna de I+D.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Eli Lilly, NASA y P&amp;G demostraron un ROI enorme en la innovaciêÂ³n mediante crowdsourcing. El desafêÂ­o no es la plataforma, sino formular el problema de forma que alguien externo pueda resolverlo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Estudios de caso de InnoCentive, premio frente a contrato como motivaciêÂ³n, descomposiciêÂ³n de problemas para la colaboraciêÂ³n colectiva, propiedad intelectual en el crowdsourcing, filtros de calidad.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-7-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ§ </span>
-<div><span class="font-medium">Creatividad individual vs. colectiva</span><span class="text-neutral-500 text-sm ml-2">- CuÃ¡ndo necesitas ambos</span></div>
+<span class="text-lg">ê°Å¸Â§Â </span>
+<div><span class="font-medium">Creatividad individual vs. colectiva</span><span class="text-neutral-500 text-sm ml-2">- CuêÂ¡ndo necesitas ambos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La investigaciÃ³n de Adam Grant y Charlan Nemeth muestra lo siguiente: la creatividad individual produce mÃ¡s novedad; la colectiva, mÃ¡s refinamiento. El diseÃ±o de las sesiones debe reflejar el objetivo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El groupthink es real. Los equipos que siempre idean juntos convergen en el promedio del grupo. Alternar ciclos individuales y colectivos maximiza la calidad y la cantidad de ideas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Brainwriting 6-3-5, ciclo individual â†’ grupo â†’ individual, devil's advocate como rol estructurado, disenso productivo, investigaciÃ³n de Charlan Nemeth sobre la minorÃ­a creativa.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La investigaciêÂ³n de Adam Grant y Charlan Nemeth muestra lo siguiente: la creatividad individual produce mêÂ¡s novedad; la colectiva, mêÂ¡s refinamiento. El diseêÂ±o de las sesiones debe reflejar el objetivo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El groupthink es real. Los equipos que siempre idean juntos convergen en el promedio del grupo. Alternar ciclos individuales y colectivos maximiza la calidad y la cantidad de ideas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Brainwriting 6-3-5, ciclo individual ê¢â â grupo ê¢â â individual, devil's advocate como rol estructurado, disenso productivo, investigaciêÂ³n de Charlan Nemeth sobre la minorêÂ­a creativa.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-7-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ</span>
+<span class="text-lg">ê°Å¸ÂÂ</span>
 <div><span class="font-medium">Un entorno que amplifica la creatividad</span><span class="text-neutral-500 text-sm ml-2">- El espacio como herramienta</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-7-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Csikszentmihalyi, Amabile y las investigaciones en neurociencia muestran que el espacio fÃ­sico y digital afecta el resultado creativo: el color, el ruido, la luz, la altura del techo y la Â«distracciÃ³n accidentalÂ» influyen en los resultados.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La creatividad no surge solo del individuo: surge de la interacciÃ³n entre el individuo y el contexto. DiseÃ±ar el entorno de innovaciÃ³n es una palanca infrautilizada con un ROI medible.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Laboratorios de innovaciÃ³n, efecto del Â«escritorio desordenadoÂ», ruido ambiental a 70dB, luz natural, diseÃ±o del campus de Pixar, Â«accidentes felicesÂ» como diseÃ±o intencional, espacio de transiciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Csikszentmihalyi, Amabile y las investigaciones en neurociencia muestran que el espacio fêÂ­sico y digital afecta el resultado creativo: el color, el ruido, la luz, la altura del techo y la êÂ«distracciêÂ³n accidentalêÂ» influyen en los resultados.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La creatividad no surge solo del individuo: surge de la interacciêÂ³n entre el individuo y el contexto. DiseêÂ±ar el entorno de innovaciêÂ³n es una palanca infrautilizada con un ROI medible.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Laboratorios de innovaciêÂ³n, efecto del êÂ«escritorio desordenadoêÂ», ruido ambiental a 70dB, luz natural, diseêÂ±o del campus de Pixar, êÂ«accidentes felicesêÂ» como diseêÂ±o intencional, espacio de transiciêÂ³n.</p></div>
 </div>
 </div>
 </div>
@@ -1178,91 +1178,91 @@
 <span class="text-blue-400 font-bold">2.8</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ”¨ Prototipado rÃ¡pido</h3>
-<p class="text-neutral-400 text-sm">La fidelidad adecuada, en el momento adecuado y al menor costo: el espectro de prototipado que va del papel al cÃ³digo en producciÃ³n.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ¨ Prototipado rêÂ¡pido</h3>
+<p class="text-neutral-400 text-sm">La fidelidad adecuada, en el momento adecuado y al menor costo: el espectro de prototipado que va del papel al cêÂ³digo en producciêÂ³n.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-8-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ“„</span>
-<div><span class="font-medium">Espectro de fidelidad</span><span class="text-neutral-500 text-sm ml-2">- Del papel al cÃ³digo</span></div>
+<span class="text-lg">ê°Å¸ââ</span>
+<div><span class="font-medium">Espectro de fidelidad</span><span class="text-neutral-500 text-sm ml-2">- Del papel al cêÂ³digo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El continuo del prototipado: papel (bajo costo, rÃ¡pido), wireframe (estructura), mockup (visual), prototipo interactivo, proof of concept (tÃ©cnico), MVP (producciÃ³n mÃ­nima).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La fidelidad adecuada depende de la pregunta. Una fidelidad alta demasiado pronto mata la retroalimentaciÃ³n; una fidelidad baja demasiado tarde no valida lo que debe validarse. Un mapeo correcto ahorra semanas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Prototipo en papel, wireframe lo-fi/hi-fi, prototipo de Figma, Storybook, spike tÃ©cnico, MVP de producciÃ³n, Â«prototipo como preguntaÂ».</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El continuo del prototipado: papel (bajo costo, rêÂ¡pido), wireframe (estructura), mockup (visual), prototipo interactivo, proof of concept (têÂ©cnico), MVP (producciêÂ³n mêÂ­nima).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La fidelidad adecuada depende de la pregunta. Una fidelidad alta demasiado pronto mata la retroalimentaciêÂ³n; una fidelidad baja demasiado tarde no valida lo que debe validarse. Un mapeo correcto ahorra semanas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Prototipo en papel, wireframe lo-fi/hi-fi, prototipo de Figma, Storybook, spike têÂ©cnico, MVP de producciêÂ³n, êÂ«prototipo como preguntaêÂ».</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-8-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸŽ¶</span>
-<div><span class="font-medium">Prototipo fÃ­sico y digital</span><span class="text-neutral-500 text-sm ml-2">- Hardware, software y servicio</span></div>
+<span class="text-lg">ê°Å¸Å½Â¶</span>
+<div><span class="font-medium">Prototipo fêÂ­sico y digital</span><span class="text-neutral-500 text-sm ml-2">- Hardware, software y servicio</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">TÃ©cnicas especÃ­ficas para hardware (cartÃ³n, espuma, impresiÃ³n 3D, Arduino), software (Figma, Framer, no-code), servicios (juego de roles, blueprint de servicio con actores, Mago de Oz).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Cada dominio tiene sus propias herramientas. Los innovadores que se mueven entre hardware, software y servicios multiplican sus opciones de prototipado y aceleran la validaciÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Prototipo de cartÃ³n, prototipo con Arduino, no-code (Bubble, Webflow), service blueprint en borrador, juego de roles para servicios, "prueba de olfato" del prototipo.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">TêÂ©cnicas especêÂ­ficas para hardware (cartêÂ³n, espuma, impresiêÂ³n 3D, Arduino), software (Figma, Framer, no-code), servicios (juego de roles, blueprint de servicio con actores, Mago de Oz).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Cada dominio tiene sus propias herramientas. Los innovadores que se mueven entre hardware, software y servicios multiplican sus opciones de prototipado y aceleran la validaciêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Prototipo de cartêÂ³n, prototipo con Arduino, no-code (Bubble, Webflow), service blueprint en borrador, juego de roles para servicios, "prueba de olfato" del prototipo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-8-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ‘</span>
-<div><span class="font-medium">Probar el prototipo adecuado con la pregunta adecuada</span><span class="text-neutral-500 text-sm ml-2">- HipÃ³tesis antes de construir</span></div>
+<span class="text-lg">ê°Å¸âÂ</span>
+<div><span class="font-medium">Probar el prototipo adecuado con la pregunta adecuada</span><span class="text-neutral-500 text-sm ml-2">- HipêÂ³tesis antes de construir</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Antes de prototipar, formula la hipÃ³tesis que probarÃ¡ el prototipo. "Los usuarios pagarÃ¡n X por Y" es la hipÃ³tesis; el prototipo es el experimento que la confirma o refuta.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Sin una hipÃ³tesis clara, la prueba produce datos ambiguos. La pregunta define la fidelidad necesaria: probar el atractivo visual exige una propuesta visual; probar un flujo exige interactividad.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Supuesto de riesgo de la hipÃ³tesis primero, tarjeta de prueba (Strategyzer), tarjeta de aprendizaje, criterios de aprobaciÃ³n/rechazo predefinidos, invalidaciÃ³n frente a validaciÃ³n parcial.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Antes de prototipar, formula la hipêÂ³tesis que probarêÂ¡ el prototipo. "Los usuarios pagarêÂ¡n X por Y" es la hipêÂ³tesis; el prototipo es el experimento que la confirma o refuta.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Sin una hipêÂ³tesis clara, la prueba produce datos ambiguos. La pregunta define la fidelidad necesaria: probar el atractivo visual exige una propuesta visual; probar un flujo exige interactividad.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Supuesto de riesgo de la hipêÂ³tesis primero, tarjeta de prueba (Strategyzer), tarjeta de aprendizaje, criterios de aprobaciêÂ³n/rechazo predefinidos, invalidaciêÂ³n frente a validaciêÂ³n parcial.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-8-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ“Š</span>
-<div><span class="font-medium">IteraciÃ³n rÃ¡pida y documentaciÃ³n mÃ­nima</span><span class="text-neutral-500 text-sm ml-2">- Versionar sin burocracia</span></div>
+<span class="text-lg">ê°Å¸âÅ </span>
+<div><span class="font-medium">IteraciêÂ³n rêÂ¡pida y documentaciêÂ³n mêÂ­nima</span><span class="text-neutral-500 text-sm ml-2">- Versionar sin burocracia</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Documenta lo suficiente para no perder el aprendizaje sin crear burocracia que ralentice la iteraciÃ³n: una foto del prototipo + 3 viÃ±etas de aprendizajes + decisiÃ³n = registro adecuado.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos que documentan demasiado iteran lentamente. Los que documentan muy poco repiten errores. Encontrar el mÃ­nimo viable de documentaciÃ³n es hallar el punto de equilibrio.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Tarjeta de aprendizaje, "documentaciÃ³n justa y necesaria", versiÃ³n en el nombre del archivo vs. Git, cementerio de supuestos, registro de decisiones de 1 pÃ¡rrafo.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Documenta lo suficiente para no perder el aprendizaje sin crear burocracia que ralentice la iteraciêÂ³n: una foto del prototipo + 3 viêÂ±etas de aprendizajes + decisiêÂ³n = registro adecuado.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos que documentan demasiado iteran lentamente. Los que documentan muy poco repiten errores. Encontrar el mêÂ­nimo viable de documentaciêÂ³n es hallar el punto de equilibrio.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Tarjeta de aprendizaje, "documentaciêÂ³n justa y necesaria", versiêÂ³n en el nombre del archivo vs. Git, cementerio de supuestos, registro de decisiones de 1 pêÂ¡rrafo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-8-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ”¥</span>
+<span class="text-lg">ê°Å¸âÂ¥</span>
 <div><span class="font-medium">Fail fast: cultura del prototipo desechable</span><span class="text-neutral-500 text-sm ml-2">- Cero apego al trabajo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La capacidad organizacional de descartar un prototipo que no se validÃ³ sin drama â€”tratando el descarte como informaciÃ³n valiosa, no como fracaso.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El apego al trabajo invertido (sunk cost fallacy) es el mayor enemigo de la iteraciÃ³n rÃ¡pida. Los equipos con una cultura de descarte llegan mucho mÃ¡s rÃ¡pido al producto adecuado.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Falacia del costo hundido, Â«kill your darlingsÂ», prototipo como hipÃ³tesis (no como producto), celebraciÃ³n de la invalidaciÃ³n, Â«what did we learnÂ» como ritual de cierre.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La capacidad organizacional de descartar un prototipo que no se validêÂ³ sin drama ê¢â¬âtratando el descarte como informaciêÂ³n valiosa, no como fracaso.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El apego al trabajo invertido (sunk cost fallacy) es el mayor enemigo de la iteraciêÂ³n rêÂ¡pida. Los equipos con una cultura de descarte llegan mucho mêÂ¡s rêÂ¡pido al producto adecuado.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Falacia del costo hundido, êÂ«kill your darlingsêÂ», prototipo como hipêÂ³tesis (no como producto), celebraciêÂ³n de la invalidaciêÂ³n, êÂ«what did we learnêÂ» como ritual de cierre.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-8-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ¢</span>
+<span class="text-lg">ê°Å¸ÂÂ¢</span>
 <div><span class="font-medium">Prototipado en hardware vs. software corporativo</span><span class="text-neutral-500 text-sm ml-2">- Las restricciones cambian las reglas del juego</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-8-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Las restricciones corporativas (cumplimiento normativo, integraciÃ³n de sistemas heredados, aprobaciÃ³n de TI) cambian lo que se puede prototipar y a quÃ© velocidad, y cÃ³mo navegar esto sin estancarse.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Ignorar las restricciones corporativas lleva a prototipos que nunca llegan a producciÃ³n. Entender el Â«sandbox seguroÂ» para crear prototipos dentro de grandes empresas marca la diferencia entre la teorÃ­a y la prÃ¡ctica.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Sandbox de innovaciÃ³n, shadow IT vs. TI aprobado, prototipo con prioridad en el cumplimiento, Â«pedir perdÃ³n vs. pedir permisoÂ», usuario interno como cliente inicial de prueba.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Las restricciones corporativas (cumplimiento normativo, integraciêÂ³n de sistemas heredados, aprobaciêÂ³n de TI) cambian lo que se puede prototipar y a quêÂ© velocidad, y cêÂ³mo navegar esto sin estancarse.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Ignorar las restricciones corporativas lleva a prototipos que nunca llegan a producciêÂ³n. Entender el êÂ«sandbox seguroêÂ» para crear prototipos dentro de grandes empresas marca la diferencia entre la teorêÂ­a y la prêÂ¡ctica.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Sandbox de innovaciêÂ³n, shadow IT vs. TI aprobado, prototipo con prioridad en el cumplimiento, êÂ«pedir perdêÂ³n vs. pedir permisoêÂ», usuario interno como cliente inicial de prueba.</p></div>
 </div>
 </div>
 </div>
@@ -1278,91 +1278,91 @@
 <span class="text-blue-400 font-bold">2.9</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ” Ciclos de retroalimentaciÃ³n</h3>
-<p class="text-neutral-400 text-sm">Acortar el ciclo entre hacer y aprender: cÃ³mo los sistemas de retroalimentaciÃ³n rÃ¡pida cambian la velocidad de innovaciÃ³n de las organizaciones.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ Ciclos de retroalimentaciêÂ³n</h3>
+<p class="text-neutral-400 text-sm">Acortar el ciclo entre hacer y aprender: cêÂ³mo los sistemas de retroalimentaciêÂ³n rêÂ¡pida cambian la velocidad de innovaciêÂ³n de las organizaciones.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-9-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ”„</span>
-<div><span class="font-medium">Bucles de retroalimentaciÃ³n: anatomÃ­a</span><span class="text-neutral-500 text-sm ml-2">- Refuerzo vs. equilibrio</span></div>
+<span class="text-lg">ê°Å¸ââ</span>
+<div><span class="font-medium">Bucles de retroalimentaciêÂ³n: anatomêÂ­a</span><span class="text-neutral-500 text-sm ml-2">- Refuerzo vs. equilibrio</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los bucles de refuerzo (R) amplifican los cambios: viralidad, crecimiento exponencial. Los bucles de balanceo (B) estabilizan los sistemas: churn controlado, restricciones presupuestarias.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Entender quÃ© tipo de ciclo rige tu producto o proceso es fundamental para saber dÃ³nde intervenir y prever efectos no deseados de los cambios.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Bucle de refuerzo (R), bucle de balanceo (B), dinÃ¡mica de sistemas (Forrester), retraso en el bucle, punto de apalancamiento de Donella Meadows.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los bucles de refuerzo (R) amplifican los cambios: viralidad, crecimiento exponencial. Los bucles de balanceo (B) estabilizan los sistemas: churn controlado, restricciones presupuestarias.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Entender quêÂ© tipo de ciclo rige tu producto o proceso es fundamental para saber dêÂ³nde intervenir y prever efectos no deseados de los cambios.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Bucle de refuerzo (R), bucle de balanceo (B), dinêÂ¡mica de sistemas (Forrester), retraso en el bucle, punto de apalancamiento de Donella Meadows.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-9-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ“ˆ</span>
-<div><span class="font-medium">MÃ©tricas en tiempo real frente a mÃ©tricas rezagadas</span><span class="text-neutral-500 text-sm ml-2">- Ver el presente, no el pasado</span></div>
+<span class="text-lg">ê°Å¸âË</span>
+<div><span class="font-medium">MêÂ©tricas en tiempo real frente a mêÂ©tricas rezagadas</span><span class="text-neutral-500 text-sm ml-2">- Ver el presente, no el pasado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los indicadores adelantados predicen el futuro (velocidad de incorporaciÃ³n, profundidad de la interacciÃ³n); los indicadores rezagados confirman el pasado (ingresos, NPS trimestral). Las organizaciones innovadoras miden ambos.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Tomar decisiones solo con indicadores rezagados es como conducir mirando por el espejo retrovisor. Los indicadores adelantados permiten corregir el rumbo antes de que el problema aparezca en los resultados.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Indicadores adelantados vs. rezagados, mÃ©tricas predictivas vs. retrospectivas, "mÃ©tricas de salud" vs. KPI de negocio, tiempo hasta obtener valor como indicador adelantado de retenciÃ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los indicadores adelantados predicen el futuro (velocidad de incorporaciêÂ³n, profundidad de la interacciêÂ³n); los indicadores rezagados confirman el pasado (ingresos, NPS trimestral). Las organizaciones innovadoras miden ambos.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Tomar decisiones solo con indicadores rezagados es como conducir mirando por el espejo retrovisor. Los indicadores adelantados permiten corregir el rumbo antes de que el problema aparezca en los resultados.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Indicadores adelantados vs. rezagados, mêÂ©tricas predictivas vs. retrospectivas, "mêÂ©tricas de salud" vs. KPI de negocio, tiempo hasta obtener valor como indicador adelantado de retenciêÂ³n.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-9-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ‘¥</span>
+<span class="text-lg">ê°Å¸âÂ¥</span>
 <div><span class="font-medium">Feedback de usuarios: sistemas continuos</span><span class="text-neutral-500 text-sm ml-2">- Escuchar sin dejar de construir</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Sistemas que recopilan comentarios de los usuarios de forma continua (encuestas dentro de la app, entrevistas breves, reproducciÃ³n de sesiones, anÃ¡lisis de tickets de soporte) en lugar de rondas trimestrales de investigaciÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Las encuestas de satisfacciÃ³n trimestrales son demasiado lentas para productos digitales. El feedback continuo permite detectar problemas en horas, no semanas, y reducir la pÃ©rdida de clientes antes de que se convierta en una crisis.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Microencuestas (Hotjar, Sprig), reproducciÃ³n de sesiones (FullStory), anÃ¡lisis de tickets, descubrimiento continuo (Teresa Torres), entrevistas semanales con usuarios como ritual.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Sistemas que recopilan comentarios de los usuarios de forma continua (encuestas dentro de la app, entrevistas breves, reproducciêÂ³n de sesiones, anêÂ¡lisis de tickets de soporte) en lugar de rondas trimestrales de investigaciêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Las encuestas de satisfacciêÂ³n trimestrales son demasiado lentas para productos digitales. El feedback continuo permite detectar problemas en horas, no semanas, y reducir la pêÂ©rdida de clientes antes de que se convierta en una crisis.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Microencuestas (Hotjar, Sprig), reproducciêÂ³n de sesiones (FullStory), anêÂ¡lisis de tickets, descubrimiento continuo (Teresa Torres), entrevistas semanales con usuarios como ritual.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-9-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ“‹</span>
+<span class="text-lg">ê°Å¸ââ¹</span>
 <div><span class="font-medium">Feedback interno: retrospectivas y post-mortems</span><span class="text-neutral-500 text-sm ml-2">- Aprender con el equipo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Rituales estructurados de feedback interno: retrospectiva Ã¡gil (quÃ© saliÃ³ bien / quÃ© mejorar / quÃ© experimentar), blameless post-mortem, pre-mortem (imaginar el fracaso de antemano).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos sin rituales internos de retroalimentaciÃ³n repiten los mismos errores. Las retrospectivas eficaces aumentan la velocidad de mejora continua del propio proceso de innovaciÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Post mortem sin culpables (Google SRE), pre mortem (Gary Klein), retrospectiva 4Ls (lo que gustÃ³, lo que se aprendiÃ³, lo que faltÃ³, lo que se anhelÃ³), acciones con responsable y plazo, Â«team radarÂ».</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Rituales estructurados de feedback interno: retrospectiva êÂ¡gil (quêÂ© saliêÂ³ bien / quêÂ© mejorar / quêÂ© experimentar), blameless post-mortem, pre-mortem (imaginar el fracaso de antemano).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Los equipos sin rituales internos de retroalimentaciêÂ³n repiten los mismos errores. Las retrospectivas eficaces aumentan la velocidad de mejora continua del propio proceso de innovaciêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Post mortem sin culpables (Google SRE), pre mortem (Gary Klein), retrospectiva 4Ls (lo que gustêÂ³, lo que se aprendiêÂ³, lo que faltêÂ³, lo que se anhelêÂ³), acciones con responsable y plazo, êÂ«team radarêÂ».</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-9-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">âš¡</span>
-<div><span class="font-medium">ReducciÃ³n del tiempo de ciclo</span><span class="text-neutral-500 text-sm ml-2">- La velocidad como ventaja competitiva</span></div>
+<span class="text-lg">ê¢Å¡Â¡</span>
+<div><span class="font-medium">ReducciêÂ³n del tiempo de ciclo</span><span class="text-neutral-500 text-sm ml-2">- La velocidad como ventaja competitiva</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tiempo que transcurre entre una hipÃ³tesis y el dato que la confirma o la refuta. Amazon lo reduce con Â«two-pizza teamsÂ». Spotify, con squads. Netflix, con feature flags y deploy continuo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una empresa que hace 1 experimento al mes pierde frente a quien hace 100. La velocidad de aprendizaje es la Ãºnica ventaja competitiva sostenible a largo plazo (Bezos, Hastings).</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Cycle time, mÃ©tricas DORA, frecuencia de despliegue, feature flags, pruebas A/B como infraestructura de aprendizaje, "mentalidad del dÃ­a 1" (Amazon).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tiempo que transcurre entre una hipêÂ³tesis y el dato que la confirma o la refuta. Amazon lo reduce con êÂ«two-pizza teamsêÂ». Spotify, con squads. Netflix, con feature flags y deploy continuo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una empresa que hace 1 experimento al mes pierde frente a quien hace 100. La velocidad de aprendizaje es la êÂºnica ventaja competitiva sostenible a largo plazo (Bezos, Hastings).</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Cycle time, mêÂ©tricas DORA, frecuencia de despliegue, feature flags, pruebas A/B como infraestructura de aprendizaje, "mentalidad del dêÂ­a 1" (Amazon).</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-9-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸŒ</span>
-<div><span class="font-medium">Ciclos de feedback en la organizaciÃ³n: sistemas de aprendizaje</span><span class="text-neutral-500 text-sm ml-2">- Del equipo a la empresa</span></div>
+<span class="text-lg">ê°Å¸ÅÂ</span>
+<div><span class="font-medium">Ciclos de feedback en la organizaciêÂ³n: sistemas de aprendizaje</span><span class="text-neutral-500 text-sm ml-2">- Del equipo a la empresa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-9-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">CÃ³mo transformar el aprendizaje de un equipo en conocimiento organizacional: wikis de decisiones, Â«lunch and learnsÂ», repositorios de experimentos y sistemas de difusiÃ³n interna.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El aprendizaje que no se propaga por la organizaciÃ³n es un desperdicio. La organizaciÃ³n que aprende (Peter Senge) tiene una ventaja acumulativa: cada experimento bien documentado acelera los siguientes.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">OrganizaciÃ³n que aprende (Senge), revisiÃ³n posterior a la acciÃ³n (ejÃ©rcito estadounidense), repositorio de experimentos, vida media del conocimiento, "construye el conocimiento, no el producto".</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">CêÂ³mo transformar el aprendizaje de un equipo en conocimiento organizacional: wikis de decisiones, êÂ«lunch and learnsêÂ», repositorios de experimentos y sistemas de difusiêÂ³n interna.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El aprendizaje que no se propaga por la organizaciêÂ³n es un desperdicio. La organizaciêÂ³n que aprende (Peter Senge) tiene una ventaja acumulativa: cada experimento bien documentado acelera los siguientes.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">OrganizaciêÂ³n que aprende (Senge), revisiêÂ³n posterior a la acciêÂ³n (ejêÂ©rcito estadounidense), repositorio de experimentos, vida media del conocimiento, "construye el conocimiento, no el producto".</p></div>
 </div>
 </div>
 </div>
@@ -1378,91 +1378,91 @@
 <span class="text-blue-400 font-bold">2.10</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ”¥ Rituales de innovaciÃ³n</h3>
-<p class="text-neutral-400 text-sm">Los ritmos que mantienen viva la innovaciÃ³n en el dÃ­a a dÃ­a â€” porque, sin rituales, las tÃ©cnicas aprendidas mueren en la segunda semana de vuelta a la oficina.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ¥ Rituales de innovaciêÂ³n</h3>
+<p class="text-neutral-400 text-sm">Los ritmos que mantienen viva la innovaciêÂ³n en el dêÂ­a a dêÂ­a ê¢â¬â porque, sin rituales, las têÂ©cnicas aprendidas mueren en la segunda semana de vuelta a la oficina.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-10-exp-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ•</span>
-<div><span class="font-medium">Por quÃ© los rituales superan a las tÃ©cnicas</span><span class="text-neutral-500 text-sm ml-2">- El hÃ¡bito supera a la inspiraciÃ³n</span></div>
+<span class="text-lg">ê°Å¸â¢Â</span>
+<div><span class="font-medium">Por quêÂ© los rituales superan a las têÂ©cnicas</span><span class="text-neutral-500 text-sm ml-2">- El hêÂ¡bito supera a la inspiraciêÂ³n</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los rituales son comportamientos repetidos con intenciÃ³n y significado. En la innovaciÃ³n, institucionalizan prÃ¡cticas que, de otro modo, dependerÃ­an de un esfuerzo cognitivo consciente.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La neurociencia demuestra que el hÃ¡bito (no la motivaciÃ³n) es lo que sostiene el comportamiento a largo plazo. Sin rituales, las tÃ©cnicas de innovaciÃ³n se convierten en eventos puntuales sin impacto cultural.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Bucle del hÃ¡bito (Charles Duhigg), seÃ±al-rutina-recompensa, hÃ¡bito clave, identidad vs. resultado (James Clear), ritual como seÃ±al de pertenencia cultural.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los rituales son comportamientos repetidos con intenciêÂ³n y significado. En la innovaciêÂ³n, institucionalizan prêÂ¡cticas que, de otro modo, dependerêÂ­an de un esfuerzo cognitivo consciente.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La neurociencia demuestra que el hêÂ¡bito (no la motivaciêÂ³n) es lo que sostiene el comportamiento a largo plazo. Sin rituales, las têÂ©cnicas de innovaciêÂ³n se convierten en eventos puntuales sin impacto cultural.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Bucle del hêÂ¡bito (Charles Duhigg), seêÂ±al-rutina-recompensa, hêÂ¡bito clave, identidad vs. resultado (James Clear), ritual como seêÂ±al de pertenencia cultural.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-10-exp-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ“‹</span>
-<div><span class="font-medium">Rituales diarios y semanales</span><span class="text-neutral-500 text-sm ml-2">- NanohÃ¡bitos de innovaciÃ³n</span></div>
+<span class="text-lg">ê°Å¸ââ¹</span>
+<div><span class="font-medium">Rituales diarios y semanales</span><span class="text-neutral-500 text-sm ml-2">- NanohêÂ¡bitos de innovaciêÂ³n</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Ejemplos de rituales de corta cadencia: reuniÃ³n diaria de innovaciÃ³n (Â¿quÃ© observÃ© hoy en el mercado?), resumen semanal de noticias sobre tendencias, "experimento de la semana" compartido.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los rituales diarios/semanales son los mÃ¡s poderosos porque la repeticiÃ³n frecuente crea el hÃ¡bito mÃ¡s rÃ¡pido. Los microrrituales de 5 minutos al dÃ­a construyen mentalidad mÃ¡s que los talleres trimestrales.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Morning pages (Julia Cameron), Â«one thingÂ» diario, weekly digest de seÃ±ales dÃ©biles, peer learning de 15 minutos, Â«what surprised you this week?Â» como ritual de apertura.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Ejemplos de rituales de corta cadencia: reuniêÂ³n diaria de innovaciêÂ³n (êÂ¿quêÂ© observêÂ© hoy en el mercado?), resumen semanal de noticias sobre tendencias, "experimento de la semana" compartido.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Los rituales diarios/semanales son los mêÂ¡s poderosos porque la repeticiêÂ³n frecuente crea el hêÂ¡bito mêÂ¡s rêÂ¡pido. Los microrrituales de 5 minutos al dêÂ­a construyen mentalidad mêÂ¡s que los talleres trimestrales.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Morning pages (Julia Cameron), êÂ«one thingêÂ» diario, weekly digest de seêÂ±ales dêÂ©biles, peer learning de 15 minutos, êÂ«what surprised you this week?êÂ» como ritual de apertura.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-10-exp-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ </span>
-<div><span class="font-medium">Rituales mensuales y trimestrales</span><span class="text-neutral-500 text-sm ml-2">- Ciclos de revisiÃ³n y apuesta</span></div>
+<span class="text-lg">ê°Å¸ÂÂ </span>
+<div><span class="font-medium">Rituales mensuales y trimestrales</span><span class="text-neutral-500 text-sm ml-2">- Ciclos de revisiêÂ³n y apuesta</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Rituales de mayor frecuencia: shark tank interno mensual (los equipos presentan experimentos para obtener presupuesto), hackathon trimestral, "innovation showcase" para celebrar aprendizajes (no solo Ã©xitos).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los rituales mensuales/trimestrales crean hitos de rendiciÃ³n de cuentas y visibilidad para las iniciativas de innovaciÃ³n. Sin hitos, los proyectos mueren en silencio sin que nadie se dÃ© cuenta.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Shark tank interno, hackathon corporativo, muestra de innovaciÃ³n, "currÃ­culum de fracasos" como ritual de aprendizaje, revisiÃ³n trimestral del portafolio de experimentos.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Rituales de mayor frecuencia: shark tank interno mensual (los equipos presentan experimentos para obtener presupuesto), hackathon trimestral, "innovation showcase" para celebrar aprendizajes (no solo êÂ©xitos).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Los rituales mensuales/trimestrales crean hitos de rendiciêÂ³n de cuentas y visibilidad para las iniciativas de innovaciêÂ³n. Sin hitos, los proyectos mueren en silencio sin que nadie se dêÂ© cuenta.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Shark tank interno, hackathon corporativo, muestra de innovaciêÂ³n, "currêÂ­culum de fracasos" como ritual de aprendizaje, revisiêÂ³n trimestral del portafolio de experimentos.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-10-exp-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸŽ‰</span>
+<span class="text-lg">ê°Å¸Å½â°</span>
 <div><span class="font-medium">Celebrar los fracasos: replantear el error</span><span class="text-neutral-500 text-sm ml-2">- Salas de trofeos del aprendizaje</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Rituales que institucionalizan el aprendizaje a partir del fracaso: "Failure Resume" (CV de errores), "FuckUp Nights" corporativas, galerÃ­a de experimentos fallidos con lecciones documentadas.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una cultura que castiga el error pÃºblico genera aversiÃ³n al riesgo. Los rituales para celebrar el fracaso informado seÃ±alan que equivocarse rÃ¡pido y a bajo costo es una competencia valorada, no una debilidad.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">FuckUp Nights (movimiento global), failure resume (Tim Harford), premio a "heroic failure" (Tata Group), cultura sin culpabilizaciÃ³n, lecciÃ³n extraÃ­da como entregable del fracaso.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Rituales que institucionalizan el aprendizaje a partir del fracaso: "Failure Resume" (CV de errores), "FuckUp Nights" corporativas, galerêÂ­a de experimentos fallidos con lecciones documentadas.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una cultura que castiga el error pêÂºblico genera aversiêÂ³n al riesgo. Los rituales para celebrar el fracaso informado seêÂ±alan que equivocarse rêÂ¡pido y a bajo costo es una competencia valorada, no una debilidad.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">FuckUp Nights (movimiento global), failure resume (Tim Harford), premio a "heroic failure" (Tata Group), cultura sin culpabilizaciêÂ³n, lecciêÂ³n extraêÂ­da como entregable del fracaso.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-10-exp-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ‘¥</span>
-<div><span class="font-medium">Rituales de cocreaciÃ³n con clientes</span><span class="text-neutral-500 text-sm ml-2">- El cliente dentro de la empresa</span></div>
+<span class="text-lg">ê°Å¸âÂ¥</span>
+<div><span class="font-medium">Rituales de cocreaciêÂ³n con clientes</span><span class="text-neutral-500 text-sm ml-2">- El cliente dentro de la empresa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Rituales que incorporan al cliente al proceso de innovaciÃ³n: "customer for a day", panel de clientes residentes, customer advisory board mensual, usability lab abierto.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Las empresas que interactÃºan con clientes reales mÃ¡s de una vez al mes toman decisiones de producto con una precisiÃ³n 2-3x mayor (Bain &amp; Company, 2022). El contacto es el antÃ­doto contra la "torre de marfil".</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Customer for a day, customer advisory board (CAB), continuous discovery (Teresa Torres), "follow me home" (IDEO), cocreaciÃ³n vs. investigaciÃ³n tradicional.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Rituales que incorporan al cliente al proceso de innovaciêÂ³n: "customer for a day", panel de clientes residentes, customer advisory board mensual, usability lab abierto.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Las empresas que interactêÂºan con clientes reales mêÂ¡s de una vez al mes toman decisiones de producto con una precisiêÂ³n 2-3x mayor (Bain &amp; Company, 2022). El contacto es el antêÂ­doto contra la "torre de marfil".</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Customer for a day, customer advisory board (CAB), continuous discovery (Teresa Torres), "follow me home" (IDEO), cocreaciêÂ³n vs. investigaciêÂ³n tradicional.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-10-exp-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ”¥</span>
+<span class="text-lg">ê°Å¸âÂ¥</span>
 <div><span class="font-medium">Mantener rituales a largo plazo</span><span class="text-neutral-500 text-sm ml-2">- El enemigo es la rutina</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-10-exp-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">CÃ³mo evitar que los rituales de innovaciÃ³n se conviertan en burocracia: rotaciÃ³n de facilitadores, evoluciÃ³n del formato cada 6 meses, mÃ©tricas de vitalidad del ritual y criterios para discontinuarlo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los rituales que no evolucionan se convierten en obligaciones sin propÃ³sito. La diferencia entre una cultura de innovaciÃ³n viva y un programa muerto es la capacidad de renovar el propio ritual periÃ³dicamente.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ciclo de vida del ritual (lanzamiento, madurez, renovaciÃ³n, discontinuaciÃ³n), "ritual health check", rotaciÃ³n de stewards, energÃ­a como mÃ©trica de vitalidad, sunset criteria.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">CêÂ³mo evitar que los rituales de innovaciêÂ³n se conviertan en burocracia: rotaciêÂ³n de facilitadores, evoluciêÂ³n del formato cada 6 meses, mêÂ©tricas de vitalidad del ritual y criterios para discontinuarlo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Los rituales que no evolucionan se convierten en obligaciones sin propêÂ³sito. La diferencia entre una cultura de innovaciêÂ³n viva y un programa muerto es la capacidad de renovar el propio ritual periêÂ³dicamente.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ciclo de vida del ritual (lanzamiento, madurez, renovaciêÂ³n, discontinuaciêÂ³n), "ritual health check", rotaciêÂ³n de stewards, energêÂ­a como mêÂ©trica de vitalidad, sunset criteria.</p></div>
 </div>
 </div>
 </div>
@@ -1474,20 +1474,20 @@
 <!-- NAVEGACAO -->
 <div class="flex justify-between items-center mt-10 pt-8 border-t border-dark-600">
 <a class="flex items-center space-x-2 px-5 py-3 bg-dark-700 hover:bg-dark-600 rounded-lg transition-colors text-sm" href="../trilha1/index.html">
-<span>â†</span>
+<span>ê¢â Â</span>
 <span>Ruta 1: Fundamentos</span>
 </a>
 <a class="flex items-center space-x-2 px-5 py-3 bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors text-sm" href="../trilha3/index.html">
 <span>Ruta 3: Avanzado</span>
-<span>â†’</span>
+<span>ê¢â â</span>
 </a>
 </div>
 </main>
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 mt-16 py-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovaciÃ³n â€” Ruta 2: TÃ©cnicas y herramientas â€¢
-         <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<p>Cultura de innovaciêÂ³n ê¢â¬â Ruta 2: TêÂ©cnicas y herramientas ê¢â¬Â¢
+         <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </p>
 </div>
 </footer>
@@ -1535,8 +1535,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
+      window.ARCKHê.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
+<meta content="cultura-inovacao" name="ARCKHê-course"/>
 <title>Jobs To Be Done | Innovation Culture</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,9 +142,9 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -191,11 +191,11 @@
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ’¡</span>
+<span class="text-2xl">ê°Å¸âÂ¡</span>
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -236,8 +236,8 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.5</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¯ Jobs To Be Done</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">People donâ€™t buy productsâ€”they â€œhireâ€ solutions to solve a specific job in their lives. Discover the real job behind a purchase and design innovations that win market share by meeting human needs.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Å½Â¯ Jobs To Be Done</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">People donê¢â¬â¢t buy productsê¢â¬âthey ê¢â¬Åhireê¢â¬Â solutions to solve a specific job in their lives. Discover the real job behind a purchase and design innovations that win market share by meeting human needs.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">6</div>
@@ -259,24 +259,24 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-5" data-ARCKHÉ-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-5" data-ARCKHê-track="2">
 <!-- TOPICO 1: A teoria do job e o caso do milkshake -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ¥¤ Jobs Theory and the Milkshake Case</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â¥Â¤ Jobs Theory and the Milkshake Case</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p1">
-        In the mid-1990s, <strong class="text-blue-400">Clayton Christensen</strong> â€” a Harvard professor and author of "The Innovatorâ€™s Dilemma" â€” received an unusual assignment: help a fast-food chain sell more milkshakes. The company had done everything right: market research, focus groups, flavor adjustments. Sales remained stagnant. The problem was the wrong question.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t1-p1">
+        In the mid-1990s, <strong class="text-blue-400">Clayton Christensen</strong> ê¢â¬â a Harvard professor and author of "The Innovatorê¢â¬â¢s Dilemma" ê¢â¬â received an unusual assignment: help a fast-food chain sell more milkshakes. The company had done everything right: market research, focus groups, flavor adjustments. Sales remained stagnant. The problem was the wrong question.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ðŸ“–</span> Christensen's Discovery
+<span class="mr-2">ê°Å¸ââ</span> Christensen's Discovery
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t1-p2">
-          Instead of asking â€œWhat do you think of the milkshake?â€, Christensenâ€™s team started asking: <strong class="text-blue-400">"What job did you hire this milkshake to do this morning?"</strong> The result was revealing: most morning buyers were alone, in a hurry, and driving a long commute to work. They didnâ€™t want a milkshakeâ€”they wanted something that occupied both hands, lasted long enough to get them through the commute, and kept them satisfied without having to stop for food.
+<p class="text-neutral-300 mb-3" data-ARCKHê-block="m2-5-t1-p2">
+          Instead of asking ê¢â¬ÅWhat do you think of the milkshake?ê¢â¬Â, Christensenê¢â¬â¢s team started asking: <strong class="text-blue-400">"What job did you hire this milkshake to do this morning?"</strong> The result was revealing: most morning buyers were alone, in a hurry, and driving a long commute to work. They didnê¢â¬â¢t want a milkshakeê¢â¬âthey wanted something that occupied both hands, lasted long enough to get them through the commute, and kept them satisfied without having to stop for food.
         </p>
-<p class="text-neutral-400 text-sm">Clayton Christensen, "Competing Against Luck" (2016) â€” with Bob Moesta and others</p>
+<p class="text-neutral-400 text-sm">Clayton Christensen, "Competing Against Luck" (2016) ê¢â¬â with Bob Moesta and others</p>
 </div>
 <!-- SVG: Diagrama do Job vs Produto -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -302,15 +302,15 @@
 <g filter="url(#m2-5-glow)">
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#m2-5-grad)" stroke-width="2" width="160" x="30" y="100"></rect>
 </g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="110" y="133">ðŸ‘¤ Customer</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="110" y="133">ê°Å¸âÂ¤ Customer</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="110" y="153">has a job to be done</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="110" y="168">in his life</text>
 <!-- Seta contratacao -->
 <path d="M192,140 L298,140" fill="none" marker-end="url(#m2-5-ah)" stroke="#60a5fa" stroke-width="2"></path>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" opacity="0.8" text-anchor="middle" x="245" y="130">â€œhireâ€</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" opacity="0.8" text-anchor="middle" x="245" y="130">ê¢â¬Åhireê¢â¬Â</text>
 <!-- Produto -->
 <rect fill="#0e1b26" height="100" rx="14" stroke="#38bdf8" stroke-width="2" width="160" x="300" y="90"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="380" y="128">ðŸ“¦ Product</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="380" y="128">ê°Å¸âÂ¦ Product</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="380" y="148">or service</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="380" y="165">to solve</text>
 <!-- Seta resolve -->
@@ -338,61 +338,61 @@
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" opacity="0.7" text-anchor="middle" x="715" y="225">keep your hands busy, last the whole trip, satisfy without stopping</text>
 </svg>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p3">
-        Christensenâ€™s conclusion was radical: the real competitor to the morning milkshake wasnâ€™t another milkshakeâ€”it was a banana, a bagel, or a donut. Anything the customer could "hire" to do the same job. This changed how the company should innovate: by making the milkshake thicker (so it lasts longer), more convenient to buy (self-service), and less guilt-inducing (a smaller version for kids at the end of the dayâ€”a completely different job).
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t1-p3">
+        Christensenê¢â¬â¢s conclusion was radical: the real competitor to the morning milkshake wasnê¢â¬â¢t another milkshakeê¢â¬âit was a banana, a bagel, or a donut. Anything the customer could "hire" to do the same job. This changed how the company should innovate: by making the milkshake thicker (so it lasts longer), more convenient to buy (self-service), and less guilt-inducing (a smaller version for kids at the end of the dayê¢â¬âa completely different job).
       </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center">
-<span class="mr-2">ðŸ“Š</span> Why JTBD Changes the Game
+<span class="mr-2">ê°Å¸âÅ </span> Why JTBD Changes the Game
         </h3>
 <ul class="space-y-2 text-neutral-300">
-<li><strong class="text-blue-400">95%</strong> of new products fail, according to a Harvard study (Christensen, 2016)â€”generally because they solve the wrong product problem, not the right job</li>
-<li><strong class="text-blue-400">Airbnb</strong>: the job wasnâ€™t "rent a cheap room" â€” it was "feel at home, connected to the local culture"</li>
-<li><strong class="text-blue-400">Uber</strong>: the job wasnâ€™t "cheaper taxi" â€” it was "reliable transportation without uncertainty about arrival time"</li>
+<li><strong class="text-blue-400">95%</strong> of new products fail, according to a Harvard study (Christensen, 2016)ê¢â¬âgenerally because they solve the wrong product problem, not the right job</li>
+<li><strong class="text-blue-400">Airbnb</strong>: the job wasnê¢â¬â¢t "rent a cheap room" ê¢â¬â it was "feel at home, connected to the local culture"</li>
+<li><strong class="text-blue-400">Uber</strong>: the job wasnê¢â¬â¢t "cheaper taxi" ê¢â¬â it was "reliable transportation without uncertainty about arrival time"</li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span>
-<span class="ARCKHÉ-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Mark as read</span>
+<span class="ARCKHê-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Dimensoes do job -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ”º Job Dimensions: Functional, Emotional, Social</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂº Job Dimensions: Functional, Emotional, Social</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t2-p1">
-        Every job has three overlapping layers. Most companies see only the functional dimension â€” the concrete task the user wants to complete. But <strong class="text-blue-400">Bob Moesta</strong>, JTBD framework co-creator with Christensen, showed that emotional and social dimensions often play a greater role in the decision to â€œhireâ€ or â€œfireâ€ a product.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t2-p1">
+        Every job has three overlapping layers. Most companies see only the functional dimension ê¢â¬â the concrete task the user wants to complete. But <strong class="text-blue-400">Bob Moesta</strong>, JTBD framework co-creator with Christensen, showed that emotional and social dimensions often play a greater role in the decision to ê¢â¬Åhireê¢â¬Â or ê¢â¬Åfireê¢â¬Â a product.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6">
-<div class="text-3xl mb-3">âš™ï¸</div>
+<div class="text-3xl mb-3">ê¢Å¡â¢ê¯Â¸Â</div>
 <h3 class="font-bold text-blue-400 mb-2">Functional</h3>
 <p class="text-sm text-neutral-400 mb-3">The concrete, objective, measurable task</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t2-func">What the user literally needs to do. â€œI need to get from point A to point B.â€ â€œI need to store my files.â€ â€œI need to communicate with my team.â€ This is the easiest job to identify and also the most commoditizedâ€”when everyone does the functional job well, the emotional and social dimensions decide who wins.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t2-func">What the user literally needs to do. ê¢â¬ÅI need to get from point A to point B.ê¢â¬Â ê¢â¬ÅI need to store my files.ê¢â¬Â ê¢â¬ÅI need to communicate with my team.ê¢â¬Â This is the easiest job to identify and also the most commoditizedê¢â¬âwhen everyone does the functional job well, the emotional and social dimensions decide who wins.</p>
 <div class="mt-3 bg-blue-900/20 rounded-lg p-3">
 <p class="text-xs text-blue-400">Example: "pay my bills without leaving home"</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6">
-<div class="text-3xl mb-3">â¤ï¸</div>
+<div class="text-3xl mb-3">ê¢ÂÂ¤ê¯Â¸Â</div>
 <h3 class="font-bold text-blue-400 mb-2">Emotional</h3>
 <p class="text-sm text-neutral-400 mb-3">How the user wants to feel while using it</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t2-emoc">The internal, personal dimension. "I want to feel organized." "I want to feel in control." "I donâ€™t want to be afraid of making mistakes." Emotional jobs are powerful because they create loyalty. When a product makes you feel good about yourself, you "rehire" it even when cheaper alternatives exist.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t2-emoc">The internal, personal dimension. "I want to feel organized." "I want to feel in control." "I donê¢â¬â¢t want to be afraid of making mistakes." Emotional jobs are powerful because they create loyalty. When a product makes you feel good about yourself, you "rehire" it even when cheaper alternatives exist.</p>
 <div class="mt-3 bg-blue-900/20 rounded-lg p-3">
 <p class="text-xs text-blue-400">Example: "feel like a present father"</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6">
-<div class="text-3xl mb-3">ðŸ‘¥</div>
+<div class="text-3xl mb-3">ê°Å¸âÂ¥</div>
 <h3 class="font-bold text-blue-400 mb-2">Social</h3>
 <p class="text-sm text-neutral-400 mb-3">How the user wants others to perceive them</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t2-soc">The external dimension, tied to status and identity. "I want to look up-to-date to my colleagues." "I want my clients to see me as a professional." "I want to be seen as someone who cares about the environment." Social jobs explain why people pay more for brandsâ€”the brand is the social signal the product delivers.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t2-soc">The external dimension, tied to status and identity. "I want to look up-to-date to my colleagues." "I want my clients to see me as a professional." "I want to be seen as someone who cares about the environment." Social jobs explain why people pay more for brandsê¢â¬âthe brand is the social signal the product delivers.</p>
 <div class="mt-3 bg-blue-900/20 rounded-lg p-3">
 <p class="text-xs text-blue-400">Example: "be seen as a modern manager"</p>
 </div>
@@ -400,38 +400,38 @@
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ðŸŽ“</span> Insight from Bob Moesta
+<span class="mr-2">ê°Å¸Å½â</span> Insight from Bob Moesta
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t2-moesta">"When we studied what leads a family to buy a new house, the functional dimensionâ€”more spaceâ€”was the pretext. The emotional dimensionâ€”'I want a room of my own' (the mother)â€”was the real trigger. The social dimensionâ€”'I don't want my daughter to share a room when she has friends over'â€”was the blocker that prevented the purchase until it was addressed."</p>
-<p class="text-neutral-400 text-sm">Bob Moesta, â€œDemand-Side Sales 101â€ (2020)</p>
+<p class="text-neutral-300 mb-3" data-ARCKHê-block="m2-5-t2-moesta">"When we studied what leads a family to buy a new house, the functional dimensionê¢â¬âmore spaceê¢â¬âwas the pretext. The emotional dimensionê¢â¬â'I want a room of my own' (the mother)ê¢â¬âwas the real trigger. The social dimensionê¢â¬â'I don't want my daughter to share a room when she has friends over'ê¢â¬âwas the blocker that prevented the purchase until it was addressed."</p>
+<p class="text-neutral-400 text-sm">Bob Moesta, ê¢â¬ÅDemand-Side Sales 101ê¢â¬Â (2020)</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">ðŸ’¡</span> Practical Tip
+<span class="mr-2">ê°Å¸âÂ¡</span> Practical Tip
         </h3>
 <p class="text-neutral-300">For every product you're developing, write out the three dimensions explicitly: "The user needs [FUNCTIONAL]. They want to feel [EMOTIONAL]. They want to be seen as [SOCIAL]." If you can't fill in all three fields, you don't understand the job yet.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span>
-<span class="ARCKHÉ-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Mark as read</span>
+<span class="ARCKHê-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Como descobrir jobs -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ” How to Discover Jobs: Interviews, Switch Interview, and Timeline</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ How to Discover Jobs: Interviews, Switch Interview, and Timeline</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t3-p1">
-        Discovering the real job isnâ€™t intuitionâ€”itâ€™s a method. Bob Moesta developed specific interview techniques that work because they explore the <strong class="text-blue-400">past behavior</strong>, not future intentions. People lie (unintentionally) when they describe what they would do. When they describe what they did, they reveal the truth.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t3-p1">
+        Discovering the real job isnê¢â¬â¢t intuitionê¢â¬âitê¢â¬â¢s a method. Bob Moesta developed specific interview techniques that work because they explore the <strong class="text-blue-400">past behavior</strong>, not future intentions. People lie (unintentionally) when they describe what they would do. When they describe what they did, they reveal the truth.
       </p>
 <!-- Timeline da switch interview -->
 <div class="space-y-6 mb-8">
-<h3 class="text-lg font-semibold text-white mb-4">The Switch Interview â€” Moesta Method</h3>
+<h3 class="text-lg font-semibold text-white mb-4">The Switch Interview ê¢â¬â Moesta Method</h3>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
 <span class="text-blue-400 font-bold text-sm">1</span>
@@ -439,7 +439,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">First idea: the first thought</h4>
 <p class="text-sm text-neutral-400 mb-2">When did you first think about changing?</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s1">Identify the initial triggerâ€”the moment when the status quo became unacceptable. It may have been weeks or months before the purchase. This is the "first push": the dissatisfaction that began to build.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t3-s1">Identify the initial triggerê¢â¬âthe moment when the status quo became unacceptable. It may have been weeks or months before the purchase. This is the "first push": the dissatisfaction that began to build.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -449,7 +449,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">Decision point: the catalyzing event</h4>
 <p class="text-sm text-neutral-400 mb-2">What happened the day you decided to look for a solution?</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s2">Reveals the â€œpassive eventâ€â€”the specific moment that turned latent dissatisfaction into action. Thereâ€™s almost always a concrete event: the meeting that went wrong, the bill that was higher than expected, or a friend who showed them a new product.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t3-s2">Reveals the ê¢â¬Åpassive eventê¢â¬Âê¢â¬âthe specific moment that turned latent dissatisfaction into action. Thereê¢â¬â¢s almost always a concrete event: the meeting that went wrong, the bill that was higher than expected, or a friend who showed them a new product.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -459,7 +459,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">The search: how you looked</h4>
 <p class="text-sm text-neutral-400 mb-2">Which alternatives did you consider?</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s3">Maps the solution space the customer sees. Reveals real competitors (which often surprise the company). Includes "buy nothing" solutions and workarounds the customer was already using.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t3-s3">Maps the solution space the customer sees. Reveals real competitors (which often surprise the company). Includes "buy nothing" solutions and workarounds the customer was already using.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -468,19 +468,19 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">The purchase: D-day</h4>
-<p class="text-sm text-neutral-400 mb-2">Tell me about the day you bought it â€” from beginning to end</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t3-s4">Reconstruct the â€œpurchase momentâ€ in narrative detail. Where they were, who they were with, what led them to checkout. It reveals forces of attraction (the pull toward the new) and resistance (anxiety about changing). The devil is in the details of this narrative.</p>
+<p class="text-sm text-neutral-400 mb-2">Tell me about the day you bought it ê¢â¬â from beginning to end</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t3-s4">Reconstruct the ê¢â¬Åpurchase momentê¢â¬Â in narrative detail. Where they were, who they were with, what led them to checkout. It reveals forces of attraction (the pull toward the new) and resistance (anxiety about changing). The devil is in the details of this narrative.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ðŸŽ™ï¸</span> JTBD Interview Golden Rules
+<span class="mr-2">ê°Å¸Å½â¢ê¯Â¸Â</span> JTBD Interview Golden Rules
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
 <p class="text-sm font-semibold text-blue-400 mb-1">Questions about the past</p>
-<p class="text-xs text-neutral-300">Never â€œwhat would you do if...â€. Always â€œwhat did you do when...â€.</p>
+<p class="text-xs text-neutral-300">Never ê¢â¬Åwhat would you do if...ê¢â¬Â. Always ê¢â¬Åwhat did you do when...ê¢â¬Â.</p>
 </div>
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
 <p class="text-sm font-semibold text-blue-400 mb-1">Narrative, not a list</p>
@@ -492,27 +492,27 @@
 </div>
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
 <p class="text-sm font-semibold text-blue-400 mb-1">Follow the emotion</p>
-<p class="text-xs text-neutral-300">When the tone changes, dig deeper. â€œYou seemed hesitant thereâ€”tell me more.â€</p>
+<p class="text-xs text-neutral-300">When the tone changes, dig deeper. ê¢â¬ÅYou seemed hesitant thereê¢â¬âtell me more.ê¢â¬Â</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span>
-<span class="ARCKHÉ-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Mark as read</span>
+<span class="ARCKHê-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Job Stories vs User Stories -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ“ Job Stories vs. User Stories</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ Job Stories vs. User Stories</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t4-p1">
-        Alan Klementâ€”one of the leading modern JTBD evangelistsâ€”popularized the format <strong class="text-blue-400">Job Story</strong> as an alternative to User Stories in agile development. The difference may seem subtle, but it completely changes the product teamâ€™s focus.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t4-p1">
+        Alan Klementê¢â¬âone of the leading modern JTBD evangelistsê¢â¬âpopularized the format <strong class="text-blue-400">Job Story</strong> as an alternative to User Stories in agile development. The difference may seem subtle, but it completely changes the product teamê¢â¬â¢s focus.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
@@ -522,10 +522,10 @@
 <p class="text-neutral-300">"How <span class="text-red-400">Maria, HR manager</span>, I want to <span class="text-red-400">see point reports</span> for <span class="text-red-400">control the frequency</span>"</p>
 </div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Focuses on who the (fictional) persona is</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Already assumes the solution (report)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Ignores the situational context</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Doesn't capture the emotional/social job</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Focuses on who the (fictional) persona is</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Already assumes the solution (report)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Ignores the situational context</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Doesn't capture the emotional/social job</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -535,68 +535,68 @@
 <p class="text-neutral-300">"When <span class="text-emerald-400">I need to justify overtime to the board</span>, I want to <span class="text-emerald-400">get consolidated data in seconds</span>, so I can <span class="text-emerald-400">focus on the conversation, not the spreadsheet</span>"</p>
 </div>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Focuses on the real situational context</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Doesn't assume the solution</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Includes motivation and outcome</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Reveals the emotional job (â€œfocus on the conversationâ€)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Focuses on the real situational context</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Doesn't assume the solution</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Includes motivation and outcome</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Reveals the emotional job (ê¢â¬Åfocus on the conversationê¢â¬Â)</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ðŸ”‘</span> The Job Story Structure in Detail
+<span class="mr-2">ê°Å¸ââ</span> The Job Story Structure in Detail
         </h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-3">
 <div class="flex-shrink-0 px-2 py-1 bg-blue-500/20 rounded text-xs font-bold text-blue-400">WHEN</div>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t4-q">Describes the situationâ€”the specific context that triggers the job. Itâ€™s the substitute for a persona: instead of asking â€œwho is the user,â€ it asks â€œwhat situation is the user in.â€ Situations are more stable than personas over time.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t4-q">Describes the situationê¢â¬âthe specific context that triggers the job. Itê¢â¬â¢s the substitute for a persona: instead of asking ê¢â¬Åwho is the user,ê¢â¬Â it asks ê¢â¬Åwhat situation is the user in.ê¢â¬Â Situations are more stable than personas over time.</p>
 </div>
 <div class="flex items-start space-x-3">
 <div class="flex-shrink-0 px-2 py-1 bg-blue-500/20 rounded text-xs font-bold text-blue-400">I WANT</div>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t4-eq">Describes the motivationâ€”what the user is trying to accomplish. It should be an action or state, not a feature. â€œHave confidence that the data is correctâ€ is better than â€œview a report.â€</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t4-eq">Describes the motivationê¢â¬âwhat the user is trying to accomplish. It should be an action or state, not a feature. ê¢â¬ÅHave confidence that the data is correctê¢â¬Â is better than ê¢â¬Åview a report.ê¢â¬Â</p>
 </div>
 <div class="flex items-start space-x-3">
 <div class="flex-shrink-0 px-2 py-1 bg-blue-500/20 rounded text-xs font-bold text-blue-400">WHAT FOR</div>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t4-pq">Describes the desired outcomeâ€”the higher-level job. It often reveals the underlying emotional or social job. â€œSo I can focus on what mattersâ€ is almost always the real job.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t4-pq">Describes the desired outcomeê¢â¬âthe higher-level job. It often reveals the underlying emotional or social job. ê¢â¬ÅSo I can focus on what mattersê¢â¬Â is almost always the real job.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span>
-<span class="ARCKHÉ-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Mark as read</span>
+<span class="ARCKHê-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Outcome-Driven Innovation (Ulwick) -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ“ Outcome-Driven Innovation (Ulwick)</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ Outcome-Driven Innovation (Ulwick)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t5-p1">
-<strong class="text-blue-400">Tony Ulwick</strong> arrived at JTBD by a different path than Christensen. While Christensen came from sociology and behavioral science, Ulwick was an engineer who wanted a repeatable, measurable process. He created the <strong class="text-blue-400">Outcome-Driven Innovation (ODI)</strong> â€” a methodology that turns JTBD into a quantifiable process, mapping "desired outcomes" prioritized by importance and current satisfaction.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t5-p1">
+<strong class="text-blue-400">Tony Ulwick</strong> arrived at JTBD by a different path than Christensen. While Christensen came from sociology and behavioral science, Ulwick was an engineer who wanted a repeatable, measurable process. He created the <strong class="text-blue-400">Outcome-Driven Innovation (ODI)</strong> ê¢â¬â a methodology that turns JTBD into a quantifiable process, mapping "desired outcomes" prioritized by importance and current satisfaction.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ðŸ“–</span> Ulwick's Opportunity Formula
+<span class="mr-2">ê°Å¸ââ</span> Ulwick's Opportunity Formula
         </h3>
 <div class="bg-dark-800/60 rounded-2xl p-6 mb-4">
 <p class="text-center text-xl font-bold text-blue-400 mb-2">Opportunity = Importance + max(Importance - Satisfaction, 0)</p>
 <p class="text-center text-sm text-neutral-400">Where customers rate importance and satisfaction on a scale from 0 to 10</p>
 </div>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t5-form">An outcome with importance of 9 and satisfaction of 3 has an opportunity score of 9 + (9-3) = 15. An outcome with importance of 5 and satisfaction of 8 has an opportunity score of 5 + 0 = 5. The formula identifies where the market is served, overserved, or has gapsâ€”objectively mapping the innovation landscape.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t5-form">An outcome with importance of 9 and satisfaction of 3 has an opportunity score of 9 + (9-3) = 15. An outcome with importance of 5 and satisfaction of 8 has an opportunity score of 5 + 0 = 5. The formula identifies where the market is served, overserved, or has gapsê¢â¬âobjectively mapping the innovation landscape.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ðŸ—ºï¸</span> The 4 Opportunity Landscape Quadrants
+<span class="mr-2">ê°Å¸âÂºê¯Â¸Â</span> The 4 Opportunity Landscape Quadrants
         </h3>
 <div class="grid grid-cols-2 gap-4">
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
 <h4 class="text-sm font-bold text-blue-400 mb-2">High Importance + Low Satisfaction</h4>
-<p class="text-xs text-neutral-300">High-priority innovation opportunity. The market isnâ€™t serving something that matters a lot very well. This is where disruption happens.</p>
+<p class="text-xs text-neutral-300">High-priority innovation opportunity. The market isnê¢â¬â¢t serving something that matters a lot very well. This is where disruption happens.</p>
 </div>
 <div class="bg-dark-700/40 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-bold text-neutral-400 mb-2">High Importance + High Satisfaction</h4>
@@ -608,73 +608,73 @@
 </div>
 <div class="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
 <h4 class="text-sm font-bold text-red-400 mb-2">Low Importance + High Satisfaction</h4>
-<p class="text-xs text-neutral-300">Over-serving. Youâ€™re spending resources solving something the customer doesnâ€™t value. Cut back to simplify and reduce costs.</p>
+<p class="text-xs text-neutral-300">Over-serving. Youê¢â¬â¢re spending resources solving something the customer doesnê¢â¬â¢t value. Cut back to simplify and reduce costs.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">ðŸ’¡</span> ODI in Practice
+<span class="mr-2">ê°Å¸âÂ¡</span> ODI in Practice
         </h3>
-<p class="text-neutral-300 mb-2" data-ARCKHÉ-block="m2-5-t5-odi">Ulwick's ODI process has 5 steps: (1) Define the main job, (2) Identify the desired outcomes (usually 50-150 per job), (3) Survey importance and satisfaction with a representative sample, (4) Calculate opportunities, (5) Prioritize the roadmap based on the landscape. Companies such as Bosch, J&amp;J, and Motorola used ODI to generate high-growth innovations with a success rate above 80% (vs. the market average of 5%).</p>
+<p class="text-neutral-300 mb-2" data-ARCKHê-block="m2-5-t5-odi">Ulwick's ODI process has 5 steps: (1) Define the main job, (2) Identify the desired outcomes (usually 50-150 per job), (3) Survey importance and satisfaction with a representative sample, (4) Calculate opportunities, (5) Prioritize the roadmap based on the landscape. Companies such as Bosch, J&amp;J, and Motorola used ODI to generate high-growth innovations with a success rate above 80% (vs. the market average of 5%).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span>
-<span class="ARCKHÉ-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Mark as read</span>
+<span class="ARCKHê-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Armadilhas e exemplos praticos -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">âš ï¸ Pitfalls and Practical Examples</h2>
+<h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Pitfalls and Practical Examples</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t6-p1">
-        JTBD is a powerful framework that's easy to misapply. The most common pitfalls aren't conceptual errors â€” they're execution errors that turn the framework into a tool for confirming what the team already believed. See the failure patterns and how to avoid them.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t6-p1">
+        JTBD is a powerful framework that's easy to misapply. The most common pitfalls aren't conceptual errors ê¢â¬â they're execution errors that turn the framework into a tool for confirming what the team already believed. See the failure patterns and how to avoid them.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âš  Classic Pitfalls</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Å¡Â  Classic Pitfalls</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">âœ—</span>
+<span class="text-red-400">ê¢Åâ</span>
 <span><strong>Overly generic job:</strong> "I want to be more productive" isn't an actionable job. Useful jobs are specific enough to distinguish between solutions.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">âœ—</span>
+<span class="text-red-400">ê¢Åâ</span>
 <span><strong>Confusing the job with the solution:</strong> "I want a reminder app" is a solution, not a job. The job is "I want to avoid forgetting important appointments."</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">âœ—</span>
-<span><strong>Interview the most enthusiastic customers:</strong> your biggest fans aren't the most informative. Interview people who almost bought but didn'tâ€”or who stopped using it.</span>
+<span class="text-red-400">ê¢Åâ</span>
+<span><strong>Interview the most enthusiastic customers:</strong> your biggest fans aren't the most informative. Interview people who almost bought but didn'tê¢â¬âor who stopped using it.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">âœ—</span>
-<span><strong>Ignore the job of non-consumption:</strong> sometimes the competitor is â€œdoing nothingâ€ or â€œliving with the problem.â€ Donâ€™t underestimate inertia as an alternative.</span>
+<span class="text-red-400">ê¢Åâ</span>
+<span><strong>Ignore the job of non-consumption:</strong> sometimes the competitor is ê¢â¬Ådoing nothingê¢â¬Â or ê¢â¬Åliving with the problem.ê¢â¬Â Donê¢â¬â¢t underestimate inertia as an alternative.</span>
 </li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ How to Apply It Well</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ How to Apply It Well</h4>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">âœ“</span>
+<span class="text-emerald-400">ê¢Åâ</span>
 <span>Do at least <strong>8-12 switch interviews</strong> before drawing any conclusions about the job</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">âœ“</span>
+<span class="text-emerald-400">ê¢Åâ</span>
 <span>Record the interviews and transcribe them. Patterns emerge from exact words, not summaries.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">âœ“</span>
+<span class="text-emerald-400">ê¢Åâ</span>
 <span>Separate the job from the context: the same job can be done in different contexts with different solutions.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">âœ“</span>
+<span class="text-emerald-400">ê¢Åâ</span>
 <span>Map the <strong>four forces</strong> from Moesta: push (what pushes you away), pull (what attracts you to the new solution), anxiety (fears about the new), habit (comfort with the current).</span>
 </li>
 </ul>
@@ -682,44 +682,44 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ðŸ†</span> Real Examples of JTBD Well Applied
+<span class="mr-2">ê°Å¸Ââ </span> Real Examples of JTBD Well Applied
         </h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ðŸŽ</div>
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ê°Å¸ÂÅ½</div>
 <div>
 <h4 class="font-semibold text-white mb-1">iPod (Apple, 2001)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t6-ipod">The job wasnâ€™t â€œcarrying MP3 files.â€ It was â€œhaving my entire music library in my pocket, without friction.â€ â€œ1,000 songs in your pocketâ€ describes the job, not the technology. The competition (Discman, existing MP3 players) did a poor job of meeting the functional need; the iPod met the emotional need (identity, elegance) and the social need (being seen with white headphones was a status symbol).</p>
+<p class="text-sm text-neutral-300" data-ARCKHê-block="m2-5-t6-ipod">The job wasnê¢â¬â¢t ê¢â¬Åcarrying MP3 files.ê¢â¬Â It was ê¢â¬Åhaving my entire music library in my pocket, without friction.ê¢â¬Â ê¢â¬Å1,000 songs in your pocketê¢â¬Â describes the job, not the technology. The competition (Discman, existing MP3 players) did a poor job of meeting the functional need; the iPod met the emotional need (identity, elegance) and the social need (being seen with white headphones was a status symbol).</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ðŸ </div>
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ê°Å¸ÂÂ </div>
 <div>
 <h4 class="font-semibold text-white mb-1">Airbnb (2008)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t6-airbnb">The job Bob Moesta discovered while studying Airbnbâ€™s first users: â€œWhen I travel for pleasure, I want to feel like Iâ€™m living in the place, not just passing through, so I can have authentic stories to tell.â€ A hotel solves the functional need (sleeping). Airbnb solved the emotional and social needsâ€”the travel story guests take home.</p>
+<p class="text-sm text-neutral-300" data-ARCKHê-block="m2-5-t6-airbnb">The job Bob Moesta discovered while studying Airbnbê¢â¬â¢s first users: ê¢â¬ÅWhen I travel for pleasure, I want to feel like Iê¢â¬â¢m living in the place, not just passing through, so I can have authentic stories to tell.ê¢â¬Â A hotel solves the functional need (sleeping). Airbnb solved the emotional and social needsê¢â¬âthe travel story guests take home.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ðŸ“±</div>
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-xl">ê°Å¸âÂ±</div>
 <div>
 <h4 class="font-semibold text-white mb-1">LinkedIn (for recruiters)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t6-li">The job wasnâ€™t â€œa rÃ©sumÃ© database.â€ It was â€œwhen I need to fill a critical role, I want to find candidates I wouldnâ€™t know how to find, so I can fill the role without relying on good candidates finding me.â€ The difference is subtle, but it led to a completely different product: LinkedIn Premium Recruiter is the solution to the job, not a rÃ©sumÃ© search tool.</p>
+<p class="text-sm text-neutral-300" data-ARCKHê-block="m2-5-t6-li">The job wasnê¢â¬â¢t ê¢â¬Åa rêÂ©sumêÂ© database.ê¢â¬Â It was ê¢â¬Åwhen I need to fill a critical role, I want to find candidates I wouldnê¢â¬â¢t know how to find, so I can fill the role without relying on good candidates finding me.ê¢â¬Â The difference is subtle, but it led to a completely different product: LinkedIn Premium Recruiter is the solution to the job, not a rêÂ©sumêÂ© search tool.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">âš ï¸</span> The Trap of Too Much Theory
+<span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> The Trap of Too Much Theory
         </h3>
-<p class="text-neutral-300" data-ARCKHÉ-block="m2-5-t6-armt">The biggest mistake with JTBD is using the framework to create beautiful documents instead of changing product decisions. Christensen, Moesta, and Ulwick agree on one point: JTBD only has value if discovering the job changes what you decide to build. If you conducted 15 interviews, produced a 40-slide report, and the roadmap stayed exactly the sameâ€”you used JTBD as a ritual, not as a decision-making tool.</p>
+<p class="text-neutral-300" data-ARCKHê-block="m2-5-t6-armt">The biggest mistake with JTBD is using the framework to create beautiful documents instead of changing product decisions. Christensen, Moesta, and Ulwick agree on one point: JTBD only has value if discovering the job changes what you decide to build. If you conducted 15 interviews, produced a 40-slide report, and the roadmap stayed exactly the sameê¢â¬âyou used JTBD as a ritual, not as a decision-making tool.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â˜</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">â˜‘</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span>
-<span class="ARCKHÉ-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
+<span class="ARCKHê-label-todo">Mark as read</span>
+<span class="ARCKHê-label-done">Read</span>
 </button>
 </div>
 </section>
@@ -727,49 +727,49 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">ðŸ“‹</span> Module Summary
+<span class="mr-3">ê°Å¸ââ¹</span> Module Summary
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">People hire products, they donâ€™t buy them</strong>
-<span class="text-neutral-400"> â€” Christensen: the job is what the product solves in the customer's life, not the product itself</span>
+<strong class="text-white">People hire products, they donê¢â¬â¢t buy them</strong>
+<span class="text-neutral-400"> ê¢â¬â Christensen: the job is what the product solves in the customer's life, not the product itself</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
 <strong class="text-white">Three dimensions: functional, emotional, social</strong>
-<span class="text-neutral-400"> â€” Moesta: the emotional and social job often dominates the buying decision</span>
+<span class="text-neutral-400"> ê¢â¬â Moesta: the emotional and social job often dominates the buying decision</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
 <strong class="text-white">Switch Interview: past behavior, not intentions</strong>
-<span class="text-neutral-400"> â€” Reconstructing the buying narrative reveals the real job that questionnaires don't capture</span>
+<span class="text-neutral-400"> ê¢â¬â Reconstructing the buying narrative reveals the real job that questionnaires don't capture</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
 <strong class="text-white">Job Stories replace User Stories</strong>
-<span class="text-neutral-400"> â€” When [situation], I want [motivation], so I can [outcome]</span>
+<span class="text-neutral-400"> ê¢â¬â When [situation], I want [motivation], so I can [outcome]</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
-<strong class="text-white">Ulwickâ€™s ODI quantifies opportunities</strong>
-<span class="text-neutral-400"> â€” Importance vs. Satisfaction maps where to innovate using data, not intuition</span>
+<strong class="text-white">Ulwickê¢â¬â¢s ODI quantifies opportunities</strong>
+<span class="text-neutral-400"> ê¢â¬â Importance vs. Satisfaction maps where to innovate using data, not intuition</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">âœ“</span>
+<span class="text-blue-400 mt-1">ê¢Åâ</span>
 <div>
 <strong class="text-white">JTBD only has value if it changes decisions</strong>
-<span class="text-neutral-400"> â€” Discovery without roadmap changes is ritual, not a method</span>
+<span class="text-neutral-400"> ê¢â¬â Discovery without roadmap changes is ritual, not a method</span>
 </div>
 </div>
 </div>
@@ -779,10 +779,10 @@
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            â† Back to Track
+            ê¢â Â Back to Track
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-6.html">
-            2.6 - OKRs for Innovation â†’
+            2.6 - OKRs for Innovation ê¢â â
           </a>
 </div>
 </div>
@@ -837,8 +837,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
+      window.ARCKHê.init();
     }
   </script>
 </body>
