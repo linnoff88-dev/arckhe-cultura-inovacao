@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>SCAMPER y Brainstorming | Cultura de InnovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha2/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha2/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha2/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -260,14 +260,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-4" data-ARCKHê-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-4" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: Divergir vs Convergir -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ³ Divergir vs. converger ê¢â¬â el Doble Diamante</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p1">
         Toda sesiêÂ³n creativa de alto rendimiento trabaja en dos modos distintos e incompatibles: <strong class="text-blue-400">divergencia</strong> (ampliar el espacio de posibilidades, generar volumen, suspender el juicio) y <strong class="text-blue-400">convergencia</strong> (filtrar, evaluar, seleccionar). Mezclar ambas cosas en el mismo momento es la principal causa de que las sesiones sean mediocres. El Design Council britêÂ¡nico formalizêÂ³ esto en el <strong class="text-blue-400">Doble Diamante</strong> en 2005, un modelo que se convirtiêÂ³ en una referencia mundial.
       </p>
 <!-- SVG: Duplo Diamante da Geracao de Ideias -->
@@ -330,7 +330,7 @@
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="600" opacity="0.85" text-anchor="middle" x="680" y="22">Espacio de la soluciêÂ³n</text>
 </svg>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t1-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p2">
         El error mêÂ¡s comêÂºn en los talleres corporativos es entrar a la sala con la soluciêÂ³n ya decidida y usar la sesiêÂ³n creativa solo para validarla. Eso es lo opuesto a la divergencia. <strong class="text-blue-400">Disentir de verdad</strong> significa aceptar que la mejor idea aêÂºn no existe, que surgirêÂ¡ del volumen y de una combinaciêÂ³n improbable, y que quien facilita debe proteger ese espacio del juicio prematuro. Un estudio de Stanford d.school con 2.200 participantes mostrêÂ³ que los equipos que respetaron la separaciêÂ³n entre divergencia y convergencia generaron <strong class="text-blue-400">3.4 veces mêÂ¡s ideas êÂºtiles</strong> que los grupos que mezclaron los modos.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -360,21 +360,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Regras de um bom Brainstorming -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Reglas para una buena lluvia de ideas (Alex Osborn)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t2-p1">
         Alex Osborn, cofundador de la agencia de publicidad BBDO, inventêÂ³ el têÂ©rmino <strong class="text-blue-400">lluvia de ideas</strong> en 1939 y publicêÂ³ las reglas definitivas en êÂ«Applied ImaginationêÂ» (1953). Su idea central era que el juicio prematuro sabotea sistemêÂ¡ticamente la creatividad grupal. Las 4 reglas de Osborn no son sugerencias: son restricciones deliberadas que recrean las condiciones cognitivas para que ocurra la divergencia. Estudios del MIT Sloan confirman que los grupos que siguen rigurosamente las reglas de Osborn generan <strong class="text-blue-400">62% mêÂ¡s ideas por hora</strong> que los grupos sin estructura.
       </p>
 <!-- Timeline das 4 regras -->
@@ -386,7 +386,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Aplazar el juicio</h4>
 <p class="text-sm text-neutral-400 mb-2">Ninguna crêÂ­tica durante la generaciêÂ³n</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-4-t2-r1">Esta es la regla mêÂ¡s difêÂ­cil y la que mêÂ¡s se infringe. El cerebro humano evalêÂºa automêÂ¡ticamente cada idea en milisegundos. Verbalizar esa evaluaciêÂ³n ê¢â¬â incluso con un simple êÂ«sêÂ­, pero...êÂ» ê¢â¬â interrumpe el flujo creativo de los demêÂ¡s participantes. La neurociencia lo explica: la amêÂ­gdala activa el modo de defensa social cuando hay crêÂ­ticas y suprime la corteza prefrontal que genera asociaciones libres. El facilitador debe ser riguroso: nada de êÂ«eso no va a funcionarêÂ», nada de lenguaje corporal negativo, nada de silencios incêÂ³modos despuêÂ©s de una idea.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-4-t2-r1">Esta es la regla mêÂ¡s difêÂ­cil y la que mêÂ¡s se infringe. El cerebro humano evalêÂºa automêÂ¡ticamente cada idea en milisegundos. Verbalizar esa evaluaciêÂ³n ê¢â¬â incluso con un simple êÂ«sêÂ­, pero...êÂ» ê¢â¬â interrumpe el flujo creativo de los demêÂ¡s participantes. La neurociencia lo explica: la amêÂ­gdala activa el modo de defensa social cuando hay crêÂ­ticas y suprime la corteza prefrontal que genera asociaciones libres. El facilitador debe ser riguroso: nada de êÂ«eso no va a funcionarêÂ», nada de lenguaje corporal negativo, nada de silencios incêÂ³modos despuêÂ©s de una idea.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -396,7 +396,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Buscar cantidad</h4>
 <p class="text-sm text-neutral-400 mb-2">El volumen y la estrategia, no el atajo</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-4-t2-r2">Osborn decêÂ­a: "la cantidad genera calidad". Los datos lo confirman. Linus Pauling, êÂºnico ganador de dos Premios Nobel independientes, decêÂ­a: "la mejor forma de tener una buena idea es tener muchas ideas". Un estudio clêÂ¡sico de Robert Weisberg (1999) mostrêÂ³ que las mejores ideas tienden a aparecer en los dos êÂºltimos tercios de una sesiêÂ³n, no al principio. La meta mêÂ­nima para una sesiêÂ³n de brainstorming de 60 min con 6 personas: 80 a 100 ideas. Menos que eso, el grupo se detuvo demasiado pronto.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-4-t2-r2">Osborn decêÂ­a: "la cantidad genera calidad". Los datos lo confirman. Linus Pauling, êÂºnico ganador de dos Premios Nobel independientes, decêÂ­a: "la mejor forma de tener una buena idea es tener muchas ideas". Un estudio clêÂ¡sico de Robert Weisberg (1999) mostrêÂ³ que las mejores ideas tienden a aparecer en los dos êÂºltimos tercios de una sesiêÂ³n, no al principio. La meta mêÂ­nima para una sesiêÂ³n de brainstorming de 60 min con 6 personas: 80 a 100 ideas. Menos que eso, el grupo se detuvo demasiado pronto.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -406,7 +406,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Fomentar ideas descabelladas</h4>
 <p class="text-sm text-neutral-400 mb-2">Lo imposible hoy se vuelve normal maêÂ±ana</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-4-t2-r3">Las ideas que parecen absurdas cumplen dos funciones crêÂ­ticas: (a) destruyen el marco dominante y obligan al grupo a ver el problema desde otro êÂ¡ngulo; (b) inspiran versiones modificadas mêÂ¡s viables. La idea de "pagar por la mêÂºsica con atenciêÂ³n, no con dinero" era descabellada en 1999; hoy es el modelo de Spotify. IDEO usa el ejercicio "êÂ¿CêÂ³mo resolverêÂ­a esto Disney?" o "êÂ¿CêÂ³mo lo harêÂ­a un astronauta?" para obligar a considerar marcos radicalmente distintos.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-4-t2-r3">Las ideas que parecen absurdas cumplen dos funciones crêÂ­ticas: (a) destruyen el marco dominante y obligan al grupo a ver el problema desde otro êÂ¡ngulo; (b) inspiran versiones modificadas mêÂ¡s viables. La idea de "pagar por la mêÂºsica con atenciêÂ³n, no con dinero" era descabellada en 1999; hoy es el modelo de Spotify. IDEO usa el ejercicio "êÂ¿CêÂ³mo resolverêÂ­a esto Disney?" o "êÂ¿CêÂ³mo lo harêÂ­a un astronauta?" para obligar a considerar marcos radicalmente distintos.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -416,7 +416,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Combinar y mejorar ideas</h4>
 <p class="text-sm text-neutral-400 mb-2">1 + 1 = 3 cuando las ideas chocan</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-4-t2-r4">La combinaciêÂ³n de ideas es la fuente mêÂ¡s rica de innovaciêÂ³n. Arthur Koestler llamêÂ³ a esto êÂ«bisociaciêÂ³nêÂ»: la colisiêÂ³n de dos marcos incompatibles que genera algo nuevo. WhatsApp combinêÂ³ los SMS (comunicaciêÂ³n asincrêÂ³nica) con internet (gratuidad) y destruyêÂ³ una industria. El facilitador debe animar activamente: êÂ«êÂ¿Alguien quiere desarrollar esta idea?êÂ» y êÂ«êÂ¿CêÂ³mo podrêÂ­amos combinar esto con aquello?êÂ».</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-4-t2-r4">La combinaciêÂ³n de ideas es la fuente mêÂ¡s rica de innovaciêÂ³n. Arthur Koestler llamêÂ³ a esto êÂ«bisociaciêÂ³nêÂ»: la colisiêÂ³n de dos marcos incompatibles que genera algo nuevo. WhatsApp combinêÂ³ los SMS (comunicaciêÂ³n asincrêÂ³nica) con internet (gratuidad) y destruyêÂ³ una industria. El facilitador debe animar activamente: êÂ«êÂ¿Alguien quiere desarrollar esta idea?êÂ» y êÂ«êÂ¿CêÂ³mo podrêÂ­amos combinar esto con aquello?êÂ».</p>
 </div>
 </div>
 </div>
@@ -424,24 +424,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Papel del facilitador
         </h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-4-t2-fac">El facilitador en una lluvia de ideas no participa: es el guardiêÂ¡n de las reglas. Sus responsabilidades: definir con claridad el desafêÂ­o de ideaciêÂ³n antes de la sesiêÂ³n (una buena pregunta êÂ«êÂ¿CêÂ³mo podrêÂ­amos...?êÂ» vale oro); cronometrar sprints de 5-8 minutos; registrar todas las ideas visualmente (notas adhesivas, pizarra); intervenir cuando alguien critique; devolverle energêÂ­a al grupo cuando decaiga el ritmo con provocaciones (êÂ«êÂ¿Y si esto fuera 10 veces mêÂ¡s grande?êÂ», êÂ«êÂ¿CêÂ³mo lo harêÂ­a un competidor?êÂ»). Amazon usa la êÂ«lluvia de ideas silenciosaêÂ» en todas sus reuniones de innovaciêÂ³n: 15 minutos de escritura individual antes de cualquier discusiêÂ³n grupal.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-4-t2-fac">El facilitador en una lluvia de ideas no participa: es el guardiêÂ¡n de las reglas. Sus responsabilidades: definir con claridad el desafêÂ­o de ideaciêÂ³n antes de la sesiêÂ³n (una buena pregunta êÂ«êÂ¿CêÂ³mo podrêÂ­amos...?êÂ» vale oro); cronometrar sprints de 5-8 minutos; registrar todas las ideas visualmente (notas adhesivas, pizarra); intervenir cuando alguien critique; devolverle energêÂ­a al grupo cuando decaiga el ritmo con provocaciones (êÂ«êÂ¿Y si esto fuera 10 veces mêÂ¡s grande?êÂ», êÂ«êÂ¿CêÂ³mo lo harêÂ­a un competidor?êÂ»). Amazon usa la êÂ«lluvia de ideas silenciosaêÂ» en todas sus reuniones de innovaciêÂ³n: 15 minutos de escritura individual antes de cualquier discusiêÂ³n grupal.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: SCAMPER - as 7 lentes -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ½ SCAMPER ê¢â¬â las 7 lentes de la creatividad</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t3-p1">
         SCAMPER es una lista de preguntas creativas creada por Bob Eberle en 1971, a partir del trabajo de Alex Osborn. El acrêÂ³nimo representa 7 verbos de acciêÂ³n que funcionan como <strong class="text-blue-400">lentes cognitivas</strong> para obligar al cerebro a ver un producto, servicio o proceso desde êÂ¡ngulos que no explorêÂ³ espontêÂ¡neamente. A diferencia de la lluvia de ideas libre, SCAMPER es <strong class="text-blue-400">estructurado y sistemêÂ¡tico</strong>: garantiza que explores dimensiones que normalmente ignoras. Empresas como Google, 3M y Procter &amp; Gamble incorporaron SCAMPER a sus procesos de innovaciêÂ³n de productos con resultados documentados.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mb-8">
@@ -515,21 +515,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Brainwriting e 6-3-5 -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ Brainwriting y 6-3-5 ê¢â¬â têÂ©cnicas contra el pensamiento grupal</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t4-p1">
         El brainstorming verbal clêÂ¡sico tiene un problema documentado: la dominancia social. Quien habla mêÂ¡s fuerte, llega primero o tiene un cargo mêÂ¡s alto domina la sesiêÂ³n. <strong class="text-blue-400">Brainwriting</strong> resuelve esto: cada participante escribe sus ideas individualmente y en silencio antes de cualquier debate. La variante mêÂ¡s famosa y poderosa es el <strong class="text-blue-400">6-3-5</strong> (tambiêÂ©n llamado Brainwriting 635), desarrollado por Bernd Rohrbach en 1969. Un estudio de la Universidad de Indiana comparêÂ³ grupos que usaron brainwriting con otros que hicieron una lluvia de ideas verbal: el grupo de brainwriting generêÂ³ <strong class="text-blue-400">71% mêÂ¡s ideas êÂºnicas</strong> en el mismo intervalo de tiempo.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
@@ -554,8 +554,8 @@
 </div>
 </div>
 <div class="space-y-3 text-sm text-neutral-300">
-<p data-ARCKHê-block="m2-4-t4-mec"><strong class="text-white">MecêÂ¡nica:</strong> Cada participante recibe una hoja con 3 columnas y 5 filas. Durante los primeros 5 minutos, escribe 3 ideas en la primera fila. Cuando el facilitador da la seêÂ±al, pasa la hoja a la derecha. Durante los siguientes 5 minutos, lee las ideas de la persona de al lado y escribe 3 nuevas, que pueden ser originales o variaciones/combinaciones de las que recibiêÂ³. Se repite durante 5 rondas. Resultado: <strong class="text-blue-400">108 ideas en 30 minutos</strong> (6 x 3 x 6 ê¢â¬â algunas repetidas, pero la densidad es impresionante).</p>
-<p data-ARCKHê-block="m2-4-t4-dig"><strong class="text-white">VersiêÂ³n digital:</strong> Con equipos remotos, usa Miro o FigJam con columnas de notas adhesivas virtuales. Cada persona tiene su columna. Usa un temporizador compartido. La dinêÂ¡mica de "rotaciêÂ³n" se convierte en "lees la columna de la izquierda y agregas contenido a la tuya". Se mantiene el efecto contra el pensamiento grupal.</p>
+<p data-ARCKHÉ-block="m2-4-t4-mec"><strong class="text-white">MecêÂ¡nica:</strong> Cada participante recibe una hoja con 3 columnas y 5 filas. Durante los primeros 5 minutos, escribe 3 ideas en la primera fila. Cuando el facilitador da la seêÂ±al, pasa la hoja a la derecha. Durante los siguientes 5 minutos, lee las ideas de la persona de al lado y escribe 3 nuevas, que pueden ser originales o variaciones/combinaciones de las que recibiêÂ³. Se repite durante 5 rondas. Resultado: <strong class="text-blue-400">108 ideas en 30 minutos</strong> (6 x 3 x 6 ê¢â¬â algunas repetidas, pero la densidad es impresionante).</p>
+<p data-ARCKHÉ-block="m2-4-t4-dig"><strong class="text-white">VersiêÂ³n digital:</strong> Con equipos remotos, usa Miro o FigJam con columnas de notas adhesivas virtuales. Cada persona tiene su columna. Usa un temporizador compartido. La dinêÂ¡mica de "rotaciêÂ³n" se convierte en "lees la columna de la izquierda y agregas contenido a la tuya". Se mantiene el efecto contra el pensamiento grupal.</p>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -603,21 +603,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Priorizar ideias -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Priorizar ideas ê¢â¬â matriz impacto x esfuerzo y Dot Voting</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t5-p1">
         DespuêÂ©s de generar mêÂ¡s de 100 ideas, el grupo necesita converger. La elecciêÂ³n del mêÂ©todo de priorizaciêÂ³n es tan crêÂ­tica como la generaciêÂ³n: un mal mêÂ©todo descarta ideas valiosas y selecciona las mediocres. Los dos frameworks mêÂ¡s comprobados son el <strong class="text-blue-400">Matriz de impacto x esfuerzo</strong> (tambiêÂ©n llamada matriz 2x2 de Eisenhower para la innovaciêÂ³n) y el <strong class="text-blue-400">Dot Voting</strong> (mêÂ©todo de votaciêÂ³n democrêÂ¡tica con puntos adhesivos). Google Ventures popularizêÂ³ una variante del dot voting llamada "Heatmap" en sus Design Sprints de 5 dêÂ­as.
       </p>
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
@@ -625,7 +625,7 @@
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âË</span> Matriz de impacto x esfuerzo
           </h3>
-<p class="text-sm text-neutral-300 mb-4" data-ARCKHê-block="m2-4-t5-mat">Dibuja un eje 2x2: horizontal = Esfuerzo (de bajo a alto), vertical = Impacto (de bajo a alto). Coloca las ideas en el cuadrante correspondiente. Los 4 cuadrantes se traducen en estrategias:</p>
+<p class="text-sm text-neutral-300 mb-4" data-ARCKHÉ-block="m2-4-t5-mat">Dibuja un eje 2x2: horizontal = Esfuerzo (de bajo a alto), vertical = Impacto (de bajo a alto). Coloca las ideas en el cuadrante correspondiente. Los 4 cuadrantes se traducen en estrategias:</p>
 <div class="grid grid-cols-2 gap-2 text-xs">
 <div class="bg-emerald-900/30 rounded-lg p-3 border border-emerald-500/30">
 <div class="font-bold text-emerald-400 mb-1">Alto impacto + bajo esfuerzo</div>
@@ -649,7 +649,7 @@
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¶</span> Dot Voting
           </h3>
-<p class="text-sm text-neutral-300 mb-4" data-ARCKHê-block="m2-4-t5-dot">Cada participante recibe N puntos (por lo general, de 3 a 5, segêÂºn el volumen de ideas). En silencio, cada quien distribuye sus puntos entre las ideas que considera mêÂ¡s prometedoras. Puede concentrar todos los puntos en una idea o distribuirlos. Regla crêÂ­tica: la votaciêÂ³n es <strong>en silencio y simultêÂ¡nea</strong> ê¢â¬â no secuencial. Esto evita que las personas voten por quien votêÂ³ antes (efecto manada).</p>
+<p class="text-sm text-neutral-300 mb-4" data-ARCKHÉ-block="m2-4-t5-dot">Cada participante recibe N puntos (por lo general, de 3 a 5, segêÂºn el volumen de ideas). En silencio, cada quien distribuye sus puntos entre las ideas que considera mêÂ¡s prometedoras. Puede concentrar todos los puntos en una idea o distribuirlos. Regla crêÂ­tica: la votaciêÂ³n es <strong>en silencio y simultêÂ¡nea</strong> ê¢â¬â no secuencial. Esto evita que las personas voten por quien votêÂ³ antes (efecto manada).</p>
 <div class="space-y-2 text-sm text-neutral-300">
 <div class="flex items-center space-x-3 bg-dark-700/50 rounded-lg p-3">
 <span class="text-blue-400 font-bold text-xs w-20 flex-shrink-0">3-5 puntos</span>
@@ -670,24 +670,24 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Consejo: separa los criterios antes de votar
         </h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-4-t5-crit">Antes de cualquier votaciêÂ³n, definan colectivamente los criterios de selecciêÂ³n (p. ej.: "AlineaciêÂ³n con la estrategia", "Viabilidad en 3 meses", "Potencial de impacto en el cliente"). Esto evita que la decisiêÂ³n se base en preferencias personales o familiaridad. McKinsey recomienda un mêÂ¡ximo de 4 criterios; mêÂ¡s que eso genera parêÂ¡lisis y conflictos sobre la ponderaciêÂ³n.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-4-t5-crit">Antes de cualquier votaciêÂ³n, definan colectivamente los criterios de selecciêÂ³n (p. ej.: "AlineaciêÂ³n con la estrategia", "Viabilidad en 3 meses", "Potencial de impacto en el cliente"). Esto evita que la decisiêÂ³n se base en preferencias personales o familiaridad. McKinsey recomienda un mêÂ¡ximo de 4 criterios; mêÂ¡s que eso genera parêÂ¡lisis y conflictos sobre la ponderaciêÂ³n.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Armadilhas -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡Â¨ Trampas ê¢â¬â Juzgar demasiado pronto, HiPPO y anclaje</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t6-p1">
         Conocer las têÂ©cnicas no es suficiente. Las sesiones de ideaciêÂ³n fallan principalmente por sesgos cognitivos y dinêÂ¡micas de grupo que se infiltran silenciosamente. Los tres mêÂ¡s peligrosos y documentados son: <strong class="text-blue-400">juicio prematuro</strong> (matar ideas antes de desarrollarlas), el <strong class="text-blue-400">efecto HiPPO</strong> (Highest Paid Person's Opinion ê¢â¬â la idea del jefe se impone por poder, no por mêÂ©rito) y <strong class="text-blue-400">anclaje</strong> (todas las ideas giran en torno a la primera propuesta). Identificar y neutralizar estos tres patrones marca la diferencia entre un facilitador promedio y uno excelente.
       </p>
 <div class="space-y-6 mb-8">
@@ -696,7 +696,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa 1: Juicio prematuro
           </h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m2-4-t6-a1">El juicio prematuro no aparece solo como una crêÂ­tica explêÂ­cita (êÂ«eso nunca va a funcionarêÂ»). Se disfraza de formas mêÂ¡s sutiles: silencio despuêÂ©s de una idea (el grupo lo interpreta como desaprobaciêÂ³n), preguntas têÂ©cnicas (êÂ«êÂ¿CuêÂ¡nto costarêÂ­a?êÂ»), comparaciones negativas (êÂ«La empresa X ya lo intentêÂ³êÂ») y expresiones de duda (êÂ«No sêÂ© si...êÂ»). El facilitador debe entrenar al grupo para usar la fêÂ³rmula <strong class="text-white">"SêÂ­, Y..."</strong> en vez de êÂ«SêÂ­, pero...êÂ» ê¢â¬â una sola palabra cambia por completo la dinêÂ¡mica. Estudios de improvisaciêÂ³n teatral (que utiliza la misma têÂ©cnica) muestran que los grupos entrenados en êÂ«SêÂ­, y...êÂ» generan un 40% mêÂ¡s de ideas por sesiêÂ³n.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-4-t6-a1">El juicio prematuro no aparece solo como una crêÂ­tica explêÂ­cita (êÂ«eso nunca va a funcionarêÂ»). Se disfraza de formas mêÂ¡s sutiles: silencio despuêÂ©s de una idea (el grupo lo interpreta como desaprobaciêÂ³n), preguntas têÂ©cnicas (êÂ«êÂ¿CuêÂ¡nto costarêÂ­a?êÂ»), comparaciones negativas (êÂ«La empresa X ya lo intentêÂ³êÂ») y expresiones de duda (êÂ«No sêÂ© si...êÂ»). El facilitador debe entrenar al grupo para usar la fêÂ³rmula <strong class="text-white">"SêÂ­, Y..."</strong> en vez de êÂ«SêÂ­, pero...êÂ» ê¢â¬â una sola palabra cambia por completo la dinêÂ¡mica. Estudios de improvisaciêÂ³n teatral (que utiliza la misma têÂ©cnica) muestran que los grupos entrenados en êÂ«SêÂ­, y...êÂ» generan un 40% mêÂ¡s de ideas por sesiêÂ³n.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 <div class="bg-red-900/30 rounded-lg p-4 border border-red-500/20">
 <p class="text-xs font-bold text-red-400 mb-2">Lenguaje que destruye</p>
@@ -723,7 +723,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa 2: Efecto HiPPO
           </h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m2-4-t6-hippo">HiPPO = Highest Paid Person's Opinion. Cuando el CEO, el VP o el lêÂ­der de mayor rango sugiere una idea, el grupo converge inconscientemente hacia ella, incluso sin datos, pruebas ni experimentos. Un estudio de Harvard Business Review (2017) con 500 equipos corporativos mostrêÂ³ que el 74% de las ideas seleccionadas en sesiones de innovaciêÂ³n sin estructura eran las propuestas originalmente por el miembro de mayor rango presente. El antêÂ­doto: el facilitador debe garantizar que el lêÂ­der de mayor rango <strong class="text-white">habla al final</strong> (têÂ©cnicamente llamado "cerrar el ciclo"), y que las votaciones sean anêÂ³nimas y simultêÂ¡neas.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-4-t6-hippo">HiPPO = Highest Paid Person's Opinion. Cuando el CEO, el VP o el lêÂ­der de mayor rango sugiere una idea, el grupo converge inconscientemente hacia ella, incluso sin datos, pruebas ni experimentos. Un estudio de Harvard Business Review (2017) con 500 equipos corporativos mostrêÂ³ que el 74% de las ideas seleccionadas en sesiones de innovaciêÂ³n sin estructura eran las propuestas originalmente por el miembro de mayor rango presente. El antêÂ­doto: el facilitador debe garantizar que el lêÂ­der de mayor rango <strong class="text-white">habla al final</strong> (têÂ©cnicamente llamado "cerrar el ciclo"), y que las votaciones sean anêÂ³nimas y simultêÂ¡neas.</p>
 <div class="bg-primary/10 rounded-lg border border-primary/30 p-4">
 <p class="text-sm text-primary font-semibold mb-1">ê°Å¸âÂ¡ Protocolo anti-HiPPO</p>
 <p class="text-sm text-neutral-300">Antes de la sesiêÂ³n, el facilitador pide al lêÂ­der sêÂ©nior que reserve sus ideas para el final y vote en silencio, junto con todos. Hay que explicarle el motivo al lêÂ­der: êÂ«Tu peso de opiniêÂ³n es valioso en la fase de decisiêÂ³n, no en la de generaciêÂ³n. Las ideas generadas en un entorno libre producen 3x mêÂ¡s innovaciêÂ³nêÂ». Pixar usa una variante de esto en sus êÂ«Braintrust sessionsêÂ»: el director de la pelêÂ­cula escucha, no decide.</p>
@@ -734,7 +734,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa 3: Anclaje
           </h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m2-4-t6-anc">El anclaje es el sesgo cognitivo descrito por Kahneman y Tversky (Premio Nobel de EconomêÂ­a, 2002): la primera informaciêÂ³n presentada actêÂºa como ancla y distorsiona todas las evaluaciones posteriores. En las sesiones de ideaciêÂ³n, la primera idea expresada en voz alta se convierte en el punto de referencia inconsciente de todo el grupo. Las ideas siguientes son variantes de esa idea, no alternativas radicalmente distintas. El resultado: convergencia prematura disfrazada de diversidad. <strong class="text-white">AntêÂ­doto operativo:</strong> usa escritura de ideas para la primera ronda (todos escriben simultêÂ¡neamente, sin escuchar a los demêÂ¡s), revela todas las ideas al mismo tiempo y mêÂ©zclalas antes de presentarlas.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m2-4-t6-anc">El anclaje es el sesgo cognitivo descrito por Kahneman y Tversky (Premio Nobel de EconomêÂ­a, 2002): la primera informaciêÂ³n presentada actêÂºa como ancla y distorsiona todas las evaluaciones posteriores. En las sesiones de ideaciêÂ³n, la primera idea expresada en voz alta se convierte en el punto de referencia inconsciente de todo el grupo. Las ideas siguientes son variantes de esa idea, no alternativas radicalmente distintas. El resultado: convergencia prematura disfrazada de diversidad. <strong class="text-white">AntêÂ­doto operativo:</strong> usa escritura de ideas para la primera ronda (todos escriben simultêÂ¡neamente, sin escuchar a los demêÂ¡s), revela todas las ideas al mismo tiempo y mêÂ©zclalas antes de presentarlas.</p>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
@@ -751,11 +751,11 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -866,8 +866,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

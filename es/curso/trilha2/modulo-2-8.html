@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Prototipado rêÂ¡pido | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha2/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha2/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha2/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -260,14 +260,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-8" data-ARCKHê-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-8" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: Por que prototipar -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Por quêÂ© crear prototipos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t1-p1">
         En IDEO, la empresa de diseêÂ±o fundada por David Kelley en 1991, hay una mêÂ¡xima que guêÂ­a cada proyecto: <strong class="text-blue-400">"Nunca vayas a una reuniêÂ³n sin un prototipo."</strong> En êÂ«The Art of InnovationêÂ» (2001), Tom Kelley describe cêÂ³mo la cultura de crear prototipos rêÂ¡pidamente distingue a los equipos que innovan de los que solo planean innovar. El prototipo no es la soluciêÂ³n final ê¢â¬â es una pregunta fêÂ­sica que le haces al mundo real.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
@@ -277,7 +277,7 @@
 <p class="text-neutral-300 mb-3">"Prototyping is the shorthand of innovation. The faster you can make your ideas physical, the sooner you can start learning."</p>
 <p class="text-neutral-400 text-sm">Tom Kelley y Jonathan Littman, êÂ«The Art of InnovationêÂ» (2001) ê¢â¬â IDEO</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t1-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t1-p2">
         Prototipar es <strong class="text-blue-400">pensar con las manos</strong>. Cuando sacas una idea de tu cabeza y la haces tangible ê¢â¬âaunque sea una tarjeta de papel o una secuencia de notas adhesivasê¢â¬â, tu cerebro y el de los demêÂ¡s empiezan a ver problemas que ninguna presentaciêÂ³n revelarêÂ­a. Harvard Business School estima que los equipos que hacen prototipos temprano reducen el costo de corregir errores hasta en <strong class="text-blue-400">5x</strong> en comparaciêÂ³n con corregir en el producto final. La lêÂ³gica es simple: equivocarse en el papel no cuesta nada; equivocarse en el cêÂ³digo cuesta un sprint; equivocarse en el lanzamiento cuesta una empresa.
       </p>
 <!-- SVG FUTURISTA: Custo do erro por fase -->
@@ -347,20 +347,20 @@
 <p class="text-neutral-400 text-sm">El prototipo revela suposiciones ocultas que ni siquiera el equipo sabêÂ­a que estaba haciendo.</p>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Niveis de fidelidade -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ Niveles de fidelidad: low vs. high</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t2-p1">
         La fidelidad es el grado de acabado y realismo de un prototipo. No existe una fidelidad universalmente "mejor": existe <strong class="text-blue-400">fidelidad adecuada para la pregunta que quieres responder</strong>. IDEO usa el principio de construir êÂ«rough, rapid, rightêÂ»: el prototipo debe ser lo bastante tosco para que no se confunda con el producto final, lo bastante rêÂ¡pido para no generar apego y lo bastante adecuado para probar la hipêÂ³tesis central.
       </p>
 <!-- Timeline de fidelidade -->
@@ -415,20 +415,20 @@
 </ul>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: Tipos de prototipo -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¨ Tipos de prototipo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t3-p1">
         No existe un êÂºnico tipo de prototipo. La elecciêÂ³n depende de lo que quieras aprender: comportamiento del usuario, viabilidad têÂ©cnica, modelo de negocio o demanda del mercado. Cada tipo de prototipo abarca un dominio distinto de incertidumbre. IDEO cataloga decenas de têÂ©cnicas; aquêÂ­ estêÂ¡n las cinco mêÂ¡s utilizadas en la innovaciêÂ³n corporativa y las startups.
       </p>
 <!-- Cards de tipos -->
@@ -488,20 +488,20 @@
 <div class="font-semibold text-primary mb-2">ê°Å¸âÂ¡ Consejo de IDEO</div>
 <p class="text-neutral-300 text-sm">Tom Kelley recomienda combinar tipos en secuencia: comienza con Paper Prototype para el flujo, avanza a Wizard of Oz cuando el flujo estêÂ© bien y usa Concierge o Smoke Test para validar la demanda del mercado. Cada tipo responde una pregunta diferente ê¢â¬â no los uses en paralelo sin una hipêÂ³tesis clara para cada tipo.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: Escolher a fidelidade certa -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Elegir la fidelidad adecuada para la pregunta</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t4-p1">
         La mayor fuente de desperdicio en la creaciêÂ³n de prototipos no es construir el prototipo equivocado, sino construir el prototipo correcto con el nivel de fidelidad equivocado. Un equipo que usa Figma interactivo para descubrir si el usuario quiere el producto invirtiêÂ³ 3 dêÂ­as en vez de 3 horas. Un equipo que usa una tarjeta de papel para probar el rendimiento têÂ©cnico nunca podrêÂ¡ obtener los datos que necesita. La fidelidad debe guiarse por la <strong class="text-blue-400">hipêÂ³tesis que estêÂ¡s poniendo a prueba</strong>, no segêÂºn el nivel de comodidad del equipo ni el deseo de impresionar a los stakeholders.
       </p>
 <!-- Matriz de decisao -->
@@ -548,7 +548,7 @@
 </tbody>
 </table>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t4-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t4-p2">
         Una regla prêÂ¡ctica de IDEO: <strong class="text-blue-400">construye el prototipo con la fidelidad mêÂ­nima que aêÂºn genere el dato que necesitas para tomar la decisiêÂ³n</strong>. Si una nota adhesiva responde la pregunta, no abras Figma. Si Figma responde, no escribas cêÂ³digo. Si el cêÂ³digo responde, no lo lances. Cada nivel de fidelidad que supera lo necesario tiene un costo de oportunidad: tiempo que podrêÂ­as haber usado para probar la siguiente hipêÂ³tesis.
       </p>
 <div class="bg-primary/10 border border-primary/30 rounded-lg p-4 mb-6">
@@ -559,20 +559,20 @@
 <li><strong class="text-white">êÂ¿CuêÂ¡nto tiempo tengo?</strong> ê¢â¬â Divide el tiempo disponible entre 3; el prototipo debe caber en el primer tercio.</li>
 </ol>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: O que testar em cada prototipo -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ  QuêÂ© probar en cada prototipo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t5-p1">
         Probar un prototipo sin saber quêÂ© quieres medir es como hacer una investigaciêÂ³n sin hipêÂ³tesis: recopilas datos, pero no sabes quêÂ© hacer con ellos. IDEO capacita a sus equipos para definir <strong class="text-blue-400">mêÂ©tricas de aprendizaje</strong> antes de construir ê¢â¬â no mêÂ©tricas vanidosas. êÂ«êÂ¿A cuêÂ¡ntas personas les gustêÂ³?êÂ» es una mêÂ©trica vanidosa. êÂ«êÂ¿CuêÂ¡ntas personas completaron la tarea sin ayuda?êÂ» es una mêÂ©trica de aprendizaje.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
@@ -617,20 +617,20 @@
 <div><strong class="text-white">IDEO ê¢â¬â carrito de compras (1999):</strong> Papel + prototipo fêÂ­sico rêÂ¡pido en 5 dêÂ­as. Aprendizaje: a los padres les molestaba perder de vista a sus hijos; la soluciêÂ³n (soporte para la cesta en un costado) surgiêÂ³ del prototipo, no del brief.</div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Armadilhas -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-8#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-8#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Trampas de la creaciêÂ³n de prototipos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-8-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-8-t6-p1">
         Tom Kelley dedica un capêÂ­tulo entero de êÂ«The Ten Faces of InnovationêÂ» (2005) a lo que llama <strong class="text-blue-400">êÂ«the prototyping trapsêÂ»</strong>: trampas que convierten una herramienta poderosa en una fuente de desperdicio. La mêÂ¡s comêÂºn y devastadora es el apego emocional al prototipo, lo que IDEO llama "falling in love with the prototype". Cuando el equipo invierte dêÂ­as en un prototipo atractivo, el cerebro deja de tratarlo como una hipêÂ³tesis y empieza a tratarlo como un producto.
       </p>
 <!-- Grid armadilhas -->
@@ -697,11 +697,11 @@
 <div class="text-xs text-neutral-500">El prototipo es una hipêÂ³tesis, no un producto: descêÂ¡rtalo y aprende</div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO FINAL -->
@@ -811,8 +811,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

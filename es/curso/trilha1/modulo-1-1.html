@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>QuêÂ© es la Cultura de InnovaciêÂ³n | Cultura de InnovaciêÂ³n</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -84,7 +84,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,7 +184,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -195,7 +195,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -261,14 +261,14 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-1" data-ARCKHê-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
 <!-- TOPICO 1: Definicao de Cultura de Inovacao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ DefiniciêÂ³n: quêÂ© es la cultura de innovaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">
         La cultura de innovaciêÂ³n es el <strong class="text-emerald-400">sistema de valores, comportamientos y prêÂ¡cticas</strong> que convierte la innovaciêÂ³n en un proceso continuo dentro de una organizaciêÂ³n. No se trata de esperar un momento de genialidad ni de depender de un êÂºnico inventor. Se trata de construir un entorno donde surjan nuevas ideas de forma natural, se prueben rêÂ¡pidamente y se implementen con disciplina.
       </p>
 <!-- Conceito Principal -->
@@ -276,7 +276,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÅ½</span> DefiniciêÂ³n central
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-1-t1-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t1-p2">
           La cultura de innovaciêÂ³n es el conjunto de <strong class="text-emerald-400">normas no escritas, rituales, valores y estructuras</strong> que hacen que una organizaciêÂ³n busque, valore e implemente nuevas formas de crear valor. Es el êÂ«cêÂ³mo hacemos las cosas aquêÂ­êÂ» aplicado a la innovaciêÂ³n.
         </p>
 <ul class="space-y-2 text-neutral-300">
@@ -314,22 +314,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Prueba rêÂ¡pida
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-1-t1-p3">En la prêÂ³xima reuniêÂ³n de equipo, pregunta: "êÂ¿CuêÂ¡ndo fue la êÂºltima vez que alguien aquêÂ­ probêÂ³ una idea nueva y fallêÂ³ sin consecuencias negativas?" Si nadie responde en 10 segundos, tu cultura de innovaciêÂ³n necesita trabajo.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t1-p3">En la prêÂ³xima reuniêÂ³n de equipo, pregunta: "êÂ¿CuêÂ¡ndo fue la êÂºltima vez que alguien aquêÂ­ probêÂ³ una idea nueva y fallêÂ³ sin consecuencias negativas?" Si nadie responde en 10 segundos, tu cultura de innovaciêÂ³n necesita trabajo.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Inovacao Pontual vs Cultura Sistemica -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ InnovaciêÂ³n puntual vs. cultura sistêÂ©mica</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">
         La mayorêÂ­a de las organizaciones confunde <strong class="text-emerald-400">innovaciêÂ³n puntual</strong> (un producto nuevo, un hackathon, una iniciativa aislada) con <strong class="text-emerald-400">cultura sistêÂ©mica de innovaciêÂ³n</strong> (un sistema que genera innovaciêÂ³n de forma predecible y sostenible). La diferencia es la misma que entre pescar un pez y construir una red de pesca.
       </p>
 <!-- Grid Fazer vs Evitar -->
@@ -390,10 +390,10 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸Ââê¯Â¸Â</span> El sistema que genera ideas
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-1-t2-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t2-p2">
           Piensa en una fêÂ¡brica. La innovaciêÂ³n puntual es como si un operario inventara una mêÂ¡quina nueva por su cuenta. La cultura sistêÂ©mica es tener una <strong class="text-emerald-400">lêÂ­nea de montaje de ideas</strong>: captaciêÂ³n, selecciêÂ³n, creaciêÂ³n de prototipos, prueba, implementaciêÂ³n y escalamiento. Cada etapa con responsables, criterios y ritmo.
         </p>
-<p class="text-neutral-300" data-ARCKHê-block="m1-1-t2-p3">
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t2-p3">
           Organizaciones como Google, Amazon y Toyota no innovan por suerte. Innovan porque construyeron sistemas donde la innovaciêÂ³n es inevitable. El 20% time de Google, el Working Backwards de Amazon y el Kaizen de Toyota son mecanismos, no ideologêÂ­as.
         </p>
 </div>
@@ -431,20 +431,20 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: Framework de Schein -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Å  El marco de Schein: 3 niveles de cultura</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">
         Edgar Schein, profesor emêÂ©rito del MIT Sloan, creêÂ³ el modelo mêÂ¡s influyente para entender la cultura organizacional. SegêÂºn Schein, la cultura existe en <strong class="text-emerald-400">tres niveles</strong>, como un iceberg: lo que se ve en la superficie, lo que se declara y lo que realmente guêÂ­a el comportamiento en las profundidades.
       </p>
 <!-- SVG: Iceberg de Schein -->
@@ -511,7 +511,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Artefactos (superficie)</h4>
 <p class="text-sm text-neutral-400 mb-3">Lo que cualquier visitante percibe en los primeros 5 minutos</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t3-p2">DistribuciêÂ³n de la oficina (abierta o cerrada), cêÂ³digo de vestimenta, rituales visibles (reuniones diarias, demos), herramientas utilizadas, cêÂ³mo se llevan las reuniones, si hay notas adhesivas en las paredes o tableros de experimentos. Son fêÂ¡ciles de observar, pero engaêÂ±osos: una oficina "cool" no garantiza una cultura de innovaciêÂ³n.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t3-p2">DistribuciêÂ³n de la oficina (abierta o cerrada), cêÂ³digo de vestimenta, rituales visibles (reuniones diarias, demos), herramientas utilizadas, cêÂ³mo se llevan las reuniones, si hay notas adhesivas en las paredes o tableros de experimentos. Son fêÂ¡ciles de observar, pero engaêÂ±osos: una oficina "cool" no garantiza una cultura de innovaciêÂ³n.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -521,7 +521,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Valores declarados (medio)</h4>
 <p class="text-sm text-neutral-400 mb-3">Lo que la organizaciêÂ³n dice que valora</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t3-p3">MisiêÂ³n y visiêÂ³n en el sitio, valores en los murales, discursos del CEO, polêÂ­ticas oficiales. El problema: muchas empresas declaran la "innovaciêÂ³n" como valor, pero castigan a quienes intentan algo nuevo y fracasan. La brecha entre los valores declarados y los comportamientos reales es donde se revela la cultura.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t3-p3">MisiêÂ³n y visiêÂ³n en el sitio, valores en los murales, discursos del CEO, polêÂ­ticas oficiales. El problema: muchas empresas declaran la "innovaciêÂ³n" como valor, pero castigan a quienes intentan algo nuevo y fracasan. La brecha entre los valores declarados y los comportamientos reales es donde se revela la cultura.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -531,7 +531,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Supuestos bêÂ¡sicos (profundidad)</h4>
 <p class="text-sm text-neutral-400 mb-3">Lo que realmente guêÂ­a los comportamientos, muchas veces de forma inconsciente</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t3-p4">Creencias tan arraigadas que nadie las cuestiona: êÂ«equivocarse es inaceptableêÂ», êÂ«el jefe siempre tiene razêÂ³nêÂ», êÂ«si no estêÂ¡ roto, no lo arreglesêÂ», êÂ«quien cuestiona es problemêÂ¡ticoêÂ». Son el nivel mêÂ¡s difêÂ­cil de cambiar, pero tambiêÂ©n el que realmente determina si la innovaciêÂ³n prosperarêÂ¡ o morirêÂ¡. Schein sostiene que la transformaciêÂ³n cultural real solo ocurre cuando se desafêÂ­a este nivel.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t3-p4">Creencias tan arraigadas que nadie las cuestiona: êÂ«equivocarse es inaceptableêÂ», êÂ«el jefe siempre tiene razêÂ³nêÂ», êÂ«si no estêÂ¡ roto, no lo arreglesêÂ», êÂ«quien cuestiona es problemêÂ¡ticoêÂ». Son el nivel mêÂ¡s difêÂ­cil de cambiar, pero tambiêÂ©n el que realmente determina si la innovaciêÂ³n prosperarêÂ¡ o morirêÂ¡. Schein sostiene que la transformaciêÂ³n cultural real solo ocurre cuando se desafêÂ­a este nivel.</p>
 </div>
 </div>
 </div>
@@ -540,22 +540,22 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa comêÂºn
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-1-t3-p5">Muchas empresas invierten mucho en artefactos (oficinas modernas, mesa de ping-pong, tobogêÂ¡n) sin tocar los supuestos bêÂ¡sicos. El resultado: êÂ«innovation theaterêÂ», una fachada de innovaciêÂ³n que no produce resultados reales. Schein llama a esto cambio superficial.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t3-p5">Muchas empresas invierten mucho en artefactos (oficinas modernas, mesa de ping-pong, tobogêÂ¡n) sin tocar los supuestos bêÂ¡sicos. El resultado: êÂ«innovation theaterêÂ», una fachada de innovaciêÂ³n que no produce resultados reales. Schein llama a esto cambio superficial.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: Dimensoes-Chave da Cultura de Inovacao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Dimensiones clave de la cultura de innovaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">
         Investigadores como Dobni (2008), Rao y Weintraub (2013) y el propio equipo del MIT identificaron dimensiones recurrentes en organizaciones que sostienen la innovaciêÂ³n a lo largo del tiempo. Estas dimensiones funcionan como <strong class="text-emerald-400">palancas prêÂ¡cticas</strong> que puedes medir y desarrollar.
       </p>
 <!-- Grid de dimensoes (mini-cards) -->
@@ -563,32 +563,32 @@
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸ââ</div>
 <h4 class="font-semibold text-emerald-400 mb-2">AutonomêÂ­a</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t4-p2">Grado de libertad que tienen las personas para explorar ideas sin pedir permiso a cada paso. No es anarquêÂ­a: es confianza con lêÂ­mites claros. Google (20% time), 3M (15% time) y Atlassian (ShipIt Days) son ejemplos.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p2">Grado de libertad que tienen las personas para explorar ideas sin pedir permiso a cada paso. No es anarquêÂ­a: es confianza con lêÂ­mites claros. Google (20% time), 3M (15% time) y Atlassian (ShipIt Days) son ejemplos.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸Å½Â²</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Tolerancia al riesgo</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t4-p3">Capacidad de aceptar la incertidumbre y los errores como parte del proceso. Las organizaciones innovadoras distinguen entre "fallas inteligentes" (se pone a prueba una hipêÂ³tesis y se extrae un aprendizaje) y "fallas por negligencia". Amazon las llama "one-way doors vs. two-way doors".</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p3">Capacidad de aceptar la incertidumbre y los errores como parte del proceso. Las organizaciones innovadoras distinguen entre "fallas inteligentes" (se pone a prueba una hipêÂ³tesis y se extrae un aprendizaje) y "fallas por negligencia". Amazon las llama "one-way doors vs. two-way doors".</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸Â¤Â</div>
 <h4 class="font-semibold text-emerald-400 mb-2">ColaboraciêÂ³n</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t4-p4">InteracciêÂ³n transversal rica y frecuente. La innovaciêÂ³n rara vez nace en silos. Pixar diseêÂ±a sus oficinas para maximizar los encuentros no planificados. Toyota usa êÂ«obeya roomsêÂ» para reunir diferentes funciones.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p4">InteracciêÂ³n transversal rica y frecuente. La innovaciêÂ³n rara vez nace en silos. Pixar diseêÂ±a sus oficinas para maximizar los encuentros no planificados. Toyota usa êÂ«obeya roomsêÂ» para reunir diferentes funciones.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ¤</div>
 <h4 class="font-semibold text-emerald-400 mb-2">OrientaciêÂ³n al cliente</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t4-p5">La innovaciêÂ³n comienza con el problema del usuario, no con la tecnologêÂ­a disponible. Amazon coloca una êÂ«silla vacêÂ­aêÂ» en la mesa para representar al cliente. Design Thinking parte de la empatêÂ­a como paso cero.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p5">La innovaciêÂ³n comienza con el problema del usuario, no con la tecnologêÂ­a disponible. Amazon coloca una êÂ«silla vacêÂ­aêÂ» en la mesa para representar al cliente. Design Thinking parte de la empatêÂ­a como paso cero.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸Â§Âª</div>
 <h4 class="font-semibold text-emerald-400 mb-2">ExperimentaciêÂ³n</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t4-p6">Cultura de probar hipêÂ³tesis con rapidez y bajo costo. MVP, prototipos y pruebas A/B como prêÂ¡ctica diaria, no como excepciêÂ³n. Netflix ejecuta miles de experimentos simultêÂ¡neos. Booking.com lo prueba todo.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p6">Cultura de probar hipêÂ³tesis con rapidez y bajo costo. MVP, prototipos y pruebas A/B como prêÂ¡ctica diaria, no como excepciêÂ³n. Netflix ejecuta miles de experimentos simultêÂ¡neos. Booking.com lo prueba todo.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÅ¡</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Aprendizaje continuo</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t4-p7">OrganizaciêÂ³n que sistematiza el aprendizaje: retrospectivas, post-mortems, intercambio de conocimientos. No basta con probar: hay que capturar y difundir lo aprendido. Amazon hace êÂ«correction of errorsêÂ» (COE) para cada incidente.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t4-p7">OrganizaciêÂ³n que sistematiza el aprendizaje: retrospectivas, post-mortems, intercambio de conocimientos. No basta con probar: hay que capturar y difundir lo aprendido. Amazon hace êÂ«correction of errorsêÂ» (COE) para cada incidente.</p>
 </div>
 </div>
 <!-- Dica Pratica -->
@@ -596,22 +596,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âºÂ ê¯Â¸Â</span> DiagnêÂ³stico rêÂ¡pido
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-1-t4-p8">Para cada dimensiêÂ³n, pregunta: êÂ«Del 1 al 5, êÂ¿cêÂ³mo estamos?êÂ». Donde tengas 1 o 2, hay una oportunidad de intervenciêÂ³n directa. Herramientas como el êÂ«Innovation Culture AssessmentêÂ» de Rao &amp; Weintraub (MIT Sloan, 2013) formalizan este diagnêÂ³stico con 54 indicadores en 6 bloques.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t4-p8">Para cada dimensiêÂ³n, pregunta: êÂ«Del 1 al 5, êÂ¿cêÂ³mo estamos?êÂ». Donde tengas 1 o 2, hay una oportunidad de intervenciêÂ³n directa. Herramientas como el êÂ«Innovation Culture AssessmentêÂ» de Rao &amp; Weintraub (MIT Sloan, 2013) formalizan este diagnêÂ³stico con 54 indicadores en 6 bloques.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: Por que Cultura Come Estrategia no Cafe da Manha -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂÂ½ê¯Â¸Â Por quêÂ© la cultura se come a la estrategia en el desayuno</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">
         La frase atribuida a Peter Drucker es la mêÂ¡s citada en gestiêÂ³n: <strong class="text-emerald-400">"La cultura se desayuna a la estrategia."</strong> No importa cuêÂ¡n brillante sea tu plan de innovaciêÂ³n si la cultura de la organizaciêÂ³n lo rechaza como un cuerpo rechaza un êÂ³rgano trasplantado. La cultura es el sistema inmunitario de la organizaciêÂ³n y puede matar la innovaciêÂ³n antes de que nazca.
       </p>
 <!-- Dados de Pesquisa -->
@@ -643,10 +643,10 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸ââ</span> La lêÂ³gica del sistema inmunitario
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-1-t5-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t5-p2">
           Cuando una organizaciêÂ³n intenta implementar la innovaciêÂ³n sin cambiar la cultura, ocurre lo siguiente: el nuevo proceso o herramienta se presenta con bombos y platillos, encuentra resistencia pasiva ("lo hacemos para cumplir"), pierde impulso y muere en silencio. Los anticuerpos culturales ê¢â¬âel miedo a equivocarse, la jerarquêÂ­a rêÂ­gida, "siempre lo hemos hecho asêÂ­"ê¢â¬â destruyen la iniciativa.
         </p>
-<p class="text-neutral-300" data-ARCKHê-block="m1-1-t5-p3">
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t5-p3">
           Por eso este curso empieza por la cultura, no por la herramienta. Sin un terreno fêÂ©rtil, ninguna semilla de innovaciêÂ³n crece. El trabajo cultural es mêÂ¡s lento, mêÂ¡s difêÂ­cil de medir y menos "sexy" que un software nuevo. Pero es el trabajo que hace que todo lo demêÂ¡s funcione.
         </p>
 </div>
@@ -695,20 +695,20 @@
 </ul>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Como Comecar a Construir sua Cultura de Inovacao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸âºÂ ê¯Â¸Â CêÂ³mo empezar a construir tu cultura de innovaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">
         Entender quêÂ© es la cultura de innovaciêÂ³n es diferente de saber por dêÂ³nde empezar. La trampa mêÂ¡s comêÂºn es intentar cambiarlo todo de una vez: rediseêÂ±ar el organigrama, crear un lab de innovaciêÂ³n, contratar a un Chief Innovation Officer. La cultura no cambia por decreto. Cambia a travêÂ©s de <strong class="text-emerald-400">acciones pequeêÂ±as, consistentes y visibles</strong> que alteran gradualmente los supuestos bêÂ¡sicos. El camino comienza con un diagnêÂ³stico honesto y un primer ritual sencillo.
       </p>
 <!-- Passo a Passo -->
@@ -721,7 +721,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Haz un diagnêÂ³stico honesto</h4>
 <p class="text-sm text-neutral-400 mb-2">Antes de actuar, entiende dêÂ³nde estêÂ¡s</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t6-p2">Usa las 6 dimensiones del Tema 4 como lista de verificaciêÂ³n. Para cada una, reêÂºne evidencias concretas: pregunta a 5 personas del equipo, observa reuniones y fêÂ­jate en quêÂ© se recompensa. Evita el autodiagnêÂ³stico optimista: la mayorêÂ­a de las empresas se evalêÂºa mejor de lo que realmente estêÂ¡. Busca los puntos de fricciêÂ³n reales donde mueren las ideas.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p2">Usa las 6 dimensiones del Tema 4 como lista de verificaciêÂ³n. Para cada una, reêÂºne evidencias concretas: pregunta a 5 personas del equipo, observa reuniones y fêÂ­jate en quêÂ© se recompensa. Evita el autodiagnêÂ³stico optimista: la mayorêÂ­a de las empresas se evalêÂºa mejor de lo que realmente estêÂ¡. Busca los puntos de fricciêÂ³n reales donde mueren las ideas.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -731,7 +731,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Busca Quick Wins visibles</h4>
 <p class="text-sm text-neutral-400 mb-2">La credibilidad se construye con acciones, no con discursos</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t6-p3">Elige una idea de un empleado que antes fue ignorada e implemêÂ©ntala en menos de 2 semanas. Publica el resultado. Esto envêÂ­a una seêÂ±al mucho mêÂ¡s poderosa que cualquier comunicado sobre êÂ«cultura de innovaciêÂ³nêÂ». Los quick wins generan prueba social de que el entorno cambiêÂ³.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p3">Elige una idea de un empleado que antes fue ignorada e implemêÂ©ntala en menos de 2 semanas. Publica el resultado. Esto envêÂ­a una seêÂ±al mucho mêÂ¡s poderosa que cualquier comunicado sobre êÂ«cultura de innovaciêÂ³nêÂ». Los quick wins generan prueba social de que el entorno cambiêÂ³.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -741,7 +741,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Elige y mantêÂ©n un ritual</h4>
 <p class="text-sm text-neutral-400 mb-2">Un ritual consistente vale mêÂ¡s que diez iniciativas esporêÂ¡dicas</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t6-p4">Puede ser una reuniêÂ³n quincenal de 30 minutos para compartir experimentos, una sesiêÂ³n mensual de "lo que aprendimos de los errores de esta semana" o un canal dedicado a ideas. El formato importa menos que la constancia. Los rituales repetidos cambian lo que se considera normal.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p4">Puede ser una reuniêÂ³n quincenal de 30 minutos para compartir experimentos, una sesiêÂ³n mensual de "lo que aprendimos de los errores de esta semana" o un canal dedicado a ideas. El formato importa menos que la constancia. Los rituales repetidos cambian lo que se considera normal.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -751,7 +751,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Protege los primeros experimentos</h4>
 <p class="text-sm text-neutral-400 mb-2">Los experimentos frêÂ¡giles mueren sin cobertura aêÂ©rea</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t6-p5">Los primeros experimentos de una cultura que estêÂ¡ cambiando son frêÂ¡giles. Cualquier resultado negativo puede usarse para "probar" que la innovaciêÂ³n no funciona aquêÂ­. SêÂ© explêÂ­cito: "Estamos probando este proceso durante 60 dêÂ­as. El objetivo es aprender, no acertar a la primera." Define el alcance, el tiempo y los criterios de êÂ©xito antes de empezar.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p5">Los primeros experimentos de una cultura que estêÂ¡ cambiando son frêÂ¡giles. Cualquier resultado negativo puede usarse para "probar" que la innovaciêÂ³n no funciona aquêÂ­. SêÂ© explêÂ­cito: "Estamos probando este proceso durante 60 dêÂ­as. El objetivo es aprender, no acertar a la primera." Define el alcance, el tiempo y los criterios de êÂ©xito antes de empezar.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -761,7 +761,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Mide lo que importa</h4>
 <p class="text-sm text-neutral-400 mb-2">Lo que no se mide no se gestiona, y no se toma en serio.</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-t6-p6">Define 2-3 indicadores simples: cantidad de experimentos realizados en el mes, tasa de ideas implementadas frente a las recibidas, velocidad del ciclo idea-prueba. No busques el dashboard perfecto. Busca un nêÂºmero que revises cada semana y que cambie tu comportamiento. La mediciêÂ³n crea rendiciêÂ³n de cuentas y legitimidad para el proceso.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-t6-p6">Define 2-3 indicadores simples: cantidad de experimentos realizados en el mes, tasa de ideas implementadas frente a las recibidas, velocidad del ciclo idea-prueba. No busques el dashboard perfecto. Busca un nêÂºmero que revises cada semana y que cambie tu comportamiento. La mediciêÂ³n crea rendiciêÂ³n de cuentas y legitimidad para el proceso.</p>
 </div>
 </div>
 </div>
@@ -770,7 +770,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸Å½Â¯</span> El principio del mêÂ­nimo denominador
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-1-t6-p7">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t6-p7">
           La cultura no cambia con la iniciativa mêÂ¡s ambiciosa. Cambia con el comportamiento <strong class="text-emerald-400">lo mêÂ¡s simple que puedas sostener</strong>. Una pregunta mêÂ¡s al final de cada reuniêÂ³n ("êÂ¿quêÂ© se podrêÂ­a hacer de manera diferente?") practicada durante 6 meses transforma mêÂ¡s que un programa de innovaciêÂ³n de 6 semanas sin continuidad.
         </p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -793,13 +793,13 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> AcciêÂ³n inmediata (menos de 10 minutos)
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-1-t6-p8">Anota 3 ideas que têÂº o alguien de tu equipo tuvo en los êÂºltimos 3 meses y que no prosperaron. Para cada una, escribe: êÂ«êÂ¿por quêÂ© no se implementêÂ³?êÂ». Si la respuesta es êÂ«falta de tiempoêÂ», êÂ«no se aprobêÂ³êÂ» o êÂ«no sabêÂ­a cêÂ³mo empezarêÂ», acabas de identificar los primeros obstêÂ¡culos culturales que debes eliminar.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t6-p8">Anota 3 ideas que têÂº o alguien de tu equipo tuvo en los êÂºltimos 3 meses y que no prosperaron. Para cada una, escribe: êÂ«êÂ¿por quêÂ© no se implementêÂ³?êÂ». Si la respuesta es êÂ«falta de tiempoêÂ», êÂ«no se aprobêÂ³êÂ» o êÂ«no sabêÂ­a cêÂ³mo empezarêÂ», acabas de identificar los primeros obstêÂ¡culos culturales que debes eliminar.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -911,8 +911,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

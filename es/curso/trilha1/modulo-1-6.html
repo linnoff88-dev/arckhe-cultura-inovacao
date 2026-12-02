@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Barreras comunes | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -84,7 +84,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,7 +184,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -195,7 +195,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -261,14 +261,14 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-6" data-ARCKHê-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-6" data-ARCKHÉ-track="1">
 <!-- TOPICO 1: Anticorpos Culturais -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â¦Â  Anticuerpos culturales: miedo al error y êÂ«Siempre lo hemos hecho asêÂ­êÂ»</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t1-p1">
         Todo organismo sano tiene un sistema inmunitario. El problema surge cuando ese sistema ataca a las propias cêÂ©lulas sanas. En las organizaciones, los <strong class="text-emerald-400">anticuerpos culturales</strong> son mecanismos de defensa que surgieron para proteger la estabilidad del negocio, pero que, con el tiempo, empezaron a destruir cualquier intento de cambio e innovaciêÂ³n. Los dos mêÂ¡s poderosos: el miedo al error y la repeticiêÂ³n acrêÂ­tica del pasado.
       </p>
 <!-- SVG: Anticorpos culturais atacando inovacao -->
@@ -333,10 +333,10 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¬</span> El mecanismo del anticuerpo
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-6-t1-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-6-t1-p2">
           El miedo a equivocarse es el anticuerpo mêÂ¡s antiguo y poderoso. No se manifiesta como êÂ«tengo miedoêÂ». Aparece disfrazado de prudencia: êÂ«todavêÂ­a no es el momentoêÂ», êÂ«necesitamos mêÂ¡s datosêÂ», êÂ«es demasiado arriesgadoêÂ». En organizaciones que castigan los errores, ese miedo es racional: las personas aprendieron que equivocarse tiene un costo. El problema es que esa racionalidad individual genera una irracionalidad colectiva: nadie prueba nada, nadie aprende, nadie innova.
         </p>
-<p class="text-neutral-300" data-ARCKHê-block="m1-6-t1-p3">
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-6-t1-p3">
           El êÂ«siempre lo hicimos asêÂ­êÂ» es el anticuerpo de la inercia cognitiva. No es pereza: es un atajo mental. Los procesos que funcionaron en el pasado generan rutinas que el cerebro automatiza para ahorrar energêÂ­a. El problema surge cuando el entorno cambia, pero las rutinas permanecen congeladas. Clayton Christensen llamêÂ³ a esto êÂ«innovator's dilemmaêÂ»: las mismas prêÂ¡cticas que generaron êÂ©xito ayer son las que impiden la transformaciêÂ³n maêÂ±ana.
         </p>
 </div>
@@ -351,20 +351,20 @@
 <li>En empresas con una cultura de culpar por los errores, el tiempo de ciclo de los experimentos es <strong>4,2 veces mayor</strong> que en empresas con una cultura de aprendizaje (Harvard Business Review, 2023)</li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Burocracia e excesso de aprovacoes -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ¹ Burocracia y exceso de aprobaciones</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t2-p1">
         La burocracia es el anticuerpo mêÂ¡s subestimado. A diferencia del miedo al error ê¢â¬âque es emocionalê¢â¬â, la burocracia es estructural. Se esconde en procesos legêÂ­timos: gobernanza, cumplimiento, gestiêÂ³n de riesgos. El problema no es tener procesos. El problema es cuando el proceso se convierte en un fin en sêÂ­ mismo y una idea que podrêÂ­a probarse en una semana tarda seis meses en recibir aprobaciêÂ³n; cuando llega, el mercado ya cambiêÂ³.
       </p>
 <!-- Timeline: A morte burocratica de uma ideia -->
@@ -457,22 +457,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Prueba del êÂ«costo de intentarloêÂ»
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-6-t2-p2">Pregunta: êÂ¿cuêÂ¡nto tiempo, dinero y energêÂ­a polêÂ­tica cuesta probar una idea nueva aquêÂ­? Si la respuesta es mêÂ¡s que el valor de la idea en sêÂ­, tu burocracia estêÂ¡ matando la innovaciêÂ³n antes de que nazca. Amazon llama a esto "one-way door test": si puedes revertirlo, apruêÂ©balo rêÂ¡pido. Si es irreversible, entonces sêÂ­ vale la pena la burocracia.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-6-t2-p2">Pregunta: êÂ¿cuêÂ¡nto tiempo, dinero y energêÂ­a polêÂ­tica cuesta probar una idea nueva aquêÂ­? Si la respuesta es mêÂ¡s que el valor de la idea en sêÂ­, tu burocracia estêÂ¡ matando la innovaciêÂ³n antes de que nazca. Amazon llama a esto "one-way door test": si puedes revertirlo, apruêÂ©balo rêÂ¡pido. Si es irreversible, entonces sêÂ­ vale la pena la burocracia.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: Silos e falta de colaboracao cross-area -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂÅ¡ê¯Â¸Â Silos y falta de colaboraciêÂ³n entre êÂ¡reas</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t3-p1">
         La innovaciêÂ³n rara vez nace dentro de una sola êÂ¡rea. Surge del <strong class="text-emerald-400">fricciêÂ³n productiva entre perspectivas diferentes</strong> ê¢â¬â ingenierêÂ­a que entiende lo que es têÂ©cnicamente posible, marketing que sabe lo que quiere el cliente, operaciones que conoce lo que es viable a escala. Cuando estas perspectivas viven en silos separados por KPI en conflicto, reuniones paralelas y culturas de subtribus, la innovaciêÂ³n pierde su materia prima: la diversidad cognitiva.
       </p>
 <!-- Conceito Principal -->
@@ -480,10 +480,10 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸ââ</span> Por quêÂ© existen los silos ê¢â¬â y por quêÂ© persisten
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-6-t3-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-6-t3-p2">
           Los silos no son un accidente: son una soluciêÂ³n de eficiencia. Especializar equipos en funciones reduce la necesidad de coordinaciêÂ³n diaria y aumenta la pericia têÂ©cnica. El problema aparece cuando la lêÂ³gica de la especializaciêÂ³n se convierte en lêÂ³gica territorial: "eso es responsabilidad de TI, no de mi equipo", "marketing no entiende el producto", "operaciones va a bloquear la idea".
         </p>
-<p class="text-neutral-300" data-ARCKHê-block="m1-6-t3-p3">
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-6-t3-p3">
           El investigador Morten Hansen (UC Berkeley) identificêÂ³ que el mayor predictor del desempeêÂ±o en innovaciêÂ³n no es el talento individual ni la inversiêÂ³n en I+D, sino la capacidad de <strong class="text-emerald-400">colaboraciêÂ³n disciplinada</strong>: saber cuêÂ¡ndo buscar ayuda fuera de la propia êÂ¡rea y cêÂ³mo integrar las contribuciones sin perder velocidad. êâ°l lo llama "T-shaped collaboration": profundidad en la propia êÂ¡rea + capacidad de conectar con otras.
         </p>
 </div>
@@ -525,22 +525,22 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> El silo mêÂ¡s peligroso: el de la alta direcciêÂ³n
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-6-t3-p4">Cuando la propia direcciêÂ³n trabaja en silos ê¢â¬âdirectores que no hablan entre sêÂ­, un VP de producto que no habla con un VP de tecnologêÂ­aê¢â¬â, el silo se vuelve norma cultural. Los equipos aprenden que colaborar no se valora en la cima, asêÂ­ que êÂ¿por quêÂ© se valorarêÂ­a en la base? El cambio de los silos siempre empieza por un cambio en la colaboraciêÂ³n visible de la direcciêÂ³n.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-6-t3-p4">Cuando la propia direcciêÂ³n trabaja en silos ê¢â¬âdirectores que no hablan entre sêÂ­, un VP de producto que no habla con un VP de tecnologêÂ­aê¢â¬â, el silo se vuelve norma cultural. Los equipos aprenden que colaborar no se valora en la cima, asêÂ­ que êÂ¿por quêÂ© se valorarêÂ­a en la base? El cambio de los silos siempre empieza por un cambio en la colaboraciêÂ³n visible de la direcciêÂ³n.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: Curto-prazismo e tirania do core business -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê¢ÂÂ±ê¯Â¸Â Cortoplacismo y la tiranêÂ­a del negocio principal</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t4-p1">
         El cortoplacismo es el anticuerpo mêÂ¡s racional de todos y, por eso, el mêÂ¡s difêÂ­cil de combatir. El argumento es irrefutable a corto plazo: êÂ«tenemos que cerrar el trimestreêÂ», êÂ«los inversionistas quieren resultados ahoraêÂ», êÂ«el equipo estêÂ¡ sobrecargado con el trabajo del dêÂ­a a dêÂ­aêÂ». La innovaciêÂ³n exige tiempo, recursos y tolerancia a la incertidumbre, todo lo que el negocio central consume vorazmente. El resultado es la <strong class="text-emerald-400">la tiranêÂ­a de lo urgente sobre lo importante</strong>: el futuro siempre se sacrifica por el presente.
       </p>
 <!-- Dados -->
@@ -572,7 +572,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸Â§Â®</span> La soluciêÂ³n estructural: el modelo 70/20/10
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-6-t4-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-6-t4-p2">
           El modelo 70/20/10, popularizado por Google y adoptado por decenas de empresas innovadoras, distribuye explêÂ­citamente el esfuerzo de innovaciêÂ³n: el 70% de los recursos se destina al negocio principal actual, el 20% a expansiones adyacentes y el 10% a apuestas transformadoras. El punto crêÂ­tico es que los <strong class="text-emerald-400">10% deben protegerse</strong> ê¢â¬â no son lo que queda despuêÂ©s de apagar todos los incendios del negocio principal.
         </p>
 <div class="grid grid-cols-3 gap-4">
@@ -598,22 +598,22 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> La trampa de "despuêÂ©s de que cierre el trimestre"
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-6-t4-p3">El êÂ«despuêÂ©sêÂ» nunca llega. Siempre hay otro trimestre que cerrar, otra crisis que resolver, otro cliente que atender. Las organizaciones que no protegen tiempo y presupuesto para la innovaciêÂ³n de manera innegociable ê¢â¬â incluso en perêÂ­odos de presiêÂ³n ê¢â¬â inevitablemente descubren, 3 a 5 aêÂ±os despuêÂ©s, que un competidor o una startup construyêÂ³ silenciosamente la capacidad que ellas postergaron.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-6-t4-p3">El êÂ«despuêÂ©sêÂ» nunca llega. Siempre hay otro trimestre que cerrar, otra crisis que resolver, otro cliente que atender. Las organizaciones que no protegen tiempo y presupuesto para la innovaciêÂ³n de manera innegociable ê¢â¬â incluso en perêÂ­odos de presiêÂ³n ê¢â¬â inevitablemente descubren, 3 a 5 aêÂ±os despuêÂ©s, que un competidor o una startup construyêÂ³ silenciosamente la capacidad que ellas postergaron.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: Falta de tempo, recursos e incentivos -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â¡ Falta de tiempo, recursos e incentivos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t5-p1">
         "Queremos innovar, pero el equipo no tiene tiempo." Esta frase aparece en prêÂ¡cticamente toda conversaciêÂ³n sobre cultura de innovaciêÂ³n ê¢â¬â y es simultêÂ¡neamente verdadera y una excusa. Verdadera porque los equipos de hecho estêÂ¡n sobrecargados. Una excusa porque el tiempo para innovar no aparece de forma natural: hay que <strong class="text-emerald-400">protegido, ritualizado y remunerado</strong>. Si la innovaciêÂ³n no aparece en el OKR de nadie, si no hay recompensa por experimentar y el êÂºnico reconocimiento es por el negocio principal, no es de extraêÂ±ar que nadie innove.
       </p>
 <!-- Grid Fazer vs Evitar -->
@@ -674,7 +674,7 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âºÂ ê¯Â¸Â</span> El principio de la prioridad real
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-6-t5-p2">Descubre quêÂ© prioriza realmente la organizaciêÂ³n observando tres cosas: adêÂ³nde va el dinero, quiêÂ©n recibe ascensos y quêÂ© menciona el CEO en las reuniones generales. Si la innovaciêÂ³n no aparece de forma constante en estas tres dimensiones, ningêÂºn programa o taller cambiarêÂ¡ el comportamiento. Los incentivos son mêÂ¡s poderosos que los discursos.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-6-t5-p2">Descubre quêÂ© prioriza realmente la organizaciêÂ³n observando tres cosas: adêÂ³nde va el dinero, quiêÂ©n recibe ascensos y quêÂ© menciona el CEO en las reuniones generales. Si la innovaciêÂ³n no aparece de forma constante en estas tres dimensiones, ningêÂºn programa o taller cambiarêÂ¡ el comportamiento. Los incentivos son mêÂ¡s poderosos que los discursos.</p>
 </div>
 <!-- Dados adicionais -->
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
@@ -687,20 +687,20 @@
 <li>El programa 20% de Google generêÂ³ productos responsables de <strong>50% de los ingresos actuales</strong> de la empresa ê¢â¬â Gmail, Google Maps, Google News y AdSense nacieron en ese tiempo "desperdiciado"</li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Diagnosticar e remover barreiras -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â Diagnosticar y eliminar barreras: el mapa de fricciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t6-p1">
         Antes de intentar eliminar barreras, necesitas saber exactamente dêÂ³nde estêÂ¡n y con quêÂ© intensidad operan. El <strong class="text-emerald-400">Mapa de fricciêÂ³n</strong> y una herramienta prêÂ¡ctica para eso: un ejercicio colaborativo que mapea, a lo largo del recorrido de una idea ê¢â¬â desde su apariciêÂ³n hasta su lanzamiento ê¢â¬â todos los puntos donde el proceso se ralentiza, se detiene o muere. A diferencia de un diagnêÂ³stico cultural genêÂ©rico, el Mapa de FricciêÂ³n es especêÂ­fico, visual y prêÂ¡ctico.
       </p>
 <!-- Conceito: Como fazer o Mapa de Friccao -->
@@ -792,13 +792,13 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸Å½Â¯</span> El principio de la menor fricciêÂ³n posible
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-6-t6-p2">Jeff Bezos dice que la cultura de innovaciêÂ³n de Amazon se construye sobre una premisa simple: hacer que el costo de probar una idea nueva sea lo mêÂ¡s bajo posible. No se trata de financiar grandes apuestas ê¢â¬â se trata de eliminar todos los obstêÂ¡culos innecesarios entre la idea y la primera prueba real. Cada fricciêÂ³n que se elimina multiplica el nêÂºmero de experimentos posibles. Y mêÂ¡s experimentos significan mêÂ¡s aprendizaje y, finalmente, mêÂ¡s innovaciêÂ³n.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-6-t6-p2">Jeff Bezos dice que la cultura de innovaciêÂ³n de Amazon se construye sobre una premisa simple: hacer que el costo de probar una idea nueva sea lo mêÂ¡s bajo posible. No se trata de financiar grandes apuestas ê¢â¬â se trata de eliminar todos los obstêÂ¡culos innecesarios entre la idea y la primera prueba real. Cada fricciêÂ³n que se elimina multiplica el nêÂºmero de experimentos posibles. Y mêÂ¡s experimentos significan mêÂ¡s aprendizaje y, finalmente, mêÂ¡s innovaciêÂ³n.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -917,8 +917,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

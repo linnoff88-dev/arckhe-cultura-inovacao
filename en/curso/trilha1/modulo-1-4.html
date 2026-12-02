@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Growth Mindset | Innovation Culture</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -84,7 +84,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,7 +184,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/en/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/en/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -195,7 +195,7 @@
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -261,14 +261,14 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-4" data-ARCKHê-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1">
 <!-- TOPICO 1: Mindset fixo vs mindset de crescimento -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Fixed Mindset vs. Growth Mindset</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">
         Carol Dweck, a Stanford University psychologist, spent three decades studying why some people thrive when faced with challenges while others retreat. Her conclusion: it all starts with a fundamental belief about your own intelligence and abilities. She called this <strong class="text-emerald-400">mindset</strong> ê¢â¬â and identified two opposing types that profoundly shape human and organizational behavior.
       </p>
 <!-- Diagrama SVG: Mindset Fixo vs Crescimento -->
@@ -348,7 +348,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¬</span> The Neuroscience Behind the Concept
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-4-t1-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-4-t1-p2">
           What Dweck identified behaviorally has found support in neuroscience: the human brain exhibits <strong class="text-emerald-400">neuroplasticity</strong> ê¢â¬â the ability to form new neural connections throughout life. Whenever we learn something new or practice a skill, synapses grow stronger and new circuits form. Intelligence isn't a fixed trait we're born with; it's a dynamic biological system that responds to use.
         </p>
 <ul class="space-y-2 text-neutral-300">
@@ -366,20 +366,20 @@
 </li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 2: Como o mindset molda a inovacao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ Mindset and Innovation: Fear of Mistakes vs. Experimentation</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">
         Innovating requires trying what hasn't been done yet ê¢â¬â and therefore requires accepting that most attempts will fail. In an organization dominated by a fixed mindset, this reality is paralyzing: every failure threatens the reputation and perceived value of the person who tries. The practical result is a culture where <strong class="text-emerald-400">no one takes the risk because the cost of being wrong is too high</strong>. Experimentation dies before it begins.
       </p>
 <!-- Grid: impacto no ciclo de inovacao -->
@@ -452,22 +452,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Immediate Diagnostic Signal
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-4-t2-p2">Ask your team: "What's the last experiment you ran that didn't work?" If no one answers in 10 seconds ê¢â¬â or if the answer is followed by excuses ê¢â¬â your organization has a mindset problem, not a technical skills problem. Innovative teams talk about failures as naturally as they talk about successes.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t2-p2">Ask your team: "What's the last experiment you ran that didn't work?" If no one answers in 10 seconds ê¢â¬â or if the answer is followed by excuses ê¢â¬â your organization has a mindset problem, not a technical skills problem. Innovative teams talk about failures as naturally as they talk about successes.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 3: O poder do "ainda nao" -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê¢ÂÂ³ The Power of "Not Yet" (The Power of Yet)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">
         In 2014, Dweck gave a TED Talk that became one of the most viewed talks about education. The central idea: a school in Chicago had replaced the grade ê¢â¬Åfailedê¢â¬Â with ê¢â¬Ånot yet passed.ê¢â¬Â Two little words ê¢â¬â <em>ê¢â¬Ånot yetê¢â¬Â</em> ê¢â¬â completely changed the message sent to the student. Instead of ê¢â¬Åyou failed,ê¢â¬Â the message becomes: <strong class="text-emerald-400">ê¢â¬Åyouê¢â¬â¢re on the right trackê¢â¬Â</strong>. This shift in framing has profound implications for how organizations handle mistakes and development.
       </p>
 <!-- Conceito Central -->
@@ -475,7 +475,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸ÅÂ±</span> "Not Yet" vs. "Failed": The Psychology of Framing
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-4-t3-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-4-t3-p2">
           When someone hears ê¢â¬Åyou didnê¢â¬â¢t succeed,ê¢â¬Â the implied meaning is: <em>you don't have what it takes</em>. The past defines the future. When you hear ê¢â¬Åyou haven't managed to do it yet,ê¢â¬Â it means: <em>you are in transit</em>. There is a way forward. The tense of ê¢â¬Åyetê¢â¬Â points ahead.
         </p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
@@ -505,7 +505,7 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">In performance reviews</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t3-p3">Replace ê¢â¬Ådidnê¢â¬â¢t meet the goalê¢â¬Â with ê¢â¬Åhavenê¢â¬â¢t met it yet, and weê¢â¬â¢ve identified two specific blockers: X and Y. Plan for the next cycle: Z.ê¢â¬Â This turns evaluation from judgment into planning.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t3-p3">Replace ê¢â¬Ådidnê¢â¬â¢t meet the goalê¢â¬Â with ê¢â¬Åhavenê¢â¬â¢t met it yet, and weê¢â¬â¢ve identified two specific blockers: X and Y. Plan for the next cycle: Z.ê¢â¬Â This turns evaluation from judgment into planning.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -514,7 +514,7 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">In innovation projects</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t3-p4">Did the pilot fail? Language matters: ê¢â¬ÅThis approach hasn't worked yet ê¢â¬â what does the data tell us about the next experiment?ê¢â¬Â It keeps the team in investigation mode, not defense mode.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t3-p4">Did the pilot fail? Language matters: ê¢â¬ÅThis approach hasn't worked yet ê¢â¬â what does the data tell us about the next experiment?ê¢â¬Â It keeps the team in investigation mode, not defense mode.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -523,24 +523,24 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">In people development</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t3-p5">Leaders who say ê¢â¬ÅYou havenê¢â¬â¢t mastered this yet, but look how far youê¢â¬â¢ve come in the last 90 daysê¢â¬Â create more intrinsic motivation than bonus targets. Visible progress is more motivating than a future reward.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t3-p5">Leaders who say ê¢â¬ÅYou havenê¢â¬â¢t mastered this yet, but look how far youê¢â¬â¢ve come in the last 90 daysê¢â¬Â create more intrinsic motivation than bonus targets. Visible progress is more motivating than a future reward.</p>
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 4: Erro como dado (Amy Edmondson) -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ Error as Data: Intelligent vs. Negligent Failure</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">
         Amy Edmondson, professor at Harvard Business School and creator of the concept of psychological safety, went beyond Dweck by distinguishing types of failure. Not all mistakes are the same: some result from negligence or inattention; others are inevitable in complex systems; and still others result from deliberately tested hypothesesê¢â¬âwhat she calls <strong class="text-emerald-400">intelligent failures</strong>. A culture that punishes all mistakes the same way destroys exactly the kind of failure that is most valuable for innovation.
       </p>
 <!-- Conceito Principal: tipologia de falhas -->
@@ -553,21 +553,21 @@
 <div class="flex-shrink-0 px-3 py-1 rounded-full bg-red-500/20 text-red-400 text-xs font-bold">AVOID</div>
 <div>
 <div class="font-semibold text-white mb-1">Negligence-Related Failure</div>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t4-p2">Occurs when known procedures arenê¢â¬â¢t followed, when there is carelessness, or when the knowledge already exists but isnê¢â¬â¢t applied. It should be investigated, reduced, and addressed through training or process improvement. Example: a production quality control failure caused by skipping a standard step.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t4-p2">Occurs when known procedures arenê¢â¬â¢t followed, when there is carelessness, or when the knowledge already exists but isnê¢â¬â¢t applied. It should be investigated, reduced, and addressed through training or process improvement. Example: a production quality control failure caused by skipping a standard step.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 px-3 py-1 rounded-full bg-yellow-500/20 text-yellow-400 text-xs font-bold">ACCEPT</div>
 <div>
 <div class="font-semibold text-white mb-1">Complexity-Related Failure</div>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t4-p3">Occurs in systems with multiple variables interacting in unpredictable ways. No one made a mistake ê¢â¬â the system was simply too opaque to predict the outcome. It should be investigated to increase understanding of the system, but it does not assign individual blame. Example: a supply chain failure caused by a rare combination of events.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t4-p3">Occurs in systems with multiple variables interacting in unpredictable ways. No one made a mistake ê¢â¬â the system was simply too opaque to predict the outcome. It should be investigated to increase understanding of the system, but it does not assign individual blame. Example: a supply chain failure caused by a rare combination of events.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold">CELEBRATE</div>
 <div>
 <div class="font-semibold text-white mb-1">Intelligent Failure</div>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t4-p4">Occurs at the edge of knowledge, when a well-formulated hypothesis is deliberately tested and yields a negative answer. Itê¢â¬â¢s the most valuable failure of all ê¢â¬â each ê¢â¬Ådoesnê¢â¬â¢t workê¢â¬Â in this context eliminates a possibility and refines the solution space. It should be documented, celebrated, and shared. Example: a pilot of a new business model that failed but generated insight about the segment.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t4-p4">Occurs at the edge of knowledge, when a well-formulated hypothesis is deliberately tested and yields a negative answer. Itê¢â¬â¢s the most valuable failure of all ê¢â¬â each ê¢â¬Ådoesnê¢â¬â¢t workê¢â¬Â in this context eliminates a possibility and refines the solution space. It should be documented, celebrated, and shared. Example: a pilot of a new business model that failed but generated insight about the segment.</p>
 </div>
 </div>
 </div>
@@ -577,7 +577,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÅ </span> The Cultural Problem: Everything Is Treated Equally
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHê-block="m1-4-t4-p5">In a survey of more than 2,000 executives in 17 countries (HBS, 2011), Edmondson found that:</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t4-p5">In a survey of more than 2,000 executives in 17 countries (HBS, 2011), Edmondson found that:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2">
 <span class="text-blue-400 mt-1">ê¢â¬Â¢</span>
@@ -593,20 +593,20 @@
 </li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 5: Praticas para cultivar mindset em times -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âºÂ ê¯Â¸Â Practices for Cultivating a Growth Mindset in Teams</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">
         Mindset isnê¢â¬â¢t an unchangeable personality traitê¢â¬âitê¢â¬â¢s a response pattern that can be shaped by the environment, leadership, and a teamê¢â¬â¢s rituals. The good news: you donê¢â¬â¢t have to wait for everyone to ê¢â¬Åchange their mindsetê¢â¬Â on their own. The right structures and practices create the conditions for a growth mindset to emerge and take hold over time.
       </p>
 <!-- Grid de praticas -->
@@ -614,32 +614,32 @@
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Learning Retrospectives</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p2">At the end of each sprint, project, or quarter, make time to ask not only ê¢â¬Åwhat went right/wrong,ê¢â¬Â but also ê¢â¬Åwhat did we learn that we didnê¢â¬â¢t know before?ê¢â¬Â Separate the learnings from the mistakesê¢â¬âthis encourages the deliberate creation of new knowledge, not just post-hoc analysis.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p2">At the end of each sprint, project, or quarter, make time to ask not only ê¢â¬Åwhat went right/wrong,ê¢â¬Â but also ê¢â¬Åwhat did we learn that we didnê¢â¬â¢t know before?ê¢â¬Â Separate the learnings from the mistakesê¢â¬âthis encourages the deliberate creation of new knowledge, not just post-hoc analysis.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸Ââ </div>
 <h4 class="font-semibold text-emerald-400 mb-2">Award for the Best Failure</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p3">Companies such as Tata Group (Award for the Best Canceled Failure), Grey Advertising, and Amazon publicly recognize the experiment that failed in the smartest way. The public recognition ritual breaks the cultural taboo around mistakes faster than any training.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p3">Companies such as Tata Group (Award for the Best Canceled Failure), Grey Advertising, and Amazon publicly recognize the experiment that failed in the smartest way. The public recognition ritual breaks the cultural taboo around mistakes faster than any training.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ¬</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Feedback Framed as Learning</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p4">Train leaders to give feedback using the model ê¢â¬Åwhat was good + what could improve + how.ê¢â¬Â Not ê¢â¬Åyou got this wrong,ê¢â¬Â but ê¢â¬Åthis decision produced result X; given what we know now, what would you do differently?ê¢â¬Â It guides people toward the future, not the past.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p4">Train leaders to give feedback using the model ê¢â¬Åwhat was good + what could improve + how.ê¢â¬Â Not ê¢â¬Åyou got this wrong,ê¢â¬Â but ê¢â¬Åthis decision produced result X; given what we know now, what would you do differently?ê¢â¬Â It guides people toward the future, not the past.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸ââ¹</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Hypotheses Before Execution</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p5">Before any initiative, document: ê¢â¬ÅWhat is our hypothesis? What do we expect to happen, and why?ê¢â¬Â This turns any outcomeê¢â¬âsuccess or failureê¢â¬âinto valuable data, because there was a prior prediction to compare it with. Without an explicit hypothesis, there is no learning, only reaction.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p5">Before any initiative, document: ê¢â¬ÅWhat is our hypothesis? What do we expect to happen, and why?ê¢â¬Â This turns any outcomeê¢â¬âsuccess or failureê¢â¬âinto valuable data, because there was a prior prediction to compare it with. Without an explicit hypothesis, there is no learning, only reaction.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ£ê¯Â¸Â</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Vulnerable Leadership</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p6">Nothing instills a growth mindset faster than a leader who says publicly: "I got this wrong. Here's what I learned." Vulnerability at the top creates safety below. BrenêÂ© Brown and Amy Edmondson converge on this point: strategic leadership vulnerability is the trigger for a growth culture.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p6">Nothing instills a growth mindset faster than a leader who says publicly: "I got this wrong. Here's what I learned." Vulnerability at the top creates safety below. BrenêÂ© Brown and Amy Edmondson converge on this point: strategic leadership vulnerability is the trigger for a growth culture.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÅ¡</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Experiment Library</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p7">Document past experiments in an accessible repository: hypothesis, method, result, learning. This creates organizational knowledge assets, prevents the same mistakes from being repeated, and demonstrates institutionally that experimentation is valuedê¢â¬âê¢â¬Åour failures become a knowledge base.ê¢â¬Â</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p7">Document past experiments in an accessible repository: hypothesis, method, result, learning. This creates organizational knowledge assets, prevents the same mistakes from being repeated, and demonstrates institutionally that experimentation is valuedê¢â¬âê¢â¬Åour failures become a knowledge base.ê¢â¬Â</p>
 </div>
 </div>
 <!-- Dica Pratica -->
@@ -647,22 +647,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸Å¡â¬</span> Where to Start Tomorrow
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-4-t5-p8">Choose ONE practice, not six. Start with the easiest one to implement in your context. If you lead a small team, start with a learning retrospective. If youê¢â¬â¢re a senior manager, start with public vulnerabilityê¢â¬âshare a mistake you made and what you learned. The signal this sends to the organization is worth far more than the effort.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t5-p8">Choose ONE practice, not six. Start with the easiest one to implement in your context. If you lead a small team, start with a learning retrospective. If youê¢â¬â¢re a senior manager, start with public vulnerabilityê¢â¬âshare a mistake you made and what you learned. The signal this sends to the organization is worth far more than the effort.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 6: Armadilhas ê¢â¬â "False Growth Mindset" -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Pitfalls: The "False Growth Mindset" and How to Avoid It</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">
         In 2015, Dweck published a critical article about how the concept of growth mindset had been absorbed by the corporate and education worlds. Her conclusion was troubling: most organizations that had ê¢â¬Åadoptedê¢â¬Â a growth mindset were practicing a superficial, distorted version ê¢â¬â what she called <strong class="text-emerald-400">false growth mindset</strong>. Understanding these distortions is just as important as understanding the original concept.
       </p>
 <!-- Alerta Principal -->
@@ -673,19 +673,19 @@
 <div class="space-y-5">
 <div>
 <h4 class="font-semibold text-white mb-2">1. "Effort is all that matters"</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p2">Praising effort alone without tying it to learning creates what Dweck calls "effort without strategy." A student or professional who works hard but uses the wrong approach isnê¢â¬â¢t growing ê¢â¬â theyê¢â¬â¢re getting tired. An authentic growth mindset involves effort <em>more</em> strategy <em>more</em> learning. Simply praising ê¢â¬Åyou worked hardê¢â¬Â without analyzing the method is incomplete.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p2">Praising effort alone without tying it to learning creates what Dweck calls "effort without strategy." A student or professional who works hard but uses the wrong approach isnê¢â¬â¢t growing ê¢â¬â theyê¢â¬â¢re getting tired. An authentic growth mindset involves effort <em>more</em> strategy <em>more</em> learning. Simply praising ê¢â¬Åyou worked hardê¢â¬Â without analyzing the method is incomplete.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-2">2. "I have a growth mindset in everything"</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p3">No one has a growth mindset in every area at the same time. Dweck admits that she herself has triggers that make her regress to a fixed mindsetê¢â¬âhigh-pressure situations or situations where her identity is at stake. Being honest about the specific contexts in which you operate with a fixed mindset is the real starting point for change.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p3">No one has a growth mindset in every area at the same time. Dweck admits that she herself has triggers that make her regress to a fixed mindsetê¢â¬âhigh-pressure situations or situations where her identity is at stake. Being honest about the specific contexts in which you operate with a fixed mindset is the real starting point for change.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-2">3. "Just preach the concept"</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p4">Organizations that merely declare ê¢â¬Åhere, we value a growth mindsetê¢â¬Â without changing practices, incentives, and rituals are doing exactly what Schein called changing artifacts without touching assumptions. If the performance review system still punishes mistakes, talk about growth is empty noiseê¢â¬âand even counterproductive, because it breeds distrust.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p4">Organizations that merely declare ê¢â¬Åhere, we value a growth mindsetê¢â¬Â without changing practices, incentives, and rituals are doing exactly what Schein called changing artifacts without touching assumptions. If the performance review system still punishes mistakes, talk about growth is empty noiseê¢â¬âand even counterproductive, because it breeds distrust.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-2">4. "Failure is always good"</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p5">Romanticizing failure ê¢â¬â "fail fast, fail often" without judgment ê¢â¬â is another form of superficiality. Not every failure is intelligent. A poorly designed experiment, with no clear hypothesis or lessons drawn, isn't innovation: it's a waste of resources. A growth mindset means learning from failure, not celebrating failure itself.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p5">Romanticizing failure ê¢â¬â "fail fast, fail often" without judgment ê¢â¬â is another form of superficiality. Not every failure is intelligent. A poorly designed experiment, with no clear hypothesis or lessons drawn, isn't innovation: it's a waste of resources. A growth mindset means learning from failure, not celebrating failure itself.</p>
 </div>
 </div>
 </div>
@@ -739,13 +739,13 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center">
 <span class="mr-2">ê°Å¸ââ</span> The Authenticity Test
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-4-t6-p6">The definitive question for knowing whether an organization has an authentic or fake growth mindset: <em>"Was the last professional whose pilot was canceled because of negative results promoted, retained, or fired?"</em> The answer to this question is worth more than any statement of values. The incentive system is the true cultural DNA ê¢â¬â not what's written on the website.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t6-p6">The definitive question for knowing whether an organization has an authentic or fake growth mindset: <em>"Was the last professional whose pilot was canceled because of negative results promoted, retained, or fired?"</em> The answer to this question is worth more than any statement of values. The incentive system is the true cultural DNA ê¢â¬â not what's written on the website.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -864,8 +864,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

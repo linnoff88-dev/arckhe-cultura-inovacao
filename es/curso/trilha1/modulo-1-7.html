@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>MêÂ©tricas de innovaciêÂ³n | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -85,7 +85,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-7.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-7.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-7.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-7.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-7.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-7.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -262,15 +262,15 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-7" data-ARCKHê-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-7" data-ARCKHÉ-track="1">
 <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
 <!-- TOPICO 1: Por que medir inovacao e os perigos de medir errado -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-7#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-7#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Por quêÂ© medir la innovaciêÂ³n ê¢â¬â y los peligros de medir mal</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-7-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-7-t1-p1">
         "Lo que no se mide no se gestiona" es una de las frases peor aplicadas en innovaciêÂ³n. Cuando se aplica sin criterio, lleva a las organizaciones a medir lo que es fêÂ¡cil de medir ê¢â¬â y a optimizar el indicador en lugar del resultado real. La innovaciêÂ³n se convierte en teatro: muchos Post-Its, pocos productos. Muchos proyectos aprobados, pocos ingresos nuevos.
       </p>
 <!-- Conceito Principal -->
@@ -278,7 +278,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÅ½</span> La paradoja de la mediciêÂ³n
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-7-t1-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-7-t1-p2">
           La innovaciêÂ³n debe medirse para poder gestionarse, pero una mediciêÂ³n equivocada la destruye antes de que genere valor. La <strong class="text-emerald-400">Ley de Goodhart</strong> dice: êÂ«Cuando una medida se convierte en un objetivo, deja de ser una buena medidaêÂ». En el contexto de la innovaciêÂ³n, esto significa que los equipos empezarêÂ¡n a maximizar el indicador, no el resultado.
         </p>
 <ul class="space-y-2 text-neutral-300">
@@ -333,22 +333,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Prueba de las mêÂ©tricas
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-7-t1-p3">Para cada mêÂ©trica que uses, pregunta: êÂ«Si este nêÂºmero cae a la mitad, êÂ¿quêÂ© haremos distinto?êÂ». Si la respuesta es êÂ«nadaêÂ», la mêÂ©trica es decorativa. Si alguien en la empresa ya optimizêÂ³ el nêÂºmero sin mejorar el resultado, la mêÂ©trica se convirtiêÂ³ en puro teatro.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-7-t1-p3">Para cada mêÂ©trica que uses, pregunta: êÂ«Si este nêÂºmero cae a la mitad, êÂ¿quêÂ© haremos distinto?êÂ». Si la respuesta es êÂ«nadaêÂ», la mêÂ©trica es decorativa. Si alguien en la empresa ya optimizêÂ³ el nêÂºmero sin mejorar el resultado, la mêÂ©trica se convirtiêÂ³ en puro teatro.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Metricas de Input vs Output vs Outcome -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-7#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-7#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â MêÂ©tricas de input vs. output vs. outcome</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-7-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-7-t2-p1">
         El error mêÂ¡s comêÂºn al medir la innovaciêÂ³n es confundir los tres niveles: lo que incorporamos al proceso (input), lo que produce el proceso (output) y el valor real que genera ese output (outcome). Las organizaciones que solo miden inputs creen que estêÂ¡n innovando porque invirtieron. Las que solo miden outputs creen que estêÂ¡n innovando porque produjeron algo. Solo quienes miden outcomes saben si realmente innovaron.
       </p>
 <!-- SVG: Diagrama Input > Output > Outcome -->
@@ -415,31 +415,31 @@
 <div class="space-y-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-emerald-400 mb-2">ê°Å¸âÂ§ MêÂ©tricas de input ê¢â¬â el combustible</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-7-t2-p2">Miden los recursos asignados: presupuesto de I+D como % de los ingresos, personal dedicado a la innovaciêÂ³n, nêÂºmero de alianzas con startups y universidades, horas de capacitaciêÂ³n en metodologêÂ­as de innovaciêÂ³n. Son necesarias para garantizar que haya inversiêÂ³n, pero no garantizan ningêÂºn resultado. Una empresa puede gastar millones en I+D sin innovar; otra puede innovar con recursos mêÂ­nimos.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-7-t2-p2">Miden los recursos asignados: presupuesto de I+D como % de los ingresos, personal dedicado a la innovaciêÂ³n, nêÂºmero de alianzas con startups y universidades, horas de capacitaciêÂ³n en metodologêÂ­as de innovaciêÂ³n. Son necesarias para garantizar que haya inversiêÂ³n, pero no garantizan ningêÂºn resultado. Una empresa puede gastar millones en I+D sin innovar; otra puede innovar con recursos mêÂ­nimos.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-emerald-400 mb-2">ê°Å¸âÂ¦ MêÂ©tricas de output ê¢â¬â lo que entregêÂ³ el proceso</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-7-t2-p3">Miden lo que produjo el proceso de innovaciêÂ³n: nêÂºmero de experimentos realizados, MVP lanzados, patentes solicitadas, funciones entregadas, tasa de conversiêÂ³n de ideas en proyectos. EstêÂ¡n mêÂ¡s cerca del resultado, pero aêÂºn pueden engaêÂ±ar. Un producto lanzado que nadie usa es un output sin outcome. Cien experimentos sin una hipêÂ³tesis clara son actividad sin aprendizaje.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-7-t2-p3">Miden lo que produjo el proceso de innovaciêÂ³n: nêÂºmero de experimentos realizados, MVP lanzados, patentes solicitadas, funciones entregadas, tasa de conversiêÂ³n de ideas en proyectos. EstêÂ¡n mêÂ¡s cerca del resultado, pero aêÂºn pueden engaêÂ±ar. Un producto lanzado que nadie usa es un output sin outcome. Cien experimentos sin una hipêÂ³tesis clara son actividad sin aprendizaje.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-emerald-400 mb-2">ê°Å¸Å½Â¯ MêÂ©tricas de outcome ê¢â¬â el valor generado</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-7-t2-p4">Miden el impacto real en el negocio y en el cliente: ingresos originados por productos lanzados en los êÂºltimos 3 aêÂ±os (revenue from new products), reducciêÂ³n de costos por proceso innovado, variaciêÂ³n del NPS atribuible a mejoras, cuota de mercado ganada en nuevos segmentos. Son las mêÂ¡s difêÂ­ciles de medir (requieren atribuciêÂ³n causal), pero las êÂºnicas que validan si la innovaciêÂ³n realmente ocurriêÂ³.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-7-t2-p4">Miden el impacto real en el negocio y en el cliente: ingresos originados por productos lanzados en los êÂºltimos 3 aêÂ±os (revenue from new products), reducciêÂ³n de costos por proceso innovado, variaciêÂ³n del NPS atribuible a mejoras, cuota de mercado ganada en nuevos segmentos. Son las mêÂ¡s difêÂ­ciles de medir (requieren atribuciêÂ³n causal), pero las êÂºnicas que validan si la innovaciêÂ³n realmente ocurriêÂ³.</p>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: Funil de Inovacao e Taxas de Conversao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-7#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-7#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ½ Embudo de innovaciêÂ³n y tasas de conversiêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-7-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-7-t3-p1">
         El embudo de innovaciêÂ³n muestra cêÂ³mo las ideas se convierten en productos y cuêÂ¡ntas mueren en cada etapa. No es pesimismo: es realismo. Una tasa de conversiêÂ³n del 1 % en la êÂºltima etapa puede ser saludable si las etapas anteriores filtraron bien. El problema aparece cuando se desconocen las tasas o cuando ninguna idea llega al final.
       </p>
 <!-- Dados de Pesquisa -->
@@ -504,22 +504,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âºÂ ê¯Â¸Â</span> DiagnêÂ³stico del cuello de botella
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-7-t3-p2">Mapea dêÂ³nde mueren las ideas. Si la mayorêÂ­a cae en la selecciêÂ³n inicial, el problema es el criterio de selecciêÂ³n o la falta de patrocinio. Si cae en el prototipado, el problema son los recursos o la cultura de experimentaciêÂ³n. Si llega al lanzamiento, pero no genera ingresos, el problema es una validaciêÂ³n de mercado insuficiente. El embudo es un diagnêÂ³stico, no solo un embudo.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-7-t3-p2">Mapea dêÂ³nde mueren las ideas. Si la mayorêÂ­a cae en la selecciêÂ³n inicial, el problema es el criterio de selecciêÂ³n o la falta de patrocinio. Si cae en el prototipado, el problema son los recursos o la cultura de experimentaciêÂ³n. Si llega al lanzamiento, pero no genera ingresos, el problema es una validaciêÂ³n de mercado insuficiente. El embudo es un diagnêÂ³stico, no solo un embudo.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: Metricas de Cultura -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-7#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-7#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ MêÂ©tricas de cultura: seguridad psicolêÂ³gica, % de ideas implementadas y ESAT</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-7-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-7-t4-p1">
         Las mêÂ©tricas mêÂ¡s crêÂ­ticas de innovaciêÂ³n no estêÂ¡n en el dashboard financiero: estêÂ¡n en la cultura. Sin una cultura propicia, ningêÂºn mêÂ©todo funciona. Pero la cultura no es abstracta: se puede y se debe medir. Tres dimensiones son especialmente reveladoras: la seguridad psicolêÂ³gica del equipo, la tasa real de implementaciêÂ³n de ideas y la satisfacciêÂ³n del empleado con el entorno de innovaciêÂ³n (ESAT).
       </p>
 <!-- Conceito Principal - Seguranca Psicologica -->
@@ -527,7 +527,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âºÂ¡ê¯Â¸Â</span> CêÂ³mo Medir la Seguridad PsicolêÂ³gica
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-7-t4-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-7-t4-p2">
           Amy Edmondson (Harvard) desarrollêÂ³ la escala estêÂ¡ndar de seguridad psicolêÂ³gica: 7 preguntas respondidas en una escala Likert por cada miembro del equipo. El puntaje promedio del equipo es el indicador. Algunos ejemplos de preguntas:
         </p>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -543,17 +543,17 @@
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸Â§Â </div>
 <h4 class="font-semibold text-emerald-400 mb-2">Seguridad psicolêÂ³gica</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-7-t4-p3">Se mide mediante la encuesta de Edmondson. AplêÂ­cala por equipo (no de forma agregada: el promedio de la empresa oculta a los equipos têÂ³xicos). Haz un seguimiento trimestral. CorrelaciêÂ³nala con la tasa de experimentos del equipo: la correlaciêÂ³n suele ser fuerte y revela dêÂ³nde la cultura bloquea la innovaciêÂ³n.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-7-t4-p3">Se mide mediante la encuesta de Edmondson. AplêÂ­cala por equipo (no de forma agregada: el promedio de la empresa oculta a los equipos têÂ³xicos). Haz un seguimiento trimestral. CorrelaciêÂ³nala con la tasa de experimentos del equipo: la correlaciêÂ³n suele ser fuerte y revela dêÂ³nde la cultura bloquea la innovaciêÂ³n.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ¡</div>
 <h4 class="font-semibold text-emerald-400 mb-2">% de ideas implementadas</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-7-t4-p4">De las ideas presentadas al programa de innovaciêÂ³n, êÂ¿quêÂ© porcentaje llega a implementarse (no solo a aprobarse)? Una tasa de 0.5%ê¢â¬â2% es saludable en empresas grandes. Una tasa de cero significa que el programa de ideas es puro teatro. Una tasa superior al 30% puede indicar que la selecciêÂ³n es demasiado laxa: se estêÂ¡n implementando proyectos malos.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-7-t4-p4">De las ideas presentadas al programa de innovaciêÂ³n, êÂ¿quêÂ© porcentaje llega a implementarse (no solo a aprobarse)? Una tasa de 0.5%ê¢â¬â2% es saludable en empresas grandes. Una tasa de cero significa que el programa de ideas es puro teatro. Una tasa superior al 30% puede indicar que la selecciêÂ³n es demasiado laxa: se estêÂ¡n implementando proyectos malos.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ£</div>
 <h4 class="font-semibold text-emerald-400 mb-2">ESAT (Employee Satisfaction)</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-7-t4-p5">VersiêÂ³n del NPS para empleados, enfocada en la innovaciêÂ³n: êÂ«En una escala de 0 a 10, êÂ¿cuêÂ¡nto sientes que tu empresa apoya y hace posible la innovaciêÂ³n?êÂ» Desglosarlo por nivel jerêÂ¡rquico: el personal de primera lêÂ­nea suele ver una realidad distinta a la del C-level. Una brecha grande = un problema de implementaciêÂ³n cultural, no de discurso.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-7-t4-p5">VersiêÂ³n del NPS para empleados, enfocada en la innovaciêÂ³n: êÂ«En una escala de 0 a 10, êÂ¿cuêÂ¡nto sientes que tu empresa apoya y hace posible la innovaciêÂ³n?êÂ» Desglosarlo por nivel jerêÂ¡rquico: el personal de primera lêÂ­nea suele ver una realidad distinta a la del C-level. Una brecha grande = un problema de implementaciêÂ³n cultural, no de discurso.</p>
 </div>
 </div>
 <!-- Alerta -->
@@ -561,22 +561,22 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa: MêÂ©tricas de cultura agregadas
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-7-t4-p6">Medir la seguridad psicolêÂ³gica o el ESAT como promedio de toda la empresa oculta el problema. Una empresa donde el 20% de los equipos son muy innovadores y el 80% son disfuncionales puede tener una puntuaciêÂ³n promedio êÂ«aceptableêÂ». Desglosa siempre los datos por equipo, departamento y nivel jerêÂ¡rquico. La varianza cuenta tanto como el promedio.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-7-t4-p6">Medir la seguridad psicolêÂ³gica o el ESAT como promedio de toda la empresa oculta el problema. Una empresa donde el 20% de los equipos son muy innovadores y el 80% son disfuncionales puede tener una puntuaciêÂ³n promedio êÂ«aceptableêÂ». Desglosa siempre los datos por equipo, departamento y nivel jerêÂ¡rquico. La varianza cuenta tanto como el promedio.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: Innovation Accounting e Metricas Acionaveis -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-7#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-7#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âË Innovation Accounting (Lean) y mêÂ©tricas accionables</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-7-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-7-t5-p1">
         Eric Ries, en êÂ«The Lean StartupêÂ», introdujo el concepto de <strong class="text-emerald-400">contabilidad de la innovaciêÂ³n</strong>: un sistema de mediciêÂ³n especêÂ­fico para el contexto de alta incertidumbre de las startups y los proyectos innovadores, donde las mêÂ©tricas financieras tradicionales no aplican porque no hay antecedentes, no hay ingresos consolidados y el modelo de negocio aêÂºn estêÂ¡ por descubrirse.
       </p>
 <!-- Conceito Principal -->
@@ -584,7 +584,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê¢Å¡â¢ê¯Â¸Â</span> Los tres pasos del Innovation Accounting
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-7-t5-p2">La contabilidad de la innovaciêÂ³n funciona en tres fases progresivas, cada una con sus propias mêÂ©tricas, que reflejan el momento del aprendizaje:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-7-t5-p2">La contabilidad de la innovaciêÂ³n funciona en tres fases progresivas, cada una con sus propias mêÂ©tricas, que reflejan el momento del aprendizaje:</p>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">1</span>
@@ -637,22 +637,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âºÂ ê¯Â¸Â</span> Prueba de accionabilidad
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-7-t5-p3">Para cada mêÂ©trica, completa: êÂ«Si [mêÂ©trica] baja de X a Y, vamos a [acciêÂ³n especêÂ­fica]êÂ». Si no puedes completar la frase con una acciêÂ³n real y concreta, la mêÂ©trica es informativa, no accionable. Una buena mêÂ©trica accionable es aquella que, cuando cambia, todo el equipo sabe quêÂ© hacer a continuaciêÂ³n.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-7-t5-p3">Para cada mêÂ©trica, completa: êÂ«Si [mêÂ©trica] baja de X a Y, vamos a [acciêÂ³n especêÂ­fica]êÂ». Si no puedes completar la frase con una acciêÂ³n real y concreta, la mêÂ©trica es informativa, no accionable. Una buena mêÂ©trica accionable es aquella que, cuando cambia, todo el equipo sabe quêÂ© hacer a continuaciêÂ³n.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Vanity Metrics e Teatro de Numeros -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-7#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-7#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â­ MêÂ©tricas vanidosas y teatro de nêÂºmeros ê¢â¬â quêÂ© evitar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-7-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-7-t6-p1">
         Las mêÂ©tricas de vanidad ê¢â¬âel têÂ©rmino fue popularizado por Eric Riesê¢â¬â son mêÂ©tricas que te hacen quedar bien ante el board sin revelar nada sobre la salud real del negocio ni el progreso real de la innovaciêÂ³n. Son nêÂºmeros que siempre suben, nunca indican problemas y nunca llevan a tomar decisiones. El teatro de nêÂºmeros ocurre cuando toda la organizaciêÂ³n sabe que las mêÂ©tricas estêÂ¡n vacêÂ­as, pero sigue reportêÂ¡ndolas porque es lo que quiere ver el C-level.
       </p>
 <!-- Conceito Principal -->
@@ -660,7 +660,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÂ</span> AnatomêÂ­a de una mêÂ©trica vanidosa
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-7-t6-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-7-t6-p2">
           Una mêÂ©trica vanidosa tiene tres caracterêÂ­sticas identificables: (1) <strong class="text-emerald-400">siempre crece</strong> o rara vez cae, independientemente de lo que la empresa haga bien o mal; (2) ella <strong class="text-emerald-400">no tiene denominador</strong> ê¢â¬â y un nêÂºmero absoluto sin contexto (1.000 descargas frente a 1.000 descargas / 10.000 visitantes = 10% de conversiêÂ³n; este segundo dato ya permite actuar); (3) ella <strong class="text-emerald-400">no distingue cohortes</strong> ê¢â¬â agrupa a todos los usuarios como si fueran iguales.
         </p>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -738,13 +738,13 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Regla de Oro
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-7-t6-p3">Antes de adoptar cualquier mêÂ©trica de innovaciêÂ³n, pregêÂºntate: êÂ«êÂ¿Esta mêÂ©trica podrêÂ­a mostrar que nos estêÂ¡ yendo mal?êÂ». Si la respuesta es no, es una mêÂ©trica vanidosa. Las mêÂ©tricas honestas muestran tanto lo positivo como lo negativo. Y solo las mêÂ©tricas honestas construyen una cultura de innovaciêÂ³n real.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-7-t6-p3">Antes de adoptar cualquier mêÂ©trica de innovaciêÂ³n, pregêÂºntate: êÂ«êÂ¿Esta mêÂ©trica podrêÂ­a mostrar que nos estêÂ¡ yendo mal?êÂ». Si la respuesta es no, es una mêÂ©trica vanidosa. Las mêÂ©tricas honestas muestran tanto lo positivo como lo negativo. Y solo las mêÂ©tricas honestas construyen una cultura de innovaciêÂ³n real.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -863,8 +863,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Leadership Role | Innovation Culture</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -85,7 +85,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/en/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/en/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -263,18 +263,18 @@
 </div>
 </header>
 <!-- MAIN -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-5" data-ARCKHê-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-5" data-ARCKHÉ-track="1">
 <h2 class="text-2xl font-bold mb-6">Detailed content</h2>
 <!-- TOPICO 1: Lider como jardineiro vs heroi -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÅÂ¿ Leader as Gardener, Not Hero</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-5-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t1-p1">
         For decades, the corporate imagination celebrated the hero leader: the one who arrives with ready-made answers, saves the company at a critical moment, and carries the burden of transformation alone. In the context of innovation, this figure is not only ineffective ê¢â¬â it is actively <strong class="text-emerald-400">destructive</strong>. When the leader monopolizes solutions, the team learns to wait for permission instead of experimenting.
       </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-5-t1-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t1-p2">
         The gardener metaphor, popularized by Stanley McChrystal in <em>Team of Teams</em> (2015), amplified by Ed Catmull (Pixar) and Satya Nadella (Microsoft), reverses the logic: the leader prepares the soil, removes rocks, provides light and waterê¢â¬âbut doesnê¢â¬â¢t force the plant to grow. They create the conditions for talent to flourish without micromanaging every branch.
       </p>
 <!-- SVG futurista: metafora jardineiro vs heroi -->
@@ -362,22 +362,22 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-4">
 <h3 class="text-sm font-semibold text-primary mb-2">ê°Å¸âÂ¡ Research Finding</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t1-p3">A Gallup study (2023) of 122 thousand teams showed that a direct managerê¢â¬â¢s behavior accounts for <strong class="text-primary">70% of the variance</strong> in employee engagement ê¢â¬â more than any corporate policy or financial benefit. The gardener or the hero is literally the team environment.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t1-p3">A Gallup study (2023) of 122 thousand teams showed that a direct managerê¢â¬â¢s behavior accounts for <strong class="text-primary">70% of the variance</strong> in employee engagement ê¢â¬â more than any corporate policy or financial benefit. The gardener or the hero is literally the team environment.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 2: Seguranca psicologica (Edmondson) -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¸Â¢ Behaviors That Create Psychological Safety</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-5-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t2-p1">
         Amy Edmondson, professor at Harvard Business School, coined the term <strong class="text-emerald-400">psychological safety</strong> in the 1990s while studying medical teams: teams where nurses reported <em>more</em> mistakes were actually <em>better</em> ê¢â¬â because the environment allowed people to speak openly. His book <em>The Fearless Organization</em> (2018) systematized how leaders create or destroy this safety day by day.
       </p>
 <!-- Timeline dos comportamentos -->
@@ -391,7 +391,7 @@
 </div>
 <div class="pb-4">
 <h4 class="font-semibold text-neutral-100 mb-1">Frame the work as a learning problem</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t2-p2">Frame tasks as uncertain territories that require collaborationê¢â¬ânot as execution of a fixed plan. Phrases like "We need everyoneê¢â¬â¢s perspective to get this right" signal that contributions are welcome.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t2-p2">Frame tasks as uncertain territories that require collaborationê¢â¬ânot as execution of a fixed plan. Phrases like "We need everyoneê¢â¬â¢s perspective to get this right" signal that contributions are welcome.</p>
 </div>
 </div>
 <div class="flex gap-4">
@@ -401,7 +401,7 @@
 </div>
 <div class="pb-4">
 <h4 class="font-semibold text-neutral-100 mb-1">Recognize your own fallibility</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t2-p3">Leaders who say ê¢â¬ÅI could be wrongê¢â¬âcorrect me if you see something I donê¢â¬â¢tê¢â¬Â make room for constructive dissent. Satya Nadella applied this systematically when he took over Microsoft in 2014, reversing a culture of silos and fear.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t2-p3">Leaders who say ê¢â¬ÅI could be wrongê¢â¬âcorrect me if you see something I donê¢â¬â¢tê¢â¬Â make room for constructive dissent. Satya Nadella applied this systematically when he took over Microsoft in 2014, reversing a culture of silos and fear.</p>
 </div>
 </div>
 <div class="flex gap-4">
@@ -411,7 +411,7 @@
 </div>
 <div class="pb-4">
 <h4 class="font-semibold text-neutral-100 mb-1">Be accessible and receptive</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t2-p4">Body language, availability, and reactions to feedback shape the teamê¢â¬â¢s ê¢â¬Åemotional climate.ê¢â¬Â A leader who interrupts, looks at their phone during meetings, or retaliates against criticism signals that speaking up is risky.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t2-p4">Body language, availability, and reactions to feedback shape the teamê¢â¬â¢s ê¢â¬Åemotional climate.ê¢â¬Â A leader who interrupts, looks at their phone during meetings, or retaliates against criticism signals that speaking up is risky.</p>
 </div>
 </div>
 <div class="flex gap-4">
@@ -420,29 +420,29 @@
 </div>
 <div class="pb-4">
 <h4 class="font-semibold text-neutral-100 mb-1">Respond productively to failure</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t2-p5">A leader's response to the first mistake defines the culture for years to come. Investigating causes, learning from them, and protecting those who made mistakes in good faith are clear signs that it's safe to experiment.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t2-p5">A leader's response to the first mistake defines the culture for years to come. Investigating causes, learning from them, and protecting those who made mistakes in good faith are clear signs that it's safe to experiment.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5 mb-4">
 <h3 class="text-sm font-semibold text-blue-400 mb-2">ê°Å¸âÅ  Project Aristotle ê¢â¬â Google (2016)</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t2-p6">Google analyzed 180 internal teams over 2 years. The number one factor that distinguished high-performing teams? <strong class="text-blue-400">Psychological safety</strong>. Not individual talent, resources, or seniority mix. Teams where people felt they could take risks without humiliation delivered more, innovated more, and retained talent longer.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t2-p6">Google analyzed 180 internal teams over 2 years. The number one factor that distinguished high-performing teams? <strong class="text-blue-400">Psychological safety</strong>. Not individual talent, resources, or seniority mix. Teams where people felt they could take risks without humiliation delivered more, innovated more, and retained talent longer.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 3: Modelar vulnerabilidade -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â¤Â Model Vulnerability and Admit Your Own Mistakes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-5-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t3-p1">
         BrenêÂ© Brown, a researcher at the University of Houston, spent two decades studying courage and leadership. Her most counterintuitive conclusion: <strong class="text-emerald-400">vulnerability is not weakness ê¢â¬â it's the starting point for courage and innovation</strong>. Leaders who admit uncertainty and mistakes show their team that it is safe to do the same. The oppositeê¢â¬âthe leader who never makes mistakes and never changes their mindê¢â¬âcreates a culture of pretense.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
@@ -467,27 +467,27 @@
 </ul>
 </div>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-5-t3-p2">
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t3-p2">
         Pixar is one of the most documented cases of structural vulnerability in leadership. Ed Catmull created the <strong class="text-emerald-400">Braintrust</strong> ê¢â¬â meetings where directors presented unfinished versions of films for brutally honest criticism from colleagues. The rule: feedback is not binding. The director isnê¢â¬â¢t required to follow any suggestion. But they <em>needs</em> listen. Result: 14 consecutive films with scores above 97% on Rotten Tomatoes between 1995 and 2010.
       </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-4">
 <h3 class="text-sm font-semibold text-primary mb-2">ê°Å¸âÂ¡ The Trust Paradox</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t3-p3">Research by Zenger and Folkman (Harvard Business Review, 2019) involving more than 87,000 leaders showed that admitting mistakes <strong class="text-primary">increases</strong> the perception of competence and trustê¢â¬ânot diminished. The behavior leaders fear most (appearing infallible = being respected) is exactly what erodes credibility over time.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t3-p3">Research by Zenger and Folkman (Harvard Business Review, 2019) involving more than 87,000 leaders showed that admitting mistakes <strong class="text-primary">increases</strong> the perception of competence and trustê¢â¬ânot diminished. The behavior leaders fear most (appearing infallible = being respected) is exactly what erodes credibility over time.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 4: Proteger o espaco -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ Protecting the Space: Time, Resources, and Room to Experiment</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-5-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t4-p1">
         Innovation doesn't happen in the gaps between operations ê¢â¬â it needs explicit, allocated, protected space. The leader's role here is twofold: <strong class="text-emerald-400">open this space</strong> e <strong class="text-emerald-400">defend it against the day-to-day urgencies</strong>. Without active protection, operations will always devour experimentation. The tyranny of the urgent kills the important.
       </p>
 <!-- Mini-cards de praticas reais -->
@@ -508,7 +508,7 @@
 <p class="text-neutral-400 text-xs">Netflix has a "chaos engineering" cultureê¢â¬âteams have the autonomy to take production systems down to test resilience. The leader protects this practice against the impulse to eliminate risk.</p>
 </div>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-5-t4-p2">
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t4-p2">
         The concept of <strong class="text-emerald-400">organizational ambidexterity</strong> (O'Reilly and Tushman, 2004) formalizes this: companies need to operate two engines simultaneously ê¢â¬â <em>exploitation</em> (optimize what exists) and <em>exploration</em> (invent what comes next). The leader is the only one who can allocate resources between the two without letting operations destroy exploration.
       </p>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-5 mb-4">
@@ -532,20 +532,20 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 5: De dar respostas a fazer perguntas -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê¢Ââ From Giving Answers to Asking Questions</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-5-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t5-p1">
         Michael Marquardt, in <em>Leading with Questions</em> (2014), argues that the deepest transition a leader can make is to stop being the person with answers and become the person with questions. This isnê¢â¬â¢t weaknessê¢â¬âitê¢â¬â¢s the recognition that in complex and uncertain environments, leaders rarely have access to all the relevant information. The right questions unlock the teamê¢â¬â¢s distributed knowledge.
       </p>
 <!-- Grid comparativo de frases -->
@@ -569,7 +569,7 @@
 </ul>
 </div>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-5-t5-p2">
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t5-p2">
         The technique of <strong class="text-emerald-400">conversational coaching</strong> ê¢â¬â where the leader suppresses the urge to give answers and keeps the question open longer ê¢â¬â is one of the hardest skills to learn because it goes against the instinct of someone who reached the top by being the person with the answers. Edgar Schein called this <em>humble inquiry</em>: the practice of asking genuine questions out of real curiosity, not as a manipulative technique.
       </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-4">
@@ -581,20 +581,20 @@
 <div class="bg-dark-800/60 px-3 py-2 rounded-lg text-neutral-300 text-sm">"What would a startup do in this situation?"</div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- TOPICO 6: Armadilhas -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Pitfalls: Micromanagement, the HiPPO Effect, and Killing Ideas Out of Fear</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-5-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t6-p1">
         Even well-intentioned leaders destroy innovation without realizing it. The three most documented traps are micromanagement, the HiPPO effect, and the reflex to kill ideas out of discomfort. Each works differently, but the result is the same: the team learns that innovating is risky and stops trying.
       </p>
 <!-- Alerta microgestao -->
@@ -602,7 +602,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ</span> Trap 1: Micromanagement
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-ARCKHê-block="m1-5-t6-p2">Micromanagement doesn't come from malice ê¢â¬â it comes from anxiety. A micromanaging leader fears the team will make mistakes and, in trying to prevent them, eliminates precisely the autonomy that drives innovation. Gallup studies show that micromanaged employees are 28% less likely to propose new ideas.</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m1-5-t6-p2">Micromanagement doesn't come from malice ê¢â¬â it comes from anxiety. A micromanaging leader fears the team will make mistakes and, in trying to prevent them, eliminates precisely the autonomy that drives innovation. Gallup studies show that micromanaged employees are 28% less likely to propose new ideas.</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
 <h4 class="text-red-400 text-xs font-semibold mb-2">Signs of Micromanagement</h4>
@@ -629,7 +629,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê°Å¸ÂË</span> Trap 2: HiPPO Effect
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-ARCKHê-block="m1-5-t6-p3">HiPPO = <em>Highest Paid Person's Opinion</em>. The effect occurs when the opinion of someone with a higher title or salary automatically wins any debate, regardless of data or evidence. Jeff Bezos named HiPPO one of the biggest enemies of innovation at Amazonê¢â¬âand created the ê¢â¬Åwork backwards from the customerê¢â¬Â culture as a systematic antidote.</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m1-5-t6-p3">HiPPO = <em>Highest Paid Person's Opinion</em>. The effect occurs when the opinion of someone with a higher title or salary automatically wins any debate, regardless of data or evidence. Jeff Bezos named HiPPO one of the biggest enemies of innovation at Amazonê¢â¬âand created the ê¢â¬Åwork backwards from the customerê¢â¬Â culture as a systematic antidote.</p>
 <div class="bg-dark-800/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-neutral-300 mb-2">How HiPPO Kills Innovation</h4>
 <div class="grid grid-cols-3 gap-2 text-center text-xs">
@@ -654,7 +654,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê°Å¸Å¡Â«</span> Trap 3: Killing Ideas Out of Fear
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-ARCKHê-block="m1-5-t6-p4">Phrases that sound harmless but systematically destroy innovation ê¢â¬â what Clayton Christensen called "the innovator's dilemma at the management layer". Every time a leader uses one of these "idea killers," the team records the signal: <em>isnê¢â¬â¢t worth the risk here</em>.</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m1-5-t6-p4">Phrases that sound harmless but systematically destroy innovation ê¢â¬â what Clayton Christensen called "the innovator's dilemma at the management layer". Every time a leader uses one of these "idea killers," the team records the signal: <em>isnê¢â¬â¢t worth the risk here</em>.</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
 <div class="bg-dark-800/60 px-3 py-2 rounded-lg text-red-300 text-sm font-mono">"We've always done it this way"</div>
 <div class="bg-dark-800/60 px-3 py-2 rounded-lg text-red-300 text-sm font-mono">"It's not the right time"</div>
@@ -666,13 +666,13 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-4">
 <h3 class="text-sm font-semibold text-primary mb-2">ê°Å¸âÂ¡ Golden Rule: The Leader Who Speaks First Kills Diversity of Opinion</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-5-t6-p5">Jeff Bezos, Reed Hastings (Netflix), and Steve Jobs during his second period at Apple share a practice: in important decisions, the leader structures the debate, asks questions, and <strong class="text-primary">speaks last</strong>. This is not passivityê¢â¬âit is discipline. The leader who stays quiet to listen is the most powerful of all.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-5-t6-p5">Jeff Bezos, Reed Hastings (Netflix), and Steve Jobs during his second period at Apple share a practice: in important decisions, the leader structures the debate, asks questions, and <strong class="text-primary">speaks last</strong>. This is not passivityê¢â¬âit is discipline. The leader who stays quiet to listen is the most powerful of all.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -723,7 +723,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
 <p>Innovation Culture - 2026</p>
 <p class="mt-2">
-<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </p>
 </div>
 </footer>
@@ -764,8 +764,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

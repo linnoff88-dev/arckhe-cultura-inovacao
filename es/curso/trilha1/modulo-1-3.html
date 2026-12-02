@@ -4,29 +4,29 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Modelos teêÂ³ricos | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -43,7 +43,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -133,7 +133,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -143,7 +143,7 @@
 <span class="text-2xl">ê°Å¸âÂ¡</span><span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -177,7 +177,7 @@
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-3" data-ARCKHê-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-3" data-ARCKHÉ-track="1">
 <!-- SVG: Comparativo dos Modelos -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-12 overflow-hidden">
 <svg aria-label="Comparativo visual de los 5 modelos de cultura de innovaciêÂ³n: Google X con pensamiento 10x, Amazon con Day One, Pixar con Braintrust, 3M con 15% time y Toyota con Kaizen" class="w-full h-auto" role="img" viewbox="0 0 900 300">
@@ -239,12 +239,12 @@
 </svg>
 </div>
 <!-- TOPICO 1: Google X -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ Google X: la fêÂ¡brica de moonshots</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p1">
         Google X (hoy simplemente êÂ«XêÂ») es el laboratorio de innovaciêÂ³n radical de Alphabet. No trabaja en mejoras incrementales. Trabaja en <strong class="text-emerald-400">problemas que afectan a miles de millones de personas</strong>, buscando soluciones 10 veces mejores que las existentes. Los autos autêÂ³nomos (Waymo), los globos de internet (Loon) y los lentes de contacto inteligentes (Verily) nacieron aquêÂ­.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
@@ -274,20 +274,20 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> LecciêÂ³n para organizaciones mêÂ¡s pequeêÂ±as
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-3-t1-p2">No necesitas un presupuesto de miles de millones para aplicar los principios de X. Los premortems, las seêÂ±ales de cancelaciêÂ³n y la pregunta êÂ«êÂ¿cêÂ³mo resolverêÂ­amos esto si tuviêÂ©ramos que mejorarlo 10x?êÂ» son herramientas gratuitas que cualquier equipo puede adoptar maêÂ±ana.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t1-p2">No necesitas un presupuesto de miles de millones para aplicar los principios de X. Los premortems, las seêÂ±ales de cancelaciêÂ³n y la pregunta êÂ«êÂ¿cêÂ³mo resolverêÂ­amos esto si tuviêÂ©ramos que mejorarlo 10x?êÂ» son herramientas gratuitas que cualquier equipo puede adoptar maêÂ±ana.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Amazon -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¦ Amazon: cultura Day One</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p1">
         Jeff Bezos escribiêÂ³ en su carta de 1997 a los accionistas: <strong class="text-emerald-400">"It's always Day 1."</strong> Esto se convirtiêÂ³ en la filosofêÂ­a central de Amazon durante mêÂ¡s de 25 aêÂ±os. êÂ«Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death.êÂ» Amazon opera como si fuera una startup en su Day 1, aunque sea una empresa de billones.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
@@ -323,25 +323,25 @@
 <li><strong>Amazon Go</strong> (tiendas sin cajas) llevêÂ³ 4 aêÂ±os de iteraciêÂ³n antes del lanzamiento, protegido por la cultura de inversiêÂ³n a largo plazo</li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: Pixar -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¬ Pixar: el Braintrust</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p1">
         Ed Catmull, cofundador de Pixar y autor de "Creativity, Inc.", construyêÂ³ uno de los entornos creativos mêÂ¡s productivos de la historia. SegêÂºn êÂ©l, cada pelêÂ­cula de Pixar, <strong class="text-emerald-400">êÂ«empieza fatalêÂ»</strong>. El secreto no es empezar bien, sino tener un proceso que transforme lo êÂ«horribleêÂ» en êÂ«extraordinarioêÂ». Ese proceso es Braintrust.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸Â§Â </span> CêÂ³mo Funciona Braintrust
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-3-t3-p2">El Braintrust es una reuniêÂ³n periêÂ³dica en la que los directores mêÂ¡s experimentados de Pixar observan el estado actual de una pelêÂ­cula y dan comentarios brutales y honestos. Pero con reglas muy claras:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-3-t3-p2">El Braintrust es una reuniêÂ³n periêÂ³dica en la que los directores mêÂ¡s experimentados de Pixar observan el estado actual de una pelêÂ­cula y dan comentarios brutales y honestos. Pero con reglas muy claras:</p>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
 <span class="text-emerald-400 mt-1">ê¢â¬Â¢</span>
@@ -380,18 +380,18 @@
 </ul>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: 3M -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ 3M: el 15% Time y el Post-It</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p1">
         3M quizêÂ¡ sea el caso mêÂ¡s duradero de cultura de innovaciêÂ³n sistemêÂ¡tica. Desde los aêÂ±os 1940, la empresa permite que ingenieros y cientêÂ­ficos dediquen <strong class="text-emerald-400">15% del tiempo de trabajo dedicado a proyectos personales</strong> de innovaciêÂ³n. El Post-It, uno de los productos mêÂ¡s icêÂ³nicos del siglo XX, naciêÂ³ exactamente de este mecanismo.
       </p>
 <!-- Timeline -->
@@ -401,7 +401,7 @@
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">1968: El "error"</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-3-t4-p2">Spencer Silver, quêÂ­mico de 3M, intenta crear un adhesivo sêÂºper fuerte. Accidentalmente crea un adhesivo que pega ligeramente y se puede retirar sin dejar residuos. La mayorêÂ­a lo considera un êÂ«fracasoêÂ».</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-3-t4-p2">Spencer Silver, quêÂ­mico de 3M, intenta crear un adhesivo sêÂºper fuerte. Accidentalmente crea un adhesivo que pega ligeramente y se puede retirar sin dejar residuos. La mayorêÂ­a lo considera un êÂ«fracasoêÂ».</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -438,18 +438,18 @@
 </li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: Toyota -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂÂ­ Toyota: Kaizen y el informe A3</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p1">
         Toyota es el caso mêÂ¡s duradero de innovaciêÂ³n operativa del mundo. Mientras Google X busca moonshots y Pixar busca historias, Toyota busca <strong class="text-emerald-400">miles de pequeêÂ±as mejoras todos los dêÂ­as</strong>. Kaizen (mejora continua) no es un programa: es la forma de existir de Toyota.
       </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
@@ -479,7 +479,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÅ </span> El poder de lo incremental
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHê-block="m1-3-t5-p2">La mêÂ­stica de la innovaciêÂ³n favorece los moonshots. Pero las cifras de Toyota muestran el poder de la mejora continua:</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m1-3-t5-p2">La mêÂ­stica de la innovaciêÂ³n favorece los moonshots. Pero las cifras de Toyota muestran el poder de la mejora continua:</p>
 <ul class="space-y-2 text-neutral-300">
 <li><strong>1 mejora/dêÂ­a</strong> por empleado = efecto compuesto devastador a lo largo de dêÂ©cadas</li>
 <li>Toyota produce <strong>la misma calidad con 40% menos recursos</strong> que los competidores (MIT IMVP study)</li>
@@ -491,20 +491,20 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> AplicaciêÂ³n universal
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-3-t5-p3">Kaizen funciona en cualquier contexto: software, servicios, salud, educaciêÂ³n. La pregunta diaria es sencilla: êÂ«êÂ¿QuêÂ© podemos hacer 1% mejor hoy?êÂ». La mayorêÂ­a de las empresas busca la gran revoluciêÂ³n e ignora las mil pequeêÂ±as mejoras que, acumuladas, transforman.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t5-p3">Kaizen funciona en cualquier contexto: software, servicios, salud, educaciêÂ³n. La pregunta diaria es sencilla: êÂ«êÂ¿QuêÂ© podemos hacer 1% mejor hoy?êÂ». La mayorêÂ­a de las empresas busca la gran revoluciêÂ³n e ignora las mil pequeêÂ±as mejoras que, acumuladas, transforman.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Como Escolher e Combinar Modelos -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ CêÂ³mo elegir y combinar modelos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p1">
         Estudiar Google X, Amazon, Pixar, 3M y Toyota es fascinante. Pero existe una trampa silenciosa: el <strong class="text-emerald-400">dogmatismo de modelo</strong>. La empresa que decide êÂ«vamos a implementar el Day One de AmazonêÂ» y copia los memos de 6 pêÂ¡ginas sin entender el contexto cultural que los sostiene cosecharêÂ¡ frustraciêÂ³n. Cada framework naciêÂ³ de una necesidad especêÂ­fica, en un sector especêÂ­fico, con un liderazgo especêÂ­fico. El verdadero trabajo consiste en entender los principios detrêÂ¡s de los mecanismos y adaptarlos a tu contexto.
       </p>
 <!-- Grid comparativo de quando usar cada modelo -->
@@ -517,35 +517,35 @@
 <div class="flex-shrink-0 text-2xl">ê°Å¸Å¡â¬</div>
 <div>
 <h4 class="font-semibold text-emerald-400 mb-1">Google X (Moonshot)</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-3-t6-p2">Usa este enfoque cuando el mercado exija disrupciêÂ³n y las mejoras incrementales no sean suficientes. Ideal para sectores en transformaciêÂ³n radical (movilidad, salud, energêÂ­a). Requiere alta tolerancia al riesgo y ciclos de inversiêÂ³n largos. <strong>No uses</strong> en entornos con un horizonte de planificaciêÂ³n corto o una intensa presiêÂ³n trimestral.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-3-t6-p2">Usa este enfoque cuando el mercado exija disrupciêÂ³n y las mejoras incrementales no sean suficientes. Ideal para sectores en transformaciêÂ³n radical (movilidad, salud, energêÂ­a). Requiere alta tolerancia al riesgo y ciclos de inversiêÂ³n largos. <strong>No uses</strong> en entornos con un horizonte de planificaciêÂ³n corto o una intensa presiêÂ³n trimestral.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
 <div class="flex-shrink-0 text-2xl">ê°Å¸âÂ¦</div>
 <div>
 <h4 class="font-semibold text-emerald-400 mb-1">Amazon (Day One)</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-3-t6-p3">Usa este enfoque cuando la organizaciêÂ³n necesite escala y disciplina al mismo tiempo. Working backwards y los memos de 6 pêÂ¡ginas funcionan en cualquier sector que necesite claridad de pensamiento y enfoque en el cliente. Los equipos de two-pizza son universales para proyectos de producto. <strong>No uses</strong> los rituales de escritura en culturas con poca madurez comunicativa, sin capacitaciêÂ³n previa.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-3-t6-p3">Usa este enfoque cuando la organizaciêÂ³n necesite escala y disciplina al mismo tiempo. Working backwards y los memos de 6 pêÂ¡ginas funcionan en cualquier sector que necesite claridad de pensamiento y enfoque en el cliente. Los equipos de two-pizza son universales para proyectos de producto. <strong>No uses</strong> los rituales de escritura en culturas con poca madurez comunicativa, sin capacitaciêÂ³n previa.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
 <div class="flex-shrink-0 text-2xl">ê°Å¸Å½Â¬</div>
 <div>
 <h4 class="font-semibold text-emerald-400 mb-1">Pixar (Braintrust)</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-3-t6-p4">Usa este enfoque en equipos creativos, desarrollo de productos y cualquier contexto donde escasee la retroalimentaciêÂ³n honesta. El principio de franqueza sin poder jerêÂ¡rquico puede aplicarse a revisiones de cêÂ³digo, revisiones de campaêÂ±as y sprints de diseêÂ±o. <strong>No uses</strong> sin trabajar primero en la seguridad psicolêÂ³gica, la franqueza sin confianza se vuelve agresividad.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-3-t6-p4">Usa este enfoque en equipos creativos, desarrollo de productos y cualquier contexto donde escasee la retroalimentaciêÂ³n honesta. El principio de franqueza sin poder jerêÂ¡rquico puede aplicarse a revisiones de cêÂ³digo, revisiones de campaêÂ±as y sprints de diseêÂ±o. <strong>No uses</strong> sin trabajar primero en la seguridad psicolêÂ³gica, la franqueza sin confianza se vuelve agresividad.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
 <div class="flex-shrink-0 text-2xl">ê°Å¸âÅ</div>
 <div>
 <h4 class="font-semibold text-emerald-400 mb-1">3M (15% del tiempo)</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-3-t6-p5">Usa este enfoque en empresas con profesionales têÂ©cnicos que tienen autonomêÂ­a creativa (ingenieros, cientêÂ­ficos, diseêÂ±adores, desarrolladores). La lêÂ³gica del tiempo reservado para la exploraciêÂ³n libre funciona bien en tecnologêÂ­a e I+D. <strong>No uses</strong> en operaciones altamente estandarizadas donde el tiempo libre no puede traducirse en experimentaciêÂ³n real.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-3-t6-p5">Usa este enfoque en empresas con profesionales têÂ©cnicos que tienen autonomêÂ­a creativa (ingenieros, cientêÂ­ficos, diseêÂ±adores, desarrolladores). La lêÂ³gica del tiempo reservado para la exploraciêÂ³n libre funciona bien en tecnologêÂ­a e I+D. <strong>No uses</strong> en operaciones altamente estandarizadas donde el tiempo libre no puede traducirse en experimentaciêÂ³n real.</p>
 </div>
 </div>
 <div class="flex items-start space-x-3 p-4 bg-dark-800/60 rounded-lg border border-dark-600">
 <div class="flex-shrink-0 text-2xl">ê°Å¸ÂÂ­</div>
 <div>
 <h4 class="font-semibold text-emerald-400 mb-1">Toyota (Kaizen)</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-3-t6-p6">Usa este enfoque en cualquier proceso repetitivo que pueda mejorarse de forma incremental. Es universal: industria, logêÂ­stica, salud, servicios, software (agile/DevOps tiene ADN kaizen). Es el modelo mêÂ¡s fêÂ¡cil para empezar con bajo riesgo. <strong>No uses</strong> como sustituto de la innovaciêÂ³n radical cuando todo el modelo de negocio necesita cambiar.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-3-t6-p6">Usa este enfoque en cualquier proceso repetitivo que pueda mejorarse de forma incremental. Es universal: industria, logêÂ­stica, salud, servicios, software (agile/DevOps tiene ADN kaizen). Es el modelo mêÂ¡s fêÂ¡cil para empezar con bajo riesgo. <strong>No uses</strong> como sustituto de la innovaciêÂ³n radical cuando todo el modelo de negocio necesita cambiar.</p>
 </div>
 </div>
 </div>
@@ -555,7 +555,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÅ </span> Combinando modelos: el portafolio de innovaciêÂ³n
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-3-t6-p7">Las empresas mêÂ¡s resilientes no eligen un modelo: usan un portafolio. El modelo 70-20-10 de innovaciêÂ³n organizacional sugiere:</p>
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-3-t6-p7">Las empresas mêÂ¡s resilientes no eligen un modelo: usan un portafolio. El modelo 70-20-10 de innovaciêÂ³n organizacional sugiere:</p>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
 <span class="text-blue-400 mt-1">ê¢â¬Â¢</span>
@@ -621,11 +621,11 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Ejercicio prêÂ¡ctico
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-3-t6-p8">Para cada modelo estudiado en este mêÂ³dulo, escribe una frase: êÂ«El principio central de este modelo es ___. En mi organizaciêÂ³n, esto se traducirêÂ­a en ___.êÂ» Este ejercicio de traducciêÂ³n es lo que distingue a quienes aprenden sobre innovaciêÂ³n de quienes la practican. La pregunta no es êÂ«êÂ¿cêÂ³mo lo hacen ellos?êÂ», sino êÂ«êÂ¿quêÂ© nos enseêÂ±a esto sobre cêÂ³mo deberêÂ­amos actuar?êÂ»</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-3-t6-p8">Para cada modelo estudiado en este mêÂ³dulo, escribe una frase: êÂ«El principio central de este modelo es ___. En mi organizaciêÂ³n, esto se traducirêÂ­a en ___.êÂ» Este ejercicio de traducciêÂ³n es lo que distingue a quienes aprenden sobre innovaciêÂ³n de quienes la practican. La pregunta no es êÂ«êÂ¿cêÂ³mo lo hacen ellos?êÂ», sino êÂ«êÂ¿quêÂ© nos enseêÂ±a esto sobre cêÂ³mo deberêÂ­amos actuar?êÂ»</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO -->
@@ -663,6 +663,6 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
   </script>
 <script src="../../../assets/learn.js"></script>
-<script>if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }</script>
+<script>if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }</script>
 </body>
 </html>

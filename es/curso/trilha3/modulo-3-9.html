@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Gobernanza de la InnovaciêÂ³n | Cultura de InnovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha3/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha3/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha3/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-9.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-9.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-9.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-9.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-9.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-9.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -260,14 +260,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="3-9" data-ARCKHê-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-9" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Por que governanca de inovacao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-9#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-9#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Por quêÂ© la gobernanza de innovaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-9-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-9-t1-p1">
         La gobernanza de la innovaciêÂ³n es el conjunto de <strong class="text-purple-400">estructuras, procesos y roles</strong> que definen cêÂ³mo una organizaciêÂ³n toma decisiones sobre dêÂ³nde invertir, quêÂ© continuar, quêÂ© cancelar y cêÂ³mo asignar personas y presupuesto a proyectos de innovaciêÂ³n. Sin ella, la innovaciêÂ³n es una loterêÂ­a: algunos proyectos avanzan por el peso polêÂ­tico de quien los lidera, no por mêÂ©rito; otros mueren en la burocracia antes de demostrar nada.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -313,21 +313,21 @@
 <p class="text-neutral-300">La crêÂ­tica mêÂ¡s comêÂºn es: êÂ«la gobernanza va a frenar la innovaciêÂ³nêÂ». Esto es cierto con gobernanzas mal diseêÂ±adas: pesadas, lentas, con aprobaciones en cascada. Una buena gobernanza de la innovaciêÂ³n hace lo contrario: <strong>acelera</strong> al eliminar la ambigêÂ¼edad, <strong>protege</strong> proyectos de interferencia polêÂ­tica y <strong>libera</strong> equipos para experimentar dentro de lêÂ­mites claros. La diferencia estêÂ¡ en el diseêÂ±o de los mecanismos, no en su existencia.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Comites, sponsors e papeis -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-9#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-9#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ ComitêÂ©s, sponsors y roles</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-9-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-9-t2-p1">
         La estructura bêÂ¡sica de la gobernanza de la innovaciêÂ³n estêÂ¡ compuesta por <strong class="text-purple-400">tres capas de roles</strong>: quiêÂ©n patrocina (aporta legitimidad y recursos), quiêÂ©n decide (evalêÂºa y aprueba) y quiêÂ©n ejecuta (entrega resultados). Confundir esos roles ê¢â¬âo dejarlos sin definirê¢â¬â es la principal causa de que los proyectos mueran por la polêÂ­tica interna.
       </p>
 <!-- Timeline de papeis -->
@@ -339,7 +339,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-purple-400 mb-1">Sponsor ejecutivo (C-level)</h4>
 <p class="text-xs text-neutral-400 mb-2">Capa 1 ê¢â¬â Legitimidad y protecciêÂ³n polêÂ­tica</p>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-9-t2-sponsor">El sponsor no es un adorno. Es quien elimina los obstêÂ¡culos sistêÂ©micos que el equipo no puede resolver: libera presupuesto durante las crisis, protege el programa de los recortes a corto plazo y les seêÂ±ala al resto de la organizaciêÂ³n que la innovaciêÂ³n es una prioridad real. Sin un sponsor activo, el programa desaparece con el primer cambio de liderazgo. Empresas como Natura y Magazine Luiza atribuyen la longevidad de sus programas a la presencia constante de un champion de nivel C.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-9-t2-sponsor">El sponsor no es un adorno. Es quien elimina los obstêÂ¡culos sistêÂ©micos que el equipo no puede resolver: libera presupuesto durante las crisis, protege el programa de los recortes a corto plazo y les seêÂ±ala al resto de la organizaciêÂ³n que la innovaciêÂ³n es una prioridad real. Sin un sponsor activo, el programa desaparece con el primer cambio de liderazgo. Empresas como Natura y Magazine Luiza atribuyen la longevidad de sus programas a la presencia constante de un champion de nivel C.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -349,7 +349,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-purple-400 mb-1">ComitêÂ© de innovaciêÂ³n</h4>
 <p class="text-xs text-neutral-400 mb-2">Capa 2 ê¢â¬â DecisiêÂ³n y equilibrio del portafolio</p>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-9-t2-comite">El comitêÂ© tiene un mandato claro: evaluar proyectos en los gates, asignar recursos, reequilibrar el portafolio y, algo crucial, tomar decisiones de kill. ComposiciêÂ³n ideal: representantes de negocio, tecnologêÂ­a, finanzas y operaciones. Reuniones mensuales (no semanales: un comitêÂ© pesado paraliza). Cada decisiêÂ³n se documenta con sus criterios, para que los equipos entiendan el êÂ«porquêÂ©êÂ» y no solo el êÂ«quêÂ©êÂ».</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-9-t2-comite">El comitêÂ© tiene un mandato claro: evaluar proyectos en los gates, asignar recursos, reequilibrar el portafolio y, algo crucial, tomar decisiones de kill. ComposiciêÂ³n ideal: representantes de negocio, tecnologêÂ­a, finanzas y operaciones. Reuniones mensuales (no semanales: un comitêÂ© pesado paraliza). Cada decisiêÂ³n se documenta con sus criterios, para que los equipos entiendan el êÂ«porquêÂ©êÂ» y no solo el êÂ«quêÂ©êÂ».</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -359,7 +359,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-purple-400 mb-1">Gestor de InnovaciêÂ³n (Innovation Lead)</h4>
 <p class="text-xs text-neutral-400 mb-2">Capa 3 ê¢â¬â OrquestaciêÂ³n y desarrollo de capacidades</p>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-9-t2-lead">El Innovation Lead es quien gestiona el dêÂ­a a dêÂ­a del programa. Prepara a los equipos para los gates, facilita los rituales, conecta proyectos que pueden complementarse, monitorea las mêÂ©tricas del embudo e informa al comitêÂ©. No es quien tiene las ideas, sino quien crea las condiciones para que las ideas surjan y avancen. Es un rol equivalente al de Chief Innovation Officer en empresas mêÂ¡s grandes.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-9-t2-lead">El Innovation Lead es quien gestiona el dêÂ­a a dêÂ­a del programa. Prepara a los equipos para los gates, facilita los rituales, conecta proyectos que pueden complementarse, monitorea las mêÂ©tricas del embudo e informa al comitêÂ©. No es quien tiene las ideas, sino quien crea las condiciones para que las ideas surjan y avancen. Es un rol equivalente al de Chief Innovation Officer en empresas mêÂ¡s grandes.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -369,7 +369,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-purple-400 mb-1">Equipos de innovaciêÂ³n</h4>
 <p class="text-xs text-neutral-400 mb-2">Capa 4 ê¢â¬â EjecuciêÂ³n y aprendizaje</p>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-9-t2-times">Equipos pequeêÂ±os (idealmente de 4 a 6 personas), multidisciplinarios y con autonomêÂ­a real dentro de los lêÂ­mites definidos por la etapa de aprobaciêÂ³n. Se encargan de formular hipêÂ³tesis, realizar experimentos, documentar aprendizajes y presentar resultados al comitêÂ©. La clave es la autonomêÂ­a con responsabilidad: el equipo decide CêâMO; el comitêÂ© decide SI continêÂºa.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-9-t2-times">Equipos pequeêÂ±os (idealmente de 4 a 6 personas), multidisciplinarios y con autonomêÂ­a real dentro de los lêÂ­mites definidos por la etapa de aprobaciêÂ³n. Se encargan de formular hipêÂ³tesis, realizar experimentos, documentar aprendizajes y presentar resultados al comitêÂ©. La clave es la autonomêÂ­a con responsabilidad: el equipo decide CêâMO; el comitêÂ© decide SI continêÂºa.</p>
 </div>
 </div>
 </div>
@@ -380,21 +380,21 @@
 <p class="text-neutral-300 text-sm">Hay una diferencia crêÂ­tica entre un comitêÂ© que <em>aprueba</em> cada paso (burocracia) es un comitêÂ© que <em>apoya</em> e <em>decide en los gates</em> (gobernanza). El primero exige validar todo: reuniones cada semana, presentaciones largas, parêÂ¡lisis. El segundo solo interviene en los puntos de inflexiêÂ³n definidos. El comitêÂ© de aprobaciêÂ³n hace que los equipos pasen el 90% del tiempo en PowerPoint, no en experimentos.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Funil/stage-gate vs abordagem lean -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-9#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-9#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ Embudo Stage-Gate vs. enfoque Lean</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-9-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-9-t3-p1">
         El debate entre el <strong class="text-purple-400">Stage-Gate clêÂ¡sico</strong> (Robert Cooper, 1990) y la <strong class="text-purple-400">enfoque lean de embudo</strong> (inspirada en Lean Startup + Design Thinking) y es uno de los enfoques mêÂ¡s relevantes de la gobernanza moderna. La respuesta correcta no es elegir uno u otro, sino entender cuêÂ¡ndo aplicar cada lêÂ³gica y cêÂ³mo combinarlas sin crear hêÂ­bridos disfuncionales.
       </p>
 <!-- SVG: Comparativo Funil Stage-Gate vs Lean -->
@@ -520,21 +520,21 @@
 <p class="text-neutral-300 text-sm">La prêÂ¡ctica mêÂ¡s avanzada es usar <strong>Stage-Gate ligero para H1</strong> (donde importan la previsibilidad y la escalabilidad) y <strong>embudo lean iterativo para H2/H3</strong> (donde la incertidumbre es alta y el costo del error debe ser bajo). Los gates de H2/H3 evalêÂºan el aprendizaje ê¢â¬â "êÂ¿validamos la hipêÂ³tesis?" ê¢â¬â, no los entregables ê¢â¬â "êÂ¿estêÂ¡ listo el documento?" Google usa exactamente este modelo: OKR para proyectos del core y "20% time" sin gate formal para la exploraciêÂ³n.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Decisoes kill/continue/pivot -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-9#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-9#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â Decisiones de Kill / Continue / Pivot</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-9-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-9-t4-p1">
         La capacidad de <strong class="text-purple-400">eliminar proyectos sin drama</strong> y el superpoder de la gobernanza de la innovaciêÂ³n. Las organizaciones que no pueden cancelar proyectos acumulan un êÂ«portafolio zombiêÂ» ê¢â¬â iniciativas que siguen con vida aunque estêÂ©n muertas y consumen recursos sin entregar nada. El problema no es la falta de valor individual, sino la ausencia de <strong class="text-purple-400">criterios preacordados y proceso claro</strong> para tomar estas decisiones.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
@@ -628,21 +628,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Orcamento e gestao de portfolio -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-9#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-9#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂµ Presupuesto y gestiêÂ³n del portafolio</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-9-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-9-t5-p1">
         La asignaciêÂ³n de presupuesto y la <strong class="text-purple-400">decisiêÂ³n mêÂ¡s polêÂ­tica</strong> de la gobernanza de la innovaciêÂ³n. Todos quieren el dinero de H1 (predecible, ROI claro) para proyectos de H3 (alta incertidumbre, ROI lejano). Sin un modelo estructurado de gestiêÂ³n de portafolio ê¢â¬âque divida explêÂ­citamente la inversiêÂ³n entre core, adyacente y transformacionalê¢â¬â, el presupuesto de innovaciêÂ³n siempre serêÂ¡ la primera vêÂ­ctima de cualquier contingencia financiera.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -700,7 +700,7 @@
 <div class="text-xs text-neutral-400">Core</div>
 </div>
 <div class="flex-1">
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-9-t5-core">Optimizar, mejorar y defender el negocio existente. ROI previsto en 0-12 meses. MêÂ©tricas: ingresos incrementales, eficiencia, NPS, participaciêÂ³n de mercado. Riesgo bajo. Ejemplo de Amazon: mejoras logêÂ­sticas, expansiêÂ³n de categorêÂ­as, Prime mêÂ¡s rêÂ¡pido.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-9-t5-core">Optimizar, mejorar y defender el negocio existente. ROI previsto en 0-12 meses. MêÂ©tricas: ingresos incrementales, eficiencia, NPS, participaciêÂ³n de mercado. Riesgo bajo. Ejemplo de Amazon: mejoras logêÂ­sticas, expansiêÂ³n de categorêÂ­as, Prime mêÂ¡s rêÂ¡pido.</p>
 </div>
 </div>
 <div class="border-t border-dark-600 pt-4 flex items-start space-x-4">
@@ -709,7 +709,7 @@
 <div class="text-xs text-neutral-400">Adj.</div>
 </div>
 <div class="flex-1">
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-9-t5-adj">Expandir a mercados o capacidades adyacentes. ROI previsto en 1-3 aêÂ±os. MêÂ©tricas: nuevos usuarios, tasa de conversiêÂ³n del nuevo segmento, socios activados. Riesgo medio. Ejemplo de Nubank: expansiêÂ³n a seguros e inversiones a partir de su base de clientes de cuentas.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-9-t5-adj">Expandir a mercados o capacidades adyacentes. ROI previsto en 1-3 aêÂ±os. MêÂ©tricas: nuevos usuarios, tasa de conversiêÂ³n del nuevo segmento, socios activados. Riesgo medio. Ejemplo de Nubank: expansiêÂ³n a seguros e inversiones a partir de su base de clientes de cuentas.</p>
 </div>
 </div>
 <div class="border-t border-dark-600 pt-4 flex items-start space-x-4">
@@ -718,7 +718,7 @@
 <div class="text-xs text-neutral-400">Trans.</div>
 </div>
 <div class="flex-1">
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-9-t5-trans">Crear nuevos negocios y mercados. ROI previsto en 3-7 aêÂ±os. MêÂ©tricas: hipêÂ³tesis validadas, opciones creadas, aprendizaje estratêÂ©gico. Riesgo alto, retorno exponencial. Ejemplo de Natura: incubaciêÂ³n de marcas de bienestar digital que no existêÂ­an en el portafolio original.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-9-t5-trans">Crear nuevos negocios y mercados. ROI previsto en 3-7 aêÂ±os. MêÂ©tricas: hipêÂ³tesis validadas, opciones creadas, aprendizaje estratêÂ©gico. Riesgo alto, retorno exponencial. Ejemplo de Natura: incubaciêÂ³n de marcas de bienestar digital que no existêÂ­an en el portafolio original.</p>
 </div>
 </div>
 </div>
@@ -730,21 +730,21 @@
 <p class="text-neutral-300 text-sm">El comitêÂ© de innovaciêÂ³n debe presentar el portafolio al directorio como un conjunto coherente, no proyecto por proyecto. La narrativa es: êÂ«tenemos un X% de ingresos protegidos en el core, un Y% en apuestas adyacentes que deberêÂ­an madurar en 18 meses y un Z% en exploraciêÂ³n a largo plazoêÂ». Esto transforma la innovaciêÂ³n de un êÂ«centro de costosêÂ» en un êÂ«portafolio de opciones estratêÂ©gicasêÂ», un lenguaje que el directorio entiende y valora (BCG, 2022).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Equilibrio entre controle e autonomia -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-9#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-9#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â Equilibrio: control vs. autonomêÂ­a</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-9-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-9-t6-p1">
         La tensiêÂ³n entre <strong class="text-purple-400">control y autonomêÂ­a</strong> y la paradoja central de la gobernanza de la innovaciêÂ³n. Demasiado control asfixia: los mejores innovadores se van, domina la burocracia y los proyectos se vuelven demasiado conservadores. Demasiada autonomêÂ­a dispersa: los recursos se pierden en exploraciones sin convergencia, el portafolio pierde coherencia y el comitêÂ© pierde visibilidad. El objetivo de una gobernanza madura es <strong class="text-purple-400">maximizar la autonomêÂ­a dentro de restricciones bien definidas</strong>.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -842,11 +842,11 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -957,8 +957,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

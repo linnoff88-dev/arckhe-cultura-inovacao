@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Ciclos de feedback | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha2/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha2/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha2/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-9.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-9.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-9.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-9.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-9.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-9.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -260,14 +260,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-9" data-ARCKHê-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-9" data-ARCKHÉ-track="2">
 <!-- TOPICO 1: O ciclo construir-medir-aprender -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-9#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê¢Å¡â¢ El ciclo de construir-medir-aprender</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-9-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t1-p1">
         El ciclo <strong class="text-blue-400">Construir-Medir-Aprender</strong> y el nêÂºcleo del movimiento Lean Startup, descrito por Eric Ries en 2011. La idea fundamental es simple y radical al mismo tiempo: en vez de planificar durante mucho tiempo antes de actuar, construyes el experimento mêÂ¡s pequeêÂ±o posible, mides lo que ocurre y aprendes del resultado ê¢â¬â repitiendo el proceso lo mêÂ¡s rêÂ¡pido posible. La velocidad del ciclo, no la perfecciêÂ³n de cada etapa, es lo que diferencia a las empresas que innovan de las que se quedan estancadas.
       </p>
 <!-- SVG futurista: ciclo CML -->
@@ -326,7 +326,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Por quêÂ© importa el ciclo completo, no una etapa aislada
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHê-block="m2-9-t1-p2">
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-9-t1-p2">
           La mayorêÂ­a de las empresas ejecuta las tres etapas: construye productos, mide algo y extrae conclusiones. El problema es que lo hace con ciclos de <strong class="text-blue-400">6 a 18 meses</strong>. Las startups que triunfan hacen el mismo ciclo en dêÂ­as o semanas. Un estudio de McKinsey (2022) mostrêÂ³ que las empresas con ciclos de retroalimentaciêÂ³n inferiores a 2 semanas lanzan funciones 4x mêÂ¡s rêÂ¡pido y tienen un 38% menos de desperdicio en desarrollo. El ciclo no es un mêÂ©todo: es una cadencia.
         </p>
 <div class="grid grid-cols-3 gap-3 mt-4">
@@ -344,20 +344,20 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Encurtar o loop -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-9#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê¢ÂÂ² Acortar el ciclo: reducir el lead time y el tiempo de ciclo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-9-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t2-p1">
 <strong class="text-blue-400">Lead time</strong> y el tiempo total desde la idea hasta el aprendizaje validado. <strong class="text-blue-400">Tiempo de ciclo</strong> y el tiempo de ejecuciêÂ³n de una sola etapa del ciclo. Ambos deben reducirse, pero por razones diferentes: el lead time define quêÂ© tan rêÂ¡pido aprendes algo nuevo; el tiempo de ciclo define la capacidad de throughput del equipo. La disciplina de acortar los ciclos viene del Toyota Production System ê¢â¬â el concepto de <em>kaizen</em> aplicado al flujo de informaciêÂ³n.
       </p>
 <!-- Timeline de reducao de lead time -->
@@ -396,24 +396,24 @@
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <h3 class="font-semibold text-primary mb-3">ê°Å¸âÂ¡ Consejo prêÂ¡ctico ê¢â¬â identifica tu mayor cuello de botella</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-9-t2-p2">
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t2-p2">
           Antes de intentar acelerarlo todo, mapea dêÂ³nde se pierde el tiempo: êÂ¿aprobaciones? êÂ¿reuniones de alineaciêÂ³n? êÂ¿espera de datos? Muchas empresas descubren que <strong>80% del lead time</strong> se queda en filas de espera, no en trabajo activo. Usa un Value Stream Map sencillo: enumera cada etapa del ciclo y anota el tiempo de espera frente al tiempo de ejecuciêÂ³n. Elimina las filas antes de optimizar la ejecuciêÂ³n.
         </p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: Feedback qualitativo vs quantitativo -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-9#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ  Feedback cualitativo vs. cuantitativo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-9-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t3-p1">
         Los datos cuantitativos dicen <strong class="text-blue-400">lo que</strong> estêÂ¡ ocurriendo; los datos cualitativos dicen <strong class="text-blue-400">por quêÂ©</strong>. Los equipos que dependen solo de mêÂ©tricas terminan optimizando el nêÂºmero equivocado: el fenêÂ³meno que Goodhart describiêÂ³ como êÂ«cuando una medida se convierte en un objetivo, deja de ser una buena medidaêÂ». Los equipos de producto de alto rendimiento combinan deliberadamente ambas fuentes: usan los datos cuantitativos para detectar seêÂ±ales y los cualitativos para interpretar las causas.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -462,24 +462,24 @@
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <h3 class="font-semibold text-primary mb-3">ê°Å¸âÂ¡ Framework QUANT + QUAL ê¢â¬â secuencia recomendada</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-9-t3-p2">
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t3-p2">
           Usar datos cuantitativos para identificar <strong>dêÂ³nde</strong> hay un problema (p. ej.: el abandono en la etapa 3 del onboarding aumentêÂ³ 15%). Entonces, haz 5-8 entrevistas o revisa grabaciones de sesiones para entender <strong>por quêÂ©</strong> eso ocurre. Con la hipêÂ³tesis de causa en mano, vuelve a los datos cuantitativos para confirmarla a escala. Este ciclo "lo cuantitativo identifica / lo cualitativo explica / lo cuantitativo confirma" es el patrêÂ³n que usan Spotify, Nubank y Airbnb en sus equipos de producto.
         </p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: A/B testing e experimentacao controlada -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-9#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ Pruebas A/B y experimentaciêÂ³n controlada</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-9-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t4-p1">
         La prueba A/B es la forma mêÂ¡s rigurosa de feedback cuantitativo: divides el trêÂ¡fico en dos grupos, expones cada uno a una variante diferente y mides cuêÂ¡l produce el resultado deseado. La premisa fundamental es que <strong class="text-blue-400">correlaciêÂ³n no es causalidad</strong> ê¢â¬â la prueba A/B aêÂ­sla la variable y permite hacer inferencias causales. Amazon atribuye una parte importante del crecimiento de sus ingresos a una cultura de pruebas: solo en 2023 se realizaron mêÂ¡s de 10.000 experimentos controlados, segêÂºn Jeff Wilke (ex-CEO Worldwide Consumer).
       </p>
 <!-- Grid Fazer vs Evitar -->
@@ -548,20 +548,20 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: Loops internos (retros) e externos (cliente) -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-9#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ Bucles internos (retrospectivas) y externos (cliente)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-9-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t5-p1">
         Hay dos planes de feedback que deben funcionar en paralelo: el <strong class="text-blue-400">ciclo interno</strong> ê¢â¬â el equipo reflexionando sobre sus propios procesos y entregas ê¢â¬â y el <strong class="text-blue-400">ciclo externo</strong> ê¢â¬â el mercado y el cliente responden al producto. Descuidar el ciclo interno lleva a deuda têÂ©cnica y agotamiento; descuidar el ciclo externo lleva a construir lo correcto de forma equivocada, o lo equivocado de forma correcta. Los equipos de alto rendimiento coordinan ambos ciclos de manera intencional.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -623,20 +623,20 @@
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Vies de confirmacao e como evitar -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-9#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-9#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Sesgo de confirmaciêÂ³n y cêÂ³mo evitarlo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-9-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-9-t6-p1">
         El sesgo de confirmaciêÂ³n es la tendencia a buscar, interpretar y recordar informaciêÂ³n de manera que confirme creencias preexistentes. En los ciclos de feedback, es letal: creas un sistema sofisticado de recopilaciêÂ³n de datos y luego seleccionas solo los datos que validan lo que ya creêÂ­as. Daniel Kahneman lo describe como el êÂ«Sistema 1êÂ» dominando el anêÂ¡lisis: la intuiciêÂ³n racionaliza los resultados en vez de aprender de ellos. Una investigaciêÂ³n de Harvard Business Review (2019) mostrêÂ³ que <strong class="text-blue-400">68% de los equipos de producto</strong> descartan los resultados negativos de las pruebas A/B sin investigar las causas.
       </p>
 <!-- Alerta -->
@@ -644,7 +644,7 @@
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
 <span class="mr-2">ê¢Å¡Â </span> Trampa ê¢â¬â "A nuestros usuarios les encanta esto"
         </h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-9-t6-p2">
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t6-p2">
           El entrevistador oye lo que quiere oêÂ­r. Al usuario que estêÂ¡ de acuerdo lo invita a hablar mêÂ¡s; al que discrepa lo interrumpe o redirige. Equipos enteros eligen el segmento de usuarios que ama el producto para validar decisiones, e ignoran al segmento que no lo usa porque encuentra un problema fundamental. <strong>Cuidado especial:</strong> cuanto mêÂ¡s tiempo y dinero se hayan invertido en la idea, mayor serêÂ¡ el sesgo de confirmaciêÂ³n para validarla.
         </p>
 </div>
@@ -695,15 +695,15 @@
 </div>
 <div class="bg-dark-800/50 rounded-xl border border-dark-600 p-5 mb-6">
 <h3 class="text-base font-semibold text-blue-400 mb-3">La prueba de la êÂ«falsabilidadêÂ» (Popper)</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-9-t6-p3">
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-9-t6-p3">
           Karl Popper enseêÂ±êÂ³ que una hipêÂ³tesis cientêÂ­fica vêÂ¡lida debe ser falsable: debe existir algêÂºn resultado que, si se observa, la refutarêÂ­a. AplêÂ­calo a tu ciclo: antes de cada experimento, pregêÂºntale al equipo: êÂ«êÂ¿QuêÂ© resultado nos llevarêÂ­a a abandonar esta idea?êÂ». Si nadie puede responder, no estêÂ¡s haciendo ciencia: estêÂ¡s buscando confirmaciêÂ³n. Nubank aplica una versiêÂ³n de este principio en sus experimentos de producto: toda hipêÂ³tesis debe declarar por adelantado la êÂ«condiciêÂ³n de descarteêÂ» (kill condition).
         </p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -794,8 +794,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

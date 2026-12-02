@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Programa de innovaciêÂ³n corporativa | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -141,7 +141,7 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,7 +184,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha3/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha3/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha3/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -195,7 +195,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -259,14 +259,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="3-1" data-ARCKHê-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Criando do Zero -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ CêÂ³mo crear un programa de innovaciêÂ³n desde cero</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">
         La mayorêÂ­a de los programas de innovaciêÂ³n corporativa muere en 18 meses. No por falta de ideas, sino por falta de <strong class="text-purple-400">arquitectura organizacional</strong>. Un programa de innovaciêÂ³n no es un hackathon anual. Es una estructura permanente que canaliza la energêÂ­a creativa hacia resultados medibles y resiste los cambios de liderazgo y los ciclos econêÂ³micos.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -284,7 +284,7 @@
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
 <span class="mr-2">ê°Å¸Å¡Â¦</span> Antes de empezar: requisitos previos
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHê-block="m3-1-t1-pre">Sin estos 3 requisitos previos, ningêÂºn programa sobrevive:</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m3-1-t1-pre">Sin estos 3 requisitos previos, ningêÂºn programa sobrevive:</p>
 <ul class="space-y-3 text-neutral-300">
 <li class="flex items-start space-x-2">
 <span class="text-purple-400 mt-1">1.</span>
@@ -301,21 +301,21 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Os 5 Componentes -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â© Los 5 componentes esenciales</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">
         Todo programa de innovaciêÂ³n sêÂ³lido se sostiene sobre <strong class="text-purple-400">5 pilares</strong>. Ninguno es opcional. Si falta uno, el programa es frêÂ¡gil. Si faltan dos, es puro teatro.
       </p>
 <div class="space-y-6 mb-6">
@@ -326,7 +326,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">VisiêÂ³n de innovaciêÂ³n</h4>
 <p class="text-sm text-neutral-400 mb-3">El êÂ«para quêÂ©êÂ» que alinea a todos</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m3-1-t2-vis">DeclaraciêÂ³n clara de ADêâNDE quiere llegar la empresa con la innovaciêÂ³n y POR QUêâ°. No es êÂ«ser la empresa mêÂ¡s innovadora de BrasilêÂ» (algo vago). Es: êÂ«En 3 aêÂ±os, el 20% de los ingresos provendrêÂ¡ de productos que hoy no existen y que se centran en la sostenibilidadêÂ». EspecêÂ­fica, medible y conectada con la estrategia.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-vis">DeclaraciêÂ³n clara de ADêâNDE quiere llegar la empresa con la innovaciêÂ³n y POR QUêâ°. No es êÂ«ser la empresa mêÂ¡s innovadora de BrasilêÂ» (algo vago). Es: êÂ«En 3 aêÂ±os, el 20% de los ingresos provendrêÂ¡ de productos que hoy no existen y que se centran en la sostenibilidadêÂ». EspecêÂ­fica, medible y conectada con la estrategia.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -336,7 +336,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Gobernanza</h4>
 <p class="text-sm text-neutral-400 mb-3">QuiêÂ©n decide quêÂ© y con quêÂ© presupuesto</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m3-1-t2-gov">ComitêÂ© de innovaciêÂ³n con un mandato claro. êÂ¿QuiêÂ©n aprueba los proyectos? êÂ¿QuiêÂ©n asigna los recursos? êÂ¿QuiêÂ©n cancela los proyectos que no funcionan? Sin gobernanza, todo depende de "quiêÂ©n conoce a quiêÂ©n" y se pierde en la polêÂ­tica. El comitêÂ© debe tener representantes de negocio, tecnologêÂ­a, finanzas y operaciones.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-gov">ComitêÂ© de innovaciêÂ³n con un mandato claro. êÂ¿QuiêÂ©n aprueba los proyectos? êÂ¿QuiêÂ©n asigna los recursos? êÂ¿QuiêÂ©n cancela los proyectos que no funcionan? Sin gobernanza, todo depende de "quiêÂ©n conoce a quiêÂ©n" y se pierde en la polêÂ­tica. El comitêÂ© debe tener representantes de negocio, tecnologêÂ­a, finanzas y operaciones.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -346,7 +346,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Proceso</h4>
 <p class="text-sm text-neutral-400 mb-3">De la idea al mercado, de forma reproducible</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m3-1-t2-pro">Embudo estructurado: captaciêÂ³n de ideas ê¢â â selecciêÂ³n ê¢â â validaciêÂ³n (MVP/experimento) ê¢â â incubaciêÂ³n ê¢â â escalamiento. Cada stage con criterios claros para avanzar/detener/pivotar. No es burocracia: es previsibilidad. Sin proceso, la innovaciêÂ³n es cuestiêÂ³n de suerte.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-pro">Embudo estructurado: captaciêÂ³n de ideas ê¢â â selecciêÂ³n ê¢â â validaciêÂ³n (MVP/experimento) ê¢â â incubaciêÂ³n ê¢â â escalamiento. Cada stage con criterios claros para avanzar/detener/pivotar. No es burocracia: es previsibilidad. Sin proceso, la innovaciêÂ³n es cuestiêÂ³n de suerte.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -356,7 +356,7 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">MêÂ©tricas</h4>
 <p class="text-sm text-neutral-400 mb-3">QuêÂ© medir para saber si funciona</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m3-1-t2-met">MêÂ©tricas de entrada (ideas presentadas, experimentos realizados), mêÂ©tricas de flujo (proyectos en cada etapa), mêÂ©tricas de salida (ingresos de nuevos productos, tiempo de lanzamiento al mercado). Innovation Accounting (MêÂ³dulo 2.2) aplicado a todo el portafolio. Sin mêÂ©tricas, el programa es invisible para la junta directiva.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-met">MêÂ©tricas de entrada (ideas presentadas, experimentos realizados), mêÂ©tricas de flujo (proyectos en cada etapa), mêÂ©tricas de salida (ingresos de nuevos productos, tiempo de lanzamiento al mercado). Innovation Accounting (MêÂ³dulo 2.2) aplicado a todo el portafolio. Sin mêÂ©tricas, el programa es invisible para la junta directiva.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -366,26 +366,26 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Cultura</h4>
 <p class="text-sm text-neutral-400 mb-3">El combustible invisible</p>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m3-1-t2-cul">Seguridad psicolêÂ³gica, celebraciêÂ³n del aprendizaje (no solo del êÂ©xito), tiempo protegido para explorar y reconocimiento de quienes contribuyen. La cultura es lo que hace que las personas QUIERAN participar. Sin ella, el proceso y la gobernanza son cêÂ¡scaras vacêÂ­as.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-1-t2-cul">Seguridad psicolêÂ³gica, celebraciêÂ³n del aprendizaje (no solo del êÂ©xito), tiempo protegido para explorar y reconocimiento de quienes contribuyen. La cultura es lo que hace que las personas QUIERAN participar. Sin ella, el proceso y la gobernanza son cêÂ¡scaras vacêÂ­as.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Os 3 Horizontes de Inovacao (McKinsey) -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ Los 3 horizontes de innovaciêÂ³n (McKinsey)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">
         El modelo de los 3 Horizontes, creado por Mehrdad Baghai, Steve Coley y David White de McKinsey en "The Alchemy of Growth" (1999), organiza el <strong class="text-purple-400">portfolio de innovaciêÂ³n en 3 franjas temporales</strong>. Ninguna empresa sobrevive invirtiendo solo en un horizonte.
       </p>
 <!-- SVG: 3 Horizontes em escada -->
@@ -449,21 +449,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Alocacao 70/20/10 -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ° AsignaciêÂ³n 70/20/10 (Google)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1">
         Google popularizêÂ³ una regla sencilla: <strong class="text-purple-400">70% en el core, 20% en adyacente y 10% en transformacional</strong>. No es una ley. Es un punto de partida que impulsa la conversaciêÂ³n sobre el equilibrio. La mayorêÂ­a de las empresas asignan el 95% a H1 y luego se preguntan por quêÂ© no innovan.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -517,21 +517,21 @@
 <p class="text-neutral-300">Empieza midiendo dêÂ³nde estêÂ¡s hoy. La mayorêÂ­a de las empresas descubre que estêÂ¡ en 95/4/1. No intentes pasar a 70/20/10 de una vez. Un primer paso realista: pasar de 95/4/1 a 85/10/5 en 12 meses. Lo importante no es el nêÂºmero exacto, sino tener la disciplina de invertir en los 3 horizontes.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Stage-Gate Orientado a Aprendizado -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡Âª Stage-Gate orientado al aprendizaje</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">
         El Stage-Gate clêÂ¡sico (Robert Cooper) puede matar la innovaciêÂ³n cuando se aplica literalmente. Fue diseêÂ±ado para <strong class="text-purple-400">desarrollo de productos, no para la innovaciêÂ³n exploratoria</strong>. La versiêÂ³n moderna adapta los gates para evaluar el APRENDIZAJE, no solo los entregables.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -584,21 +584,21 @@
 <p class="text-neutral-300">Exigir un caso de negocio completo en el Gate 0 acaba con el 90% de las innovaciones H3. En H3, el caso de negocio es una ficciêÂ³n. En su lugar, exige: "êÂ¿CuêÂ¡l es la hipêÂ³tesis? êÂ¿CêÂ³mo la vamos a probar? êÂ¿CuêÂ¡nto cuesta la prueba?" El ticket de inversiêÂ³n es pequeêÂ±o. Si se valida la hipêÂ³tesis, el siguiente gate libera mêÂ¡s.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Quick Wins para Ganhar Credibilidade -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â¡ Quick wins para ganar credibilidad</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">
         NingêÂºn programa de innovaciêÂ³n sobrevive sin mostrar resultados rêÂ¡pidamente. Los primeros 90 dêÂ­as definen si el programa gana credibilidad o queda etiquetado como êÂ«otra iniciativa mêÂ¡s de RR. HH.êÂ». <strong class="text-purple-400">Las victorias rêÂ¡pidas no son el objetivo final; son el combustible polêÂ­tico</strong> que compra tiempo para innovaciones mayores.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -662,11 +662,11 @@
 <p class="text-neutral-300">Usa las victorias rêÂ¡pidas para sembrar la cultura. Cada sprint de innovaciêÂ³n es una oportunidad para enseêÂ±ar Design Thinking (MêÂ³dulo 2.1), Lean Startup (MêÂ³dulo 2.2) y trabajo colaborativo. Los participantes se convierten en promotores. En 12 meses, tendrêÂ¡s una red de 50-100 personas capacitadas distribuidas por la organizaciêÂ³n.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -777,8 +777,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

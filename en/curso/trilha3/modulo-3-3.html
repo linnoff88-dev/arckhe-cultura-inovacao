@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Open Innovation | Innovation Culture</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/curso/trilha3/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/en/curso/trilha3/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/en/curso/trilha3/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Innovation Culture</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -260,14 +260,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="3-3" data-ARCKHê-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Conceito de Inovacao Aberta -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ¡ The Concept of Open Innovation: Inbound and Outbound</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-3-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t1-p1">
         In 2003, Henry Chesbrough published <em>Open Innovation: The New Imperative for Creating and Profiting from Technology</em> and destroyed a 50-year-old dogma: that true innovation only happened inside proprietary labs. The argument was straightforward ê¢â¬â <strong class="text-purple-400">useful knowledge is distributed around the world, and no company, no matter how large, can monopolize it</strong>. Trying to do everything in-house is expensive and increasingly thankless.
       </p>
 <!-- SVG: diagrama fan-out Inovacao Aberta inbound/outbound -->
@@ -334,12 +334,12 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-5">
 <h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê¢â â</span> Inbound Open Innovation</h4>
-<p class="text-sm text-neutral-300 mb-3" data-ARCKHê-block="m3-3-t1-inbound">The company <strong>absorbs external knowledge</strong> to accelerate its own development. Licensed technologies, external talent, startup partnerships, open source, published challenges. The logic: if someone has already solved the problem, why reinvent it?</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-3-t1-inbound">The company <strong>absorbs external knowledge</strong> to accelerate its own development. Licensed technologies, external talent, startup partnerships, open source, published challenges. The logic: if someone has already solved the problem, why reinvent it?</p>
 <p class="text-xs text-neutral-400"><strong>Example:</strong> Procter &amp; Gamble with the Connect + Develop programê¢â¬â50% of innovations came from outside the company (Lafleyê¢â¬â¢s goal, 2000s).</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê¢â Â</span> Outbound Open Innovation</h4>
-<p class="text-sm text-neutral-300 mb-3" data-ARCKHê-block="m3-3-t1-outbound">The company <strong>monetizes internal knowledge</strong> that it doesnê¢â¬â¢t use in its core business. Licensed patents, spin-offs, joint ventures, selective research publication. The logic: IP sitting in a vault creates no valueê¢â¬âitê¢â¬â¢s better to give it to someone who will use it.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-3-t1-outbound">The company <strong>monetizes internal knowledge</strong> that it doesnê¢â¬â¢t use in its core business. Licensed patents, spin-offs, joint ventures, selective research publication. The logic: IP sitting in a vault creates no valueê¢â¬âitê¢â¬â¢s better to give it to someone who will use it.</p>
 <p class="text-xs text-neutral-400"><strong>Example:</strong> IBM licenses more than 3,000 patents a year, generating billions in royalties from technologies that aren't core to its main business.</p>
 </div>
 </div>
@@ -353,21 +353,21 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Corporate Venturing e CVC -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âË Corporate Venturing and CVC</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-3-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p1">
         Corporate Venture Capital (CVC) is the most sophisticated instrument for inbound open innovation. The company invests capital in external startups to obtain <strong class="text-purple-400">financial return AND strategic access</strong> to technologies, markets, and talent. Itê¢â¬â¢s not philanthropy or sponsorshipê¢â¬âitê¢â¬â¢s a position of future optionality. Modern CVC has evolved from simply "letê¢â¬â¢s invest in startups" into an integrated competitive intelligence system.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -381,7 +381,7 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Passive CVC (1990s)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-3-t2-cvc1">Minority investment in startups, without integration with the business. The main goal: financial returns. Typical result: the startup grows, but the large company learns nothing. Model discontinued in most cases after the dot-com crash.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t2-cvc1">Minority investment in startups, without integration with the business. The main goal: financial returns. Typical result: the startup grows, but the large company learns nothing. Model discontinued in most cases after the dot-com crash.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -390,7 +390,7 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Strategic CVC (2010s)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-3-t2-cvc2">Investment tied to strategic theses: "I want to learn about X technology" or "I want access to market Y." Intel Capital, Google Ventures, Salesforce Ventures. The investment is conditional on commercial or technological collaboration. The startup gets money + a customer/distribution. The corporation gets intelligence + an acquisition option.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t2-cvc2">Investment tied to strategic theses: "I want to learn about X technology" or "I want access to market Y." Intel Capital, Google Ventures, Salesforce Ventures. The investment is conditional on commercial or technological collaboration. The startup gets money + a customer/distribution. The corporation gets intelligence + an acquisition option.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -399,7 +399,7 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Integrated Ecosystem (current)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-3-t2-cvc3">CVC as one layer of a broader system: in-house accelerator + CVC + M&amp;A program + innovation hub. Natura &amp;Co, Itau BBA, Embraer X. The startup is more than an investment ê¢â¬â itê¢â¬â¢s an external lab. If it proves itself, acquire it. If not, you learned cheaply.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t2-cvc3">CVC as one layer of a broader system: in-house accelerator + CVC + M&amp;A program + innovation hub. Natura &amp;Co, Itau BBA, Embraer X. The startup is more than an investment ê¢â¬â itê¢â¬â¢s an external lab. If it proves itself, acquire it. If not, you learned cheaply.</p>
 </div>
 </div>
 </div>
@@ -427,21 +427,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Parcerias com Startups e Scaleups -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ Partnerships with Startups and Scaleups</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-3-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t3-p1">
         Partnering with startups isn't about being "cool" or appearing in the innovation rankings. It's about <strong class="text-purple-400">access speed, technology, and business models that a large company canê¢â¬â¢t create internally</strong> in the time required. The challenge isnê¢â¬â¢t finding startups ê¢â¬â itê¢â¬â¢s structuring the relationship so it creates real value for both sides without killing the startup in the process.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -471,7 +471,7 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> The Pilot Agreement: how to structure it
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-ARCKHê-block="m3-3-t3-piloto">The biggest bottleneck in the partnership is the eternal pilotê¢â¬âthe startup stays ê¢â¬Åin pilotê¢â¬Â for 12 months with no purchase, no expansion, and no formal decision to stop. This kills the startup and the relationship. The solution is the <strong class="text-white">Structured Pilot Agreement</strong>:</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-3-t3-piloto">The biggest bottleneck in the partnership is the eternal pilotê¢â¬âthe startup stays ê¢â¬Åin pilotê¢â¬Â for 12 months with no purchase, no expansion, and no formal decision to stop. This kills the startup and the relationship. The solution is the <strong class="text-white">Structured Pilot Agreement</strong>:</p>
 <ul class="space-y-1 text-neutral-300 text-sm">
 <li>ê¢â¬Â¢ Fixed duration: 60-90 days, never open-ended</li>
 <li>ê¢â¬Â¢ Predefined success metric: "if X happens, we buy"</li>
@@ -491,21 +491,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Universidades, P&D e Editais -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂÂ« Universities, R&amp;D, and Grant Programs</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-3-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t4-p1">
         University research is Brazil's most underused asset in open innovation. While the <strong class="text-purple-400">triple helix</strong> (government + business + university), described by Henry Etzkowitz and Loet Leydesdorff, works well in the U.S., Germany, and Israel. In Brazil, the gap is structural: researchers don't know how to reach companies, and companies don't know how to absorb basic research. But those who learn to navigate this ecosystem gain a lasting competitive advantage.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -519,7 +519,7 @@
 </div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">Direct R&amp;D contracts</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-3-t4-pd">A company funds specific research at a university lab. It defines the problem; the university chooses the method. Access to results through a contract. Works best for well-defined technical problems (materials, processes, pharmaceuticals). Typical timeline: 12-36 months.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t4-pd">A company funds specific research at a university lab. It defines the problem; the university chooses the method. Access to results through a contract. Works best for well-defined technical problems (materials, processes, pharmaceuticals). Typical timeline: 12-36 months.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -528,7 +528,7 @@
 </div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">FAPESP, CNPq, EMBRAPII funding calls</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-3-t4-editais">The government subsidizes part of the cost of collaborative R&amp;D. FAPESP PITE (Partnership for Technological Innovation): the company contributes 50%, and FAPESP covers 50%. EMBRAPII: a subsidy of up to 1/3 of the project. Result: the company gets access to cutting-edge university research at a 50% discount, with IP protected.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t4-editais">The government subsidizes part of the cost of collaborative R&amp;D. FAPESP PITE (Partnership for Technological Innovation): the company contributes 50%, and FAPESP covers 50%. EMBRAPII: a subsidy of up to 1/3 of the project. Result: the company gets access to cutting-edge university research at a 50% discount, with IP protected.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -537,7 +537,7 @@
 </div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">Corporate residency programs</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-3-t4-res">Researchers spend 6-12 months embedded in the company. The company learns academic language, and the researcher learns business language. Examples include the MIT Industrial Liaison Program and the Stanford Center for Professional Development. In Brazil, some companies like Petrobras and Embrapa have similar programs.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t4-res">Researchers spend 6-12 months embedded in the company. The company learns academic language, and the researcher learns business language. Examples include the MIT Industrial Liaison Program and the Stanford Center for Professional Development. In Brazil, some companies like Petrobras and Embrapa have similar programs.</p>
 </div>
 </div>
 </div>
@@ -555,37 +555,37 @@
 </ol>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Crowdsourcing, Plataformas e Desafios Abertos -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÅÂ Crowdsourcing, Platforms, and Open Challenges</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-3-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t5-p1">
         Crowdsourcing innovation is the act of <strong class="text-purple-400">publish a problem for the world to solve</strong>. The concept was popularized by Jeff Howe in Wired Magazine in 2006 and evolved from simple design contests into sophisticated collaborative problem-solving platforms. Chesbrough's premise applies here too: if knowledge is distributed, the solver of your toughest problem could be in Singapore, the countryside of MaranhêÂ£o, or an engineering student's garage.
       </p>
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-purple-400 mb-3">ê°Å¸Ââ  Reward Platforms</h4>
-<p class="text-sm text-neutral-300 mb-2" data-ARCKHê-block="m3-3-t5-premio">InnoCentive, HeroX, Kaggle. The company publishes a technical challenge with a cash prize. Solvers from around the world compete. The company pays only for a solution that works. Typical ROI: 10-50x vs. internal R&amp;D (MIT, 2019).</p>
+<p class="text-sm text-neutral-300 mb-2" data-ARCKHÉ-block="m3-3-t5-premio">InnoCentive, HeroX, Kaggle. The company publishes a technical challenge with a cash prize. Solvers from around the world compete. The company pays only for a solution that works. Typical ROI: 10-50x vs. internal R&amp;D (MIT, 2019).</p>
 <p class="text-xs text-neutral-400"><strong>Example:</strong> NASA used InnoCentive to solve a solar radiation prediction problem. It was solved by a retired physician with no background in astrophysics.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-purple-400 mb-3">ê°Å¸âË Corporate Hackathons</h4>
-<p class="text-sm text-neutral-300 mb-2" data-ARCKHê-block="m3-3-t5-hack">48-72 hours, a real problem, a prototype as the deliverable. Works for digital product innovation, internal processes, and new business models. The classic mistake: a polished hackathon with no results implemented. The solution: pre-commit an implementation budget for the top 3 finishers.</p>
+<p class="text-sm text-neutral-300 mb-2" data-ARCKHÉ-block="m3-3-t5-hack">48-72 hours, a real problem, a prototype as the deliverable. Works for digital product innovation, internal processes, and new business models. The classic mistake: a polished hackathon with no results implemented. The solution: pre-commit an implementation budget for the top 3 finishers.</p>
 <p class="text-xs text-neutral-400"><strong>Example:</strong> Santander Hackathon Brasil ê¢â¬â the winning solution became a real product (Santander Empresas digital) in 8 months.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <h4 class="font-semibold text-purple-400 mb-3">ê°Å¸ÅÅ¾ Strategic Open Source</h4>
-<p class="text-sm text-neutral-300 mb-2" data-ARCKHê-block="m3-3-t5-oss">Release internal technology as open source to attract external contributions and create a market standard. Google with Android and TensorFlow, Netflix with Chaos Monkey, Meta with React. The company gives up exclusivity but gains an ecosystem.</p>
+<p class="text-sm text-neutral-300 mb-2" data-ARCKHÉ-block="m3-3-t5-oss">Release internal technology as open source to attract external contributions and create a market standard. Google with Android and TensorFlow, Netflix with Chaos Monkey, Meta with React. The company gives up exclusivity but gains an ecosystem.</p>
 <p class="text-xs text-neutral-400"><strong>Logic:</strong> If many players adopt your technology, you set the standard. Whoever sets the standard doesnê¢â¬â¢t pay royalties ê¢â¬â they receive them.</p>
 </div>
 </div>
@@ -628,28 +628,28 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Armadilhas -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Pitfalls: The "Not Invented Here" Syndrome and Intellectual Property</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-3-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t6-p1">
         Open innovation fails silently. There is no dramatic moment of collapse ê¢â¬â it simply doesn't happen, because the organization has antibodies against what comes from outside. The most famous of these antibodies is the <strong class="text-purple-400">"Not Invented Here" syndrome (NIH ê¢â¬â Not Invented Here)</strong>, first documented by Katz and Allen in MIT Sloan Management Review in 1982. The other is naive intellectual property management, which creates more litigation than value.
       </p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸Å¡Â«</span> NIH Syndrome: How to Identify and Address It
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m3-3-t6-nih">NIH is not conscious resistance. It is a cognitive bias: people overestimate the value of what they created and underestimate what came from outside. R&amp;D teams with a long history of success are the most affected. Typical manifestations:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-3-t6-nih">NIH is not conscious resistance. It is a cognitive bias: people overestimate the value of what they created and underestimate what came from outside. R&amp;D teams with a long history of success are the most affected. Typical manifestations:</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="space-y-3">
 <h4 class="text-sm font-semibold text-red-400">Warning Signs</h4>
@@ -675,7 +675,7 @@
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
 <span class="mr-2">ê¢Å¡â</span> Intellectual Property in Open Innovation
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m3-3-t6-ip">The biggest fear companies have about open innovation is losing IP. The biggest fear startups have is having their IP stolen. Both fears are legitimate and often poorly addressed. Chesbrough argues that IP should be viewed as <strong class="text-white">asset that needs to circulate</strong>, not as a fortress to defend. Idle IP generates no returns.</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-3-t6-ip">The biggest fear companies have about open innovation is losing IP. The biggest fear startups have is having their IP stolen. Both fears are legitimate and often poorly addressed. Chesbrough argues that IP should be viewed as <strong class="text-white">asset that needs to circulate</strong>, not as a fortress to defend. Idle IP generates no returns.</p>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <span class="text-purple-400 mt-0.5 font-bold">1.</span>
@@ -704,14 +704,14 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> Chesbrough's Lesson
         </h3>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m3-3-t6-chesbrough">Chesbroughê¢â¬â¢s most provocative conclusion in <em>Open Business Models</em> (2006): <strong class="text-white">"The company with the best business model wins, not the company with the best technology."</strong> IP is not a lasting competitive advantage. What lasts is the ability to orchestrate the ecosystemê¢â¬âpartners, startups, universities, platformsê¢â¬âto continuously create and capture value. Companies that overprotect end up protecting assets the market has already outgrown.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-3-t6-chesbrough">Chesbroughê¢â¬â¢s most provocative conclusion in <em>Open Business Models</em> (2006): <strong class="text-white">"The company with the best business model wins, not the company with the best technology."</strong> IP is not a lasting competitive advantage. What lasts is the ability to orchestrate the ecosystemê¢â¬âpartners, startups, universities, platformsê¢â¬âto continuously create and capture value. Companies that overprotect end up protecting assets the market has already outgrown.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Mark as read</span>
-<span class="ARCKHê-label-done">Read</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span>
+<span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
@@ -822,8 +822,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

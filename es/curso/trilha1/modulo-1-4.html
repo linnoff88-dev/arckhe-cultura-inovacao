@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Mentalidad de crecimiento | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC: bloqueante, antes de tudo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -84,7 +84,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -184,7 +184,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -195,7 +195,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -261,14 +261,14 @@
 </div>
 </header>
 <!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-4" data-ARCKHê-track="1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1">
 <!-- TOPICO 1: Mindset fixo vs mindset de crescimento -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Mentalidad fija vs. mentalidad de crecimiento</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">
         Carol Dweck, psicêÂ³loga de la Universidad de Stanford, pasêÂ³ tres dêÂ©cadas estudiando por quêÂ© algunas personas prosperan ante los desafêÂ­os mientras otras retroceden. Su conclusiêÂ³n: todo comienza con una creencia fundamental sobre la propia inteligencia y capacidad. A eso lo llamêÂ³ <strong class="text-emerald-400">mentalidad</strong> ê¢â¬â e identificêÂ³ dos tipos opuestos que moldean profundamente el comportamiento humano y organizacional.
       </p>
 <!-- Diagrama SVG: Mindset Fixo vs Crescimento -->
@@ -348,7 +348,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¬</span> La neurociencia detrêÂ¡s del concepto
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-4-t1-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-4-t1-p2">
           Lo que Dweck identificêÂ³ en el comportamiento encontrêÂ³ respaldo en la neurociencia: el cerebro humano muestra <strong class="text-emerald-400">neuroplasticidad</strong> ê¢â¬â la capacidad de formar nuevas conexiones neuronales a lo largo de toda la vida. Cada vez que aprendemos algo nuevo o practicamos una habilidad, las sinapsis se fortalecen y se forman nuevos circuitos. La inteligencia no es un dato fijo de nacimiento; es un sistema biolêÂ³gico dinêÂ¡mico que responde al uso.
         </p>
 <ul class="space-y-2 text-neutral-300">
@@ -366,20 +366,20 @@
 </li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 2: Como o mindset molda a inovacao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ Mentalidad e innovaciêÂ³n: miedo al error vs. experimentaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">
         Innovar exige intentar lo que aêÂºn no se ha hecho y, por lo tanto, aceptar que la mayorêÂ­a de los intentos fracasarêÂ¡n. En una organizaciêÂ³n dominada por una mentalidad fija, esa realidad paraliza: cada fracaso amenaza la reputaciêÂ³n y el valor percibido de quien lo intenta. El resultado prêÂ¡ctico es una cultura donde <strong class="text-emerald-400">nadie se arriesga porque el costo de equivocarse es demasiado alto</strong>. La experimentaciêÂ³n muere antes de empezar.
       </p>
 <!-- Grid: impacto no ciclo de inovacao -->
@@ -452,22 +452,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸âÂ¡</span> SeêÂ±al diagnêÂ³stica inmediata
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-4-t2-p2">PregêÂºntale a tu equipo: "êÂ¿CuêÂ¡l fue el êÂºltimo experimento que hiciste y no saliêÂ³ bien?" Si nadie responde en 10 segundos ê¢â¬âo si la respuesta viene seguida de excusasê¢â¬â, tu organizaciêÂ³n tiene un problema de mentalidad, no de competencia têÂ©cnica. Los equipos que innovan hablan de los fracasos con tanta naturalidad como de los êÂ©xitos.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t2-p2">PregêÂºntale a tu equipo: "êÂ¿CuêÂ¡l fue el êÂºltimo experimento que hiciste y no saliêÂ³ bien?" Si nadie responde en 10 segundos ê¢â¬âo si la respuesta viene seguida de excusasê¢â¬â, tu organizaciêÂ³n tiene un problema de mentalidad, no de competencia têÂ©cnica. Los equipos que innovan hablan de los fracasos con tanta naturalidad como de los êÂ©xitos.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 3: O poder do "ainda nao" -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê¢ÂÂ³ El poder del êÂ«todavêÂ­a noêÂ» (The Power of Yet)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">
         En 2014, Dweck dio una charla TED que se convirtiêÂ³ en una de las mêÂ¡s vistas sobre educaciêÂ³n. El concepto central: una escuela en Chicago habêÂ­a sustituido la calificaciêÂ³n de "reprobado" por "aêÂºn no aprobado". Dos palabritas ê¢â¬â <em>êÂ«todavêÂ­a noêÂ»</em> ê¢â¬â cambiaron por completo el mensaje que recibe el alumno. En vez de êÂ«fallasteêÂ», el mensaje pasa a ser: <strong class="text-emerald-400">êÂ«vas por buen caminoêÂ»</strong>. Este cambio de enfoque tiene profundas implicaciones para la forma en que las organizaciones abordan los errores y el desarrollo.
       </p>
 <!-- Conceito Central -->
@@ -475,7 +475,7 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸ÅÂ±</span> "AêÂºn no" vs. "Reprobado": la psicologêÂ­a del encuadre
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHê-block="m1-4-t3-p2">
+<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-4-t3-p2">
           Cuando alguien oye "no lo lograste", el significado implêÂ­cito es: <em>no tienes lo necesario</em>. El pasado define el futuro. Cuando escuchas êÂ«todavêÂ­a no lo has logradoêÂ», significa: <em>estêÂ¡s en trêÂ¡nsito</em>. Hay un camino. El tiempo verbal de êÂ«todavêÂ­aêÂ» apunta hacia adelante.
         </p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
@@ -505,7 +505,7 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">En las evaluaciones de desempeêÂ±o</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t3-p3">Sustituye êÂ«no alcanzêÂ³ la metaêÂ» por êÂ«todavêÂ­a no la alcanzêÂ³ y hemos identificado dos obstêÂ¡culos especêÂ­ficos: X e Y. Plan para el prêÂ³ximo ciclo: ZêÂ». Esto transforma la evaluaciêÂ³n de un juicio en planificaciêÂ³n.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t3-p3">Sustituye êÂ«no alcanzêÂ³ la metaêÂ» por êÂ«todavêÂ­a no la alcanzêÂ³ y hemos identificado dos obstêÂ¡culos especêÂ­ficos: X e Y. Plan para el prêÂ³ximo ciclo: ZêÂ». Esto transforma la evaluaciêÂ³n de un juicio en planificaciêÂ³n.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -514,7 +514,7 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">En proyectos de innovaciêÂ³n</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t3-p4">êÂ¿El piloto fallêÂ³? El lenguaje importa: "este camino aêÂºn no funcionêÂ³; êÂ¿quêÂ© nos dice el dato sobre el prêÂ³ximo experimento?" AsêÂ­ mantienes al equipo en modo de investigaciêÂ³n, no a la defensiva.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t3-p4">êÂ¿El piloto fallêÂ³? El lenguaje importa: "este camino aêÂºn no funcionêÂ³; êÂ¿quêÂ© nos dice el dato sobre el prêÂ³ximo experimento?" AsêÂ­ mantienes al equipo en modo de investigaciêÂ³n, no a la defensiva.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -523,24 +523,24 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">En el desarrollo de personas</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t3-p5">Los lêÂ­deres que dicen êÂ«todavêÂ­a no dominas esto, pero mira cuêÂ¡nto has avanzado en los êÂºltimos 90 dêÂ­asêÂ» generan mêÂ¡s motivaciêÂ³n intrêÂ­nseca que las metas de bonificaciêÂ³n. El progreso visible motiva mêÂ¡s que la recompensa futura.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t3-p5">Los lêÂ­deres que dicen êÂ«todavêÂ­a no dominas esto, pero mira cuêÂ¡nto has avanzado en los êÂºltimos 90 dêÂ­asêÂ» generan mêÂ¡s motivaciêÂ³n intrêÂ­nseca que las metas de bonificaciêÂ³n. El progreso visible motiva mêÂ¡s que la recompensa futura.</p>
 </div>
 </div>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 4: Erro como dado (Amy Edmondson) -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ El error como dato: fallo inteligente vs. negligente</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">
         Amy Edmondson, profesora de Harvard Business School y creadora del concepto de seguridad psicolêÂ³gica, fue mêÂ¡s allêÂ¡ de Dweck al distinguir tipos de fallas. No todos los errores son iguales: algunos se deben a negligencia o falta de atenciêÂ³n; otros son inevitables en sistemas complejos; y otros son el resultado de hipêÂ³tesis probadas deliberadamente, lo que ella llama <strong class="text-emerald-400">fallas inteligentes</strong>. La cultura que castiga todos los errores de la misma manera destruye justamente el tipo de fallo mêÂ¡s valioso para la innovaciêÂ³n.
       </p>
 <!-- Conceito Principal: tipologia de falhas -->
@@ -553,21 +553,21 @@
 <div class="flex-shrink-0 px-3 py-1 rounded-full bg-red-500/20 text-red-400 text-xs font-bold">EVITAR</div>
 <div>
 <div class="font-semibold text-white mb-1">Falla por negligencia</div>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t4-p2">Ocurre cuando no se siguen procedimientos conocidos, hay descuido o el conocimiento ya existe, pero no se aplica. Debe investigarse, reducirse y abordarse con capacitaciêÂ³n o mejoras en los procesos. Ejemplo: falla en el control de calidad durante la producciêÂ³n por omitir un paso estêÂ¡ndar.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t4-p2">Ocurre cuando no se siguen procedimientos conocidos, hay descuido o el conocimiento ya existe, pero no se aplica. Debe investigarse, reducirse y abordarse con capacitaciêÂ³n o mejoras en los procesos. Ejemplo: falla en el control de calidad durante la producciêÂ³n por omitir un paso estêÂ¡ndar.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 px-3 py-1 rounded-full bg-yellow-500/20 text-yellow-400 text-xs font-bold">ACEPTAR</div>
 <div>
 <div class="font-semibold text-white mb-1">Falla por complejidad</div>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t4-p3">Ocurre en sistemas con mêÂºltiples variables que interactêÂºan de forma imprevista. Nadie cometiêÂ³ un error: el sistema simplemente era demasiado opaco para prever el resultado. Debe investigarse para comprender mejor el sistema, pero no genera culpa individual. Ejemplo: falla en la cadena de suministro por una combinaciêÂ³n poco frecuente de eventos.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t4-p3">Ocurre en sistemas con mêÂºltiples variables que interactêÂºan de forma imprevista. Nadie cometiêÂ³ un error: el sistema simplemente era demasiado opaco para prever el resultado. Debe investigarse para comprender mejor el sistema, pero no genera culpa individual. Ejemplo: falla en la cadena de suministro por una combinaciêÂ³n poco frecuente de eventos.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold">CELEBRAR</div>
 <div>
 <div class="font-semibold text-white mb-1">Falla inteligente</div>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t4-p4">Ocurre en la frontera del conocimiento, cuando una hipêÂ³tesis bien formulada se prueba deliberadamente y revela una respuesta negativa. Es el fracaso mêÂ¡s valioso de todos: cada êÂ«no funcionaêÂ» en este contexto elimina una posibilidad y refina el espacio de soluciones. Debe documentarse, celebrarse y difundirse. Ejemplo: piloto de un nuevo modelo de negocio que fracasêÂ³, pero generêÂ³ informaciêÂ³n valiosa sobre el segmento.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t4-p4">Ocurre en la frontera del conocimiento, cuando una hipêÂ³tesis bien formulada se prueba deliberadamente y revela una respuesta negativa. Es el fracaso mêÂ¡s valioso de todos: cada êÂ«no funcionaêÂ» en este contexto elimina una posibilidad y refina el espacio de soluciones. Debe documentarse, celebrarse y difundirse. Ejemplo: piloto de un nuevo modelo de negocio que fracasêÂ³, pero generêÂ³ informaciêÂ³n valiosa sobre el segmento.</p>
 </div>
 </div>
 </div>
@@ -577,7 +577,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
 <span class="mr-2">ê°Å¸âÅ </span> El problema cultural: todo se trata por igual
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHê-block="m1-4-t4-p5">En una investigaciêÂ³n con mêÂ¡s de 2.000 ejecutivos en 17 paêÂ­ses (HBS, 2011), Edmondson identificêÂ³ que:</p>
+<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t4-p5">En una investigaciêÂ³n con mêÂ¡s de 2.000 ejecutivos en 17 paêÂ­ses (HBS, 2011), Edmondson identificêÂ³ que:</p>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2">
 <span class="text-blue-400 mt-1">ê¢â¬Â¢</span>
@@ -593,20 +593,20 @@
 </li>
 </ul>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 5: Praticas para cultivar mindset em times -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âºÂ ê¯Â¸Â PrêÂ¡cticas para cultivar una mentalidad de crecimiento en los equipos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">
         La mentalidad no es un rasgo de personalidad inmutable: es un patrêÂ³n de respuesta que puede moldearse mediante el entorno, el liderazgo y los rituales de un equipo. La buena noticia: no tienes que esperar a que todos "cambien de mentalidad" por cuenta propia. Las estructuras y prêÂ¡cticas adecuadas crean las condiciones para que la mentalidad de crecimiento surja y se consolide con el tiempo.
       </p>
 <!-- Grid de praticas -->
@@ -614,32 +614,32 @@
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Retrospectivas de aprendizaje</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p2">Al final de cada sprint, proyecto o trimestre, dedica tiempo no solo a preguntar "quêÂ© saliêÂ³ bien o mal", sino tambiêÂ©n "êÂ¿quêÂ© aprendimos que no sabêÂ­amos antes?" Separa los aprendizajes de los errores; esto fomenta la producciêÂ³n deliberada de conocimiento nuevo, no solo el anêÂ¡lisis a posteriori.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p2">Al final de cada sprint, proyecto o trimestre, dedica tiempo no solo a preguntar "quêÂ© saliêÂ³ bien o mal", sino tambiêÂ©n "êÂ¿quêÂ© aprendimos que no sabêÂ­amos antes?" Separa los aprendizajes de los errores; esto fomenta la producciêÂ³n deliberada de conocimiento nuevo, no solo el anêÂ¡lisis a posteriori.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸Ââ </div>
 <h4 class="font-semibold text-emerald-400 mb-2">Premio al Mejor Fracaso</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p3">Empresas como Tata Group (Premio al Mejor Fracaso Cancelado), Grey Advertising y Amazon reconocen pêÂºblicamente el experimento que fracasêÂ³ de la forma mêÂ¡s inteligente. El ritual del reconocimiento pêÂºblico rompe el tabêÂº cultural del error mêÂ¡s rêÂ¡pido que cualquier capacitaciêÂ³n.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p3">Empresas como Tata Group (Premio al Mejor Fracaso Cancelado), Grey Advertising y Amazon reconocen pêÂºblicamente el experimento que fracasêÂ³ de la forma mêÂ¡s inteligente. El ritual del reconocimiento pêÂºblico rompe el tabêÂº cultural del error mêÂ¡s rêÂ¡pido que cualquier capacitaciêÂ³n.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ¬</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Feedback formulado como aprendizaje</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p4">Entrena a los lêÂ­deres para dar feedback con el modelo êÂ«quêÂ© estuvo bien + quêÂ© se puede mejorar + cêÂ³moêÂ». No digas êÂ«te equivocaste aquêÂ­êÂ», sino êÂ«esta decisiêÂ³n generêÂ³ el resultado X; con lo que sabemos ahora, êÂ¿quêÂ© harêÂ­as diferente?êÂ». Orienta la conversaciêÂ³n hacia el futuro, no hacia el pasado.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p4">Entrena a los lêÂ­deres para dar feedback con el modelo êÂ«quêÂ© estuvo bien + quêÂ© se puede mejorar + cêÂ³moêÂ». No digas êÂ«te equivocaste aquêÂ­êÂ», sino êÂ«esta decisiêÂ³n generêÂ³ el resultado X; con lo que sabemos ahora, êÂ¿quêÂ© harêÂ­as diferente?êÂ». Orienta la conversaciêÂ³n hacia el futuro, no hacia el pasado.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸ââ¹</div>
 <h4 class="font-semibold text-emerald-400 mb-2">HipêÂ³tesis antes de ejecutar</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p5">Antes de cualquier iniciativa, documenta: "êÂ¿CuêÂ¡l es nuestra hipêÂ³tesis? êÂ¿QuêÂ© esperamos que ocurra y por quêÂ©?" Esto convierte cualquier resultado ê¢â¬âêÂ©xito o fracasoê¢â¬â en un dato valioso, porque habêÂ­a una predicciêÂ³n previa con la que compararlo. Sin una hipêÂ³tesis explêÂ­cita, no hay aprendizaje, solo reacciêÂ³n.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p5">Antes de cualquier iniciativa, documenta: "êÂ¿CuêÂ¡l es nuestra hipêÂ³tesis? êÂ¿QuêÂ© esperamos que ocurra y por quêÂ©?" Esto convierte cualquier resultado ê¢â¬âêÂ©xito o fracasoê¢â¬â en un dato valioso, porque habêÂ­a una predicciêÂ³n previa con la que compararlo. Sin una hipêÂ³tesis explêÂ­cita, no hay aprendizaje, solo reacciêÂ³n.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÂ£ê¯Â¸Â</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Liderazgo vulnerable</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p6">Nada instala una mentalidad de crecimiento mêÂ¡s rêÂ¡pido que un lêÂ­der que dice pêÂºblicamente: "Me equivoquêÂ© en esto. Esto es lo que aprendêÂ­." La vulnerabilidad desde arriba libera la seguridad desde abajo. BrenêÂ© Brown y Amy Edmondson coinciden en este punto: la vulnerabilidad estratêÂ©gica del liderazgo es el detonador de la cultura de crecimiento.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p6">Nada instala una mentalidad de crecimiento mêÂ¡s rêÂ¡pido que un lêÂ­der que dice pêÂºblicamente: "Me equivoquêÂ© en esto. Esto es lo que aprendêÂ­." La vulnerabilidad desde arriba libera la seguridad desde abajo. BrenêÂ© Brown y Amy Edmondson coinciden en este punto: la vulnerabilidad estratêÂ©gica del liderazgo es el detonador de la cultura de crecimiento.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
 <div class="text-2xl mb-2">ê°Å¸âÅ¡</div>
 <h4 class="font-semibold text-emerald-400 mb-2">Biblioteca de experimentos</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t5-p7">Documenta los experimentos anteriores en un repositorio accesible: hipêÂ³tesis, mêÂ©todo, resultado y aprendizaje. Esto crea activos de conocimiento organizacional, evita repetir los mismos errores y demuestra institucionalmente que se valora experimentar: êÂ«nuestros fracasos se convierten en un archivo de conocimientoêÂ».</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t5-p7">Documenta los experimentos anteriores en un repositorio accesible: hipêÂ³tesis, mêÂ©todo, resultado y aprendizaje. Esto crea activos de conocimiento organizacional, evita repetir los mismos errores y demuestra institucionalmente que se valora experimentar: êÂ«nuestros fracasos se convierten en un archivo de conocimientoêÂ».</p>
 </div>
 </div>
 <!-- Dica Pratica -->
@@ -647,22 +647,22 @@
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
 <span class="mr-2">ê°Å¸Å¡â¬</span> Por dêÂ³nde empezar maêÂ±ana
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-4-t5-p8">Elige UNA prêÂ¡ctica, no seis. Empieza por la mêÂ¡s fêÂ¡cil de implementar en tu contexto. Si lideras un equipo pequeêÂ±o, empieza por la retrospectiva de aprendizaje. Si eres un gerente sêÂ©nior, empieza por la vulnerabilidad pêÂºblica ê¢â¬â comparte un error que cometiste y lo que aprendiste. La seêÂ±al que esto envêÂ­a a la organizaciêÂ³n tiene un valor desproporcionado respecto al esfuerzo.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t5-p8">Elige UNA prêÂ¡ctica, no seis. Empieza por la mêÂ¡s fêÂ¡cil de implementar en tu contexto. Si lideras un equipo pequeêÂ±o, empieza por la retrospectiva de aprendizaje. Si eres un gerente sêÂ©nior, empieza por la vulnerabilidad pêÂºblica ê¢â¬â comparte un error que cometiste y lo que aprendiste. La seêÂ±al que esto envêÂ­a a la organizaciêÂ³n tiene un valor desproporcionado respecto al esfuerzo.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- TOPICO 6: Armadilhas ê¢â¬â "False Growth Mindset" -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Trampas: el êÂ«false growth mindsetêÂ» y cêÂ³mo evitarlo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">
         En 2015, Dweck publicêÂ³ un artêÂ­culo crêÂ­tico sobre la forma en que el concepto de growth mindset habêÂ­a sido adoptado por el mundo corporativo y educativo. Su conclusiêÂ³n fue preocupante: la mayorêÂ­a de las organizaciones que "adoptaron" la mentalidad de crecimiento estaba practicando una versiêÂ³n superficial y distorsionada ê¢â¬â lo que ella llamêÂ³ <strong class="text-emerald-400">mentalidad de crecimiento falsa</strong>. Entender estas distorsiones es tan importante como entender el concepto original.
       </p>
 <!-- Alerta Principal -->
@@ -673,19 +673,19 @@
 <div class="space-y-5">
 <div>
 <h4 class="font-semibold text-white mb-2">1. "El esfuerzo es lo êÂºnico que importa"</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p2">Elogiar solo el esfuerzo sin vincularlo con el aprendizaje crea lo que Dweck llama "esfuerzo sin estrategia". Un estudiante o profesional que se esfuerza mucho pero usa el enfoque equivocado no estêÂ¡ creciendo: se estêÂ¡ agotando. La mentalidad de crecimiento autêÂ©ntica implica esfuerzo <em>mêÂ¡s</em> estrategia <em>mêÂ¡s</em> aprendizaje. Limitarse a elogiar êÂ«trabajaste muchoêÂ» sin analizar el mêÂ©todo es incompleto.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p2">Elogiar solo el esfuerzo sin vincularlo con el aprendizaje crea lo que Dweck llama "esfuerzo sin estrategia". Un estudiante o profesional que se esfuerza mucho pero usa el enfoque equivocado no estêÂ¡ creciendo: se estêÂ¡ agotando. La mentalidad de crecimiento autêÂ©ntica implica esfuerzo <em>mêÂ¡s</em> estrategia <em>mêÂ¡s</em> aprendizaje. Limitarse a elogiar êÂ«trabajaste muchoêÂ» sin analizar el mêÂ©todo es incompleto.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-2">2. "Tengo mentalidad de crecimiento en todo"</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p3">Nadie tiene una mentalidad de crecimiento en todas las êÂ¡reas al mismo tiempo. Dweck admite que ella misma tiene desencadenantes que la hacen volver a una mentalidad fija: situaciones de mucha presiêÂ³n o en las que su identidad estêÂ¡ en juego. La honestidad sobre los contextos especêÂ­ficos en los que operas con una mentalidad fija es el verdadero punto de partida para cambiar.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p3">Nadie tiene una mentalidad de crecimiento en todas las êÂ¡reas al mismo tiempo. Dweck admite que ella misma tiene desencadenantes que la hacen volver a una mentalidad fija: situaciones de mucha presiêÂ³n o en las que su identidad estêÂ¡ en juego. La honestidad sobre los contextos especêÂ­ficos en los que operas con una mentalidad fija es el verdadero punto de partida para cambiar.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-2">3. êÂ«Basta con predicar el conceptoêÂ»</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p4">Las organizaciones que solo declaran "aquêÂ­ valoramos la mentalidad de crecimiento" sin cambiar prêÂ¡cticas, incentivos y rituales estêÂ¡n haciendo exactamente lo que Schein llamêÂ³ un cambio de artefacto sin tocar los supuestos. Si el sistema de evaluaciêÂ³n todavêÂ­a castiga los errores, el discurso sobre el crecimiento es ruido vacêÂ­o ê¢â¬â e incluso contraproducente, pues genera desconfianza.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p4">Las organizaciones que solo declaran "aquêÂ­ valoramos la mentalidad de crecimiento" sin cambiar prêÂ¡cticas, incentivos y rituales estêÂ¡n haciendo exactamente lo que Schein llamêÂ³ un cambio de artefacto sin tocar los supuestos. Si el sistema de evaluaciêÂ³n todavêÂ­a castiga los errores, el discurso sobre el crecimiento es ruido vacêÂ­o ê¢â¬â e incluso contraproducente, pues genera desconfianza.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-2">4. êÂ«El fracaso siempre es buenoêÂ»</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-4-t6-p5">La romantizaciêÂ³n del fracaso ê¢â¬â"fallar rêÂ¡pido, fallar a menudo" sin criterioê¢â¬â es otra forma de superficialidad. No todo fracaso es inteligente. Un experimento mal diseêÂ±ado, sin una hipêÂ³tesis clara o sin aprendizajes extraêÂ­dos, no es innovaciêÂ³n: es desperdicio de recursos. La mentalidad de crecimiento defiende aprender del fracaso, no celebrarlo en sêÂ­ mismo.</p>
+<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-4-t6-p5">La romantizaciêÂ³n del fracaso ê¢â¬â"fallar rêÂ¡pido, fallar a menudo" sin criterioê¢â¬â es otra forma de superficialidad. No todo fracaso es inteligente. Un experimento mal diseêÂ±ado, sin una hipêÂ³tesis clara o sin aprendizajes extraêÂ­dos, no es innovaciêÂ³n: es desperdicio de recursos. La mentalidad de crecimiento defiende aprender del fracaso, no celebrarlo en sêÂ­ mismo.</p>
 </div>
 </div>
 </div>
@@ -739,13 +739,13 @@
 <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center">
 <span class="mr-2">ê°Å¸ââ</span> La prueba de autenticidad
         </h3>
-<p class="text-neutral-300" data-ARCKHê-block="m1-4-t6-p6">La pregunta definitiva para saber si una organizaciêÂ³n tiene una mentalidad de crecimiento autêÂ©ntica o falsa: <em>"êÂ¿Al êÂºltimo profesional cuyo piloto se cancelêÂ³ por un resultado negativo lo ascendieron, lo mantuvieron en su puesto o lo despidieron?"</em> La respuesta a esta pregunta vale mêÂ¡s que cualquier declaraciêÂ³n de valores. El sistema de incentivos es el verdadero ADN cultural, no lo que estêÂ¡ escrito en el sitio web.</p>
+<p class="text-neutral-300" data-ARCKHÉ-block="m1-4-t6-p6">La pregunta definitiva para saber si una organizaciêÂ³n tiene una mentalidad de crecimiento autêÂ©ntica o falsa: <em>"êÂ¿Al êÂºltimo profesional cuyo piloto se cancelêÂ³ por un resultado negativo lo ascendieron, lo mantuvieron en su puesto o lo despidieron?"</em> La respuesta a esta pregunta vale mêÂ¡s que cualquier declaraciêÂ³n de valores. El sistema de incentivos es el verdadero ADN cultural, no lo que estêÂ¡ escrito en el sitio web.</p>
 </div>
-<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </section>
 <!-- RESUMO DO MODULO -->
@@ -864,8 +864,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

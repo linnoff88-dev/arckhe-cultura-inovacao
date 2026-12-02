@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Ambidestreza organizacional | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha3/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha3/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha3/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -260,14 +260,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="3-4" data-ARCKHê-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Explorar vs Explotar -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ­ Explorar vs. explotar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1">
         En 1991, James March publicêÂ³ un artêÂ­culo que cambiêÂ³ la teorêÂ­a organizacional. El têÂ­tulo era simple: <em>"Exploration and Exploitation in Organizational Learning"</em>. La tesis era perturbadora: las mismas capacidades que hacen excelente a una empresa en el presente la vuelven ciega al futuro. <strong class="text-purple-400">Exploitation</strong> y optimizar lo que ya funciona ê¢â¬â reducciêÂ³n de costos, mejora continua, eficiencia. <strong class="text-purple-400">Exploration</strong> y buscar lo que aêÂºn no existe: nuevos modelos, tecnologêÂ­as y mercados. El problema: ambas actividades compiten por los mismos recursos escasos, y la explotaciêÂ³n casi siempre gana a corto plazo.
       </p>
 <!-- SVG: Tensao Explorar x Explotar -->
@@ -340,21 +340,21 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Ambidestria Estrutural vs Contextual -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Ââºê¯Â¸Â Ambidestreza estructural vs. contextual</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">
         O'Reilly y Tushman ê¢â¬â los autores que popularizaron el concepto de <em>ambidextrous organization</em> ê¢â¬â identificaron dos formas en que una empresa puede gestionar la tensiêÂ³n entre explorar y explotar. La elecciêÂ³n entre ellas no es estêÂ©tica: define quiêÂ©n toma decisiones, cêÂ³mo se asigna el presupuesto y quêÂ© comportamientos se recompensan.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
@@ -363,7 +363,7 @@
 <h4 class="font-semibold text-purple-400 mb-3 flex items-center">
 <span class="mr-2">ê°Å¸Ââê¯Â¸Â</span> Ambidestreza estructural
           </h4>
-<p class="text-sm text-neutral-300 mb-4" data-ARCKHê-block="m3-4-t2-estrutural">Unidades de exploraciêÂ³n separadas fêÂ­sicamente del core. Equipo autêÂ³nomo, presupuesto propio, mêÂ©tricas distintas. Se conectan al core solo a travêÂ©s del liderazgo sêÂ©nior.</p>
+<p class="text-sm text-neutral-300 mb-4" data-ARCKHÉ-block="m3-4-t2-estrutural">Unidades de exploraciêÂ³n separadas fêÂ­sicamente del core. Equipo autêÂ³nomo, presupuesto propio, mêÂ©tricas distintas. Se conectan al core solo a travêÂ©s del liderazgo sêÂ©nior.</p>
 <ul class="space-y-2 text-sm text-neutral-400">
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>ProtecciêÂ³n contra la cultura del core que asfixia lo nuevo</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Velocidad y agilidad sin burocracia</span></li>
@@ -377,7 +377,7 @@
 <h4 class="font-semibold text-sky-400 mb-3 flex items-center">
 <span class="mr-2">ê°Å¸ââ</span> Ambidestreza contextual
           </h4>
-<p class="text-sm text-neutral-300 mb-4" data-ARCKHê-block="m3-4-t2-contextual">Cada persona y cada equipo alterna entre explorar y explotar segêÂºn la demanda. La ambidestreza vive en el nivel de la persona, no de la estructura. Exige una cultura muy madura.</p>
+<p class="text-sm text-neutral-300 mb-4" data-ARCKHÉ-block="m3-4-t2-contextual">Cada persona y cada equipo alterna entre explorar y explotar segêÂºn la demanda. La ambidestreza vive en el nivel de la persona, no de la estructura. Exige una cultura muy madura.</p>
 <ul class="space-y-2 text-sm text-neutral-400">
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Sin costos de una estructura doble</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>El aprendizaje circula mêÂ¡s rêÂ¡pido entre lo nuevo y el core</span></li>
@@ -389,24 +389,24 @@
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <h4 class="font-semibold text-primary mb-2">ê°Å¸âÂ¡ Consejo prêÂ¡ctico ê¢â¬â O'Reilly &amp; Tushman</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-4-t2-dica">La elecciêÂ³n entre un modelo estructural y uno contextual depende del grado de distancia tecnolêÂ³gica y cultural entre lo nuevo y el negocio principal. Cuanto mêÂ¡s distante, mêÂ¡s estructural debe ser. Cuanto mêÂ¡s cercano, mejor funciona el modelo contextual. Las empresas que eligen el modelo equivocado desperdician aêÂ±os intentando hacer funcionar algo que por diseêÂ±o no funciona.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t2-dica">La elecciêÂ³n entre un modelo estructural y uno contextual depende del grado de distancia tecnolêÂ³gica y cultural entre lo nuevo y el negocio principal. Cuanto mêÂ¡s distante, mêÂ¡s estructural debe ser. Cuanto mêÂ¡s cercano, mejor funciona el modelo contextual. Las empresas que eligen el modelo equivocado desperdician aêÂ±os intentando hacer funcionar algo que por diseêÂ±o no funciona.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Os 3 Horizontes -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸âË Los 3 horizontes de crecimiento</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">
         McKinsey formalizêÂ³ en 2000 el modelo de los 3 Horizontes, probablemente el framework de portafolio de innovaciêÂ³n mêÂ¡s citado del mundo. Resuelve una pregunta prêÂ¡ctica: êÂ¿cêÂ³mo distribuir el presupuesto y la atenciêÂ³n gerencial entre iniciativas de distintas etapas de madurez sin sacrificar el presente ni el futuro?
       </p>
 <!-- Timeline dos 3 Horizontes -->
@@ -420,7 +420,7 @@
 <h4 class="font-semibold text-white">Horizonte 1 ê¢â¬â Defender y extender</h4>
 <span class="text-xs bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded-full">0ê¢â¬â2 aêÂ±os</span>
 </div>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-4-t3-h1">El negocio actual que paga las cuentas. Mejora incremental de productos existentes, reducciêÂ³n de costos y expansiêÂ³n a mercados adyacentes. Representa ~70% del presupuesto y de la atenciêÂ³n gerencial. Flujo de caja positivo, bajo riesgo.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-h1">El negocio actual que paga las cuentas. Mejora incremental de productos existentes, reducciêÂ³n de costos y expansiêÂ³n a mercados adyacentes. Representa ~70% del presupuesto y de la atenciêÂ³n gerencial. Flujo de caja positivo, bajo riesgo.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -432,7 +432,7 @@
 <h4 class="font-semibold text-white">Horizonte 2 ê¢â¬â Construir un negocio emergente</h4>
 <span class="text-xs bg-blue-500/20 text-blue-400 px-2 py-0.5 rounded-full">2ê¢â¬â5 aêÂ±os</span>
 </div>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-4-t3-h2">Apuestas de crecimiento que empiezan a demostrar tracciêÂ³n, pero todavêÂ­a no son el nêÂºcleo del negocio. ExpansiêÂ³n a nuevos segmentos, nuevas plataformas y nuevos modelos de ingresos. ~20% del presupuesto. Riesgo medio, alto retorno potencial.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-h2">Apuestas de crecimiento que empiezan a demostrar tracciêÂ³n, pero todavêÂ­a no son el nêÂºcleo del negocio. ExpansiêÂ³n a nuevos segmentos, nuevas plataformas y nuevos modelos de ingresos. ~20% del presupuesto. Riesgo medio, alto retorno potencial.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -444,30 +444,30 @@
 <h4 class="font-semibold text-white">Horizonte 3 ê¢â¬â Crear opciones para el futuro</h4>
 <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-0.5 rounded-full">5+ aêÂ±os</span>
 </div>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-4-t3-h3">ExploraciêÂ³n de ideas radicalmente nuevas: pueden convertirse o no en negocio. InvestigaciêÂ³n, experimentos, apuestas en tecnologêÂ­as emergentes. ~10% del presupuesto. Riesgo alto; la mayorêÂ­a fracasa, pero las que funcionan pueden reescribir el sector.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-h3">ExploraciêÂ³n de ideas radicalmente nuevas: pueden convertirse o no en negocio. InvestigaciêÂ³n, experimentos, apuestas en tecnologêÂ­as emergentes. ~10% del presupuesto. Riesgo alto; la mayorêÂ­a fracasa, pero las que funcionan pueden reescribir el sector.</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
 <h4 class="font-semibold text-white mb-3">ê¢Å¡Â ê¯Â¸Â El error mêÂ¡s comêÂºn con los 3 horizontes</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-4-t3-equivoco">McKinsey revisêÂ³ el modelo en 2019 y advirtiêÂ³ que, con la aceleraciêÂ³n tecnolêÂ³gica, los horizontes ya no son secuenciales. Una startup puede escalar del H3 al H1 en 18 meses (mira ChatGPT). El modelo debe usarse como <strong class="text-white">brêÂºjula de asignaciêÂ³n</strong>, no como una lêÂ­nea de tiempo rêÂ­gida.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t3-equivoco">McKinsey revisêÂ³ el modelo en 2019 y advirtiêÂ³ que, con la aceleraciêÂ³n tecnolêÂ³gica, los horizontes ya no son secuenciales. Una startup puede escalar del H3 al H1 en 18 meses (mira ChatGPT). El modelo debe usarse como <strong class="text-white">brêÂºjula de asignaciêÂ³n</strong>, no como una lêÂ­nea de tiempo rêÂ­gida.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Como Separar o Novo e Reconectar ao Core -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ Separar lo nuevo y reconectarlo con el core</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">
         El mayor desafêÂ­o prêÂ¡ctico de la ambidestreza no es crear la unidad de exploraciêÂ³n, sino reconectar lo que aprende con el negocio principal en el momento adecuado. Separarla sin un plan de reconexiêÂ³n es solo crear un proyecto escaparate costoso. Reconectarla demasiado pronto mata la innovaciêÂ³n con la cultura del negocio principal. La clave estêÂ¡ en el momento y el mecanismo de transferencia.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
@@ -492,24 +492,24 @@
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <h4 class="font-semibold text-primary mb-2">ê°Å¸âÂ¡ El mecanismo de reconexiêÂ³n</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-4-t4-mecanismo">O'Reilly y Tushman identificaron que las empresas mêÂ¡s ambidiestras usan un mecanismo especêÂ­fico: <strong class="text-white">reuniones de portafolio a nivel de C-suite</strong> donde los lêÂ­deres de H1 y H3 discuten la misma hoja de ruta. Esto crea presiêÂ³n estructural para que la reconexiêÂ³n ocurra cuando el nuevo negocio demuestra su viabilidad. Sin este mecanismo, la separaciêÂ³n se vuelve permanente por inercia: ninguna de las dos partes tiene incentivos para hacer la transferencia.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t4-mecanismo">O'Reilly y Tushman identificaron que las empresas mêÂ¡s ambidiestras usan un mecanismo especêÂ­fico: <strong class="text-white">reuniones de portafolio a nivel de C-suite</strong> donde los lêÂ­deres de H1 y H3 discuten la misma hoja de ruta. Esto crea presiêÂ³n estructural para que la reconexiêÂ³n ocurra cuando el nuevo negocio demuestra su viabilidad. Sin este mecanismo, la separaciêÂ³n se vuelve permanente por inercia: ninguna de las dos partes tiene incentivos para hacer la transferencia.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Lideranca Ambidestra -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Liderazgo ambidiestro</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">
         La ambidestreza organizacional falla mêÂ¡s por falta de liderazgo que por falta de estructura. O'Reilly y Tushman dedicaron un libro entero a este tema: <em>"Lead and Disrupt"</em> (2016). El lêÂ­der ambidiestro necesita un conjunto de comportamientos contraintuitivos para los gestores exitosos en el core, porque lo que le dio êÂ©xito al lêÂ­der en H1 es exactamente lo que perjudica a H3.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
@@ -554,38 +554,38 @@
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <h4 class="font-semibold text-primary mb-2">ê°Å¸âÂ¡ Consejo prêÂ¡ctico</h4>
-<p class="text-sm text-neutral-300" data-ARCKHê-block="m3-4-t5-dica">Una investigaciêÂ³n de O'Reilly con 90 empresas mostrêÂ³ que el principal predictor del êÂ©xito en la ambidestreza no es el modelo estructural elegido, sino la calidad del equipo directivo sêÂ©nior. Las empresas con equipos directivos cohesionados que aceptan la tensiêÂ³n productiva tienen un rendimiento 3x mayor en innovaciêÂ³n que aquellas con un CEO fuerte, pero con un equipo homogêÂ©neo.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t5-dica">Una investigaciêÂ³n de O'Reilly con 90 empresas mostrêÂ³ que el principal predictor del êÂ©xito en la ambidestreza no es el modelo estructural elegido, sino la calidad del equipo directivo sêÂ©nior. Las empresas con equipos directivos cohesionados que aceptan la tensiêÂ³n productiva tienen un rendimiento 3x mayor en innovaciêÂ³n que aquellas con un CEO fuerte, pero con un equipo homogêÂ©neo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Erros Criticos -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ¬ Errores que matan la ambidestreza</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">
         La mayorêÂ­a de las empresas que intenta lograr ambidestreza falla no por falta de visiêÂ³n estratêÂ©gica, sino por uno de dos errores opuestos: <strong class="text-red-400">canibalizaciêÂ³n</strong> (lo nuevo devora el core antes de estar listo) o <strong class="text-red-400">muerte por inaniciêÂ³n</strong> (lo nuevo no recibe recursos suficientes para sobrevivir). Ambos parecen inevitables, pero son muy previsibles y se pueden evitar con los mecanismos adecuados.
       </p>
 <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-6 mb-6">
 <h4 class="font-semibold text-red-400 mb-4 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa 1: CanibalizaciêÂ³n prematura
         </h4>
-<p class="text-sm text-neutral-300 mb-3" data-ARCKHê-block="m3-4-t6-canibal">Ocurre cuando la unidad de exploraciêÂ³n empieza a competir directamente con el negocio principal antes de estar lista. La presiêÂ³n por el ROI lleva a la direcciêÂ³n a escalar de forma prematura. El resultado: lo nuevo perjudica el margen del negocio principal sin tener suficiente validaciêÂ³n para sobrevivir por sêÂ­ solo. Eso fue lo que ocurriêÂ³ con Borders cuando lanzêÂ³ su comercio electrêÂ³nico para competir con las tiendas fêÂ­sicas sin contar con la base tecnolêÂ³gica de Amazon.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t6-canibal">Ocurre cuando la unidad de exploraciêÂ³n empieza a competir directamente con el negocio principal antes de estar lista. La presiêÂ³n por el ROI lleva a la direcciêÂ³n a escalar de forma prematura. El resultado: lo nuevo perjudica el margen del negocio principal sin tener suficiente validaciêÂ³n para sobrevivir por sêÂ­ solo. Eso fue lo que ocurriêÂ³ con Borders cuando lanzêÂ³ su comercio electrêÂ³nico para competir con las tiendas fêÂ­sicas sin contar con la base tecnolêÂ³gica de Amazon.</p>
 <p class="text-xs text-neutral-400 bg-dark-800/50 rounded-lg p-3 mt-3"><strong class="text-red-400">SeêÂ±al de alerta:</strong> El equipo de innovaciêÂ³n empieza a ser evaluado con los mismos KPI de margen del negocio principal antes de los 18 meses de exploraciêÂ³n.</p>
 </div>
 <div class="bg-red-900/20 border border-red-500/30 rounded-xl p-6 mb-6">
 <h4 class="font-semibold text-red-400 mb-4 flex items-center">
 <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa 2: Dejar que lo nuevo muera de hambre
         </h4>
-<p class="text-sm text-neutral-300 mb-3" data-ARCKHê-block="m3-4-t6-fome">Es lo contrario: la unidad de exploraciêÂ³n existe en el papel, tiene un nombre bonito y gana comunicados de prensa, pero no tiene presupuesto real ni autonomêÂ­a para tomar decisiones. Cuando hay recortes presupuestarios, es la primera en ser sacrificada. Sobrevive en modo "teatro de innovaciêÂ³n": presenta diapositivas en conferencias, pero no cambia nada en el negocio.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t6-fome">Es lo contrario: la unidad de exploraciêÂ³n existe en el papel, tiene un nombre bonito y gana comunicados de prensa, pero no tiene presupuesto real ni autonomêÂ­a para tomar decisiones. Cuando hay recortes presupuestarios, es la primera en ser sacrificada. Sobrevive en modo "teatro de innovaciêÂ³n": presenta diapositivas en conferencias, pero no cambia nada en el negocio.</p>
 <p class="text-xs text-neutral-400 bg-dark-800/50 rounded-lg p-3 mt-3"><strong class="text-red-400">SeêÂ±al de alerta:</strong> La unidad de innovaciêÂ³n necesita pedir la aprobaciêÂ³n del CFO para gastos superiores a R$5.000.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
@@ -633,11 +633,11 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -756,8 +756,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>

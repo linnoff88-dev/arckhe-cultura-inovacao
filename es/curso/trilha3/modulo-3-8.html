@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHê-course"/>
+<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
 <title>Escalando la innovaciêÂ³n | Cultura de innovaciêÂ³n</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -185,7 +185,7 @@
   </script>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha3/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha3/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha3/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -260,14 +260,14 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="3-8" data-ARCKHê-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-8" data-ARCKHÉ-track="3">
 <!-- TOPICO 1: Vale da Morte -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-8#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-8#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸ËÂµ Del piloto a la escala y el êÂ«valle de la muerteêÂ» de la innovaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-8-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-8-t1-p1">
         Todo el mundo sabe hacer un piloto. El problema es lo que viene despuêÂ©s. Entre el piloto que funcionêÂ³ y el producto que escala a toda la empresa hay un abismo que los investigadores de Harvard Business Review llaman <strong class="text-purple-400">êÂ«valle de la muerte de la innovaciêÂ³nêÂ»</strong> ê¢â¬â el punto en el que muere mêÂ¡s del 70% de las innovaciones corporativas, no por falta de mêÂ©rito têÂ©cnico, sino por falta de preparaciêÂ³n organizacional para recibirlas.
       </p>
 <!-- SVG: Vale da Morte -->
@@ -337,21 +337,21 @@
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Criterios para Decidir Escalar -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-8#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-8#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê¢Åâ¦ Criterios para decidir si escalar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-8-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-8-t2-p1">
         Escalar demasiado pronto desperdiciêÂ³ miles de millones. Escalar demasiado tarde dejêÂ³ el mercado en manos de la competencia. La decisiêÂ³n de cuêÂ¡ndo escalar es una de las mêÂ¡s crêÂ­ticas ê¢â¬â y tambiêÂ©n una de las peor tomadas ê¢â¬â en la innovaciêÂ³n corporativa. La mayorêÂ­a de las empresas escala por presiêÂ³n polêÂ­tica (êÂ«necesitamos resultadosêÂ») y no por evidencia têÂ©cnica. El resultado es predecible: un fracaso costoso.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -438,21 +438,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Recursos, Estrutura e Times -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-8#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-8#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Ââ Recursos, estructura y equipos para escalar</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-8-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-8-t3-p1">
         El equipo que creêÂ³ el piloto rara vez es el equipo que debe escalarlo. No es un defecto; es biologêÂ­a organizacional. Los fundadores necesitan ambigêÂ¼edad; los operadores necesitan previsibilidad. Confundir ambos roles es uno de los errores mêÂ¡s comunes y costosos de la innovaciêÂ³n corporativa. Jeff Bezos fue uno de los pocos que lo entendiêÂ³: creêÂ³ una estructura separada para AWS y puso a un operador, Andy Jassy, a escalarla.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
@@ -526,21 +526,21 @@
 <p class="text-neutral-300">"Si el equipo necesita mêÂ¡s de dos pizzas para alimentarse, es demasiado grande." En la etapa inicial, mantêÂ©n al equipo entre 6-10 personas. Los equipos mêÂ¡s grandes generan coordinaciêÂ³n, polêÂ­tica y lentitud que destruyen el impulso. AmplêÂ­a el equipo solo despuêÂ©s de que el proceso estêÂ© documentado y probado ê¢â¬â ampliar el equipo antes de tener un proceso es ampliar el caos.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Integrar ao Core sem Matar a Inovacao -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-8#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-8#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â¤Â Integrar al core sin matar la innovaciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-8-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-8-t4-p1">
         La integraciêÂ³n al negocio principal es el momento mêÂ¡s peligroso. Cuando una innovaciêÂ³n entra en el sistema existente de la empresa, enfrenta anticuerpos organizacionales ê¢â¬âprocesos, mêÂ©tricas, culturas e incentivos diseêÂ±ados para optimizar el negocio actual, no para nutrir lo nuevoê¢â¬â. Clayton Christensen llamêÂ³ a esto el êÂ«dilema del innovadorêÂ»: las mismas fuerzas que hacen que la empresa sea buena en el presente la vuelven incapaz de abrazar el futuro.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -589,24 +589,24 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">Caso: Magazine Luiza ê¢â¬â IntegraciêÂ³n de Magalu Marketplace</h3>
-<p class="text-neutral-300 text-sm mb-3" data-ARCKHê-block="m3-8-t4-case">En 2012, Magalu Marketplace naciêÂ³ como un piloto interno separado del negocio principal de comercio electrêÂ³nico. Frederico Trajano (entonces VP Digital) se asegurêÂ³ de que el marketplace operara con mêÂ©tricas propias (GMV, vendedores activos, NPS de vendedores) durante 3 aêÂ±os antes de integrarlo por completo. La integraciêÂ³n se hizo por etapas: primero la logêÂ­stica (para aprovechar los centros de distribuciêÂ³n existentes), luego la tecnologêÂ­a y, por êÂºltimo, las mêÂ©tricas de resultados. Resultado: de R$ 400 mi en GMV en 2015 a mêÂ¡s de R$ 60 bi en 2022, sin "matar" la cultura centrada en los vendedores que el piloto habêÂ­a construido.</p>
+<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-8-t4-case">En 2012, Magalu Marketplace naciêÂ³ como un piloto interno separado del negocio principal de comercio electrêÂ³nico. Frederico Trajano (entonces VP Digital) se asegurêÂ³ de que el marketplace operara con mêÂ©tricas propias (GMV, vendedores activos, NPS de vendedores) durante 3 aêÂ±os antes de integrarlo por completo. La integraciêÂ³n se hizo por etapas: primero la logêÂ­stica (para aprovechar los centros de distribuciêÂ³n existentes), luego la tecnologêÂ­a y, por êÂºltimo, las mêÂ©tricas de resultados. Resultado: de R$ 400 mi en GMV en 2015 a mêÂ¡s de R$ 60 bi en 2022, sin "matar" la cultura centrada en los vendedores que el piloto habêÂ­a construido.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Gestao de Mudanca na Escala (Kotter) -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-8#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-8#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ GestiêÂ³n del cambio a escala (Kotter)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-8-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-8-t5-p1">
         John Kotter, profesor de Harvard Business School, estudiêÂ³ mêÂ¡s de 100 procesos de transformaciêÂ³n en grandes corporaciones y publicêÂ³ en 1996 el modelo de 8 etapas que se convirtiêÂ³ en una referencia mundial. Su idea central: <strong class="text-purple-400">la mayorêÂ­a de las transformaciones fracasa no por falta de estrategia o tecnologêÂ­a, sino por falta de gestiêÂ³n de la dimensiêÂ³n humana del cambio</strong>. Escalar la innovaciêÂ³n sin un plan de cambio es como construir una autopista sin seêÂ±alizar las entradas y salidas.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -675,21 +675,21 @@
 <p class="text-neutral-300 text-sm">Las empresas se saltan las etapas iniciales (1-4) y van directamente a la implementaciêÂ³n (etapas 5-8). El resultado: resistencia silenciosa, adopciêÂ³n superficial y regresiêÂ³n despuêÂ©s del primer cambio de liderazgo. Las etapas 1-4 preparan el terreno fêÂ©rtil. Sin ellas, cualquier semilla muere.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Erros ê¢â¬â escalar cedo ou tarde demais -->
-<section class="mb-16" data-ARCKHê-topic="modulo-3-8#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-8#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡Â« Errores: escalar demasiado pronto o demasiado tarde</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-8-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-8-t6-p1">
         Existe una paradoja en la escala de la innovaciêÂ³n: los dos errores opuestos ê¢â¬âescalar demasiado pronto y escalar demasiado tardeê¢â¬â producen el mismo resultado final: el fracaso. Sin embargo, por razones completamente diferentes y con sêÂ­ntomas distintos. Entender ambos errores y cêÂ³mo evitarlos es lo que distingue a los lêÂ­deres que escalan con êÂ©xito de quienes quedan atrapados en el ciclo eterno de "pilotos sin rumbo".
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -716,7 +716,7 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4">CêÂ³mo Encontrar el Momento Adecuado: La Regla de las 3 SeêÂ±ales SimultêÂ¡neas</h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHê-block="m3-8-t6-regra">SegêÂºn una investigaciêÂ³n de MIT Sloan Management Review (2022) con 200 innovaciones corporativas exitosas, el momento ideal para escalar llega cuando aparecen TRES seêÂ±ales simultêÂ¡neamente ê¢â¬â y no antes:</p>
+<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-8-t6-regra">SegêÂºn una investigaciêÂ³n de MIT Sloan Management Review (2022) con 200 innovaciones corporativas exitosas, el momento ideal para escalar llega cuando aparecen TRES seêÂ±ales simultêÂ¡neamente ê¢â¬â y no antes:</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-purple-900/20 rounded-lg p-4 border border-purple-500/20 text-center">
 <div class="text-2xl mb-2">ê°Å¸âË</div>
@@ -742,11 +742,11 @@
 <p class="text-neutral-300 text-sm">Existe un tercer error que combina ambos: el piloto que nunca termina. Siempre hay una validaciêÂ³n mêÂ¡s, un ajuste mêÂ¡s, otro stakeholder a quien convencer. En organizaciones reacias al riesgo, el piloto eterno es un mecanismo de defensa: permite mostrar "estamos innovando" sin el riesgo de escalar y fracasar. La soluciêÂ³n es simple: define en el Gate 0 la fecha en que termina el piloto, ya sea con la decisiêÂ³n de escalar o de cerrarlo. Los pilotos sin fecha de finalizaciêÂ³n son cementerios de buenas intenciones.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHê-ico-done">ê¢Ëâ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHê-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
+<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
+<span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -857,8 +857,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
     }
   </script>
 </body>
