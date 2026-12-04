@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
-<title>Creatividad sistemêÂ¡tica | Cultura de innovaciêÂ³n</title>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Creatividad sistemática | Cultura de innovación</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-inema-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,20 +183,19 @@
   ]
 }
   </script>
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha2/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha2/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha2/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-7.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-7.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-7.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-7.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-7.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-7.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-7.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-7.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-7.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸âÂ¡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -205,7 +204,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">TêÂ©cnicas</span>
+<span class="hidden sm:inline">Técnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span>
@@ -230,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-blue-400" href="index.html">Ruta 2</a>
 <span>/</span>
-<span class="text-blue-400">MêÂ³dulo 2.7</span>
+<span class="text-blue-400">Módulo 2.7</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.7</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ­ Creatividad sistemêÂ¡tica</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">La creatividad no es un don: es un proceso. Aprende a generar ideas valiosas cuando las necesites usando mêÂ©todos comprobados: TRIZ, biomêÂ­mesis, pensamiento analêÂ³gico y entornos que hacen inevitable la creatividad.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.7</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🔭 Creatividad sistemática</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">La creatividad no es un don: es un proceso. Aprende a generar ideas valiosas cuando las necesites usando métodos comprobados: TRIZ, biomímesis, pensamiento analógico y entornos que hacen inevitable la creatividad.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">6</div>
@@ -253,77 +252,77 @@
 <div class="text-xs text-neutral-400">Nivel</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">PrêÂ¡ctica</div>
+<div class="text-xl font-bold text-blue-400">Práctica</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-7" data-ARCKHÉ-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-7" data-inema-track="2">
 <!-- TOPICO 1: Criatividade sob demanda e o mito do insight repentino -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-7#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-7#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ¡ Creatividad bajo demanda y el mito del insight repentino</h2>
+<h2 class="text-2xl font-bold">💡 Creatividad bajo demanda y el mito del insight repentino</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-7-t1-p1">
-        La narrativa popular de la creatividad es seductora: Newton bajo el manzano, ArquêÂ­medes en la baêÂ±era, Einstein en un sueêÂ±o. Esos momentos existen, pero son el resultado ê¢â¬âno la causaê¢â¬â de un trabajo sistemêÂ¡tico previo. El <strong class="text-blue-400">mito de la inspiraciêÂ³n repentina</strong> y peligroso porque crea la creencia de que la creatividad es un don innato que aparece cuando quiere, lo que la vuelve inaccesible para quienes no se consideran êÂ«creativosêÂ».
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-7-t1-p1">
+        La narrativa popular de la creatividad es seductora: Newton bajo el manzano, Arquímedes en la bañera, Einstein en un sueño. Esos momentos existen, pero son el resultado —no la causa— de un trabajo sistemático previo. El <strong class="text-blue-400">mito de la inspiración repentina</strong> y peligroso porque crea la creencia de que la creatividad es un don innato que aparece cuando quiere, lo que la vuelve inaccesible para quienes no se consideran «creativos».
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸âÂ¬</span> Lo que dice la neurociencia
+<span class="mr-2">🔬</span> Lo que dice la neurociencia
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-7-t1-neuro">Los estudios de neuroimagen muestran que el famoso "momento ajêÂ¡" ê¢â¬â esa sensaciêÂ³n de iluminaciêÂ³n repentina ê¢â¬â estêÂ¡ precedido por un largo perêÂ­odo de procesamiento inconsciente. El cerebro trabaja en el problema en segundo plano, y el momento de insight no es una creaciêÂ³n desde cero, sino <strong class="text-blue-400">reconexiêÂ³n de patrones ya almacenados</strong> de una manera nueva. Cuantos mêÂ¡s patrones tengas (conocimiento, experiencias, exposiciêÂ³n a diversos dominios), mayor serêÂ¡ la probabilidad de conexiones inesperadas.</p>
-<p class="text-neutral-300" data-ARCKHÉ-block="m2-7-t1-neuro2">El neurêÂ³logo Mark Jung-Beeman identificêÂ³ el momento exacto del insight en el cerebro: se produce una explosiêÂ³n de actividad en el lêÂ³bulo temporal anterior derecho, la misma regiêÂ³n asociada con las metêÂ¡foras y las conexiones remotas. Pero esa activaciêÂ³n solo ocurre despuêÂ©s de <strong class="text-blue-400">minutos u horas de preparaciêÂ³n consciente</strong>.</p>
+<p class="text-neutral-300 mb-3" data-inema-block="m2-7-t1-neuro">Los estudios de neuroimagen muestran que el famoso "momento ajá" — esa sensación de iluminación repentina — está precedido por un largo período de procesamiento inconsciente. El cerebro trabaja en el problema en segundo plano, y el momento de insight no es una creación desde cero, sino <strong class="text-blue-400">reconexión de patrones ya almacenados</strong> de una manera nueva. Cuantos más patrones tengas (conocimiento, experiencias, exposición a diversos dominios), mayor será la probabilidad de conexiones inesperadas.</p>
+<p class="text-neutral-300" data-inema-block="m2-7-t1-neuro2">El neurólogo Mark Jung-Beeman identificó el momento exacto del insight en el cerebro: se produce una explosión de actividad en el lóbulo temporal anterior derecho, la misma región asociada con las metáforas y las conexiones remotas. Pero esa activación solo ocurre después de <strong class="text-blue-400">minutos u horas de preparación consciente</strong>.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-7-t1-p2">
-        La creatividad sistemêÂ¡tica parte de una premisa diferente: <strong class="text-blue-400">las ideas de valor pueden generarse mediante un proceso, no por suerte</strong>. Eso no elimina la creatividad espontêÂ¡nea; esta sigue ocurriendo. Pero permite que cualquier equipo, cualquier dêÂ­a, produzca soluciones originales sin depender de la inspiraciêÂ³n divina. Es la diferencia entre una empresa que innova por accidente y una que innova por diseêÂ±o.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-7-t1-p2">
+        La creatividad sistemática parte de una premisa diferente: <strong class="text-blue-400">las ideas de valor pueden generarse mediante un proceso, no por suerte</strong>. Eso no elimina la creatividad espontánea; esta sigue ocurriendo. Pero permite que cualquier equipo, cualquier día, produzca soluciones originales sin depender de la inspiración divina. Es la diferencia entre una empresa que innova por accidente y una que innova por diseño.
       </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
 <h4 class="font-bold text-blue-400 mb-3">La creatividad como don</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>Espera el momento adecuado</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>Depende de personas êÂ«creativasêÂ»</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>No es replicable ni escalable</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>Produce innovaciêÂ³n esporêÂ¡dica</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Espera el momento adecuado</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Depende de personas «creativas»</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>No es replicable ni escalable</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Produce innovación esporádica</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5">
 <h4 class="font-bold text-emerald-400 mb-3">La creatividad como proceso</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Activada bajo demanda</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Cualquier equipo puede practicar</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Replicable y medible</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Genera innovaciêÂ³n consistente</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Activada bajo demanda</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Cualquier equipo puede practicar</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Replicable y medible</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Genera innovación consistente</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Consejo prêÂ¡ctico</h3>
-<p class="text-neutral-300 text-sm">Antes de cualquier sesiêÂ³n creativa, dedica 15 minutos a "cargar el contexto": lee 3 artêÂ­culos de distintos êÂ¡mbitos, mira imêÂ¡genes que no estêÂ©n relacionadas con el problema, conversa con alguien de otra êÂ¡rea. EstêÂ¡s alimentando el procesamiento inconsciente que generarêÂ¡ mejores conexiones en las prêÂ³ximas horas.</p>
+<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Consejo práctico</h3>
+<p class="text-neutral-300 text-sm">Antes de cualquier sesión creativa, dedica 15 minutos a "cargar el contexto": lee 3 artículos de distintos ámbitos, mira imágenes que no estén relacionadas con el problema, conversa con alguien de otra área. Estás alimentando el procesamiento inconsciente que generará mejores conexiones en las próximas horas.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: TRIZ e os principios de inventividade -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-7#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-7#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â TRIZ y los principios de inventiva (Altshuller)</h2>
+<h2 class="text-2xl font-bold">⚙️ TRIZ y los principios de inventiva (Altshuller)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-7-t2-p1">
-        En 1946, el ingeniero soviêÂ©tico Genrich Altshuller tenêÂ­a una hipêÂ³tesis radical: <strong class="text-blue-400">si las innovaciones son soluciones para contradicciones y las contradicciones se repiten en distintos dominios, entonces existen principios universales de inventiva</strong>. Para demostrarlo, êÂ©l y sus colaboradores analizaron mêÂ¡s de 400.000 patentes de todo el mundo durante dêÂ©cadas. El resultado fue TRIZ ê¢â¬âTeoriya Resheniya Izobretatelskikh Zadach, o TeorêÂ­a de la ResoluciêÂ³n Inventiva de Problemasê¢â¬â.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-7-t2-p1">
+        En 1946, el ingeniero soviético Genrich Altshuller tenía una hipótesis radical: <strong class="text-blue-400">si las innovaciones son soluciones para contradicciones y las contradicciones se repiten en distintos dominios, entonces existen principios universales de inventiva</strong>. Para demostrarlo, él y sus colaboradores analizaron más de 400.000 patentes de todo el mundo durante décadas. El resultado fue TRIZ —Teoriya Resheniya Izobretatelskikh Zadach, o Teoría de la Resolución Inventiva de Problemas—.
       </p>
 <!-- SVG FUTURISTA: TRIZ fan-out de contradicao para solucao -->
-<svg aria-label="Diagrama TRIZ: una contradicciêÂ³n têÂ©cnica se ramifica en 40 principios de inventiva que convergen en la soluciêÂ³n ideal" class="w-full h-auto rounded-xl mb-6" role="img" viewbox="0 0 700 280" xmlns="http://www.w3.org/2000/svg">
+<svg aria-label="Diagrama TRIZ: una contradicción técnica se ramifica en 40 principios de inventiva que convergen en la solución ideal" class="w-full h-auto rounded-xl mb-6" role="img" viewbox="0 0 700 280" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <lineargradient id="m2-7-grad-blue" x1="0%" x2="100%" y1="0%" y2="100%">
 <stop offset="0%" style="stop-color:#1e3a5f;stop-opacity:1"></stop>
@@ -346,8 +345,8 @@
 <rect fill="url(#m2-7-grid)" height="280" opacity="0.5" rx="12" width="700"></rect>
 <!-- no central: CONTRADICAO -->
 <rect fill="url(#m2-7-grad-node)" filter="url(#m2-7-glow)" height="80" rx="8" stroke="#3b82f6" stroke-width="1.5" width="140" x="20" y="100"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" font-weight="700" text-anchor="middle" x="90" y="132">CONTRADICCIêâN</text>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="90" y="148">TêÂ©cnica o fêÂ­sica</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" font-weight="700" text-anchor="middle" x="90" y="132">CONTRADICCIÓN</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="90" y="148">Técnica o física</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="90" y="163">p. ej.: resistencia vs. peso</text>
 <!-- linhas fan-out para principios -->
 <line class="wf-a" opacity="0.7" stroke="#38bdf8" stroke-width="1" x1="160" x2="270" y1="120" y2="70"></line>
@@ -356,7 +355,7 @@
 <line class="wf-a" opacity="0.7" stroke="#38bdf8" stroke-width="1" x1="160" x2="270" y1="150" y2="190"></line>
 <!-- nos de principios (ciano) -->
 <rect fill="#0e1b26" height="38" rx="6" stroke="#38bdf8" stroke-width="1" width="130" x="270" y="48"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="335" y="65">SegmentaciêÂ³n (P1)</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="335" y="65">Segmentación (P1)</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="335" y="79">dividir en partes independientes</text>
 <rect fill="#0e1b26" height="38" rx="6" stroke="#38bdf8" stroke-width="1" width="130" x="270" y="92"></rect>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="335" y="109">Dinamismo (P15)</text>
@@ -365,8 +364,8 @@
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="335" y="153">Compuesto (P40)</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="335" y="167">materiales compuestos</text>
 <rect fill="#0e1b26" height="38" rx="6" stroke="#38bdf8" stroke-width="1" width="130" x="270" y="180"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="335" y="197">InversiêÂ³n (P13)</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="335" y="211">invertir la acciêÂ³n</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="335" y="197">Inversión (P13)</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="335" y="211">invertir la acción</text>
 <!-- seta para solucao -->
 <line class="wf-a" marker-end="url(#m2-7-arr)" stroke="#60a5fa" stroke-width="2" x1="400" x2="500" y1="140" y2="140"></line>
 <defs>
@@ -376,7 +375,7 @@
 </defs>
 <!-- no final: SOLUCAO IDEAL -->
 <rect fill="url(#m2-7-grad-node)" filter="url(#m2-7-glow)" height="80" rx="8" stroke="#3b82f6" stroke-width="1.5" width="170" x="500" y="100"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" font-weight="700" text-anchor="middle" x="585" y="132">SOLUCIêâN IDEAL</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" font-weight="700" text-anchor="middle" x="585" y="132">SOLUCIÓN IDEAL</text>
 <text fill="#93c5fd" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="585" y="148">Resultado Final Ideal (IFR)</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="585" y="163">sin costos ni efectos secundarios</text>
 <!-- label 40 principios -->
@@ -384,61 +383,61 @@
 </svg>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸âÂ</span> Los dos tipos de contradicciêÂ³n del TRIZ
+<span class="mr-2">📐</span> Los dos tipos de contradicción del TRIZ
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div>
-<h4 class="font-semibold text-white mb-2">ContradicciêÂ³n têÂ©cnica</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t2-ct">Mejorar un parêÂ¡metro empeora otro. Ejemplo clêÂ¡sico: aumentar la resistencia del acero aumenta el peso. TRIZ resuelve esto sin ceder en ninguno de los dos aspectos: busca el <em>principio inventivo</em> que elimina la contradicciêÂ³n.</p>
+<h4 class="font-semibold text-white mb-2">Contradicción técnica</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t2-ct">Mejorar un parámetro empeora otro. Ejemplo clásico: aumentar la resistencia del acero aumenta el peso. TRIZ resuelve esto sin ceder en ninguno de los dos aspectos: busca el <em>principio inventivo</em> que elimina la contradicción.</p>
 </div>
 <div>
-<h4 class="font-semibold text-white mb-2">ContradicciêÂ³n fêÂ­sica</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t2-cf">Un mismo elemento debe tener dos propiedades opuestas al mismo tiempo. Ejemplo: un aviêÂ³n necesita alas rêÂ­gidas (estabilidad) y flexibles (para soportar turbulencias). La soluciêÂ³n: alas rêÂ­gidas a bajas frecuencias y flexibles a altas.</p>
+<h4 class="font-semibold text-white mb-2">Contradicción física</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t2-cf">Un mismo elemento debe tener dos propiedades opuestas al mismo tiempo. Ejemplo: un avión necesita alas rígidas (estabilidad) y flexibles (para soportar turbulencias). La solución: alas rígidas a bajas frecuencias y flexibles a altas.</p>
 </div>
 </div>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-7-t2-p2">
-        A <strong class="text-blue-400">Matriz de contradicciones</strong> y es la herramienta central de TRIZ: una tabla de 39x39 donde las filas son los parêÂ¡metros que quieres mejorar y las columnas, los parêÂ¡metros que empeoran como consecuencia. Cada celda indica cuêÂ¡les de los 40 principios inventivos han resuelto histêÂ³ricamente este tipo de contradicciêÂ³n en otros dominios. No necesitas ser creativo: el sistema te seêÂ±ala los caminos que ya funcionaron.
+<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-7-t2-p2">
+        A <strong class="text-blue-400">Matriz de contradicciones</strong> y es la herramienta central de TRIZ: una tabla de 39x39 donde las filas son los parámetros que quieres mejorar y las columnas, los parámetros que empeoran como consecuencia. Cada celda indica cuáles de los 40 principios inventivos han resuelto históricamente este tipo de contradicción en otros dominios. No necesitas ser creativo: el sistema te señala los caminos que ya funcionaron.
       </p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Trampa comêÂºn</h3>
-<p class="text-neutral-300 text-sm">Muchas empresas intentan aprender de memoria los 40 principios. No funciona asêÂ­. TRIZ es una herramienta de consulta, no para memorizar. Ten la matriz a mano y capacita al equipo para identificar correctamente la contradicciêÂ³n: ese es el paso mêÂ¡s difêÂ­cil y valioso.</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> Trampa común</h3>
+<p class="text-neutral-300 text-sm">Muchas empresas intentan aprender de memoria los 40 principios. No funciona así. TRIZ es una herramienta de consulta, no para memorizar. Ten la matriz a mano y capacita al equipo para identificar correctamente la contradicción: ese es el paso más difícil y valioso.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Pensamento analogico e biomimetica -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-7#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-7#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ê°Å¸ÅÂ¿ Pensamiento analêÂ³gico y biomimêÂ©tica</h2>
+<h2 class="text-2xl font-bold">🌿 Pensamiento analógico y biomimética</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-7-t3-p1">
-        La naturaleza es el mayor laboratorio de innovaciêÂ³n del planeta. Con 3,8 mil millones de aêÂ±os de investigaciêÂ³n y desarrollo, la evoluciêÂ³n ya probêÂ³ y descartêÂ³ billones de soluciones deficientes, y conservêÂ³ solo las que funcionan con la mêÂ¡xima eficiencia. La <strong class="text-blue-400">biomimêÂ©tica</strong> ê¢â¬â o biomimicry ê¢â¬â es la prêÂ¡ctica de estudiar esos diseêÂ±os naturales y aplicar sus principios a desafêÂ­os humanos. Pero antes de llegar ahêÂ­, necesitamos entender el mecanismo cognitivo subyacente: el pensamiento analêÂ³gico.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-7-t3-p1">
+        La naturaleza es el mayor laboratorio de innovación del planeta. Con 3,8 mil millones de años de investigación y desarrollo, la evolución ya probó y descartó billones de soluciones deficientes, y conservó solo las que funcionan con la máxima eficiencia. La <strong class="text-blue-400">biomimética</strong> — o biomimicry — es la práctica de estudiar esos diseños naturales y aplicar sus principios a desafíos humanos. Pero antes de llegar ahí, necesitamos entender el mecanismo cognitivo subyacente: el pensamiento analógico.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸Â§Â©</span> CêÂ³mo funciona el pensamiento analêÂ³gico
+<span class="mr-2">🧩</span> Cómo funciona el pensamiento analógico
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-7-t3-analogia">Una analogêÂ­a es una <strong class="text-blue-400">estructura relacional compartida entre dos dominios diferentes</strong>. Cuando dices êÂ«el êÂ¡tomo es como un sistema solarêÂ», no estêÂ¡s diciendo que los electrones sean planetas: estêÂ¡s trazando un paralelismo entre las relaciones êÂ«orbitar alrededor de un centroêÂ». Este mapeo de estructuras relacionales es lo que genera ideas creativas.</p>
-<p class="text-neutral-300" data-ARCKHÉ-block="m2-7-t3-analogia2">El proceso tiene 4 etapas: (1) definir el problema en têÂ©rminos abstractos ("êÂ¿cêÂ³mo transferir informaciêÂ³n con la mêÂ­nima pêÂ©rdida?"); (2) buscar analogêÂ­as en otros dominios ("êÂ¿cêÂ³mo lo hace el ADN? êÂ¿CêÂ³mo lo hacen los nervios?"); (3) trasladar la estructura relacional al problema; (4) adaptar y probar la soluciêÂ³n inspirada.</p>
+<p class="text-neutral-300 mb-3" data-inema-block="m2-7-t3-analogia">Una analogía es una <strong class="text-blue-400">estructura relacional compartida entre dos dominios diferentes</strong>. Cuando dices «el átomo es como un sistema solar», no estás diciendo que los electrones sean planetas: estás trazando un paralelismo entre las relaciones «orbitar alrededor de un centro». Este mapeo de estructuras relacionales es lo que genera ideas creativas.</p>
+<p class="text-neutral-300" data-inema-block="m2-7-t3-analogia2">El proceso tiene 4 etapas: (1) definir el problema en términos abstractos ("¿cómo transferir información con la mínima pérdida?"); (2) buscar analogías en otros dominios ("¿cómo lo hace el ADN? ¿Cómo lo hacen los nervios?"); (3) trasladar la estructura relacional al problema; (4) adaptar y probar la solución inspirada.</p>
 </div>
-<h3 class="text-lg font-semibold text-white mb-4">Casos clêÂ¡sicos de biomimêÂ©tica</h3>
+<h3 class="text-lg font-semibold text-white mb-4">Casos clásicos de biomimética</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
 <span class="text-blue-400 font-bold text-sm">01</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">Shinkansen (tren bala japonêÂ©s)</h4>
-<p class="text-xs text-neutral-500 mb-2">Problema: explosiêÂ³n de sonido al salir de têÂºneles</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t3-shin">El ingeniero Eiji Nakatsu, observador de aves, rediseêÂ±êÂ³ la punta del tren basêÂ¡ndose en el pico del martêÂ­n pescador, un ave que se sumerge del aire al agua (un cambio drêÂ¡stico de densidad) sin salpicar. El resultado: un 15% mêÂ¡s rêÂ¡pido, un 10% menos de energêÂ­a y la eliminaciêÂ³n del problema del ruido.</p>
+<h4 class="font-semibold text-white mb-1">Shinkansen (tren bala japonés)</h4>
+<p class="text-xs text-neutral-500 mb-2">Problema: explosión de sonido al salir de túneles</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t3-shin">El ingeniero Eiji Nakatsu, observador de aves, rediseñó la punta del tren basándose en el pico del martín pescador, un ave que se sumerge del aire al agua (un cambio drástico de densidad) sin salpicar. El resultado: un 15% más rápido, un 10% menos de energía y la eliminación del problema del ruido.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -447,8 +446,8 @@
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">Velcro (George de Mestral)</h4>
-<p class="text-xs text-neutral-500 mb-2">InspiraciêÂ³n: abrojos pegados al pelaje del perro</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t3-velcro">Al examinar al microscopio los ganchos microscêÂ³picos de los abrojos, de Mestral vio el mecanismo de fijaciêÂ³n y se preguntêÂ³: "êÂ¿cêÂ³mo puedo replicar esto en una tela?" Siete aêÂ±os de desarrollo despuêÂ©s: Velcro. La clave fue observar con curiosidad estructural, no solo funcional.</p>
+<p class="text-xs text-neutral-500 mb-2">Inspiración: abrojos pegados al pelaje del perro</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t3-velcro">Al examinar al microscopio los ganchos microscópicos de los abrojos, de Mestral vio el mecanismo de fijación y se preguntó: "¿cómo puedo replicar esto en una tela?" Siete años de desarrollo después: Velcro. La clave fue observar con curiosidad estructural, no solo funcional.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -456,153 +455,153 @@
 <span class="text-blue-400 font-bold text-sm">03</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">VentilaciêÂ³n de edificios (Eastgate Centre, Zimbabwe)</h4>
-<p class="text-xs text-neutral-500 mb-2">InspiraciêÂ³n: termiteros que se autorregulan</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t3-eastgate">El arquitecto Mick Pearce estudiêÂ³ cêÂ³mo los termiteros africanos mantienen una temperatura constante de 31êÂ°C en entornos que varêÂ­an entre 3êÂ°C y 42êÂ°C. Reprodujo el sistema de ventilaciêÂ³n pasiva en la estructura del edificio: sin aire acondicionado central, consume el 10% de la energêÂ­a de edificios similares.</p>
+<h4 class="font-semibold text-white mb-1">Ventilación de edificios (Eastgate Centre, Zimbabwe)</h4>
+<p class="text-xs text-neutral-500 mb-2">Inspiración: termiteros que se autorregulan</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t3-eastgate">El arquitecto Mick Pearce estudió cómo los termiteros africanos mantienen una temperatura constante de 31°C en entornos que varían entre 3°C y 42°C. Reprodujo el sistema de ventilación pasiva en la estructura del edificio: sin aire acondicionado central, consume el 10% de la energía de edificios similares.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> CêÂ³mo practicar analogêÂ­as en el equipo</h3>
-<p class="text-neutral-300 text-sm">Usa la pregunta êÂ«êÂ¿CêÂ³mo resuelve esto la naturaleza?êÂ» en cualquier lluvia de ideas. Reformula el problema quitêÂ¡ndole el contexto têÂ©cnico (no êÂ«cêÂ³mo mejorar la baterêÂ­a del auto elêÂ©ctricoêÂ», sino êÂ«cêÂ³mo almacenar energêÂ­a con alta densidadêÂ») y luego busca analogêÂ­as biolêÂ³gicas en AskNature.org, una base de datos biomimêÂ©tica con 1.800 estrategias catalogadas.</p>
+<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Cómo practicar analogías en el equipo</h3>
+<p class="text-neutral-300 text-sm">Usa la pregunta «¿Cómo resuelve esto la naturaleza?» en cualquier lluvia de ideas. Reformula el problema quitándole el contexto técnico (no «cómo mejorar la batería del auto eléctrico», sino «cómo almacenar energía con alta densidad») y luego busca analogías biológicas en AskNature.org, una base de datos biomimética con 1.800 estrategias catalogadas.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Restricoes como combustivel criativo -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-7#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-7#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ê°Å¸ââ Las restricciones como combustible creativo</h2>
+<h2 class="text-2xl font-bold">🔒 Las restricciones como combustible creativo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-7-t4-p1">
-        La intuiciêÂ³n dice que la creatividad florece con libertad total. La investigaciêÂ³n dice lo contrario. Patricia Stokes, al estudiar la trayectoria de artistas como Monet y Picasso, concluyêÂ³ que las etapas mêÂ¡s innovadoras de sus carreras coincidêÂ­an con los momentos de <strong class="text-blue-400">restricciones mêÂ¡s severas</strong> ê¢â¬â autoimpuestas o externas. Monet pintêÂ³ los mismos puentes y nenêÂºfares cientos de veces, con restricciones progresivas de paleta y têÂ©cnica, obligêÂ¡ndose a encontrar soluciones cada vez mêÂ¡s originales dentro del mismo tema.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-7-t4-p1">
+        La intuición dice que la creatividad florece con libertad total. La investigación dice lo contrario. Patricia Stokes, al estudiar la trayectoria de artistas como Monet y Picasso, concluyó que las etapas más innovadoras de sus carreras coincidían con los momentos de <strong class="text-blue-400">restricciones más severas</strong> — autoimpuestas o externas. Monet pintó los mismos puentes y nenúfares cientos de veces, con restricciones progresivas de paleta y técnica, obligándose a encontrar soluciones cada vez más originales dentro del mismo tema.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4">êÂ¿Por quêÂ© funcionan las restricciones?</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-4">¿Por qué funcionan las restricciones?</h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4">
-<div class="text-2xl mb-2">ê°Å¸Å½Â¯</div>
-<h4 class="font-semibold text-white text-sm mb-2">Enfocan la atenciêÂ³n</h4>
-<p class="text-neutral-400 text-xs">Con opciones infinitas, el cerebro se va a lo comêÂºn. Las restricciones bloquean el camino obvio y fuerzan la exploraciêÂ³n de territorios inexplorados.</p>
+<div class="text-2xl mb-2">🎯</div>
+<h4 class="font-semibold text-white text-sm mb-2">Enfocan la atención</h4>
+<p class="text-neutral-400 text-xs">Con opciones infinitas, el cerebro se va a lo común. Las restricciones bloquean el camino obvio y fuerzan la exploración de territorios inexplorados.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4">
-<div class="text-2xl mb-2">ê¢Å¡Â¡</div>
+<div class="text-2xl mb-2">⚡</div>
 <h4 class="font-semibold text-white text-sm mb-2">Activan el pensamiento lateral</h4>
-<p class="text-neutral-400 text-xs">Cuando la soluciêÂ³n directa es imposible (sin presupuesto, sin tiempo, sin recursos), el cerebro se ve obligado a buscar rutas alternativas: exactamente donde estêÂ¡ la innovaciêÂ³n.</p>
+<p class="text-neutral-400 text-xs">Cuando la solución directa es imposible (sin presupuesto, sin tiempo, sin recursos), el cerebro se ve obligado a buscar rutas alternativas: exactamente donde está la innovación.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4">
-<div class="text-2xl mb-2">ê°Å¸ââ</div>
-<h4 class="font-semibold text-white text-sm mb-2">Crean un terreno comêÂºn</h4>
-<p class="text-neutral-400 text-xs">Los equipos con restricciones claras colaboran mejor porque todos parten del mismo conjunto delimitado de posibilidades. Menos debate sobre el alcance, mêÂ¡s enfoque en la soluciêÂ³n.</p>
+<div class="text-2xl mb-2">🔄</div>
+<h4 class="font-semibold text-white text-sm mb-2">Crean un terreno común</h4>
+<p class="text-neutral-400 text-xs">Los equipos con restricciones claras colaboran mejor porque todos parten del mismo conjunto delimitado de posibilidades. Menos debate sobre el alcance, más enfoque en la solución.</p>
 </div>
 </div>
 </div>
-<h3 class="text-lg font-semibold text-white mb-4">TêÂ©cnicas de restricciêÂ³n deliberada</h3>
+<h3 class="text-lg font-semibold text-white mb-4">Técnicas de restricción deliberada</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
-<h4 class="font-bold text-blue-400 mb-3">ê¢Åâ Restricciones que funcionan</h4>
+<h4 class="font-bold text-blue-400 mb-3">✓ Restricciones que funcionan</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Elimina un recurso:</strong> êÂ«resuêÂ©lvelo sin cêÂ³digoêÂ» / êÂ«resuêÂ©lvelo sin reunionesêÂ»</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>ImpêÂ³n un tiempo extremo:</strong> êÂ«resuêÂ©lvanlo en 8 minutosêÂ» (urgencia real)</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Fuerza lo opuesto:</strong> êÂ«êÂ¿cêÂ³mo lo harêÂ­amos si costara 10 veces menos?êÂ»</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Cambia la escala:</strong> êÂ«êÂ¿y si fueran 1.000 millones de usuarios?êÂ»</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Elimina un recurso:</strong> «resuélvelo sin código» / «resuélvelo sin reuniones»</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Impón un tiempo extremo:</strong> «resuélvanlo en 8 minutos» (urgencia real)</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Fuerza lo opuesto:</strong> «¿cómo lo haríamos si costara 10 veces menos?»</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-0.5">•</span><span><strong>Cambia la escala:</strong> «¿y si fueran 1.000 millones de usuarios?»</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-bold text-red-400 mb-3">ê¢Åâ Restricciones que bloquean</h4>
+<h4 class="font-bold text-red-400 mb-3">✗ Restricciones que bloquean</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Restricciones de proceso:</strong> êÂ«hay que seguir este formularioêÂ»</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Restricciones de aprobaciêÂ³n:</strong> êÂ«necesita la aprobaciêÂ³n de 3 direccionesêÂ»</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Restricciones de visibilidad:</strong> êÂ«no se lo muestres todavêÂ­a al CEOêÂ»</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢â¬Â¢</span><span><strong>Restricciones de juicio:</strong> êÂ«nada demasiado fuera de lo comêÂºnêÂ»</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Restricciones de proceso:</strong> «hay que seguir este formulario»</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Restricciones de aprobación:</strong> «necesita la aprobación de 3 direcciones»</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Restricciones de visibilidad:</strong> «no se lo muestres todavía al CEO»</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">•</span><span><strong>Restricciones de juicio:</strong> «nada demasiado fuera de lo común»</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-700 rounded-xl p-5 mb-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-3">Caso: Twitter y el lêÂ­mite de 140 caracteres</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t4-twitter">Jack Dorsey no estaba siendo minimalista por filosofêÂ­a. El lêÂ­mite era têÂ©cnico: los mensajes SMS tenêÂ­an 160 caracteres, y 20 estaban reservados para el nombre de usuario. La restricciêÂ³n creêÂ³ un nuevo formato de comunicaciêÂ³n, un nuevo lenguaje (êÂ«@êÂ», êÂ«#êÂ»), una nueva cultura. La restricciêÂ³n que parecêÂ­a limitante se convirtiêÂ³ en el producto. Cuando Twitter considerêÂ³ eliminar el lêÂ­mite en 2017, la reacciêÂ³n negativa fue tan grande que lo mantuvieron ê¢â¬â la comunidad habêÂ­a construido su identidad en torno a la restricciêÂ³n.</p>
+<h4 class="font-semibold text-white mb-3">Caso: Twitter y el límite de 140 caracteres</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t4-twitter">Jack Dorsey no estaba siendo minimalista por filosofía. El límite era técnico: los mensajes SMS tenían 160 caracteres, y 20 estaban reservados para el nombre de usuario. La restricción creó un nuevo formato de comunicación, un nuevo lenguaje («@», «#»), una nueva cultura. La restricción que parecía limitante se convirtió en el producto. Cuando Twitter consideró eliminar el límite en 2017, la reacción negativa fue tan grande que lo mantuvieron — la comunidad había construido su identidad en torno a la restricción.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Combinacao e recombinacao de ideias -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-7#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-7#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ê°Å¸ââ¬ CombinaciêÂ³n y recombinaciêÂ³n de ideas</h2>
+<h2 class="text-2xl font-bold">🔀 Combinación y recombinación de ideas</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-7-t5-p1">
-        "La creatividad es simplemente conectar puntos." La frase es de Steve Jobs, pero la idea no es nueva. El economista Joseph Schumpeter lo llamêÂ³ <strong class="text-blue-400">êÂ«destrucciêÂ³n creativaêÂ»</strong> el proceso en el que nuevas combinaciones de recursos existentes crean valor y, al mismo tiempo, vuelven obsoletos los arreglos anteriores. En el libro "The Nature of Technology", Brian Arthur demuestra que prêÂ¡cticamente toda tecnologêÂ­a nueva es una combinaciêÂ³n de tecnologêÂ­as existentes. El iPhone no inventêÂ³ la pantalla têÂ¡ctil, el smartphone, el reproductor de MP3 ni el GPS: los combinêÂ³ de una forma que ningêÂºn competidor habêÂ­a imaginado posible.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-7-t5-p1">
+        "La creatividad es simplemente conectar puntos." La frase es de Steve Jobs, pero la idea no es nueva. El economista Joseph Schumpeter lo llamó <strong class="text-blue-400">«destrucción creativa»</strong> el proceso en el que nuevas combinaciones de recursos existentes crean valor y, al mismo tiempo, vuelven obsoletos los arreglos anteriores. En el libro "The Nature of Technology", Brian Arthur demuestra que prácticamente toda tecnología nueva es una combinación de tecnologías existentes. El iPhone no inventó la pantalla táctil, el smartphone, el reproductor de MP3 ni el GPS: los combinó de una forma que ningún competidor había imaginado posible.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸âÂºê¯Â¸Â</span> MêÂ©todos de combinaciêÂ³n sistemêÂ¡tica
+<span class="mr-2">🗺️</span> Métodos de combinación sistemática
         </h3>
 <div class="space-y-4">
 <div>
-<h4 class="font-semibold text-white mb-1">MorfologêÂ­a de Zwicky</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t5-zwicky">Creado por el astrofêÂ­sico Fritz Zwicky en los aêÂ±os 1940, el mêÂ©todo construye una tabla cuyas columnas son las dimensiones del problema y cuyas filas son las opciones para cada dimensiêÂ³n. Al combinar sistemêÂ¡ticamente una opciêÂ³n de cada columna, exploras exhaustivamente el espacio de soluciones. Una tabla 5x4 genera 1.024 combinaciones potenciales. La mayorêÂ­a se descartarêÂ¡ rêÂ¡pidamente, pero algunas serêÂ¡n poco obvias y muy prometedoras.</p>
+<h4 class="font-semibold text-white mb-1">Morfología de Zwicky</h4>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t5-zwicky">Creado por el astrofísico Fritz Zwicky en los años 1940, el método construye una tabla cuyas columnas son las dimensiones del problema y cuyas filas son las opciones para cada dimensión. Al combinar sistemáticamente una opción de cada columna, exploras exhaustivamente el espacio de soluciones. Una tabla 5x4 genera 1.024 combinaciones potenciales. La mayoría se descartará rápidamente, pero algunas serán poco obvias y muy prometedoras.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-1">SCAMPER aplicado a combinaciones</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t5-scamper">El acrêÂ³nimo SCAMPER (Substitute, Combine, Adapt, Modify, Put to other use, Eliminate, Reverse) es una lista de operaciones creativas. La êÂ«CêÂ» de Combine es especialmente poderosa: oblêÂ­gate a combinar dos productos, servicios o ideas aparentemente no relacionados. Ej.: êÂ«êÂ¿Y si combinêÂ¡ramos Uber + suscripciêÂ³n mensual?êÂ» = Uber One. êÂ«êÂ¿Y si combinêÂ¡ramos LinkedIn + juegos?êÂ» = Duolingo for Business.</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t5-scamper">El acrónimo SCAMPER (Substitute, Combine, Adapt, Modify, Put to other use, Eliminate, Reverse) es una lista de operaciones creativas. La «C» de Combine es especialmente poderosa: oblígate a combinar dos productos, servicios o ideas aparentemente no relacionados. Ej.: «¿Y si combináramos Uber + suscripción mensual?» = Uber One. «¿Y si combináramos LinkedIn + juegos?» = Duolingo for Business.</p>
 </div>
 <div>
 <h4 class="font-semibold text-white mb-1">Entrada aleatoria (Edward de Bono)</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t5-random">Abre un diccionario en una pêÂ¡gina al azar, elige la primera palabra concreta y fuerza conexiones con tu problema. El estêÂ­mulo aleatorio interrumpe el patrêÂ³n de pensamiento habitual y activa asociaciones que no surgirêÂ­an de otra manera. Parece absurdo. Funciona.</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t5-random">Abre un diccionario en una página al azar, elige la primera palabra concreta y fuerza conexiones con tu problema. El estímulo aleatorio interrumpe el patrón de pensamiento habitual y activa asociaciones que no surgirían de otra manera. Parece absurdo. Funciona.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-4">
-<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Ejercicio: combinaciêÂ³n forzada</h3>
-<p class="text-neutral-300 text-sm mb-2">Anota 5 productos o servicios completamente ajenos a tu mercado. Para cada uno, pregunta: êÂ«êÂ¿QuêÂ© sabe hacer este producto que mi producto no sabe? êÂ¿CêÂ³mo podrêÂ­a importar este mecanismo?êÂ». Hazlo en 20 minutos. GenerarêÂ¡s al menos 2-3 ideas que no existen en el mercado.</p>
+<h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Ejercicio: combinación forzada</h3>
+<p class="text-neutral-300 text-sm mb-2">Anota 5 productos o servicios completamente ajenos a tu mercado. Para cada uno, pregunta: «¿Qué sabe hacer este producto que mi producto no sabe? ¿Cómo podría importar este mecanismo?». Hazlo en 20 minutos. Generarás al menos 2-3 ideas que no existen en el mercado.</p>
 </div>
 <div class="bg-dark-700 rounded-xl p-5 mb-6 border border-dark-600">
 <h4 class="font-semibold text-blue-400 mb-3">Datos: el valor de las redes densas de conocimiento</h4>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-7-t5-dados">La investigaciêÂ³n de Brian Uzzi (Northwestern) analizêÂ³ 17,9 millones de artêÂ­culos cientêÂ­ficos. Los artêÂ­culos con las citas mêÂ¡s "remotas" ê¢â¬âque combinaban referencias de campos distantesê¢â¬â tenêÂ­an una probabilidad 3x mayor de convertirse en grandes êÂ©xitos citados por otros campos. La innovaciêÂ³n mêÂ¡s relevante no surge de la profundidad en un solo dominio, sino de la amplitud que permite combinaciones no obvias.</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-7-t5-dados">La investigación de Brian Uzzi (Northwestern) analizó 17,9 millones de artículos científicos. Los artículos con las citas más "remotas" —que combinaban referencias de campos distantes— tenían una probabilidad 3x mayor de convertirse en grandes éxitos citados por otros campos. La innovación más relevante no surge de la profundidad en un solo dominio, sino de la amplitud que permite combinaciones no obvias.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Rotinas e ambientes que geram criatividade -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-7#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-7#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ê°Å¸Ââºê¯Â¸Â Rutinas y entornos que generan creatividad</h2>
+<h2 class="text-2xl font-bold">🏛️ Rutinas y entornos que generan creatividad</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-7-t6-p1">
-        No basta con tener los mêÂ©todos adecuados. La creatividad sistemêÂ¡tica necesita <strong class="text-blue-400">condiciones operativas</strong> ê¢â¬â rutinas individuales y entornos organizacionales que hagan de la producciêÂ³n de ideas originales una consecuencia natural del trabajo diario, no un evento especial que ocurre en talleres anuales.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-7-t6-p1">
+        No basta con tener los métodos adecuados. La creatividad sistemática necesita <strong class="text-blue-400">condiciones operativas</strong> — rutinas individuales y entornos organizacionales que hagan de la producción de ideas originales una consecuencia natural del trabajo diario, no un evento especial que ocurre en talleres anuales.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4">Rutinas de los profesionales mêÂ¡s creativos</h3>
-<p class="text-neutral-300 mb-4 text-sm" data-ARCKHÉ-block="m2-7-t6-rotinas">Mason Currey documentêÂ³ las rutinas de 161 artistas, escritores, cientêÂ­ficos y compositores creativos en "Daily Rituals". El patrêÂ³n que surgiêÂ³: la creatividad de alto nivel no proviene de maratones esporêÂ¡dicas, sino de <strong class="text-blue-400">bloques cortos y consistentes de trabajo profundo</strong>, generalmente por la maêÂ±ana, combinados con caminatas, lecturas variadas y perêÂ­odos deliberados sin trabajar (cuando ocurre el procesamiento inconsciente).</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-4">Rutinas de los profesionales más creativos</h3>
+<p class="text-neutral-300 mb-4 text-sm" data-inema-block="m2-7-t6-rotinas">Mason Currey documentó las rutinas de 161 artistas, escritores, científicos y compositores creativos en "Daily Rituals". El patrón que surgió: la creatividad de alto nivel no proviene de maratones esporádicas, sino de <strong class="text-blue-400">bloques cortos y consistentes de trabajo profundo</strong>, generalmente por la mañana, combinados con caminatas, lecturas variadas y períodos deliberados sin trabajar (cuando ocurre el procesamiento inconsciente).</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 <div class="bg-dark-800/60 rounded-lg p-3 text-center">
 <div class="text-xl font-bold text-blue-400 mb-1">3-4h</div>
-<div class="text-xs text-neutral-400">Tiempo promedio de trabajo creativo profundo por dêÂ­a (Tchaikovsky, Darwin, Dickens)</div>
+<div class="text-xs text-neutral-400">Tiempo promedio de trabajo creativo profundo por día (Tchaikovsky, Darwin, Dickens)</div>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-3 text-center">
 <div class="text-xl font-bold text-blue-400 mb-1">AM</div>
-<div class="text-xs text-neutral-400">El 72% de los creativos documentados trabajaba durante las primeras horas del dêÂ­a</div>
+<div class="text-xs text-neutral-400">El 72% de los creativos documentados trabajaba durante las primeras horas del día</div>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-3 text-center">
 <div class="text-xl font-bold text-blue-400 mb-1">Walk</div>
@@ -610,44 +609,44 @@
 </div>
 </div>
 </div>
-<h3 class="text-lg font-semibold text-white mb-4">DiseêÂ±o de entornos creativos</h3>
+<h3 class="text-lg font-semibold text-white mb-4">Diseño de entornos creativos</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5">
-<h4 class="font-bold text-emerald-400 mb-3">ê¢Åâ Entornos que estimulan</h4>
+<h4 class="font-bold text-emerald-400 mb-3">✓ Entornos que estimulan</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>PsicolêÂ³gicamente seguros (los errores = aprendizaje)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Diversidad cognitiva en el equipo</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Tiempo protegido para la exploraciêÂ³n (ej.: 20% Google)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>ExposiciêÂ³n a estêÂ­mulos externos variados</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">ê¢Åâ</span><span>Ruido ambiental moderado (65-70 dB, nivel de cafeterêÂ­a)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Psicológicamente seguros (los errores = aprendizaje)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Diversidad cognitiva en el equipo</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Tiempo protegido para la exploración (ej.: 20% Google)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Exposición a estímulos externos variados</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-0.5">✓</span><span>Ruido ambiental moderado (65-70 dB, nivel de cafetería)</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-bold text-red-400 mb-3">ê¢Åâ Entornos que bloquean</h4>
+<h4 class="font-bold text-red-400 mb-3">✗ Entornos que bloquean</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>Miedo al juicio o a las burlas</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>MêÂ©tricas exclusivas de corto plazo</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>Interrupciones constantes (espacio abierto ruidoso)</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>Homogeneidad de perfiles en el equipo</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">ê¢Åâ</span><span>Silencio absoluto (paradêÂ³jicamente, inhibidor)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Miedo al juicio o a las burlas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Métricas exclusivas de corto plazo</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Interrupciones constantes (espacio abierto ruidoso)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Homogeneidad de perfiles en el equipo</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-0.5">✗</span><span>Silencio absoluto (paradójicamente, inhibidor)</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-base font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Rituales de creatividad para equipos</h3>
+<h3 class="text-base font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Rituales de creatividad para equipos</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">ê¢â¬Â¢</span><span><strong>Morning Pages (Julia Cameron):</strong> 3 pêÂ¡ginas escritas sin censura al despertar. VacêÂ­a el ruido mental y activa conexiones latentes.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">ê¢â¬Â¢</span><span><strong>IncubaciêÂ³n deliberada:</strong> agenda un bloque para un êÂ«problema difêÂ­cilêÂ» y luego ve a hacer una tarea sencilla. El inconsciente trabaja mientras la mano ejecuta.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">ê¢â¬Â¢</span><span><strong>ReuniêÂ³n de polinizaciêÂ³n cruzada:</strong> una vez al mes, cada miembro comparte un aprendizaje de un dominio completamente distinto de su trabajo. 20 minutos cada uno.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">ê¢â¬Â¢</span><span><strong>Failure resume:</strong> el equipo documenta los fallos y lo que aprendiêÂ³. Normaliza el riesgo y crea una valiosa base de conocimiento negativo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">•</span><span><strong>Morning Pages (Julia Cameron):</strong> 3 páginas escritas sin censura al despertar. Vacía el ruido mental y activa conexiones latentes.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">•</span><span><strong>Incubación deliberada:</strong> agenda un bloque para un «problema difícil» y luego ve a hacer una tarea sencilla. El inconsciente trabaja mientras la mano ejecuta.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">•</span><span><strong>Reunión de polinización cruzada:</strong> una vez al mes, cada miembro comparte un aprendizaje de un dominio completamente distinto de su trabajo. 20 minutos cada uno.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-0.5">•</span><span><strong>Failure resume:</strong> el equipo documenta los fallos y lo que aprendió. Normaliza el riesgo y crea una valiosa base de conocimiento negativo.</span></li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
@@ -655,62 +654,62 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">ê°Å¸ââ¹</span> Resumen del mêÂ³dulo
+<span class="mr-3">📋</span> Resumen del módulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
 <strong class="text-white">La creatividad es un proceso, no un don</strong>
-<span class="text-neutral-400"> - Los insights surgen tras una preparaciêÂ³n sistemêÂ¡tica, no de la nada; el procesamiento inconsciente necesita insumos</span>
+<span class="text-neutral-400"> - Los insights surgen tras una preparación sistemática, no de la nada; el procesamiento inconsciente necesita insumos</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
 <strong class="text-white">TRIZ resuelve lo irresoluble</strong>
-<span class="text-neutral-400"> - 40 principios inventivos extraêÂ­dos de 400 mil patentes; usa la Matriz de contradicciones para identificar el camino correcto</span>
+<span class="text-neutral-400"> - 40 principios inventivos extraídos de 400 mil patentes; usa la Matriz de contradicciones para identificar el camino correcto</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
-<strong class="text-white">La naturaleza ya resolviêÂ³ tu problema</strong>
-<span class="text-neutral-400"> - La biomimêÂ©tica y las analogêÂ­as estructurales importan soluciones probadas por la evoluciêÂ³n para desafêÂ­os de ingenierêÂ­a y negocios</span>
+<strong class="text-white">La naturaleza ya resolvió tu problema</strong>
+<span class="text-neutral-400"> - La biomimética y las analogías estructurales importan soluciones probadas por la evolución para desafíos de ingeniería y negocios</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
 <strong class="text-white">Las restricciones son aliadas, no enemigas</strong>
-<span class="text-neutral-400"> - Las restricciones de recursos y tiempo activan el pensamiento lateral; las restricciones de proceso y aprobaciêÂ³n lo bloquean</span>
+<span class="text-neutral-400"> - Las restricciones de recursos y tiempo activan el pensamiento lateral; las restricciones de proceso y aprobación lo bloquean</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
-<strong class="text-white">InnovaciêÂ³n = recombinaciêÂ³n</strong>
-<span class="text-neutral-400"> - La morfologêÂ­a de Zwicky, SCAMPER y Random Input son herramientas para explorar sistemêÂ¡ticamente el espacio de combinaciones</span>
+<strong class="text-white">Innovación = recombinación</strong>
+<span class="text-neutral-400"> - La morfología de Zwicky, SCAMPER y Random Input son herramientas para explorar sistemáticamente el espacio de combinaciones</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
 <strong class="text-white">El entorno y la rutina determinan los resultados</strong>
-<span class="text-neutral-400"> - La seguridad psicolêÂ³gica, la diversidad cognitiva y los bloques diarios de trabajo profundo son mêÂ¡s poderosos que los talleres esporêÂ¡dicos</span>
+<span class="text-neutral-400"> - La seguridad psicológica, la diversidad cognitiva y los bloques diarios de trabajo profundo son más poderosos que los talleres esporádicos</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Siguiente mêÂ³dulo:</h3>
-<p class="text-neutral-300">2.8 - Prototipado rêÂ¡pido: del concepto a la prueba en horas, no meses</p>
+<h3 class="font-semibold text-blue-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">2.8 - Prototipado rápido: del concepto a la prueba en horas, no meses</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ê¢â Â Volver a la Ruta
+            ← Volver a la Ruta
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-8.html">
-            2.8 - Prototipado rêÂ¡pido
+            2.8 - Prototipado rápido
           </a>
 </div>
 </div>
@@ -719,7 +718,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovaciêÂ³n - 2026</p>
+<p>Cultura de innovación - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -765,8 +764,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') {
+      window.ARCKHÉ AI.init();
     }
   </script>
 </body>

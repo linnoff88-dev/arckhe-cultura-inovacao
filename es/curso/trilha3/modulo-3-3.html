@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
-<title>InnovaciêÂ³n abierta | Cultura de innovaciêÂ³n</title>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>Innovación abierta | Cultura de innovación</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -142,7 +142,7 @@
     }
   </style>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-inema-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -183,20 +183,19 @@
   ]
 }
   </script>
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha3/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha3/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha3/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha3/modulo-3-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha3/modulo-3-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha3/modulo-3-3.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸âÂ¡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -205,7 +204,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">TêÂ©cnicas</span>
+<span class="hidden sm:inline">Técnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
 <span class="sm:hidden">T3</span>
@@ -230,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-purple-400" href="index.html">Ruta 3</a>
 <span>/</span>
-<span class="text-purple-400">MêÂ³dulo 3.3</span>
+<span class="text-purple-400">Módulo 3.3</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸ÅÂ InnovaciêÂ³n abierta</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">CêÂ³mo innovar con el ecosistema: startups, universidades, socios y plataformas. El modelo de Henry Chesbrough que rompiêÂ³ con el laboratorio cerrado y transformêÂ³ la I+D corporativa.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.3</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🌐 Innovación abierta</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Cómo innovar con el ecosistema: startups, universidades, socios y plataformas. El modelo de Henry Chesbrough que rompió con el laboratorio cerrado y transformó la I+D corporativa.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">6</div>
@@ -260,19 +259,19 @@
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="3-3" data-inema-track="3">
 <!-- TOPICO 1: Conceito de Inovacao Aberta -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÅ¡ Concepto de innovaciêÂ³n abierta: inbound y outbound</h2>
+<h2 class="text-2xl font-bold">📚 Concepto de innovación abierta: inbound y outbound</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t1-p1">
-        En 2003, Henry Chesbrough publicêÂ³ <em>Open Innovation: The New Imperative for Creating and Profiting from Technology</em> y destruyêÂ³ un dogma de 50 aêÂ±os: que la innovaciêÂ³n de verdad solo ocurrêÂ­a dentro de laboratorios propios. El argumento era directo ê¢â¬â <strong class="text-purple-400">el conocimiento êÂºtil estêÂ¡ distribuido por el mundo, y ninguna empresa, por grande que sea, puede monopolizarlo</strong>. Intentar hacerlo todo internamente y, ademêÂ¡s de costoso, cada vez mêÂ¡s ingrato.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t1-p1">
+        En 2003, Henry Chesbrough publicó <em>Open Innovation: The New Imperative for Creating and Profiting from Technology</em> y destruyó un dogma de 50 años: que la innovación de verdad solo ocurría dentro de laboratorios propios. El argumento era directo — <strong class="text-purple-400">el conocimiento útil está distribuido por el mundo, y ninguna empresa, por grande que sea, puede monopolizarlo</strong>. Intentar hacerlo todo internamente y, además de costoso, cada vez más ingrato.
       </p>
 <!-- SVG: diagrama fan-out Inovacao Aberta inbound/outbound -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Diagrama de innovaciêÂ³n abierta: flujo inbound (el conocimiento externo entra en la empresa) y outbound (el conocimiento interno sale al mercado), con la empresa en el centro conectada con startups, universidades y socios" class="w-full h-auto" role="img" viewbox="0 0 860 320">
+<svg aria-label="Diagrama de innovación abierta: flujo inbound (el conocimiento externo entra en la empresa) y outbound (el conocimiento interno sale al mercado), con la empresa en el centro conectada con startups, universidades y socios" class="w-full h-auto" role="img" viewbox="0 0 860 320">
 <defs>
 <lineargradient id="m3-3-grad" x1="0" x2="1" y1="0" y2="1">
 <stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop>
@@ -301,13 +300,13 @@
 <!-- Fontes externas (esquerda - inbound) -->
 <rect class="wf-a" fill="#0e1b26" height="52" rx="10" stroke="#38bdf8" stroke-width="1.5" width="160" x="30" y="30"></rect>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="110" y="53">Startups</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="110" y="70">velocidad + disrupciêÂ³n</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="110" y="70">velocidad + disrupción</text>
 <rect class="wf-a" fill="#0e1b26" height="52" rx="10" stroke="#38bdf8" stroke-width="1.5" width="160" x="30" y="134"></rect>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="110" y="157">Universidades</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="110" y="174">I+D bêÂ¡sica</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="110" y="174">I+D básica</text>
 <rect class="wf-a" fill="#0e1b26" height="52" rx="10" stroke="#38bdf8" stroke-width="1.5" width="160" x="30" y="238"></rect>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="110" y="261">Proveedores</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="110" y="278">coinovaciêÂ³n</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="110" y="278">coinovación</text>
 <!-- Destinos externos (direita - outbound) -->
 <rect class="wf-a" fill="#1a1230" height="52" rx="10" stroke="#c084fc" stroke-width="1.5" width="160" x="670" y="30"></rect>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="750" y="53">Spin-offs</text>
@@ -333,46 +332,46 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-5">
-<h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê¢â â</span> InnovaciêÂ³n abierta inbound</h4>
-<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-3-t1-inbound">La empresa <strong>absorbe conocimiento externo</strong> para acelerar su propio desarrollo. TecnologêÂ­as licenciadas, talento externo, alianzas con startups, open source, desafêÂ­os publicados. La lêÂ³gica: si alguien ya resolviêÂ³ el problema, êÂ¿por quêÂ© reinventar la rueda?</p>
-<p class="text-xs text-neutral-400"><strong>Ejemplo:</strong> Procter &amp; Gamble con el programa Connect + Develop: el 50% de las innovaciones vino de fuera de la empresa (meta de Lafley, dêÂ©cada de 2000).</p>
+<h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">→</span> Innovación abierta inbound</h4>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-3-t1-inbound">La empresa <strong>absorbe conocimiento externo</strong> para acelerar su propio desarrollo. Tecnologías licenciadas, talento externo, alianzas con startups, open source, desafíos publicados. La lógica: si alguien ya resolvió el problema, ¿por qué reinventar la rueda?</p>
+<p class="text-xs text-neutral-400"><strong>Ejemplo:</strong> Procter &amp; Gamble con el programa Connect + Develop: el 50% de las innovaciones vino de fuera de la empresa (meta de Lafley, década de 2000).</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê¢â Â</span> InnovaciêÂ³n abierta outbound</h4>
-<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-3-t1-outbound">La empresa <strong>monetiza el conocimiento interno</strong> que no usa en el negocio principal. Patentes licenciadas, spin-offs, joint ventures, publicaciêÂ³n selectiva de investigaciones. La lêÂ³gica: la propiedad intelectual guardada en una bêÂ³veda no genera valor; es mejor cederla a quien la vaya a usar.</p>
-<p class="text-xs text-neutral-400"><strong>Ejemplo:</strong> IBM licencia mêÂ¡s de 3.000 patentes al aêÂ±o y genera miles de millones en regalêÂ­as por tecnologêÂ­as que no son centrales para su negocio principal.</p>
+<h4 class="font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">←</span> Innovación abierta outbound</h4>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-3-t1-outbound">La empresa <strong>monetiza el conocimiento interno</strong> que no usa en el negocio principal. Patentes licenciadas, spin-offs, joint ventures, publicación selectiva de investigaciones. La lógica: la propiedad intelectual guardada en una bóveda no genera valor; es mejor cederla a quien la vaya a usar.</p>
+<p class="text-xs text-neutral-400"><strong>Ejemplo:</strong> IBM licencia más de 3.000 patentes al año y genera miles de millones en regalías por tecnologías que no son centrales para su negocio principal.</p>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5 mb-6">
-<h4 class="font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Datos e investigaciêÂ³n</h4>
+<h4 class="font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">📊</span> Datos e investigación</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢â¬Â¢ <strong>78%</strong> de las empresas Fortune 500 tienen alguna iniciativa de innovaciêÂ³n abierta (Deloitte, 2023)</li>
-<li>ê¢â¬Â¢ Las empresas con programas estructurados de OI lanzan nuevos productos <strong>2,4x mêÂ¡s rêÂ¡pido</strong> que las cerradas (MIT Sloan, 2022)</li>
-<li>ê¢â¬Â¢ El costo promedio de I+D interno es <strong>3-5 veces mayor</strong> que el de las alianzas externas para el mismo resultado (BCG Innovation Survey)</li>
-<li>ê¢â¬Â¢ <strong>I+D intensiva en el modelo cerrado</strong> (p. ej., Xerox PARC) generaron tecnologêÂ­as que terceros monetizaron ê¢â¬â Ethernet, GUI, impresiêÂ³n lêÂ¡ser</li>
+<li>• <strong>78%</strong> de las empresas Fortune 500 tienen alguna iniciativa de innovación abierta (Deloitte, 2023)</li>
+<li>• Las empresas con programas estructurados de OI lanzan nuevos productos <strong>2,4x más rápido</strong> que las cerradas (MIT Sloan, 2022)</li>
+<li>• El costo promedio de I+D interno es <strong>3-5 veces mayor</strong> que el de las alianzas externas para el mismo resultado (BCG Innovation Survey)</li>
+<li>• <strong>I+D intensiva en el modelo cerrado</strong> (p. ej., Xerox PARC) generaron tecnologías que terceros monetizaron — Ethernet, GUI, impresión láser</li>
 </ul>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Corporate Venturing e CVC -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ê°Å¸âË Corporate Venturing y CVC</h2>
+<h2 class="text-2xl font-bold">📈 Corporate Venturing y CVC</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p1">
-        Corporate Venture Capital (CVC) es el instrumento mêÂ¡s sofisticado de innovaciêÂ³n abierta inbound. La empresa invierte capital en startups externas para obtener <strong class="text-purple-400">retorno financiero Y acceso estratêÂ©gico</strong> a tecnologêÂ­as, mercados y talentos. No es filantropêÂ­a ni patrocinio: es una posiciêÂ³n de opciêÂ³n para el futuro. El CVC moderno evolucionêÂ³ de un simple "vamos a invertir en startups" a un sistema integrado de inteligencia competitiva.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t2-p1">
+        Corporate Venture Capital (CVC) es el instrumento más sofisticado de innovación abierta inbound. La empresa invierte capital en startups externas para obtener <strong class="text-purple-400">retorno financiero Y acceso estratégico</strong> a tecnologías, mercados y talentos. No es filantropía ni patrocinio: es una posición de opción para el futuro. El CVC moderno evolucionó de un simple "vamos a invertir en startups" a un sistema integrado de inteligencia competitiva.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-5 flex items-center">
-<span class="mr-2">ê°Å¸â¢Â</span> EvoluciêÂ³n del Corporate Venturing
+<span class="mr-2">🕐</span> Evolución del Corporate Venturing
         </h3>
 <div class="space-y-5">
 <div class="flex items-start space-x-4">
@@ -380,8 +379,8 @@
 <span class="text-purple-400 font-bold text-sm">1</span>
 </div>
 <div>
-<h4 class="font-semibold text-purple-400 mb-1">CVC pasivo (dêÂ©cada de 1990)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t2-cvc1">InversiêÂ³n minoritaria en startups, sin integraciêÂ³n con el negocio. Objetivo principal: retorno financiero. Resultado têÂ­pico: la startup crece, pero la gran empresa no aprende nada. Modelo discontinuado en la mayorêÂ­a de los casos tras el estallido de la burbuja puntocom.</p>
+<h4 class="font-semibold text-purple-400 mb-1">CVC pasivo (década de 1990)</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-3-t2-cvc1">Inversión minoritaria en startups, sin integración con el negocio. Objetivo principal: retorno financiero. Resultado típico: la startup crece, pero la gran empresa no aprende nada. Modelo discontinuado en la mayoría de los casos tras el estallido de la burbuja puntocom.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -389,8 +388,8 @@
 <span class="text-purple-400 font-bold text-sm">2</span>
 </div>
 <div>
-<h4 class="font-semibold text-purple-400 mb-1">CVC estratêÂ©gico (dêÂ©cada de 2010)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t2-cvc2">InversiêÂ³n vinculada a tesis estratêÂ©gicas: êÂ«quiero aprender sobre la tecnologêÂ­a XêÂ» o êÂ«quiero acceder al mercado YêÂ». Intel Capital, Google Ventures, Salesforce Ventures. La inversiêÂ³n estêÂ¡ condicionada a la colaboraciêÂ³n comercial o tecnolêÂ³gica. La startup gana dinero + un cliente/canales de distribuciêÂ³n. La corporaciêÂ³n gana inteligencia + una opciêÂ³n de adquisiciêÂ³n.</p>
+<h4 class="font-semibold text-purple-400 mb-1">CVC estratégico (década de 2010)</h4>
+<p class="text-sm text-neutral-300" data-inema-block="m3-3-t2-cvc2">Inversión vinculada a tesis estratégicas: «quiero aprender sobre la tecnología X» o «quiero acceder al mercado Y». Intel Capital, Google Ventures, Salesforce Ventures. La inversión está condicionada a la colaboración comercial o tecnológica. La startup gana dinero + un cliente/canales de distribución. La corporación gana inteligencia + una opción de adquisición.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -399,118 +398,118 @@
 </div>
 <div>
 <h4 class="font-semibold text-purple-400 mb-1">Ecosistema integrado (actual)</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t2-cvc3">CVC como capa de un sistema mêÂ¡s amplio: aceleradora propia + CVC + programa de M&amp;A + centro de innovaciêÂ³n. Natura &amp;Co, ItaêÂº BBA, Embraer X. La startup no es solo una inversiêÂ³n: es un laboratorio externo. Si valida la idea, se adquiere. Si no, se aprendiêÂ³ a bajo costo.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-3-t2-cvc3">CVC como capa de un sistema más amplio: aceleradora propia + CVC + programa de M&amp;A + centro de innovación. Natura &amp;Co, Itaú BBA, Embraer X. La startup no es solo una inversión: es un laboratorio externo. Si valida la idea, se adquiere. Si no, se aprendió a bajo costo.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5">
-<h4 class="font-bold text-emerald-400 mb-3">ê¢Åâ CVC que funciona</h4>
+<h4 class="font-bold text-emerald-400 mb-3">✓ CVC que funciona</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Tesis clara: quêÂ© tecnologêÂ­as/mercados queremos entender</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Equipo dedicado con autonomêÂ­a para decidir (no necesita 5 aprobaciones)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>SLA de respuesta rêÂ¡pido para startups (mêÂ¡ximo 4 semanas para decidir)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Mecanismo de transferencia del aprendizaje al negocio principal (reuniones, talleres)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Criterios de salida (adquisiciêÂ³n, desinversiêÂ³n) predefinidos</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Tesis clara: qué tecnologías/mercados queremos entender</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Equipo dedicado con autonomía para decidir (no necesita 5 aprobaciones)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>SLA de respuesta rápido para startups (máximo 4 semanas para decidir)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Mecanismo de transferencia del aprendizaje al negocio principal (reuniones, talleres)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Criterios de salida (adquisición, desinversión) predefinidos</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-bold text-red-400 mb-3">ê¢Åâ CVC que falla</h4>
+<h4 class="font-bold text-red-400 mb-3">✗ CVC que falla</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Creado para êÂ«parecer innovadorêÂ» ante la prensa y la competencia</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Equipo de CVC sin acceso al nivel C para cerrar alianzas comerciales</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Las startups en las que se invierte no logran venderle a la propia empresa inversora</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Conflicto de intereses: la startup revela propiedad intelectual y pierde ventaja competitiva</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>MêÂ©trica equivocada: evaluar CVC con el mismo ROI que el private equity tradicional</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Creado para «parecer innovador» ante la prensa y la competencia</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Equipo de CVC sin acceso al nivel C para cerrar alianzas comerciales</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Las startups en las que se invierte no logran venderle a la propia empresa inversora</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Conflicto de intereses: la startup revela propiedad intelectual y pierde ventaja competitiva</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Métrica equivocada: evaluar CVC con el mismo ROI que el private equity tradicional</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: Parcerias com Startups e Scaleups -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ¥ Alianzas con startups y scaleups</h2>
+<h2 class="text-2xl font-bold">👥 Alianzas con startups y scaleups</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t3-p1">
-        La alianza con startups no se trata de ser êÂ«coolêÂ» ni de aparecer en el ranking de innovaciêÂ³n. Se trata de <strong class="text-purple-400">acceder a velocidad, tecnologêÂ­a y modelos de negocio que la gran empresa no puede crear internamente</strong> en el tiempo necesario. El desafêÂ­o no es encontrar startups, sino estructurar la relaciêÂ³n para que genere valor real para ambas partes sin matar a la startup en el proceso.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t3-p1">
+        La alianza con startups no se trata de ser «cool» ni de aparecer en el ranking de innovación. Se trata de <strong class="text-purple-400">acceder a velocidad, tecnología y modelos de negocio que la gran empresa no puede crear internamente</strong> en el tiempo necesario. El desafío no es encontrar startups, sino estructurar la relación para que genere valor real para ambas partes sin matar a la startup en el proceso.
       </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸â¢Â</span> Los 4 modelos de asociaciêÂ³n
+<span class="mr-2">🕐</span> Los 4 modelos de asociación
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
 <h4 class="text-sm font-semibold text-purple-400 mb-2">1. Cliente/Proveedor</h4>
-<p class="text-xs text-neutral-300">La empresa compra el producto/servicio de la startup. El modelo mêÂ¡s simple. La startup obtiene ingresos y una referencia. La empresa obtiene una soluciêÂ³n rêÂ¡pida. Riesgo: dependencia de un proveedor frêÂ¡gil.</p>
+<p class="text-xs text-neutral-300">La empresa compra el producto/servicio de la startup. El modelo más simple. La startup obtiene ingresos y una referencia. La empresa obtiene una solución rápida. Riesgo: dependencia de un proveedor frágil.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">2. CodiseêÂ±o</h4>
-<p class="text-xs text-neutral-300">Desarrollan conjuntamente una soluciêÂ³n. La empresa aporta un problema real + datos + distribuciêÂ³n. La startup aporta tecnologêÂ­a + velocidad. La divisiêÂ³n de IP se acuerda de antemano. MêÂ¡s complejo, mêÂ¡s valor.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">2. Codiseño</h4>
+<p class="text-xs text-neutral-300">Desarrollan conjuntamente una solución. La empresa aporta un problema real + datos + distribución. La startup aporta tecnología + velocidad. La división de IP se acuerda de antemano. Más complejo, más valor.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">3. Canal/DistribuciêÂ³n</h4>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">3. Canal/Distribución</h4>
 <p class="text-xs text-neutral-300">La empresa distribuye el producto de la startup a su base de clientes. O la startup lo distribuye a un mercado al que la empresa no llega. Sinergia entre la base instalada y la agilidad.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600">
-<h4 class="text-sm font-semibold text-purple-400 mb-2">4. Programa de aceleraciêÂ³n</h4>
-<p class="text-xs text-neutral-300">La empresa organiza una aceleradora (ej.: Wayra de TelefêÂ³nica, Liga Ventures). Las startups reciben mentorêÂ­a, recursos y acceso a clientes. La empresa obtiene un flujo de tecnologêÂ­as y una opciêÂ³n de inversiêÂ³n/adquisiciêÂ³n.</p>
+<h4 class="text-sm font-semibold text-purple-400 mb-2">4. Programa de aceleración</h4>
+<p class="text-xs text-neutral-300">La empresa organiza una aceleradora (ej.: Wayra de Telefónica, Liga Ventures). Las startups reciben mentoría, recursos y acceso a clientes. La empresa obtiene un flujo de tecnologías y una opción de inversión/adquisición.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">ê°Å¸âÂ¡</span> El acuerdo del piloto: cêÂ³mo estructurarlo
+<span class="mr-2">💡</span> El acuerdo del piloto: cómo estructurarlo
         </h3>
-<p class="text-neutral-300 text-sm mb-3" data-ARCKHÉ-block="m3-3-t3-piloto">El mayor cuello de botella de la alianza es el piloto eterno: la startup pasa 12 meses êÂ«en pilotoêÂ» sin compra, sin expansiêÂ³n y sin una cancelaciêÂ³n formal. Esto acaba con la startup y la relaciêÂ³n. La soluciêÂ³n es el <strong class="text-white">Acuerdo de piloto estructurado</strong>:</p>
+<p class="text-neutral-300 text-sm mb-3" data-inema-block="m3-3-t3-piloto">El mayor cuello de botella de la alianza es el piloto eterno: la startup pasa 12 meses «en piloto» sin compra, sin expansión y sin una cancelación formal. Esto acaba con la startup y la relación. La solución es el <strong class="text-white">Acuerdo de piloto estructurado</strong>:</p>
 <ul class="space-y-1 text-neutral-300 text-sm">
-<li>ê¢â¬Â¢ DuraciêÂ³n fija: 60-90 dêÂ­as, nunca abierta</li>
-<li>ê¢â¬Â¢ MêÂ©trica de êÂ©xito predefinida: "si ocurre X, compramos"</li>
-<li>ê¢â¬Â¢ Sponsor interno con poder de decisiêÂ³n de compra (no solo del piloto)</li>
-<li>ê¢â¬Â¢ Presupuesto de continuidad ya aprobado en principio</li>
-<li>ê¢â¬Â¢ Salida clara: si no funciona, la empresa permite que la startup siga adelante</li>
+<li>• Duración fija: 60-90 días, nunca abierta</li>
+<li>• Métrica de éxito predefinida: "si ocurre X, compramos"</li>
+<li>• Sponsor interno con poder de decisión de compra (no solo del piloto)</li>
+<li>• Presupuesto de continuidad ya aprobado en principio</li>
+<li>• Salida clara: si no funciona, la empresa permite que la startup siga adelante</li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
 <h3 class="text-lg font-semibold text-white mb-3 flex items-center">
-<span class="mr-2">ê°Å¸â¡Â§ê°Å¸â¡Â·</span> Casos brasileêÂ±os
+<span class="mr-2">🇧🇷</span> Casos brasileños
         </h3>
 <div class="space-y-3 text-sm text-neutral-300">
-<div><strong class="text-purple-400">Bradesco InovaBra:</strong> aceleradora + CVC + hub fêÂ­sico. +300 startups aceleradas. Resultados: Bitz (cartera digital) naciêÂ³ de este ecosistema.</div>
-<div><strong class="text-purple-400">Embraer X:</strong> programa de asociaciêÂ³n con startups de movilidad aêÂ©rea. Resultado: Eve Air Mobility ê¢â¬â spin-off que saliêÂ³ a bolsa mediante un SPAC por 2 bi dêÂ³lares.</div>
-<div><strong class="text-purple-400">Magazine Luiza (Magalu):</strong> programa Parceiro Magalu para startups de logêÂ­stica/fintech. IntegraciêÂ³n directa con la plataforma. Resultado: ecosistema de sellers + soluciones financieras.</div>
+<div><strong class="text-purple-400">Bradesco InovaBra:</strong> aceleradora + CVC + hub físico. +300 startups aceleradas. Resultados: Bitz (cartera digital) nació de este ecosistema.</div>
+<div><strong class="text-purple-400">Embraer X:</strong> programa de asociación con startups de movilidad aérea. Resultado: Eve Air Mobility — spin-off que salió a bolsa mediante un SPAC por 2 bi dólares.</div>
+<div><strong class="text-purple-400">Magazine Luiza (Magalu):</strong> programa Parceiro Magalu para startups de logística/fintech. Integración directa con la plataforma. Resultado: ecosistema de sellers + soluciones financieras.</div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Universidades, P&D e Editais -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ê°Å¸ÂÂ« Universidades, I+D y convocatorias</h2>
+<h2 class="text-2xl font-bold">🏫 Universidades, I+D y convocatorias</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t4-p1">
-        La investigaciêÂ³n universitaria es el activo menos aprovechado de la innovaciêÂ³n abierta en Brasil. Mientras el modelo de <strong class="text-purple-400">triple hêÂ©lice</strong> (gobierno + empresa + universidad), descrito por Henry Etzkowitz y Loet Leydesdorff, funciona bien en EE. UU., Alemania e Israel; en Brasil, la brecha es estructural: los investigadores no saben cêÂ³mo llegar a las empresas y las empresas no saben cêÂ³mo absorber la investigaciêÂ³n bêÂ¡sica. Pero quien aprende a desenvolverse en este ecosistema obtiene una ventaja competitiva duradera.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t4-p1">
+        La investigación universitaria es el activo menos aprovechado de la innovación abierta en Brasil. Mientras el modelo de <strong class="text-purple-400">triple hélice</strong> (gobierno + empresa + universidad), descrito por Henry Etzkowitz y Loet Leydesdorff, funciona bien en EE. UU., Alemania e Israel; en Brasil, la brecha es estructural: los investigadores no saben cómo llegar a las empresas y las empresas no saben cómo absorber la investigación básica. Pero quien aprende a desenvolverse en este ecosistema obtiene una ventaja competitiva duradera.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-5 flex items-center">
-<span class="mr-2">ê°Å¸âÅ¡</span> Mecanismos de colaboraciêÂ³n entre universidades y empresas
+<span class="mr-2">📚</span> Mecanismos de colaboración entre universidades y empresas
         </h3>
 <div class="space-y-4">
 <div class="flex items-start space-x-4">
@@ -519,7 +518,7 @@
 </div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">Contratos directos de I+D</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t4-pd">La empresa financia una investigaciêÂ³n especêÂ­fica en un laboratorio universitario. Define el problema y la universidad elige el mêÂ©todo. Acceso a los resultados mediante contrato. Funciona mejor para problemas têÂ©cnicos bien definidos (materiales, procesos, farmacêÂ©utica). Plazo têÂ­pico: 12-36 meses.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-3-t4-pd">La empresa financia una investigación específica en un laboratorio universitario. Define el problema y la universidad elige el método. Acceso a los resultados mediante contrato. Funciona mejor para problemas técnicos bien definidos (materiales, procesos, farmacéutica). Plazo típico: 12-36 meses.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -528,7 +527,7 @@
 </div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">Convocatorias FAPESP, CNPq, EMBRAPII</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t4-editais">El gobierno subsidia parte del costo de la I+D colaborativa. FAPESP PITE (AsociaciêÂ³n para la InnovaciêÂ³n TecnolêÂ³gica): la empresa aporta el 50 % y FAPESP cubre el 50 %. EMBRAPII: subsidia hasta 1/3 del proyecto. Resultado: la empresa accede a investigaciêÂ³n universitaria de vanguardia con un descuento del 50 % y la IP protegida.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-3-t4-editais">El gobierno subsidia parte del costo de la I+D colaborativa. FAPESP PITE (Asociación para la Innovación Tecnológica): la empresa aporta el 50 % y FAPESP cubre el 50 %. EMBRAPII: subsidia hasta 1/3 del proyecto. Resultado: la empresa accede a investigación universitaria de vanguardia con un descuento del 50 % y la IP protegida.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -537,61 +536,61 @@
 </div>
 <div class="flex-1">
 <h4 class="font-semibold text-purple-400 mb-1">Programas de residencia corporativa</h4>
-<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-3-t4-res">Los investigadores pasan 6-12 meses integrados en la empresa. La empresa aprende el lenguaje acadêÂ©mico y el investigador aprende el lenguaje del negocio. Modelos como el MIT Industrial Liaison Program y el Stanford Center for Professional Development. En Brasil, algunas empresas como Petrobras y Embrapa tienen formatos similares.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-3-t4-res">Los investigadores pasan 6-12 meses integrados en la empresa. La empresa aprende el lenguaje académico y el investigador aprende el lenguaje del negocio. Modelos como el MIT Industrial Liaison Program y el Stanford Center for Professional Development. En Brasil, algunas empresas como Petrobras y Embrapa tienen formatos similares.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">ê°Å¸âÂ¡</span> CêÂ³mo empezar sin burocracia
+<span class="mr-2">💡</span> Cómo empezar sin burocracia
         </h3>
-<p class="text-neutral-300 text-sm mb-3">No empieces por las convocatorias: empieza por las personas. El camino mêÂ¡s rêÂ¡pido:</p>
+<p class="text-neutral-300 text-sm mb-3">No empieces por las convocatorias: empieza por las personas. El camino más rápido:</p>
 <ol class="space-y-2 text-neutral-300 text-sm">
-<li><strong class="text-white">1.</strong> Identifica 2-3 laboratorios de referencia en tu sector (USP, UNICAMP, UFMG, POLI). Usa Google Scholar para encontrar a los investigadores mêÂ¡s citados en tu problema.</li>
-<li><strong class="text-white">2.</strong> Ponte en contacto directo con el investigador (no con el rectorado). InvêÂ­talo a visitar la empresa.</li>
-<li><strong class="text-white">3.</strong> Empieza con un proyecto pequeêÂ±o: un trabajo de fin de carrera o una disertaciêÂ³n patrocinada (R$ 20-50k). AprenderêÂ¡s el proceso sin riesgo.</li>
+<li><strong class="text-white">1.</strong> Identifica 2-3 laboratorios de referencia en tu sector (USP, UNICAMP, UFMG, POLI). Usa Google Scholar para encontrar a los investigadores más citados en tu problema.</li>
+<li><strong class="text-white">2.</strong> Ponte en contacto directo con el investigador (no con el rectorado). Invítalo a visitar la empresa.</li>
+<li><strong class="text-white">3.</strong> Empieza con un proyecto pequeño: un trabajo de fin de carrera o una disertación patrocinada (R$ 20-50k). Aprenderás el proceso sin riesgo.</li>
 <li><strong class="text-white">4.</strong> Si funciona, escala a FAPESP PITE o a un contrato de I+D mayor.</li>
 </ol>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Crowdsourcing, Plataformas e Desafios Abertos -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ê°Å¸ÅÂ Crowdsourcing, plataformas y desafêÂ­os abiertos</h2>
+<h2 class="text-2xl font-bold">🌐 Crowdsourcing, plataformas y desafíos abiertos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t5-p1">
-        El crowdsourcing de innovaciêÂ³n es el acto de <strong class="text-purple-400">publicar un problema para que el mundo lo resuelva</strong>. El concepto fue popularizado por Jeff Howe en Wired Magazine en 2006 y evolucionêÂ³ de simples concursos de diseêÂ±o a sofisticadas plataformas de resoluciêÂ³n colaborativa de problemas. La premisa de Chesbrough tambiêÂ©n se aplica aquêÂ­: si el conocimiento estêÂ¡ distribuido, quien resuelva tu problema mêÂ¡s difêÂ­cil podrêÂ­a estar en Singapur, en el interior de MaranhêÂ£o o en el garaje de un estudiante de ingenierêÂ­a.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t5-p1">
+        El crowdsourcing de innovación es el acto de <strong class="text-purple-400">publicar un problema para que el mundo lo resuelva</strong>. El concepto fue popularizado por Jeff Howe en Wired Magazine en 2006 y evolucionó de simples concursos de diseño a sofisticadas plataformas de resolución colaborativa de problemas. La premisa de Chesbrough también se aplica aquí: si el conocimiento está distribuido, quien resuelva tu problema más difícil podría estar en Singapur, en el interior de Maranhão o en el garaje de un estudiante de ingeniería.
       </p>
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-3">ê°Å¸Ââ  Plataformas de premios</h4>
-<p class="text-sm text-neutral-300 mb-2" data-ARCKHÉ-block="m3-3-t5-premio">InnoCentive, HeroX, Kaggle. La empresa publica un desafêÂ­o têÂ©cnico con un premio en efectivo. Solvers de todo el mundo compiten. La empresa solo paga por la soluciêÂ³n que funciona. ROI têÂ­pico: 10-50x frente a I+D interno (MIT, 2019).</p>
-<p class="text-xs text-neutral-400"><strong>Caso:</strong> La NASA usêÂ³ InnoCentive para resolver un problema de predicciêÂ³n de radiaciêÂ³n solar. Lo resolviêÂ³ un mêÂ©dico jubilado sin formaciêÂ³n en astrofêÂ­sica.</p>
+<h4 class="font-semibold text-purple-400 mb-3">🏆 Plataformas de premios</h4>
+<p class="text-sm text-neutral-300 mb-2" data-inema-block="m3-3-t5-premio">InnoCentive, HeroX, Kaggle. La empresa publica un desafío técnico con un premio en efectivo. Solvers de todo el mundo compiten. La empresa solo paga por la solución que funciona. ROI típico: 10-50x frente a I+D interno (MIT, 2019).</p>
+<p class="text-xs text-neutral-400"><strong>Caso:</strong> La NASA usó InnoCentive para resolver un problema de predicción de radiación solar. Lo resolvió un médico jubilado sin formación en astrofísica.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-3">ê°Å¸âË Hackathons corporativos</h4>
-<p class="text-sm text-neutral-300 mb-2" data-ARCKHÉ-block="m3-3-t5-hack">48-72 horas, un problema real y un prototipo como entrega. Funciona para la innovaciêÂ³n de productos digitales, procesos internos y nuevos modelos de negocio. El error clêÂ¡sico: un hackathon atractivo, sin ningêÂºn resultado implementado. La soluciêÂ³n: comprometer de antemano un presupuesto de implementaciêÂ³n para los 3 primeros lugares.</p>
-<p class="text-xs text-neutral-400"><strong>Caso:</strong> Santander Hackathon Brasil ê¢â¬â la soluciêÂ³n ganadora se convirtiêÂ³ en un producto real (Santander Empresas digital) en 8 meses.</p>
+<h4 class="font-semibold text-purple-400 mb-3">📈 Hackathons corporativos</h4>
+<p class="text-sm text-neutral-300 mb-2" data-inema-block="m3-3-t5-hack">48-72 horas, un problema real y un prototipo como entrega. Funciona para la innovación de productos digitales, procesos internos y nuevos modelos de negocio. El error clásico: un hackathon atractivo, sin ningún resultado implementado. La solución: comprometer de antemano un presupuesto de implementación para los 3 primeros lugares.</p>
+<p class="text-xs text-neutral-400"><strong>Caso:</strong> Santander Hackathon Brasil — la solución ganadora se convirtió en un producto real (Santander Empresas digital) en 8 meses.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h4 class="font-semibold text-purple-400 mb-3">ê°Å¸ÅÅ¾ CêÂ³digo abierto estratêÂ©gico</h4>
-<p class="text-sm text-neutral-300 mb-2" data-ARCKHÉ-block="m3-3-t5-oss">Liberar tecnologêÂ­a interna como cêÂ³digo abierto para atraer contribuciones externas y crear un estêÂ¡ndar de mercado. Google con Android y TensorFlow, Netflix con Chaos Monkey, Meta con React. La empresa pierde la exclusividad, pero gana un ecosistema.</p>
-<p class="text-xs text-neutral-400"><strong>LêÂ³gica:</strong> Si muchos actores adoptan tu tecnologêÂ­a, têÂº defines el estêÂ¡ndar. Quien define el estêÂ¡ndar no paga regalêÂ­as ê¢â¬â las recibe.</p>
+<h4 class="font-semibold text-purple-400 mb-3">🌞 Código abierto estratégico</h4>
+<p class="text-sm text-neutral-300 mb-2" data-inema-block="m3-3-t5-oss">Liberar tecnología interna como código abierto para atraer contribuciones externas y crear un estándar de mercado. Google con Android y TensorFlow, Netflix con Chaos Monkey, Meta con React. La empresa pierde la exclusividad, pero gana un ecosistema.</p>
+<p class="text-xs text-neutral-400"><strong>Lógica:</strong> Si muchos actores adoptan tu tecnología, tú defines el estándar. Quien define el estándar no paga regalías — las recibe.</p>
 </div>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸ââ¹</span> CuêÂ¡ndo usar cada modalidad
+<span class="mr-2">📋</span> Cuándo usar cada modalidad
         </h3>
 <div class="overflow-x-auto">
 <table class="w-full text-sm">
@@ -605,7 +604,7 @@
 <tbody class="text-neutral-300 divide-y divide-dark-600">
 <tr>
 <td class="py-2 pr-4 font-medium">Plataforma de premios</td>
-<td class="py-2 pr-4">TêÂ©cnico, definible, con una mêÂ©trica clara</td>
+<td class="py-2 pr-4">Técnico, definible, con una métrica clara</td>
 <td class="py-2">Medio (premio)</td>
 </tr>
 <tr>
@@ -615,11 +614,11 @@
 </tr>
 <tr>
 <td class="py-2 pr-4 font-medium">Open source</td>
-<td class="py-2 pr-4">Infraestructura, plataforma, estêÂ¡ndar</td>
+<td class="py-2 pr-4">Infraestructura, plataforma, estándar</td>
 <td class="py-2">Alto (inicial)</td>
 </tr>
 <tr>
-<td class="py-2 pr-4 font-medium">Co-creaciêÂ³n con usuarios</td>
+<td class="py-2 pr-4 font-medium">Co-creación con usuarios</td>
 <td class="py-2 pr-4">Experiencia, producto de consumo</td>
 <td class="py-2">Bajo</td>
 </tr>
@@ -628,90 +627,90 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Armadilhas -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Trampas: sêÂ­ndrome de êÂ«no inventado aquêÂ­êÂ» y propiedad intelectual</h2>
+<h2 class="text-2xl font-bold">⚠️ Trampas: síndrome de «no inventado aquí» y propiedad intelectual</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t6-p1">
-        La innovaciêÂ³n abierta falla en silencio. No hay un momento dramêÂ¡tico de colapso: simplemente no ocurre, porque la organizaciêÂ³n tiene anticuerpos contra lo que viene de afuera. El mêÂ¡s famoso de esos anticuerpos es la <strong class="text-purple-400">sêÂ­ndrome de "No Inventado AquêÂ­" (NIH ê¢â¬â Not Invented Here)</strong>, documentada por primera vez por Katz y Allen en MIT Sloan Management Review en 1982. El otro es la gestiêÂ³n ingenua de la propiedad intelectual, que genera mêÂ¡s litigios que valor.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t6-p1">
+        La innovación abierta falla en silencio. No hay un momento dramático de colapso: simplemente no ocurre, porque la organización tiene anticuerpos contra lo que viene de afuera. El más famoso de esos anticuerpos es la <strong class="text-purple-400">síndrome de "No Inventado Aquí" (NIH — Not Invented Here)</strong>, documentada por primera vez por Katz y Allen en MIT Sloan Management Review en 1982. El otro es la gestión ingenua de la propiedad intelectual, que genera más litigios que valor.
       </p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸Å¡Â«</span> SêÂ­ndrome NIH: cêÂ³mo identificarlo y tratarlo
+<span class="mr-2">🚫</span> Síndrome NIH: cómo identificarlo y tratarlo
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-3-t6-nih">La NIH no es una resistencia consciente. Es un sesgo cognitivo: las personas sobreestiman el valor de lo que crearon y subestiman lo que vino de fuera. Los equipos de I+D con una larga trayectoria de êÂ©xito son los mêÂ¡s afectados. Manifestaciones têÂ­picas:</p>
+<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-3-t6-nih">La NIH no es una resistencia consciente. Es un sesgo cognitivo: las personas sobreestiman el valor de lo que crearon y subestiman lo que vino de fuera. Los equipos de I+D con una larga trayectoria de éxito son los más afectados. Manifestaciones típicas:</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <div class="space-y-3">
-<h4 class="text-sm font-semibold text-red-400">SeêÂ±ales de alerta</h4>
+<h4 class="text-sm font-semibold text-red-400">Señales de alerta</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Esto es muy sencillo, podemos hacerlo mejor internamente"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"La startup no entiende las particularidades de nuestro sector"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Criterios de evaluaciêÂ³n mêÂ¡s estrictos para las soluciones externas que para las internas</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Equipos de I+D que frenan la compra de soluciones que êÂ«compitenêÂ» con su hoja de ruta</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Esto es muy sencillo, podemos hacerlo mejor internamente"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"La startup no entiende las particularidades de nuestro sector"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Criterios de evaluación más estrictos para las soluciones externas que para las internas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Equipos de I+D que frenan la compra de soluciones que «compiten» con su hoja de ruta</span></li>
 </ul>
 </div>
 <div class="space-y-3">
-<h4 class="text-sm font-semibold text-emerald-400">CêÂ³mo superar</h4>
+<h4 class="text-sm font-semibold text-emerald-400">Cómo superar</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Reconocer el NIH como un riesgo de negocio (no una debilidad cultural)</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Incluir êÂ«soluciones externas evaluadasêÂ» como mêÂ©trica del equipo de I+D</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Crear roles de êÂ«explorador de tecnologêÂ­aêÂ» con incentivos para traer lo mejor de afuera</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Celebrar los casos exitosos de adopciêÂ³n externa al igual que la innovaciêÂ³n interna</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Reconocer el NIH como un riesgo de negocio (no una debilidad cultural)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Incluir «soluciones externas evaluadas» como métrica del equipo de I+D</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Crear roles de «explorador de tecnología» con incentivos para traer lo mejor de afuera</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Celebrar los casos exitosos de adopción externa al igual que la innovación interna</span></li>
 </ul>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ê¢Å¡â</span> Propiedad intelectual en la innovaciêÂ³n abierta
+<span class="mr-2">⚖</span> Propiedad intelectual en la innovación abierta
         </h3>
-<p class="text-neutral-300 text-sm mb-4" data-ARCKHÉ-block="m3-3-t6-ip">El mayor temor de las empresas en la innovaciêÂ³n abierta es perder la IP. El mayor temor de las startups es que les roben la IP. Ambos temores son legêÂ­timos y, con frecuencia, se abordan mal. Chesbrough sostiene que la IP debe verse como <strong class="text-white">activo que necesita circular</strong>, no como una fortaleza que hay que defender. La propiedad intelectual inactiva no genera retorno.</p>
+<p class="text-neutral-300 text-sm mb-4" data-inema-block="m3-3-t6-ip">El mayor temor de las empresas en la innovación abierta es perder la IP. El mayor temor de las startups es que les roben la IP. Ambos temores son legítimos y, con frecuencia, se abordan mal. Chesbrough sostiene que la IP debe verse como <strong class="text-white">activo que necesita circular</strong>, no como una fortaleza que hay que defender. La propiedad intelectual inactiva no genera retorno.</p>
 <div class="space-y-3">
 <div class="flex items-start space-x-3">
 <span class="text-purple-400 mt-0.5 font-bold">1.</span>
 <div>
-<strong class="text-white text-sm">Define los lêÂ­mites antes de colaborar:</strong>
-<span class="text-neutral-400 text-sm"> QuêÂ© es la IP central (no se comparte) frente a la IP de base (se puede licenciar) y la IP generada (creada en la colaboraciêÂ³n, con reglas acordadas de antemano). Sin esta clasificaciêÂ³n, todo termina en litigio.</span>
+<strong class="text-white text-sm">Define los límites antes de colaborar:</strong>
+<span class="text-neutral-400 text-sm"> Qué es la IP central (no se comparte) frente a la IP de base (se puede licenciar) y la IP generada (creada en la colaboración, con reglas acordadas de antemano). Sin esta clasificación, todo termina en litigio.</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="text-purple-400 mt-0.5 font-bold">2.</span>
 <div>
-<strong class="text-white text-sm">Un NDA no es suficiente para las alianzas têÂ©cnicas:</strong>
-<span class="text-neutral-400 text-sm"> Usa acuerdos de desarrollo conjunto con clêÂ¡usulas de titularidad claras. êÂ¿QuiêÂ©n financiêÂ³? êÂ¿QuiêÂ©n ejecutêÂ³? êÂ¿CêÂ³mo se divide el resultado?</span>
+<strong class="text-white text-sm">Un NDA no es suficiente para las alianzas técnicas:</strong>
+<span class="text-neutral-400 text-sm"> Usa acuerdos de desarrollo conjunto con cláusulas de titularidad claras. ¿Quién financió? ¿Quién ejecutó? ¿Cómo se divide el resultado?</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
 <span class="text-purple-400 mt-0.5 font-bold">3.</span>
 <div>
 <strong class="text-white text-sm">Modelo "Dual License":</strong>
-<span class="text-neutral-400 text-sm"> Para las tecnologêÂ­as que quieras abrir, usa una licencia dual: cêÂ³digo abierto para uso general y licencia comercial para quienes quieran soporte/garantêÂ­a. Modelo exitoso: MySQL, Redis, Elastic.</span>
+<span class="text-neutral-400 text-sm"> Para las tecnologías que quieras abrir, usa una licencia dual: código abierto para uso general y licencia comercial para quienes quieran soporte/garantía. Modelo exitoso: MySQL, Redis, Elastic.</span>
 </div>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">ê°Å¸âÂ¡</span> La lecciêÂ³n de Chesbrough
+<span class="mr-2">💡</span> La lección de Chesbrough
         </h3>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m3-3-t6-chesbrough">La conclusiêÂ³n mêÂ¡s provocadora de Chesbrough en <em>Open Business Models</em> (2006): <strong class="text-white">"La empresa que tenga el mejor modelo de negocio gana, no la empresa que tenga la mejor tecnologêÂ­a."</strong> La IP no es una ventaja competitiva duradera. Lo que perdura es la capacidad de orquestar el ecosistema ê¢â¬âsocios, startups, universidades, plataformasê¢â¬â para crear y capturar valor de forma continua. Las empresas que protegen demasiado terminan protegiendo activos que el mercado ya ha superado.</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m3-3-t6-chesbrough">La conclusión más provocadora de Chesbrough en <em>Open Business Models</em> (2006): <strong class="text-white">"La empresa que tenga el mejor modelo de negocio gana, no la empresa que tenga la mejor tecnología."</strong> La IP no es una ventaja competitiva duradera. Lo que perdura es la capacidad de orquestar el ecosistema —socios, startups, universidades, plataformas— para crear y capturar valor de forma continua. Las empresas que protegen demasiado terminan protegiendo activos que el mercado ya ha superado.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-purple-500/30 text-purple-400 hover:bg-purple-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
@@ -719,39 +718,39 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">ê°Å¸ââ¹</span> Resumen del mêÂ³dulo
+<span class="mr-3">📋</span> Resumen del módulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">ê¢Åâ</span>
+<span class="text-purple-400 mt-1">✓</span>
 <div>
 <strong class="text-white">Inbound + Outbound: las dos caras de Chesbrough</strong>
 <span class="text-neutral-400"> - Absorber conocimiento externo Y monetizar la propiedad intelectual interna que el core no usa</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">ê¢Åâ</span>
+<span class="text-purple-400 mt-1">✓</span>
 <div>
-<strong class="text-white">CVC estratêÂ©gico, no financiero</strong>
+<strong class="text-white">CVC estratégico, no financiero</strong>
 <span class="text-neutral-400"> - Invertir en startups para aprender y crear opciones, no solo para obtener retorno de capital</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">ê¢Åâ</span>
+<span class="text-purple-400 mt-1">✓</span>
 <div>
 <strong class="text-white">La alianza con startups requiere un Structured Pilot</strong>
-<span class="text-neutral-400"> - Piloto con plazo fijo, mêÂ©trica de êÂ©xito y presupuesto de continuidad preaprobado</span>
+<span class="text-neutral-400"> - Piloto con plazo fijo, métrica de éxito y presupuesto de continuidad preaprobado</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">ê¢Åâ</span>
+<span class="text-purple-400 mt-1">✓</span>
 <div>
-<strong class="text-white">Universidades a travêÂ©s de investigadores, no de la burocracia</strong>
+<strong class="text-white">Universidades a través de investigadores, no de la burocracia</strong>
 <span class="text-neutral-400"> - Empieza por el contacto directo con el laboratorio. Escala con FAPESP PITE o EMBRAPII</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-purple-400 mt-1">ê¢Åâ</span>
+<span class="text-purple-400 mt-1">✓</span>
 <div>
 <strong class="text-white">NIH e IP son los mayores saboteadores</strong>
 <span class="text-neutral-400"> - Reconocer NIH como riesgo de negocio y clasificar la IP antes de colaborar</span>
@@ -759,15 +758,15 @@
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">Siguiente mêÂ³dulo:</h3>
+<h3 class="font-semibold text-purple-400 mb-2">Siguiente módulo:</h3>
 <p class="text-neutral-300">3.4 - Ambidestreza Organizacional</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ê¢â Â Volver a la Ruta
+            ← Volver a la Ruta
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-4.html">
-            3.4 - Ambidestreza Organizacional ê¢â â
+            3.4 - Ambidestreza Organizacional →
           </a>
 </div>
 </div>
@@ -776,7 +775,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovaciêÂ³n - 2026</p>
+<p>Cultura de innovación - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -822,8 +821,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') {
+      window.ARCKHÉ AI.init();
     }
   </script>
 </body>

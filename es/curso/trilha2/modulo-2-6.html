@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="cultura-inovacao" name="ARCKHÉ-course"/>
-<title>OKR para la innovaciêÂ³n | Cultura de innovaciêÂ³n</title>
+<meta content="cultura-inovacao" name="inema-course"/>
+<title>OKR para la innovación | Cultura de innovación</title>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -141,20 +141,19 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/curso/trilha2/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/en/es/curso/trilha2/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao/es/es/curso/trilha2/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://inematds.github.io/cultura-inovacao/curso/trilha2/modulo-2-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/en/curso/trilha2/modulo-2-6.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cultura-inovacao/es/curso/trilha2/modulo-2-6.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAVIGATION -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸âÂ¡</span>
-<span class="font-bold text-lg hidden sm:inline">Cultura de innovaciêÂ³n</span>
+<span class="text-2xl">💡</span>
+<span class="font-bold text-lg hidden sm:inline">Cultura de innovación</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-cultura-inovacao" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -163,7 +162,7 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">TêÂ©cnicas</span>
+<span class="hidden sm:inline">Técnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span>
@@ -182,7 +181,7 @@
 </div>
 </nav>
 <!-- Manifesto do curso (OBRIGATORIO em toda pagina) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-inema-manifest="" type="application/json">
 {
   "course": "cultura-inovacao",
   "tracks": [
@@ -230,15 +229,15 @@
 <span>/</span>
 <a class="hover:text-blue-400" href="index.html">Ruta 2</a>
 <span>/</span>
-<span class="text-blue-400">MêÂ³dulo 2.6</span>
+<span class="text-blue-400">Módulo 2.6</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.6</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â® OKR para la innovaciêÂ³n</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">De Andy Grove en Intel a John Doerr en Google: cêÂ³mo Objectives and Key Results alinean la ambiciêÂ³n y el enfoque en la innovaciêÂ³n sin limitar a los equipos que necesitan espacio para explorar lo desconocido.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.6</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🧮 OKR para la innovación</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">De Andy Grove en Intel a John Doerr en Google: cómo Objectives and Key Results alinean la ambición y el enfoque en la innovación sin limitar a los equipos que necesitan espacio para explorar lo desconocido.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">6</div>
@@ -253,27 +252,27 @@
 <div class="text-xs text-neutral-400">Nivel</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">PrêÂ¡ctica</div>
+<div class="text-xl font-bold text-blue-400">Práctica</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
 <!-- MAIN CONTENT -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-6" data-ARCKHÉ-track="2">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-6" data-inema-track="2">
 <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
 <!-- TOPICO 1: O que sao OKRs e de onde vem -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸Ââê¯Â¸Â QuêÂ© son los OKR y de dêÂ³nde vienen</h2>
+<h2 class="text-2xl font-bold">🏗️ Qué son los OKR y de dónde vienen</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t1-p1">
-        OKR significa <strong class="text-blue-400">Objectives and Key Results</strong>. Es un marco para definir metas que conecta lo que quieres lograr (Objetivo) con cêÂ³mo medirêÂ¡s el progreso (Resultados Clave). Es simple en apariencia y poderoso en la prêÂ¡ctica cuando se ejecuta bien.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-6-t1-p1">
+        OKR significa <strong class="text-blue-400">Objectives and Key Results</strong>. Es un marco para definir metas que conecta lo que quieres lograr (Objetivo) con cómo medirás el progreso (Resultados Clave). Es simple en apariencia y poderoso en la práctica cuando se ejecuta bien.
       </p>
-<!-- SVG: Linha do tempo OKR ê¢â¬â Grove ê¢â â Doerr ê¢â â Google -->
+<!-- SVG: Linha do tempo OKR — Grove → Doerr → Google -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="CronologêÂ­a de la historia de los OKR: Andy Grove en Intel en los aêÂ±os 1970, John Doerr los lleva a Google en 1999, adopciêÂ³n global en los aêÂ±os 2010" class="w-full h-auto" role="img" viewbox="0 0 900 220">
+<svg aria-label="Cronología de la historia de los OKR: Andy Grove en Intel en los años 1970, John Doerr los lleva a Google en 1999, adopción global en los años 2010" class="w-full h-auto" role="img" viewbox="0 0 900 220">
 <defs>
 <lineargradient id="m2-6-grad" x1="0" x2="1" y1="0" y2="0">
 <stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#38bdf8"></stop>
@@ -298,8 +297,8 @@
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="160" y="115">1</text>
 <rect fill="#0e1622" height="55" opacity="0.85" rx="10" stroke="#60a5fa" stroke-width="1.5" width="140" x="90" y="30"></rect>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="160" y="52">Andy Grove</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="160" y="67">Intel ê¢â¬â aêÂ±os 1970</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="160" y="80">iMBO ê¢â â OKR</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="160" y="67">Intel — años 1970</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="160" y="80">iMBO → OKR</text>
 <line opacity="0.5" stroke="#60a5fa" stroke-width="1.5" x1="160" x2="160" y1="85" y2="94"></line>
 <!-- Ponto 2: John Doerr / Google 1999 -->
 <g class="wf-a" filter="url(#m2-6-glow)">
@@ -308,8 +307,8 @@
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="420" y="115">2</text>
 <rect fill="#0e1b26" height="55" opacity="0.85" rx="10" stroke="#38bdf8" stroke-width="1.5" width="140" x="350" y="135"></rect>
 <text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="420" y="157">John Doerr</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="420" y="172">Google ê¢â¬â 1999</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="420" y="185">20 empresas ê¢â â escala global</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="420" y="172">Google — 1999</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="420" y="185">20 empresas → escala global</text>
 <line opacity="0.5" stroke="#38bdf8" stroke-width="1.5" x1="420" x2="420" y1="126" y2="135"></line>
 <!-- Ponto 3: Adocao global 2010s -->
 <g class="wf-a" filter="url(#m2-6-glow)">
@@ -322,166 +321,166 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" x="690" y="80">Doerr, 2018</text>
 <line opacity="0.5" stroke="#60a5fa" stroke-width="1.5" x1="690" x2="690" y1="85" y2="94"></line>
 <!-- Rotulo da linha -->
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" opacity="0.5" text-anchor="middle" x="450" y="208">evoluciêÂ³n histêÂ³rica de los OKR</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="10" opacity="0.5" text-anchor="middle" x="450" y="208">evolución histórica de los OKR</text>
 </svg>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸ââ</span> El origen: Andy Grove en Intel
+<span class="mr-2">📖</span> El origen: Andy Grove en Intel
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-6-t1-grove">
-          Andy Grove, ex CEO de Intel, creêÂ³ el sistema en la dêÂ©cada de 1970 como una evoluciêÂ³n del MBO (Management by Objectives) de Peter Drucker. Grove se dio cuenta de que el MBO tradicional se enfocaba demasiado en el êÂ«quêÂ©êÂ» e ignoraba el êÂ«cêÂ³mo medirêÂ». Su innovaciêÂ³n: separar el Objetivo (inspirador, cualitativo) de los Resultados Clave (medibles, verificables). El sistema se describiêÂ³ en detalle en su libro êÂ«High Output ManagementêÂ» (1983).
+<p class="text-neutral-300 mb-3" data-inema-block="m2-6-t1-grove">
+          Andy Grove, ex CEO de Intel, creó el sistema en la década de 1970 como una evolución del MBO (Management by Objectives) de Peter Drucker. Grove se dio cuenta de que el MBO tradicional se enfocaba demasiado en el «qué» e ignoraba el «cómo medir». Su innovación: separar el Objetivo (inspirador, cualitativo) de los Resultados Clave (medibles, verificables). El sistema se describió en detalle en su libro «High Output Management» (1983).
         </p>
-<p class="text-neutral-400 text-sm italic">êÂ«El resultado clave tiene que ser medible. Pero al final puedes mirar y, sin ninguna discusiêÂ³n, responder: êÂ¿lo hice o no lo hice? êÂ¿SêÂ­? êÂ¿No? Simple. Sin juicios de valorêÂ». ê¢â¬â Andy Grove</p>
+<p class="text-neutral-400 text-sm italic">«El resultado clave tiene que ser medible. Pero al final puedes mirar y, sin ninguna discusión, responder: ¿lo hice o no lo hice? ¿Sí? ¿No? Simple. Sin juicios de valor». — Andy Grove</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ê°Å¸Å¡â¬</span> John Doerr y Google
+<span class="mr-2">🚀</span> John Doerr y Google
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-6-t1-doerr">
-          En 1999, el inversionista de capital de riesgo John Doerr presentêÂ³ los OKR a Larry Page y Sergey Brin, cuando Google tenêÂ­a apenas 20 empleados. El sistema fue adoptado y pasêÂ³ a formar parte del ADN de la empresa. Doerr codificêÂ³ el mêÂ©todo en "Measure What Matters" (2018), convirtiendo los OKR en el marco de objetivos mêÂ¡s debatido en el mundo empresarial. Hoy, empresas como LinkedIn, Twitter, Uber, Airbnb y Amazon usan variaciones del sistema.
+<p class="text-neutral-300 mb-3" data-inema-block="m2-6-t1-doerr">
+          En 1999, el inversionista de capital de riesgo John Doerr presentó los OKR a Larry Page y Sergey Brin, cuando Google tenía apenas 20 empleados. El sistema fue adoptado y pasó a formar parte del ADN de la empresa. Doerr codificó el método en "Measure What Matters" (2018), convirtiendo los OKR en el marco de objetivos más debatido en el mundo empresarial. Hoy, empresas como LinkedIn, Twitter, Uber, Airbnb y Amazon usan variaciones del sistema.
         </p>
 <div class="bg-blue-900/20 rounded-lg p-4 border border-blue-500/20">
-<p class="text-sm text-blue-400 font-semibold mb-1">Dato de adopciêÂ³n</p>
-<p class="text-sm text-neutral-300">MêÂ¡s de <strong>65% de las empresas Fortune 500</strong> usan OKR o un marco equivalente (Gartner, 2023). En Silicon Valley, la tasa llega al 80% entre las startups de Series B+.</p>
+<p class="text-sm text-blue-400 font-semibold mb-1">Dato de adopción</p>
+<p class="text-sm text-neutral-300">Más de <strong>65% de las empresas Fortune 500</strong> usan OKR o un marco equivalente (Gartner, 2023). En Silicon Valley, la tasa llega al 80% entre las startups de Series B+.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2: Objetivo vs Key Results -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â Objetivo (cualitativo) vs. Key Results (medibles)</h2>
+<h2 class="text-2xl font-bold">⚖️ Objetivo (cualitativo) vs. Key Results (medibles)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t2-p1">
-        La distinciêÂ³n entre Objetivo y Resultado Clave es el corazêÂ³n del sistema. Confundirlos es el error mêÂ¡s comêÂºn y convierte los OKR en otra lista de tareas disfrazada de framework. Entender la diferencia cambia la forma en que escribes, evalêÂºas y aprendes de tus metas.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-6-t2-p1">
+        La distinción entre Objetivo y Resultado Clave es el corazón del sistema. Confundirlos es el error más común y convierte los OKR en otra lista de tareas disfrazada de framework. Entender la diferencia cambia la forma en que escribes, evalúas y aprendes de tus metas.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4 text-lg">O ê¢â¬â Objetivo</h4>
+<h4 class="font-bold text-blue-400 mb-4 text-lg">O — Objetivo</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Cualitativo e inspirador</strong> ê¢â¬â debe energizar al equipo</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Cualitativo e inspirador</strong> — debe energizar al equipo</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Sin nêÂºmero</strong> ê¢â¬â no es mensurable por sêÂ­ mismo</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Sin número</strong> — no es mensurable por sí mismo</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Responde êÂ«hacia dêÂ³ndeêÂ»</strong> ê¢â¬â direcciêÂ³n estratêÂ©gica</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Responde «hacia dónde»</strong> — dirección estratégica</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Memorable</strong> ê¢â¬â debe caber en una frase</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Memorable</strong> — debe caber en una frase</span>
 </li>
 </ul>
 <div class="mt-4 bg-dark-800/60 rounded-lg p-3">
 <p class="text-xs text-neutral-500 mb-1">Ejemplo:</p>
-<p class="text-sm text-blue-400 italic">êÂ«Hacer que nuestro proceso de innovaciêÂ³n sea el mêÂ¡s rêÂ¡pido del sectorêÂ»</p>
+<p class="text-sm text-blue-400 italic">«Hacer que nuestro proceso de innovación sea el más rápido del sector»</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h4 class="font-bold text-white mb-4 text-lg">KR ê¢â¬â Key Result</h4>
+<h4 class="font-bold text-white mb-4 text-lg">KR — Key Result</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Cuantitativo y verificable</strong> ê¢â¬â sêÂ­ o no, sin ambigêÂ¼edad</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Cuantitativo y verificable</strong> — sí o no, sin ambigüedad</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Tiene un nêÂºmero</strong> ê¢â¬â porcentaje, valor, plazo</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Tiene un número</strong> — porcentaje, valor, plazo</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Responde êÂ«cêÂ³mo medirêÂ»</strong> ê¢â¬â evidencia de progreso</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Responde «cómo medir»</strong> — evidencia de progreso</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-0.5">ê¢â¬Â¢</span>
-<span><strong>Orientado a resultados</strong> ê¢â¬â resultado, no actividad</span>
+<span class="text-blue-400 mt-0.5">•</span>
+<span><strong>Orientado a resultados</strong> — resultado, no actividad</span>
 </li>
 </ul>
 <div class="mt-4 bg-dark-700/50 rounded-lg p-3">
 <p class="text-xs text-neutral-500 mb-1">Ejemplo (3 KRs para el objetivo anterior):</p>
-<p class="text-sm text-neutral-300 italic">KR1: Reducir el ciclo de idea a piloto de 90 a 30 dêÂ­as<br/>KR2: Lanzar 5 experimentos validados en el trimestre<br/>KR3: Elevar el NPS interno del proceso de innovaciêÂ³n de 42 a 70</p>
+<p class="text-sm text-neutral-300 italic">KR1: Reducir el ciclo de idea a piloto de 90 a 30 días<br/>KR2: Lanzar 5 experimentos validados en el trimestre<br/>KR3: Elevar el NPS interno del proceso de innovación de 42 a 70</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ê°Å¸âÂ¬</span> La prueba de Doerr
+<span class="mr-2">🔬</span> La prueba de Doerr
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-6-t2-teste">
-          John Doerr usa una prueba sencilla para verificar si un KR es vêÂ¡lido: <strong class="text-blue-400">"Al final del perêÂ­odo, êÂ¿puedo verificar inequêÂ­vocamente si lo logrêÂ© o no?"</strong> Si la respuesta depende de una interpretaciêÂ³n, el KR es dêÂ©bil. Si la respuesta es un nêÂºmero o un estado binario verificable, el KR es sêÂ³lido.
+<p class="text-neutral-300 mb-4" data-inema-block="m2-6-t2-teste">
+          John Doerr usa una prueba sencilla para verificar si un KR es válido: <strong class="text-blue-400">"Al final del período, ¿puedo verificar inequívocamente si lo logré o no?"</strong> Si la respuesta depende de una interpretación, el KR es débil. Si la respuesta es un número o un estado binario verificable, el KR es sólido.
         </p>
 <div class="bg-dark-700/50 rounded-lg p-4 font-mono text-sm">
-<p class="text-red-400 mb-1">// KR dêÂ©bil (no comprobable):</p>
-<p class="text-neutral-300 mb-3">"Mejorar la cultura de innovaciêÂ³n de la empresa"</p>
-<p class="text-blue-400 mb-1">// KR sêÂ³lido (comprobable):</p>
-<p class="text-neutral-300">"Aumentar el êÂ­ndice de seguridad psicolêÂ³gica en el eNPS de 55 a 75 puntos"</p>
+<p class="text-red-400 mb-1">// KR débil (no comprobable):</p>
+<p class="text-neutral-300 mb-3">"Mejorar la cultura de innovación de la empresa"</p>
+<p class="text-blue-400 mb-1">// KR sólido (comprobable):</p>
+<p class="text-neutral-300">"Aumentar el índice de seguridad psicológica en el eNPS de 55 a 75 puntos"</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">ê°Å¸âÂ¡</span> Regla prêÂ¡ctica: 2-5 KRs por objetivo
+<span class="mr-2">💡</span> Regla práctica: 2-5 KRs por objetivo
         </h3>
-<p class="text-neutral-300">Doerr recomienda de 3 a 5 KRs por Objetivo. Menos de 2 probablemente deja dimensiones importantes sin medir. MêÂ¡s de 5 indica que el Objetivo es demasiado amplio o que estêÂ¡s enumerando tareas, no resultados. El punto ideal son 3 KRs que cubran dimensiones complementarias: velocidad, calidad e impacto, por ejemplo.</p>
+<p class="text-neutral-300">Doerr recomienda de 3 a 5 KRs por Objetivo. Menos de 2 probablemente deja dimensiones importantes sin medir. Más de 5 indica que el Objetivo es demasiado amplio o que estás enumerando tareas, no resultados. El punto ideal son 3 KRs que cubran dimensiones complementarias: velocidad, calidad e impacto, por ejemplo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3: OKRs de aspiracao (moonshots) para inovacao -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ê°Å¸Åâ¢ OKR de aspiraciêÂ³n (moonshots) para la innovaciêÂ³n</h2>
+<h2 class="text-2xl font-bold">🌕 OKR de aspiración (moonshots) para la innovación</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t3-p1">
-        Google popularizêÂ³ dos tipos de OKR que deben coexistir: los <strong class="text-blue-400">OKR Rooftop</strong> (metas alcanzables, 70-100% de confianza) y los <strong class="text-blue-400">Moonshot OKRs</strong> (metas aspiracionales, 40-60% de confianza). La distinciêÂ³n es fundamental para la innovaciêÂ³n: un equipo que solo hace rooftops nunca irêÂ¡ mêÂ¡s allêÂ¡ de lo incremental.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-6-t3-p1">
+        Google popularizó dos tipos de OKR que deben coexistir: los <strong class="text-blue-400">OKR Rooftop</strong> (metas alcanzables, 70-100% de confianza) y los <strong class="text-blue-400">Moonshot OKRs</strong> (metas aspiracionales, 40-60% de confianza). La distinción es fundamental para la innovación: un equipo que solo hace rooftops nunca irá más allá de lo incremental.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ê°Å¸ÂÂ </div>
+<div class="text-3xl mb-3">🏠</div>
 <h4 class="font-bold text-white mb-3">OKR Rooftop</h4>
-<p class="text-neutral-300 text-sm mb-4">Objetivos que el equipo cree que puede alcanzar con un esfuerzo normal. Confianza del 70-100%. No alcanzarlos es un problema: indica una ejecuciêÂ³n deficiente.</p>
+<p class="text-neutral-300 text-sm mb-4">Objetivos que el equipo cree que puede alcanzar con un esfuerzo normal. Confianza del 70-100%. No alcanzarlos es un problema: indica una ejecución deficiente.</p>
 <ul class="space-y-2 text-sm text-neutral-400">
-<li>ê¢â¬Â¢ InnovaciêÂ³n incremental</li>
-<li>ê¢â¬Â¢ Mejora de procesos existentes</li>
-<li>ê¢â¬Â¢ Crecimiento de mêÂ©tricas ya establecidas</li>
+<li>• Innovación incremental</li>
+<li>• Mejora de procesos existentes</li>
+<li>• Crecimiento de métricas ya establecidas</li>
 </ul>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<div class="text-3xl mb-3">ê°Å¸Åâ¢</div>
+<div class="text-3xl mb-3">🌕</div>
 <h4 class="font-bold text-blue-400 mb-3">Moonshot OKR</h4>
-<p class="text-neutral-300 text-sm mb-4">Objetivos radicalmente ambiciosos. Confianza del 40-60%. Alcanzar el 70% ya es un êÂ©xito. No alcanzarlos aporta datos para aprender; no es motivo de sanciêÂ³n.</p>
+<p class="text-neutral-300 text-sm mb-4">Objetivos radicalmente ambiciosos. Confianza del 40-60%. Alcanzar el 70% ya es un éxito. No alcanzarlos aporta datos para aprender; no es motivo de sanción.</p>
 <ul class="space-y-2 text-sm text-neutral-400">
-<li>ê¢â¬Â¢ InnovaciêÂ³n disruptiva</li>
-<li>ê¢â¬Â¢ Nuevos mercados o modelos</li>
-<li>ê¢â¬Â¢ Apuestas a largo plazo</li>
+<li>• Innovación disruptiva</li>
+<li>• Nuevos mercados o modelos</li>
+<li>• Apuestas a largo plazo</li>
 </ul>
 </div>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸ââ</span> La regla del 70% de Google
+<span class="mr-2">🔑</span> La regla del 70% de Google
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-6-t3-google">
-          En Google, alcanzar el 100% de un Moonshot OKR es seêÂ±al de que el objetivo era demasiado pequeêÂ±o. El benchmark ideal es del 60-70%. Esto crea un sistema contraintuitivo: defines metas que probablemente no alcanzarêÂ¡s por completo, y es intencional. La lêÂ³gica: si el equipo siempre alcanza el 100%, los OKR no estêÂ¡n impulsando un crecimiento real.
+<p class="text-neutral-300 mb-4" data-inema-block="m2-6-t3-google">
+          En Google, alcanzar el 100% de un Moonshot OKR es señal de que el objetivo era demasiado pequeño. El benchmark ideal es del 60-70%. Esto crea un sistema contraintuitivo: defines metas que probablemente no alcanzarás por completo, y es intencional. La lógica: si el equipo siempre alcanza el 100%, los OKR no están impulsando un crecimiento real.
         </p>
 <div class="grid grid-cols-3 gap-4 text-center">
 <div class="bg-dark-800/60 rounded-lg p-4">
@@ -494,35 +493,35 @@
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4">
 <p class="text-2xl font-bold text-yellow-400 mb-1">100%</p>
-<p class="text-xs text-neutral-400">êÂ¿El objetivo era poco ambicioso?</p>
+<p class="text-xs text-neutral-400">¿El objetivo era poco ambicioso?</p>
 </div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-3 flex items-center">
-<span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Ten cuidado con el contexto
+<span class="mr-2">⚠️</span> Ten cuidado con el contexto
         </h3>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-6-t3-aviso">
-          La lêÂ³gica del 70% funciona para equipos de innovaciêÂ³n con seguridad psicolêÂ³gica y lêÂ­deres que aceptan genuinamente el fracaso como aprendizaje. En culturas punitivas, los OKR ambiciosos llevan a hacer sandbagging (tema 6): las personas fijan metas bajas para asegurar el 100% y quedar bien. Antes de adoptar moonshots, evalêÂºa el nivel de seguridad psicolêÂ³gica del equipo.
+<p class="text-neutral-300 text-sm" data-inema-block="m2-6-t3-aviso">
+          La lógica del 70% funciona para equipos de innovación con seguridad psicológica y líderes que aceptan genuinamente el fracaso como aprendizaje. En culturas punitivas, los OKR ambiciosos llevan a hacer sandbagging (tema 6): las personas fijan metas bajas para asegurar el 100% y quedar bien. Antes de adoptar moonshots, evalúa el nivel de seguridad psicológica del equipo.
         </p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4: Cadencia, check-ins e scoring -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ Cadencia, puntos de seguimiento y puntuaciêÂ³n</h2>
+<h2 class="text-2xl font-bold">🔁 Cadencia, puntos de seguimiento y puntuación</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t4-p1">
-        Los OKR sin una cadencia son decoraciêÂ³n. Lo que mantiene vivo el sistema es la <strong class="text-blue-400">ritmo regular de revisiêÂ³n</strong>: definiciêÂ³n al inicio del ciclo, check-ins semanales rêÂ¡pidos, revisiêÂ³n a mitad del ciclo, retrospectiva y evaluaciêÂ³n al final. Doerr lo llama "CFR": Conversations, Feedback, Recognition.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-6-t4-p1">
+        Los OKR sin una cadencia son decoración. Lo que mantiene vivo el sistema es la <strong class="text-blue-400">ritmo regular de revisión</strong>: definición al inicio del ciclo, check-ins semanales rápidos, revisión a mitad del ciclo, retrospectiva y evaluación al final. Doerr lo llama "CFR": Conversations, Feedback, Recognition.
       </p>
 <!-- Timeline de cadencia -->
 <div class="space-y-4 mb-8">
@@ -531,9 +530,9 @@
 <span class="text-blue-400 font-bold text-xs">W1</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">DefiniciêÂ³n (inicio del ciclo)</h4>
-<p class="text-sm text-neutral-400 mb-2">1-2 semanas de planificaciêÂ³n</p>
-<p class="text-neutral-300 text-sm">RedacciêÂ³n colaborativa de los OKR. Los equipos definen sus propios OKR alineados con los objetivos de la empresa. El liderazgo valida la alineaciêÂ³n, no dicta el contenido. Esta autonomêÂ­a es fundamental para el compromiso.</p>
+<h4 class="font-semibold text-white mb-1">Definición (inicio del ciclo)</h4>
+<p class="text-sm text-neutral-400 mb-2">1-2 semanas de planificación</p>
+<p class="text-neutral-300 text-sm">Redacción colaborativa de los OKR. Los equipos definen sus propios OKR alineados con los objetivos de la empresa. El liderazgo valida la alineación, no dicta el contenido. Esta autonomía es fundamental para el compromiso.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -541,9 +540,9 @@
 <span class="text-blue-400 font-bold text-xs">Sin</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">ReuniêÂ³n semanal de seguimiento (15 min)</h4>
+<h4 class="font-semibold text-white mb-1">Reunión semanal de seguimiento (15 min)</h4>
 <p class="text-sm text-neutral-400 mb-2">Ritmo semanal, no mensual</p>
-<p class="text-neutral-300 text-sm">Cada KR recibe un estado: verde (va por buen camino), amarillo (en riesgo), rojo (bloqueado). No es un informe: es una conversaciêÂ³n. êÂ«êÂ¿QuêÂ© cambiêÂ³? êÂ¿Necesitas ayuda con algo?êÂ». Un check-in largo es seêÂ±al de que los OKR estêÂ¡n mal redactados.</p>
+<p class="text-neutral-300 text-sm">Cada KR recibe un estado: verde (va por buen camino), amarillo (en riesgo), rojo (bloqueado). No es un informe: es una conversación. «¿Qué cambió? ¿Necesitas ayuda con algo?». Un check-in largo es señal de que los OKR están mal redactados.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -551,9 +550,9 @@
 <span class="text-blue-400 font-bold text-xs">Medio</span>
 </div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-1">RevisiêÂ³n de mitad de ciclo</h4>
+<h4 class="font-semibold text-white mb-1">Revisión de mitad de ciclo</h4>
 <p class="text-sm text-neutral-400 mb-2">Ajustar o descartar</p>
-<p class="text-neutral-300 text-sm">Los OKR pueden abandonarse si el contexto cambiêÂ³ radicalmente. Eso es una funcionalidad, no un error. Un OKR que perdiêÂ³ relevancia debe descartarse sin culpa; mantenerlo por obligaciêÂ³n genera trabajo sin valor.</p>
+<p class="text-neutral-300 text-sm">Los OKR pueden abandonarse si el contexto cambió radicalmente. Eso es una funcionalidad, no un error. Un OKR que perdió relevancia debe descartarse sin culpa; mantenerlo por obligación genera trabajo sin valor.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -563,149 +562,149 @@
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-1">Retrospectiva y scoring</h4>
 <p class="text-sm text-neutral-400 mb-2">Aprender, no juzgar</p>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-6-t4-retro">PuntuaciêÂ³n de 0.0 a 1.0 por KR. Promedio del Objetivo. Documenta: êÂ¿quêÂ© aprendimos? êÂ¿QuêÂ© cambiarêÂ­amos? La puntuaciêÂ³n no debe vincularse a bonos ni a evaluaciones de desempeêÂ±o ê¢â¬â eso destruye el comportamiento de aspiraciêÂ³n.</p>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-6-t4-retro">Puntuación de 0.0 a 1.0 por KR. Promedio del Objetivo. Documenta: ¿qué aprendimos? ¿Qué cambiaríamos? La puntuación no debe vincularse a bonos ni a evaluaciones de desempeño — eso destruye el comportamiento de aspiración.</p>
 </div>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-<span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> OKR vinculado a un bono = desastre
+<span class="mr-2">⚠️</span> OKR vinculado a un bono = desastre
         </h3>
-<p class="text-neutral-300 text-sm">Doerr y Grove coinciden: vincular los OKR con la remuneraciêÂ³n variable acaba con el sistema. Las personas dejan de escribir metas ambiciosas y pasan a escribir metas garantizadas. El resultado es un sandbagging sistemêÂ¡tico. Los OKR sirven para aprender y alinearse, no para evaluar el desempeêÂ±o individual.</p>
+<p class="text-neutral-300 text-sm">Doerr y Grove coinciden: vincular los OKR con la remuneración variable acaba con el sistema. Las personas dejan de escribir metas ambiciosas y pasan a escribir metas garantizadas. El resultado es un sandbagging sistemático. Los OKR sirven para aprender y alinearse, no para evaluar el desempeño individual.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5: Aprendizado como Key Result -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÅ¡ El aprendizaje como Key Result (no solo output)</h2>
+<h2 class="text-2xl font-bold">📚 El aprendizaje como Key Result (no solo output)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t5-p1">
-        Uno de los errores mêÂ¡s sutiles en los OKR de innovaciêÂ³n es medir êÂºnicamente <strong class="text-blue-400">productos</strong> (lo que se entregêÂ³) en vez de <strong class="text-blue-400">resultados</strong> (lo que cambiêÂ³ en el mundo) y <strong class="text-blue-400">hitos de aprendizaje</strong> (lo que aprendimos). En innovaciêÂ³n, el aprendizaje validado suele ser mêÂ¡s valioso que la entrega en sêÂ­.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-6-t5-p1">
+        Uno de los errores más sutiles en los OKR de innovación es medir únicamente <strong class="text-blue-400">productos</strong> (lo que se entregó) en vez de <strong class="text-blue-400">resultados</strong> (lo que cambió en el mundo) y <strong class="text-blue-400">hitos de aprendizaje</strong> (lo que aprendimos). En innovación, el aprendizaje validado suele ser más valioso que la entrega en sí.
       </p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">ê°Å¸Â§Âª</span> Output vs Outcome vs Learning
+<span class="mr-2">🧪</span> Output vs Outcome vs Learning
         </h3>
 <div class="space-y-4">
 <div class="bg-dark-800/60 rounded-lg p-4">
-<p class="text-sm font-semibold text-red-400 mb-1">Output KR (dêÂ©bil para la innovaciêÂ³n)</p>
+<p class="text-sm font-semibold text-red-400 mb-1">Output KR (débil para la innovación)</p>
 <p class="text-neutral-300 text-sm">"Lanzar 3 nuevas funcionalidades del producto antes de que termine el trimestre"</p>
 <p class="text-neutral-500 text-xs mt-1">Mide la entrega. No mide el valor. Puedes entregar 3 funciones que nadie usa.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4">
 <p class="text-sm font-semibold text-blue-400 mb-1">Outcome KR (mejor)</p>
-<p class="text-neutral-300 text-sm">"Aumentar la retenciêÂ³n D30 del 22% al 35% con las nuevas funciones"</p>
+<p class="text-neutral-300 text-sm">"Aumentar la retención D30 del 22% al 35% con las nuevas funciones"</p>
 <p class="text-neutral-500 text-xs mt-1">Mide el impacto real en el comportamiento del usuario.</p>
 </div>
 <div class="bg-dark-800/60 rounded-lg p-4">
-<p class="text-sm font-semibold text-emerald-400 mb-1">KR de aprendizaje (ideal para la innovaciêÂ³n)</p>
-<p class="text-neutral-300 text-sm">êÂ«Validar o refutar la hipêÂ³tesis de que el usuario pagarêÂ­a R$29/mes por la funcionalidad X con 100 entrevistas y 1 prueba de precioêÂ»</p>
-<p class="text-neutral-500 text-xs mt-1">Mide el aprendizaje. Es vêÂ¡lido tanto si el resultado es positivo como si es negativo.</p>
+<p class="text-sm font-semibold text-emerald-400 mb-1">KR de aprendizaje (ideal para la innovación)</p>
+<p class="text-neutral-300 text-sm">«Validar o refutar la hipótesis de que el usuario pagaría R$29/mes por la funcionalidad X con 100 entrevistas y 1 prueba de precio»</p>
+<p class="text-neutral-500 text-xs mt-1">Mide el aprendizaje. Es válido tanto si el resultado es positivo como si es negativo.</p>
 </div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t5-p2">
-        El concepto de Learning KR es especialmente poderoso en las etapas iniciales de la innovaciêÂ³n, cuando todavêÂ­a no sabes si la direcciêÂ³n es la correcta. Un OKR bien redactado para una etapa de discovery podrêÂ­a ser: <em class="text-blue-400">"Realizar 50 entrevistas con clientes B2B y documentar los 5 principales Jobs to Be Done que aêÂºn no estêÂ¡n resueltos"</em>. El resultado de la entrevista, sea bueno o malo, es igual de valioso.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-6-t5-p2">
+        El concepto de Learning KR es especialmente poderoso en las etapas iniciales de la innovación, cuando todavía no sabes si la dirección es la correcta. Un OKR bien redactado para una etapa de discovery podría ser: <em class="text-blue-400">"Realizar 50 entrevistas con clientes B2B y documentar los 5 principales Jobs to Be Done que aún no están resueltos"</em>. El resultado de la entrevista, sea bueno o malo, es igual de valioso.
       </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ê°Å¸âÅ </span> Tipos de KR por fase de innovaciêÂ³n
+<span class="mr-2">📊</span> Tipos de KR por fase de innovación
         </h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Discovery</h4>
-<p class="text-xs text-neutral-300">Predominan los KRs de aprendizaje. HipêÂ³tesis validadas, entrevistas realizadas, insights documentados.</p>
+<p class="text-xs text-neutral-300">Predominan los KRs de aprendizaje. Hipótesis validadas, entrevistas realizadas, insights documentados.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<h4 class="text-sm font-semibold text-blue-400 mb-2">ValidaciêÂ³n</h4>
-<p class="text-xs text-neutral-300">CombinaciêÂ³n de aprendizaje y resultados. Tasa de conversiêÂ³n del MVP, retenciêÂ³n inicial, NPS del prototipo.</p>
+<h4 class="text-sm font-semibold text-blue-400 mb-2">Validación</h4>
+<p class="text-xs text-neutral-300">Combinación de aprendizaje y resultados. Tasa de conversión del MVP, retención inicial, NPS del prototipo.</p>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <h4 class="text-sm font-semibold text-blue-400 mb-2">Escala</h4>
-<p class="text-xs text-neutral-300">Los outcomes dominan. Crecimiento de ingresos, reducciêÂ³n del CAC, expansiêÂ³n de mercado.</p>
+<p class="text-xs text-neutral-300">Los outcomes dominan. Crecimiento de ingresos, reducción del CAC, expansión de mercado.</p>
 </div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">ê°Å¸âÂ¡</span> Consejo: documenta lo que no funcionêÂ³
+<span class="mr-2">💡</span> Consejo: documenta lo que no funcionó
         </h3>
-<p class="text-neutral-300 text-sm">Un KR de aprendizaje que arroja un resultado negativo (êÂ«la hipêÂ³tesis fue refutadaêÂ») debe celebrarse, no enterrarse. Documenta lo que no funcionêÂ³ con el mismo rigor que lo que sêÂ­ funcionêÂ³. Las organizaciones que aprenden sistemêÂ¡ticamente de los fracasos innovan mêÂ¡s rêÂ¡pido que las que solo registran los êÂ©xitos.</p>
+<p class="text-neutral-300 text-sm">Un KR de aprendizaje que arroja un resultado negativo («la hipótesis fue refutada») debe celebrarse, no enterrarse. Documenta lo que no funcionó con el mismo rigor que lo que sí funcionó. Las organizaciones que aprenden sistemáticamente de los fracasos innovan más rápido que las que solo registran los éxitos.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6: Erros comuns -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-inema-topic="modulo-2-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ê°Å¸Å¡Â« Errores comunes en los OKR de innovaciêÂ³n</h2>
+<h2 class="text-2xl font-bold">🚫 Errores comunes en los OKR de innovación</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t6-p1">
-        Los OKR son fêÂ¡ciles de entender y difêÂ­ciles de ejecutar bien. Los tres errores mêÂ¡s destructivos ê¢â¬âque el KR se convierta en una lista de tareas, el sandbagging y el exceso de OKRê¢â¬â tambiêÂ©n son los mêÂ¡s comunes. Identificar y corregir cada uno es lo que distingue a los equipos que evolucionan con los OKR de aquellos que los abandonan despuêÂ©s de dos ciclos.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-6-t6-p1">
+        Los OKR son fáciles de entender y difíciles de ejecutar bien. Los tres errores más destructivos —que el KR se convierta en una lista de tareas, el sandbagging y el exceso de OKR— también son los más comunes. Identificar y corregir cada uno es lo que distingue a los equipos que evolucionan con los OKR de aquellos que los abandonan después de dos ciclos.
       </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Errores que debes evitar</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Errores que debes evitar</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2">
-<span class="text-red-400">ê¢Åâ</span>
-<span>Un KR es una <strong>lista de tareas</strong> (êÂ«realizar 3 talleresêÂ»)</span>
+<span class="text-red-400">✗</span>
+<span>Un KR es una <strong>lista de tareas</strong> («realizar 3 talleres»)</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">ê¢Åâ</span>
-<span><strong>Sandbagging</strong>: metas tan fêÂ¡ciles que el resultado estêÂ¡ 100% garantizado</span>
+<span class="text-red-400">✗</span>
+<span><strong>Sandbagging</strong>: metas tan fáciles que el resultado está 100% garantizado</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">ê¢Åâ</span>
-<span><strong>Demasiados OKR</strong>: mêÂ¡s de 5 objetivos por equipo y ciclo</span>
+<span class="text-red-400">✗</span>
+<span><strong>Demasiados OKR</strong>: más de 5 objetivos por equipo y ciclo</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">ê¢Åâ</span>
-<span><strong>Exclusivamente de arriba hacia abajo</strong>: el liderazgo impone OKR sin la participaciêÂ³n del equipo</span>
+<span class="text-red-400">✗</span>
+<span><strong>Exclusivamente de arriba hacia abajo</strong>: el liderazgo impone OKR sin la participación del equipo</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-red-400">ê¢Åâ</span>
+<span class="text-red-400">✗</span>
 <span><strong>Configurar y olvidar</strong>: definir al inicio y olvidarse hasta el final</span>
 </li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ CêÂ³mo corregirlo</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ Cómo corregirlo</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">ê¢Åâ</span>
-<span>Preguntar "êÂ¿esto mide resultados o actividad?" ê¢â¬â KR debe medir resultados</span>
+<span class="text-emerald-400">✓</span>
+<span>Preguntar "¿esto mide resultados o actividad?" — KR debe medir resultados</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">ê¢Åâ</span>
-<span>Calibrar con "si alcanzamos esto fêÂ¡cilmente, êÂ¿el objetivo era lo suficientemente ambicioso?"</span>
+<span class="text-emerald-400">✓</span>
+<span>Calibrar con "si alcanzamos esto fácilmente, ¿el objetivo era lo suficientemente ambicioso?"</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">ê¢Åâ</span>
-<span>Regla de Grove: mêÂ¡ximo 3-5 objetivos, 3-5 KRs cada uno. Enfoque y escasez intencional.</span>
+<span class="text-emerald-400">✓</span>
+<span>Regla de Grove: máximo 3-5 objetivos, 3-5 KRs cada uno. Enfoque y escasez intencional.</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">ê¢Åâ</span>
+<span class="text-emerald-400">✓</span>
 <span>El 60-70% de los OKR viene de abajo hacia arriba: el equipo propone y el liderazgo alinea</span>
 </li>
 <li class="flex items-start space-x-2">
-<span class="text-emerald-400">ê¢Åâ</span>
+<span class="text-emerald-400">✓</span>
 <span>Las reuniones semanales de seguimiento de 15 minutos los mantienen activos y relevantes</span>
 </li>
 </ul>
@@ -714,47 +713,47 @@
 <!-- Detalhe: KR como lista de tarefas -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ê°Å¸âÅ½</span> AnatomêÂ­a del error: KR como lista de tareas
+<span class="mr-2">🔎</span> Anatomía del error: KR como lista de tareas
         </h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-6-t6-tarefa">
-          El error mêÂ¡s frecuente: escribir actividades como si fueran resultados. La diferencia es sutil, pero fundamental. Una <strong class="text-blue-400">actividad</strong> describe lo que vas a hacer. Un <strong class="text-blue-400">resultado</strong> describe quêÂ© cambiarêÂ¡ en el mundo gracias a lo que hiciste. Puedes completar el 100% de las actividades y no haber movido la aguja en absoluto.
+<p class="text-neutral-300 mb-4" data-inema-block="m2-6-t6-tarefa">
+          El error más frecuente: escribir actividades como si fueran resultados. La diferencia es sutil, pero fundamental. Una <strong class="text-blue-400">actividad</strong> describe lo que vas a hacer. Un <strong class="text-blue-400">resultado</strong> describe qué cambiará en el mundo gracias a lo que hiciste. Puedes completar el 100% de las actividades y no haber movido la aguja en absoluto.
         </p>
 <div class="bg-dark-700/50 rounded-lg p-4 font-mono text-sm mb-4">
 <p class="text-red-400 mb-1">// Actividad (incorrecto):</p>
-<p class="text-neutral-300 mb-3">KR: êÂ«Implementar un programa de ideas con buzêÂ³n digital de sugerenciasêÂ»</p>
+<p class="text-neutral-300 mb-3">KR: «Implementar un programa de ideas con buzón digital de sugerencias»</p>
 <p class="text-blue-400 mb-1">// Resultado (correcto):</p>
-<p class="text-neutral-300">KR: êÂ«Aumentar el envêÂ­o de ideas de 12 a 80/mes y la tasa de implementaciêÂ³n de 2% a 15%êÂ»</p>
+<p class="text-neutral-300">KR: «Aumentar el envío de ideas de 12 a 80/mes y la tasa de implementación de 2% a 15%»</p>
 </div>
-<p class="text-neutral-400 text-sm">Prueba rêÂ¡pida: si el KR empieza con un verbo de acciêÂ³n (êÂ«implementarêÂ», êÂ«crearêÂ», êÂ«lanzarêÂ», êÂ«realizarêÂ»), probablemente sea una tarea. Si empieza con una mêÂ©trica actual y una meta (êÂ«de X a YêÂ»), probablemente sea un resultado.</p>
+<p class="text-neutral-400 text-sm">Prueba rápida: si el KR empieza con un verbo de acción («implementar», «crear», «lanzar», «realizar»), probablemente sea una tarea. Si empieza con una métrica actual y una meta («de X a Y»), probablemente sea un resultado.</p>
 </div>
 <!-- Detalhe: Sandbagging -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ê°Å¸Å½Â¯</span> Sandbagging: el veneno silencioso
+<span class="mr-2">🎯</span> Sandbagging: el veneno silencioso
         </h3>
-<p class="text-neutral-300 mb-3" data-ARCKHÉ-block="m2-6-t6-sand">
-          El sandbagging ocurre cuando individuos o equipos fijan metas deliberadamente bajas para garantizar que se alcancen. En culturas donde los OKR estêÂ¡n ligados al desempeêÂ±o y la remuneraciêÂ³n, o donde se castiga el fracaso, el sandbagging surge naturalmente como comportamiento de autoprotecciêÂ³n. El resultado: toda la empresa parece estar alcanzando el 100% de los OKR, pero no estêÂ¡ creciendo. El sistema se volviêÂ³ teatro.
+<p class="text-neutral-300 mb-3" data-inema-block="m2-6-t6-sand">
+          El sandbagging ocurre cuando individuos o equipos fijan metas deliberadamente bajas para garantizar que se alcancen. En culturas donde los OKR están ligados al desempeño y la remuneración, o donde se castiga el fracaso, el sandbagging surge naturalmente como comportamiento de autoprotección. El resultado: toda la empresa parece estar alcanzando el 100% de los OKR, pero no está creciendo. El sistema se volvió teatro.
         </p>
 <div class="bg-primary/10 rounded-lg border border-primary/30 p-4">
-<p class="text-sm text-primary font-semibold mb-1">ê°Å¸âÂ¡ CêÂ³mo diagnosticar el sandbagging</p>
-<p class="text-sm text-neutral-300">Si un equipo alcanza de forma constante entre el 90% y el 100% de los OKR trimestre tras trimestre, no lo celebres ê¢â¬â investiga. Pregunta: êÂ«Si tuvieran mêÂ¡s confianza para intentarlo, êÂ¿quêÂ© meta escribirêÂ­an?êÂ». La respuesta revela el OKR real.</p>
+<p class="text-sm text-primary font-semibold mb-1">💡 Cómo diagnosticar el sandbagging</p>
+<p class="text-sm text-neutral-300">Si un equipo alcanza de forma constante entre el 90% y el 100% de los OKR trimestre tras trimestre, no lo celebres — investiga. Pregunta: «Si tuvieran más confianza para intentarlo, ¿qué meta escribirían?». La respuesta revela el OKR real.</p>
 </div>
 </div>
 <!-- Detalhe: OKR demais -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
-<span class="mr-2">ê°Å¸ââ¹</span> Demasiados OKR: todo es prioridad = nada es prioridad
+<span class="mr-2">📋</span> Demasiados OKR: todo es prioridad = nada es prioridad
         </h3>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-6-t6-excesso">
-          Grove fue explêÂ­cito: el objetivo de los OKR es crear foco mediante la escasez. Cuando un equipo tiene 10 objetivos y 40 KRs, el framework perdiêÂ³ su funciêÂ³n. La regla prêÂ¡ctica de Doerr y Grove: <strong class="text-blue-400">mêÂ¡ximo 3-5 objetivos por nivel (empresa, equipo, individuo), con 3-5 KRs cada uno</strong>. Si no puedes enumerar tus OKR de memoria, tienes demasiados. La dificultad de elegir quêÂ© recortar es donde ocurre el verdadero pensamiento estratêÂ©gico.
+<p class="text-neutral-300 text-sm" data-inema-block="m2-6-t6-excesso">
+          Grove fue explícito: el objetivo de los OKR es crear foco mediante la escasez. Cuando un equipo tiene 10 objetivos y 40 KRs, el framework perdió su función. La regla práctica de Doerr y Grove: <strong class="text-blue-400">máximo 3-5 objetivos por nivel (empresa, equipo, individuo), con 3-5 KRs cada uno</strong>. Si no puedes enumerar tus OKR de memoria, tienes demasiados. La dificultad de elegir qué recortar es donde ocurre el verdadero pensamiento estratégico.
         </p>
 </div>
 <div class="flex justify-start mt-6">
-<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ËÂ</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢Ëâ</span>
-<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span>
-<span class="ARCKHÉ-label-done">LeêÂ­do</span>
+<button class="px-4 py-2 text-sm rounded-lg border border-blue-500/30 text-blue-400 hover:bg-blue-500/10 transition-colors flex items-center space-x-2" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">☐</span>
+<span aria-hidden="true" class="inema-ico-done">☑</span>
+<span class="inema-label-todo">Marcar como leído</span>
+<span class="inema-label-done">Leído</span>
 </button>
 </div>
 </section>
@@ -762,62 +761,62 @@
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">ê°Å¸ââ¹</span> Resumen del mêÂ³dulo
+<span class="mr-3">📋</span> Resumen del módulo
         </h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
 <strong class="text-white">Los OKR nacieron en Intel con Andy Grove</strong>
-<span class="text-neutral-400"> ê¢â¬â John Doerr lo llevêÂ³ a Google en 1999 y lo popularizêÂ³ globalmente con "Measure What Matters"</span>
+<span class="text-neutral-400"> — John Doerr lo llevó a Google en 1999 y lo popularizó globalmente con "Measure What Matters"</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
 <strong class="text-white">El objetivo es cualitativo e inspirador; el KR es medible y verificable</strong>
-<span class="text-neutral-400"> ê¢â¬â la distinciêÂ³n es el corazêÂ³n del sistema</span>
+<span class="text-neutral-400"> — la distinción es el corazón del sistema</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
-<strong class="text-white">Los Moonshot OKRs impulsan la innovaciêÂ³n real</strong>
-<span class="text-neutral-400"> ê¢â¬â alcanzar 60-70% de una meta ambiciosa es un êÂ©xito, no un fracaso</span>
+<strong class="text-white">Los Moonshot OKRs impulsan la innovación real</strong>
+<span class="text-neutral-400"> — alcanzar 60-70% de una meta ambiciosa es un éxito, no un fracaso</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
 <strong class="text-white">La cadencia semanal es lo que mantiene vivos los OKR</strong>
-<span class="text-neutral-400"> ê¢â¬â check-ins rêÂ¡pidos, revisiêÂ³n a mitad del ciclo, retrospectiva con puntuaciêÂ³n</span>
+<span class="text-neutral-400"> — check-ins rápidos, revisión a mitad del ciclo, retrospectiva con puntuación</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
-<strong class="text-white">El aprendizaje validado es un outcome de innovaciêÂ³n</strong>
-<span class="text-neutral-400"> ê¢â¬â Los KRs de discovery miden hipêÂ³tesis, no solo entregas</span>
+<strong class="text-white">El aprendizaje validado es un outcome de innovación</strong>
+<span class="text-neutral-400"> — Los KRs de discovery miden hipótesis, no solo entregas</span>
 </div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">ê¢Åâ</span>
+<span class="text-blue-400 mt-1">✓</span>
 <div>
-<strong class="text-white">Evita: KR como tarea, metas fêÂ¡ciles y demasiados OKR</strong>
-<span class="text-neutral-400"> ê¢â¬â los tres errores que convierten los OKR en burocracia sin impacto</span>
+<strong class="text-white">Evita: KR como tarea, metas fáciles y demasiados OKR</strong>
+<span class="text-neutral-400"> — los tres errores que convierten los OKR en burocracia sin impacto</span>
 </div>
 </div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Siguiente mêÂ³dulo:</h3>
-<p class="text-neutral-300">2.7 - Creatividad sistemêÂ¡tica: herramientas para generar innovaciêÂ³n de forma repetible</p>
+<h3 class="font-semibold text-blue-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">2.7 - Creatividad sistemática: herramientas para generar innovación de forma repetible</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ê¢â Â Volver a la Ruta
+            ← Volver a la Ruta
           </a>
 <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-7.html">
-            2.7 - Creatividad sistemêÂ¡tica ê¢â â
+            2.7 - Creatividad sistemática →
           </a>
 </div>
 </div>
@@ -826,7 +825,7 @@
 <!-- FOOTER -->
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Cultura de innovaciêÂ³n - 2026</p>
+<p>Cultura de innovación - 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -872,8 +871,8 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') {
+      window.ARCKHÉ AI.init();
     }
   </script>
 </body>
